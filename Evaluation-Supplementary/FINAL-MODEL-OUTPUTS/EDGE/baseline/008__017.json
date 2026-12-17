@@ -1,0 +1,114 @@
+{
+  "run_id": "f9156701ba74",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "017.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.236,
+  "edge_token_in": 8324,
+  "edge_token_out": 4110,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian-language interactive e-learning module for introducing programming to elementary pupils, while the target concerns machine-learning forecasts of soil water potential for potato irrigation. Their research domains, problems, and intended applications are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently. Soil Water Potential (SWP) indicates the effort required by plants to extract water and supports assessment of hydric stress. Because SWP changes dynamically, short-term forecasting from sensor observations could help growers plan irrigation quantities and schedules more effectively.",
+      "reasoning": "The source addresses elementary programming education and the target addresses potato irrigation and soil-moisture forecasting. They do not share a substantive problem or context; superficial references to technology are insufficient for a relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors. Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age. Historical campaigns from 2016, 2018, and 2019 provide approximately 750 observations. Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "reasoning": "The source develops and tests an educational software module with pupils, whereas the target builds and compares supervised-learning models from agricultural sensor data. The methods are distinct and do not establish a meaningful methodological comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge. Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "reasoning": "The identified gaps concern different sectors and research needs: programming instruction for Indonesian children versus weekly soil-water-potential prediction for commercial agriculture. Neither gap substantively addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning. It also seeks to automatically identify relevant features, compare models with and without feature selection, and assess different algorithms under varying climatic conditions. The study deliberately limits its scope to sandy clay loam soil.",
+      "reasoning": "The source objective is programming education for elementary pupils, while the target objective is agricultural soil-water forecasting and model evaluation. The objectives are unrelated, so there is no convergent or comparative edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

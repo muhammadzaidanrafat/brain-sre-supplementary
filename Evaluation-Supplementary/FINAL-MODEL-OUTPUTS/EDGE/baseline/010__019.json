@@ -1,0 +1,114 @@
+{
+  "run_id": "7421f8ac76f4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "010.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.7079,
+  "edge_token_in": 8078,
+  "edge_token_out": 3579,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Discord-supported online learning, student motivation, and learning outcomes in a Computer course, while the target studies remote-sensing-based soybean yield prediction using 3D convolutional neural networks and metric learning. They address different domains, problems, populations, and technical contexts.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The shift to online learning during the pandemic created challenges for lecturers, including limited familiarity with digital learning tools, reduced interaction when explaining course material, inefficient use of time, and student boredom. The study presents Discord as an alternative online-learning platform because it supports real-time text, voice, and video communication and provides features that can facilitate interaction and collaboration.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "reasoning": "The narratives concern unrelated background problems: online education and student engagement versus agricultural prediction and remote sensing. No shared substantive research context is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a non-randomized pre-test–post-test control-group design. The study involved 40 students divided into an experimental group taught using Discord and a control group taught using WhatsApp. Data were collected through tests and questionnaires and analyzed with instrument testing, Kolmogorov–Smirnov normality testing, homogeneity testing, Wilcoxon testing, Mann–Whitney U testing, and Spearman correlation analysis using SPSS 23.0.",
+      "target": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "reasoning": "The source uses a quasi-experimental educational intervention with student assessments and statistical tests, whereas the target uses a deep-learning pipeline for remote-sensing imagery and crop-yield regression. There is no methodological convergence or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    },
+    "objective": {
+      "source": "The study aims to explain the influence of the Discord application on students' learning outcomes and learning motivation in online learning for a Computer course. It also examines differences in learning outcomes between students taught through Discord and those taught through WhatsApp, including comparisons among students with high and low learning motivation and the relationship between motivation and learning outcomes.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "reasoning": "The objectives are unrelated: evaluating Discord's effects on student learning and motivation versus predicting soybean yield with remote-sensing deep learning. Neither objective supports nor meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

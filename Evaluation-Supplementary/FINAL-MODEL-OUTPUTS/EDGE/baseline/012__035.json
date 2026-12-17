@@ -1,0 +1,114 @@
+{
+  "run_id": "524d6d2e61df",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.7106,
+  "edge_token_in": 8489,
+  "edge_token_out": 2754,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns instructional media for junior-secondary Informatics learning of computer-system material, whereas the target concerns automated knowledge-graph construction from text using large language models. They do not share a substantive research domain, problem, or application context.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "reasoning": "The source presents educational objectives and engaging instructional media; the target presents knowledge-graph construction and relational extraction. These are distinct backgrounds without substantive convergence or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "reasoning": "Both descriptions identify research procedures, but the source uses a classroom experiment and statistical testing while the target uses an LLM-based computational framework. This is only a generic methodological resemblance and does not establish a cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "reasoning": "The gaps concern different settings and problems: local evidence for instructional media versus scalability and schema limitations in knowledge-graph construction. They do not converge or directly compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "reasoning": "The objectives address unrelated outcomes: student learning effects from two instructional media versus the performance and flexibility of a knowledge-graph construction framework. No substantive relation is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

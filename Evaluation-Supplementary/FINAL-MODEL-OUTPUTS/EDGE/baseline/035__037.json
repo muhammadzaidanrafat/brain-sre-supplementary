@@ -1,0 +1,114 @@
+{
+  "run_id": "f0f6708e2d2e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.5521,
+  "edge_token_in": 8564,
+  "edge_token_out": 3306,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study LLM-based NLP systems and evaluation-related workflows, so they are broadly domain-compatible; however, the source focuses on knowledge graph construction and the target focuses on synthetic question generation for enterprise RAG benchmarks.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The papers share only a broad LLM/NLP context. The source addresses relational triplet extraction and schema alignment for knowledge graph construction, whereas the target addresses realistic and diverse synthetic questions for enterprise RAG evaluation. This is not a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both describe staged LLM-based workflows, but their operations and outputs differ materially: the source extracts and canonicalizes knowledge-graph triplets using schema handling and retrieval, while the target configures categories and generates questions from sampled documents. The shared staged-LLM pattern is too generic to establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "Each paper identifies limitations in prior LLM-generated outputs, but the source concerns schema dependence, ambiguity, redundancy, and canonicalization in KGC, while the target concerns realism, controllability, and diversity in synthetic RAG questions. The gaps are distinct rather than convergent or comparative.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both present and evaluate an LLM-based framework, but the source seeks canonical knowledge-graph triplets and the target seeks configurable, diverse Q&A benchmark questions. This common objective pattern is generic and does not support a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

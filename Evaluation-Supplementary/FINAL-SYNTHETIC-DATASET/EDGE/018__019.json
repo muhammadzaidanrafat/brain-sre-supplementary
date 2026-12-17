@@ -1,0 +1,72 @@
+{
+  "edge_ref_id": "018__019",
+  "pair_doc": "018.pdf -> 019.pdf",
+  "source_doc": "018.pdf",
+  "target_doc": "019.pdf",
+  "source_doc_id": "018",
+  "target_doc_id": "019",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source motivates automatic leaf-image diagnosis because crop disease damages yield and manual inspection is costly and slow. Target motivates remote-sensing yield prediction because timely crop information supports agricultural planning. Both establish data-driven crop assessment as an alternative to slower conventional assessment, while diagnosing disease and forecasting yield remain distinct scopes."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source trains a CNN to classify plant disease from leaf images and evaluates it with fivefold cross-validation. Target processes multitemporal remote-sensing imagery with dimension reduction and a 3D CNN for yield regression. Both learn crop-related visual representations with convolutional networks, while their inputs, dimensional structure, prediction tasks, and auxiliary learning constraints differ."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies limited and imbalanced training samples as barriers to scalable, generalizable plant-disease recognition. Target identifies limited labeled data alongside inconsistent dimensions and temporal dynamics in crop-yield prediction. Both expose insufficient training evidence as a learning constraint, while Source emphasizes disease classification robustness and Target emphasizes spatiotemporal yield representation."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source proposes PDD-Net to improve plant-disease classification through augmentation, transfer learning, multiscale features, and stable optimization. Target proposes a dimension-reduced 3D CNN with metric and multitask learning for crop-yield regression. Both develop convolutional crop-prediction frameworks, while the predicted phenomenon and representation-learning mechanisms differ."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes boosting and adapting its framework for prediction and feature extraction in additional biological applications. Target proposes adapting the model to other crops and regions while using more image information and stronger networks. Both extend agricultural models through broader transfer and performance improvement, with different destination domains and adaptation requirements."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "The automatic identification of crop disease symptoms is a very beneficial, fast, and cost-effective solution ."
+      ],
+      "target_snippets": [
+        "Therefore, crop yield estimation based on remote sensing data is fast, timely, and has strong application prospects."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "PDD-Net uses a deep-learning CNN framework trained for plant disease classification from leaf images."
+      ],
+      "target_snippets": [
+        "At each time step, global feature extraction maps multispectral images into histogram-matrix representations, which are stacked into a 3D histogram and processed by a 3D convolutional neural network."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "The literature highlights several research gaps in plant disease recognition using deep learning frameworks, including early stage detection, handling class variation, addressing dataset class imbalances, overcoming limited training data, managing model complexity, and improving scalability and generalizability."
+      ],
+      "target_snippets": [
+        "Lack of labeled data."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "A novel CNN-based framework, PDD-Net, is proposed; it incorporates data augmentation techniques and transfer learning to efficiently handle limited data samples and enhance the model-training process."
+      ],
+      "target_snippets": [
+        "In this paper, we propose a crop yield prediction method that uses a 3D convolutional neural network with dimension reduction and metric learning."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "Some challenges must be addressed in future work developing CNN models for plant disease diagnosis, such as (1) utilizing boosting techniques as mentioned in [ 54 ] to improve the prediction performance, and (2) adapting the existing framework to perform predictions and feature extraction, followed by assessing the performance when these features are coupled with machine learning methods for problems in biology and medicine,"
+      ],
+      "target_snippets": [
+        "For additional future work, using more information from the images and looking for a network with better performance to further improve the accuracy of the crop prediction are considered."
+      ]
+    }
+  }
+}

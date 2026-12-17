@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "043__046",
+  "pair_doc": "043.pdf -> 046.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "046.pdf",
+  "source_doc_id": "043",
+  "target_doc_id": "046",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source identifies zero-shot dense retrieval difficulty when large relevance-labeled datasets are unavailable or restricted. Target identifies costly scientific relevance annotation, inadequate fine-grained dense concepts, and hallucinated terminology from zero-shot LLMs. Both motivate retrieval that generalizes without continuous supervised labeling, while Source spans tasks and Target focuses scientific search."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source uses an instruction-following LLM to generate a hypothetical document and an unsupervised encoder to retrieve similar real documents. Target uses a corpus-derived semantic index and an LLM to select salient query concepts for semantic reranking. Both ground LLM-guided query expansion in retrievable representations, while one uses document vectors and the other topic and key-phrase concepts."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies intractable query-document embedding alignment without relevance judgments and the impracticality of assuming large supervised collections. Target identifies holistic dense representations, absent explicit query concepts, and hallucinated terminology without corpus grounding. Both expose insufficient zero-shot query representation, while Source emphasizes supervision and Target fine-grained scientific concepts."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source improves zero-shot dense retrieval by translating queries into hypothetical documents and matching them in document embedding space. Target improves scientific retrieval by translating queries into corpus-grounded concepts for semantic ranking. Both use LLM-derived intermediate representations to guide retrieval without direct relevance training, while their representation granularity and target corpora differ."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Target futurework content is empty, so Source's proposed extensions to multi-hop retrieval, question answering, and conversational search cannot establish bilateral futurework."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Even MS-MARCO restricts commercial use and cannot be adopted in a variety of real-world search scenarios."
+      ],
+      "target_snippets": [
+        "acquiring labeled querypassage pairs for supervised fine-tuning is costly and requires domain expertise, making it impractical to continuously annotate more data to adapt the fast-evolving scientific domains."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "Now we can use g to map queries to \"hypothetical\" documents by sampling from g , setting INST to be “write a paragraph that answers the question” ."
+      ],
+      "target_snippets": [
+        "Then, we prompt an LLM to perform two tasks: (1) select a set of topics from the candidate list that are not too broad or irrelevant, and (2) extract a set of key phrases from the paper."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Without relevance judgments/scores to fit, learning becomes intractable."
+      ],
+      "target_snippets": [
+        "these methods still rely on a pre-trained dense retriever to encode overall semantics on the document or sentence levels, lacking the ability to explicitly capture what the query is asking for."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "With these ingredients, we propose to pivot through Hypothetical Document Embeddings (HyDE), and decompose dense retrieval into two tasks, a generative task performed by an instruction-following language model and a document-document similarity task performed by a contrastive encoder (Figure 1)."
+      ],
+      "target_snippets": [
+        "These concepts, serving as an explicit guidance on what the query is asking for, will be used for conceptlevel semantic matching to improve the retrieval results."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

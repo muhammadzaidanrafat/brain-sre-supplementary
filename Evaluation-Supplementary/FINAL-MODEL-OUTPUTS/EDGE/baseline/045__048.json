@@ -1,0 +1,114 @@
+{
+  "run_id": "ce3901628662",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 42.0362,
+  "edge_token_in": 8411,
+  "edge_token_out": 5529,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents address natural-language processing with neural or language-model methods for processing and classifying text. The target is a specific topical-classification study, while the source is a broader survey of scientific-document processing; the domains overlap but the task and application focus differ.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content. These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The two backgrounds both concern neural processing of text, but the source focuses on the distinctive structure and modalities of scientific publications and the target focuses on zero-shot topical labeling across changing category inventories. Their overlap is a broad NLP connection rather than a substantive shared background claim.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models. Across the challenge sections, it compares approaches for identifying and leveraging structure, incorporating related documents, and processing visual and other scientific artifacts, while also collating datasets, tools, and resources.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "The source surveys neural architectures, datasets, and tools for scientific-document tasks, whereas the target builds a topical-classification benchmark and evaluates zero-shot and fine-tuned models under transfer splits. Both use neural-model evaluation and resources, but there is no specific methodological reuse, comparison, or shared experimental protocol.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The survey identifies a central mismatch between conventional neural processing and scientific publications. Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code. The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "The identified gaps are task-specific and distinct: the source concerns long, structured, citation-linked, multimodal scientific documents, while the target concerns benchmark breadth, TTC specialization, and transfer to unseen topical categories. Neither gap materially resolves or directly motivates the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions. Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "Both objectives involve evaluating neural methods for text-related tasks, but the source provides a broad survey and research orientation for scientific-document processing, while the target contributes a benchmark and experiments for zero-shot topical classification. The shared aim is too general to establish a pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

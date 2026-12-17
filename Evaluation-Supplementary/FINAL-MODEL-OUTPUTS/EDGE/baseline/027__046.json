@@ -1,0 +1,114 @@
+{
+  "run_id": "965a95cb5ec3",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.7238,
+  "edge_token_in": 8282,
+  "edge_token_out": 3819,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns a Green Blockchain and IoT traceability platform for the Fontina PDO dairy supply chain, whereas the target concerns LLM-guided semantic ranking for scientific paper retrieval. They address distinct application domains, problems, data, and technical systems, with no substantive cross-domain alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "Both establish the importance and difficulty of information management in a domain, but the source addresses food-chain traceability and the target addresses scientific literature search. This is only a generic problem-context similarity, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases.",
+      "reasoning": "The source uses qualitative requirements elicitation for a dairy traceability platform, while the target uses classifiers, LLMs, semantic indexing, and score combination for paper retrieval. The methods are unrelated and neither provides meaningful methodological support to the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both identify limitations in prior systems, but the limitations concern different domains, artifacts, and technical objectives. The shared gap structure is generic and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "Both propose improving an information system, but one targets dairy-chain traceability and the other targets scientific-paper ranking. The common goal of system improvement is too general to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "2b685ec4531c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.9256,
+  "edge_token_in": 8123,
+  "edge_token_out": 2796,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns instructional media and student cognitive styles in electronics education, whereas the target concerns scientific paper retrieval and semantic ranking. They do not share a substantive research domain or problem setting.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "Both describe an important problem in their respective domains, but the source addresses classroom instruction and the target addresses information retrieval. The resemblance is only a generic problem-importance pattern and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure.",
+      "target": "SemRank first builds an offline semantic index for each paper.",
+      "reasoning": "The source uses an educational quasi-experiment, while the target uses an information-retrieval indexing and ranking pipeline. These methods are unrelated and provide no meaningful methodological support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both identify limitations in prior work, but the limitations concern different domains, constructs, and research problems. Their shared gap-reporting form is generic and does not support a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "The source evaluates instructional media and cognitive-style effects on student outcomes, whereas the target proposes a retrieval-ranking framework. The objectives have no shared substantive aim beyond the generic desire to improve results.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

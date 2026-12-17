@@ -1,0 +1,114 @@
+{
+  "run_id": "fd7c56113b7a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.5611,
+  "edge_token_in": 8693,
+  "edge_token_out": 5007,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies a classroom intervention for developing high-school students' creative thinking in Internet-network instruction, whereas the target studies zero-shot topical text classification with language models and benchmark evaluation. Their subjects, research problems, and technical domains do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes. It focuses on Informatics education and Internet-network material at SMAK Untung Suropati Krian, where conventional, teacher-centred instruction had left students passive, bored, insufficiently creative, and weak in understanding the subject matter. Case Based Learning and Cisco Packet Tracer are presented as active, practical alternatives.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The source concerns student learning and creative thinking in secondary Informatics education, while the target concerns automated topical text classification with language models. Although both mention changing technological contexts and practical relevance, that resemblance is generic and does not establish a substantive shared problem, application, or research contribution.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design. Sixty-four Grade XI students were divided into an experimental group using Case Based Learning with Cisco Packet Tracer and a control group using conventional instruction and discussion, with 32 students in each group. Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "Both studies use structured empirical evaluation and compare alternatives, but their designs operate on fundamentally different units and goals: classroom groups and learning gains in the source versus datasets, language models, and transfer metrics in the target. The methodological resemblance is only a generic evaluation pattern, not a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods. Within the reported setting, students' creative thinking in Internet-network lessons also required development because conventional teaching encouraged passivity and limited independent problem solving. This study therefore addresses a local instructional and research gap.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "Each paper identifies limitations in prior research, but the gaps concern unrelated objects: instructional methods and student creativity in one case, versus benchmark breadth and model specialization for text classification in the other. A shared gap-oriented structure is insufficient evidence of convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian. The study specifically compared post-intervention performance between students receiving the case-based treatment and those receiving conventional instruction, using a creative-thinking test and an independent-samples t test.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "The objectives both test whether an experimental treatment or approach improves measured outcomes, but the source measures school students' creative thinking and the target measures language-model classification performance on unseen datasets. They share only an abstract empirical-improvement structure and do not form a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

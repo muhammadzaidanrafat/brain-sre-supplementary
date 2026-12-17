@@ -1,0 +1,114 @@
+{
+  "run_id": "8a8cdd038fad",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.0859,
+  "edge_token_in": 8804,
+  "edge_token_out": 3315,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns educational technology, visual-programming instruction, gamification, and self-regulated learning, whereas the target concerns knowledge-graph completion, embedding-score calibration, and cold-start annotation. They do not share a substantive research domain or problem setting.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "reasoning": "The source and target address unrelated substantive backgrounds. Any overlap is limited to the generic idea of difficulty in a technical task, which does not establish a meaningful research relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "reasoning": "Both texts describe multi-step empirical procedures, but the source uses a quasi-experiment with student groups and the target uses active sampling, classifiers, and threshold estimation for knowledge graphs. This is only generic methodological similarity, not convergence or a substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited.",
+      "target": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets.",
+      "reasoning": "Each paper identifies a limitation in prior research, but the limitations concern different fields, evidence types, and technical problems. The shared gap-reporting function is generic and does not connect the documents.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "reasoning": "The objectives concern different units, interventions, outcomes, and domains. Both investigate an underexamined problem, but that is a generic research pattern and provides no substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future implementation should therefore consider increasing challenge opportunities and examining how product-deadline arrangements affect self-regulated learning in traditionally gamified flipped classrooms.",
+      "target": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation.",
+      "reasoning": "The source proposes educational implementation changes, while the target discusses annotation realism and broader knowledge-graph limitations. Their future-oriented limitations are unrelated; the overlap is only the generic practice of stating future work.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

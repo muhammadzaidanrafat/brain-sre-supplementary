@@ -1,0 +1,114 @@
+{
+  "run_id": "fe11c53cf9f8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "020.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.1025,
+  "edge_token_in": 8507,
+  "edge_token_out": 4440,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an educational intervention for Network Systems Administration students using XMind Mind Mapping, whereas the target concerns UAV multisensor imagery for estimating corn leaf nitrogen content. They address different domains, problems, populations, and outcomes with no substantive topical bridge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "reasoning": "Both describe a practical problem motivating a technology-supported study, but the problems and application domains are unrelated: student learning in network administration versus crop nitrogen estimation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "reasoning": "Both are empirical quantitative studies, but their designs, subjects, data, instruments, and analytical methods are different. The shared empirical structure is only a generic bridge and does not establish a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "reasoning": "The source identifies a local instructional deficiency and the target identifies a crop-sensing literature and application gap. They concern unrelated objects, evidence, and unresolved questions, so there is no convergent or comparative relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "reasoning": "The objectives target different interventions, populations, measurements, and outcomes: educational achievement versus remote estimation of plant nitrogen. Neither objective supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

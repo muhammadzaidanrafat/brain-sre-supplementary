@@ -1,0 +1,114 @@
+{
+  "run_id": "6d29c2804906",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.5898,
+  "edge_token_in": 8318,
+  "edge_token_out": 2838,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers are in NLP and study large-language-model-based methods, but they address different downstream tasks: knowledge graph construction versus topical text classification. This supports broad domain compatibility while limiting pillar-level relation strength.",
+    "confidence": 0.91
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns relational triplet extraction and knowledge graph construction, whereas the target concerns assigning texts to topical categories. Their shared use of language models and general NLP setting is only a generic bridge, not a substantive shared background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source decomposes knowledge graph construction into extraction, schema definition, and canonicalization, while the target builds a topical-classification benchmark and evaluates embedding, QA, NLI, and instruction-tuned models. Dataset-based evaluation and LLM usage are generic similarities and do not establish convergence or a meaningful methodological comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies limitations in schema-dependent triplet generation and relation canonicalization; the target identifies the lack of a large heterogeneous topical-classification benchmark and uncertainty about transfer to unseen categories. These are task-specific gaps with no substantive overlap beyond generic concerns about prior LLM methods.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to provide schema-flexible canonical knowledge graph construction, while the target aims to introduce TTC23 and test zero-shot transfer and fine-tuning for topical classification. Both evaluate LLM-related systems, but their objectives are not convergent and are not meaningfully comparative.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

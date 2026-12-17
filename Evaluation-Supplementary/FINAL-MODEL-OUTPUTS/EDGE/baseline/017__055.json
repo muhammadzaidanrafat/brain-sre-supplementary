@@ -1,0 +1,114 @@
+{
+  "run_id": "abcb987b1042",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.9095,
+  "edge_token_in": 8216,
+  "edge_token_out": 4248,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses short-term soil-moisture forecasting for potato irrigation using sensor data and machine learning, whereas the target addresses the causal effect of China's Belt and Road Initiative on regional total factor productivity using economic panel-data methods. They do not share a substantive research domain, problem, or methodological pathway that supports a document edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently. Soil Water Potential (SWP) indicates the effort required by plants to extract water and supports assessment of hydric stress. Because SWP changes dynamically, short-term forecasting from sensor observations could help growers plan irrigation quantities and schedules more effectively.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth. China's \"new normal,\" characterized by slower growth, overcapacity, and inefficient resource allocation, increases the importance of openness and structural transformation. The BRI's five-pronged approach—policy coordination, facilities connectivity, unimpeded trade, financial integration, and people-to-people bonds—provides the institutional context.",
+      "reasoning": "Both narratives concern broad improvement or management outcomes, but the source is about agricultural water management and crop stress while the target is about national economic openness and regional productivity. Any connection would rely only on the generic idea of improving efficiency, which is not a substantive bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors. Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age. Historical campaigns from 2016, 2018, and 2019 provide approximately 750 observations. Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "target": "Using a panel of 284 prefecture-level cities from 2007 to 2018, the study measures total factor productivity (TFP) with the DEA–Malmquist model, using urban employment, capital stock estimated by the perpetual inventory method, and real GDP as inputs and output. It estimates a difference-in-differences model comparing designated key provinces with other provinces before and after 2014, with controls and propensity score matching–DID robustness analysis. Mechanism tests use infrastructure investment, FDI, and OFDI.",
+      "reasoning": "The source uses sensor-based supervised machine learning for agronomic forecasting, while the target uses productivity measurement and quasi-experimental panel econometrics. The methods, data structures, outcomes, and inferential purposes are unrelated; the mere fact that both are quantitative empirical studies is a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge. Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "target": "Existing research has mainly examined the BRI's effects on trade, investment, industrial upgrading, innovation, and growth, while rarely evaluating domestic TFP in China's designated key provinces. Prior TFP studies have also relied largely on country-level data, leaving regional effects and causal mechanisms insufficiently established. The literature therefore provides limited evidence on whether greater openness through the BRI improves Chinese regional productivity and through which channels.",
+      "reasoning": "Both identify limitations in prior literature, but the source gap concerns soil-moisture forecasting and agricultural generalizability, whereas the target gap concerns regional productivity effects and causal mechanisms of the BRI. The shared assertion that prior research is limited is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning. It also seeks to automatically identify relevant features, compare models with and without feature selection, and assess different algorithms under varying climatic conditions. The study deliberately limits its scope to sandy clay loam soil.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach. It additionally examines heterogeneity by geographic location and local government efficiency, evaluates economic-development consequences using nighttime-light data as an alternative to GDP per capita, and tests the hypothesis that the BRI raises TFP through these channels.",
+      "reasoning": "The objectives address different phenomena, units of analysis, outcomes, and analytical goals: crop soil-water forecasting versus regional economic-policy evaluation. There is no substantive convergence or comparison between the objectives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

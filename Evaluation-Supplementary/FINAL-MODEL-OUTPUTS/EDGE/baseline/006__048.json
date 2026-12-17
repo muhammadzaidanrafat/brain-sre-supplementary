@@ -1,0 +1,114 @@
+{
+  "run_id": "2ad9e111300d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.4533,
+  "edge_token_in": 8312,
+  "edge_token_out": 3996,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Both studies concern technology-mediated research, but the source focuses on gamified higher-education learning and the target focuses on zero-shot topical text classification with language models; the shared technology context is broad rather than a substantive domain overlap.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set.",
+      "reasoning": "The source addresses higher-education learning media and gamification, whereas the target defines a machine-learning classification task. Their topics and motivating problems do not substantively converge; treating the general use of technology as a bridge would be generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "reasoning": "The source uses student questionnaires and descriptive summaries, while the target constructs a multi-dataset NLP benchmark and evaluates language models. These are different methods without a substantive methodological relation beyond both being empirical studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "Both texts mention limitations in evidence breadth, but the source concerns a small respondent population in an educational study and the target concerns dataset heterogeneity and task-specific model evaluation. The resemblance is a generic limitation pattern, not a shared research gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks.",
+      "reasoning": "The source evaluates Quizizz and student learning interest, while the target develops and evaluates a benchmark and zero-shot language models for topical classification. The objectives are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

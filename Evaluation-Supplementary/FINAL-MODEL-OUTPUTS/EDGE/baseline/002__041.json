@@ -1,0 +1,114 @@
+{
+  "run_id": "abe6fd4afb21",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.3891,
+  "edge_token_in": 8357,
+  "edge_token_out": 3381,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates WhatsApp Group versus Google Meet for economics learning during the COVID-19 pandemic, while the target models text coherence using sentence graphs, document structural similarity, and graph convolutional networks. They do not share a substantive research domain, task, or methodological objective.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "reasoning": "The source concerns pandemic-era online instruction in an Indonesian secondary-school economics setting, whereas the target concerns computational text coherence. The contextual overlap of learning or communication is not substantive.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design.",
+      "target": "Each document is segmented into sentences with Stanza, and nouns are identified.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with pretests and posttests; the target constructs sentence and document graphs for GCN classification. These methods are unrelated and provide no mutual support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "reasoning": "Both excerpts state limitations in prior work, but the source gap is about inconsistent comparative evidence for educational platforms and the target gap is about missing cross-document structure in NLP models. This is only a generic gap-pattern similarity, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "reasoning": "The source compares two instructional platforms for student learning outcomes, while the target tests structural similarity for computational coherence prediction. Their objectives are distinct and neither supports nor meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

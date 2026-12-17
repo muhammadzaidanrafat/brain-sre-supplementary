@@ -1,0 +1,114 @@
+{
+  "run_id": "59d47bee9700",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.9858,
+  "edge_token_in": 8510,
+  "edge_token_out": 3345,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address greenhouse production and apply data-driven or artificial-intelligence methods to environmental control, including climate management and resource efficiency.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management.",
+      "target": "It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit",
+      "reasoning": "Both backgrounds connect greenhouse environmental management with data-driven or AI control to improve crop production and resource use. The target broadens the control scope beyond the source's temperature-prediction focus, but the central greenhouse automation context is shared.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression",
+      "target": "Standard and optional sensors supplied feedback at five-minute intervals. AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs",
+      "reasoning": "Both methodologies use greenhouse sensor data and machine-learning methods for climate-related management, with five-minute measurement or feedback intervals explicitly present in each study. Their experimental designs differ substantially: the source forecasts internal temperature from weather variables, whereas the target evaluates remote setpoint control and multiple AI approaches.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Without reliable forecasts, greenhouse automation remains corrective rather than preventive",
+      "target": "machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice",
+      "reasoning": "Both gaps identify a missing capability in greenhouse automation: moving from limited or reactive machine-learning use toward predictive or autonomous control. The source emphasizes forecasting for preventive intervention, while the target emphasizes long-duration autonomous climate, irrigation, and crop-management decisions; these are closely complementary limitations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption",
+      "target": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources.",
+      "reasoning": "The objectives converge on applying AI or supervised learning to greenhouse control in order to maintain crop conditions and reduce resource use. The source develops a temperature-forecasting model for preventive actuation, whereas the target benchmarks broader remote climate, irrigation, and crop control through a challenge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "6355f0c4c9d2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.9161,
+  "edge_token_in": 8540,
+  "edge_token_out": 4704,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern information retrieval systems and their evaluation: LitSearch targets scientific-literature retrieval and citation recommendation, while the target studies retrieval-augmented generation and multilingual retrieval. The application settings differ, but the shared retrieval and evaluation focus supports domain compatibility.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "reasoning": "Both backgrounds motivate retrieval as a way to locate relevant information for a downstream knowledge task, but one concerns scientific-paper search and the other concerns multilingual generation with retrieved context. The overlap is broad and does not establish a specific cross-paper relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "target": "Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators.",
+      "reasoning": "Both papers construct retrieval pipelines, use dense retrieval and reranking, and empirically compare retrieval configurations. Although LitSearch evaluates scientific-literature search and the target evaluates multilingual RAG, the concrete methodological overlap is substantive and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "target": "The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval.",
+      "reasoning": "Both gaps diagnose limitations in existing retrieval-oriented evaluation or systems and motivate more realistic, robust assessment. The source emphasizes question quality and whole-article reasoning, while the target emphasizes multilingual pipeline failures, so the convergence is at the level of improving retrieval evaluation rather than a shared exact gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "reasoning": "Both objectives establish and use retrieval-based evaluation resources to measure system performance and identify effective retrieval strategies. Their target applications differ—scientific literature search versus multilingual open-domain QA—but the shared goal of benchmarking and improving retrieval systems supports a convergent relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

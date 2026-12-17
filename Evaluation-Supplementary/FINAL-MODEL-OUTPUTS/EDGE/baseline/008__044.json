@@ -1,0 +1,114 @@
+{
+  "run_id": "900745f23816",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.4796,
+  "edge_token_in": 8756,
+  "edge_token_out": 2709,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian-language elementary-school programming learning module, while the target concerns multilingual retrieval-augmented generation for knowledge-intensive question answering. They do not share a substantive research domain, problem, method, or application context.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "reasoning": "The backgrounds address unrelated problems: elementary programming education versus multilingual retrieval-augmented generation. Any connection through broad technology interest is only generic and insufficient for an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages.",
+      "reasoning": "The source develops and experimentally tests an educational module, whereas the target evaluates a multilingual RAG system. The shared use of experimentation is generic methodological overlap, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated.",
+      "reasoning": "The identified gaps concern different populations, technologies, and unresolved problems: elementary programming instruction versus multilingual RAG evaluation. They do not support a meaningful relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "reasoning": "The objectives target different outcomes and systems, with no substantive overlap beyond the broad fact that both are research objectives involving technology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that the e-learning module is highly promising for further development and could eventually be used in regular learning.",
+      "target": "Future work should address the reported limitations by reducing code-switching, improving fluency, ensuring more accurate use of retrieved documents, and preventing irrelevant retrieval.",
+      "reasoning": "Both pillars mention further improvement, but the proposed directions concern unrelated systems and limitations. This is generic future-work language and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

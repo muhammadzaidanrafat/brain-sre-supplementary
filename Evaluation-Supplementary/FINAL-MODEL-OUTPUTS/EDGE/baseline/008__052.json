@@ -1,0 +1,114 @@
+{
+  "run_id": "e90e99c3ac73",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.385,
+  "edge_token_in": 8642,
+  "edge_token_out": 4353,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian-language elementary-school programming e-learning module and pupils' learning interest, whereas the target concerns dense retrieval granularity for open-domain question answering and retrieval-augmented language models. They address different problem domains with no substantive shared research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit. The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance. It introduces propositions as concise, self-contained expressions, each capturing one distinct factoid, to address irrelevant context and missing contextual information.",
+      "reasoning": "The source establishes a primary-education programming-interest problem, while the target establishes a retrieval-system design problem for open-domain NLP. Their contexts, problems, and intended contributions do not substantively converge or compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions. A Propositionizer is trained through two-step distillation: GPT-4 creates paragraph-to-proposition seeds from 42,000 passages, and a Flan-T5-large model is fine-tuned on them. Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "Both studies use empirical evaluation, but this is only a generic methodological similarity. The source evaluates a learner-facing programming module with pupils, while the target evaluates retrieval models and corpus granularities on QA benchmarks; neither methodology directly informs or compares with the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied. Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references. The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "reasoning": "The identified gaps concern unrelated settings and research questions: elementary programming instruction and educational access versus retrieval-unit selection for open-domain QA. There is no substantive gap overlap or direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering. They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "The source objective is educational-content development and learner evaluation; the target objective is information-retrieval evaluation and proposition-level indexing for QA. They have no shared substantive objective and cannot be treated as a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

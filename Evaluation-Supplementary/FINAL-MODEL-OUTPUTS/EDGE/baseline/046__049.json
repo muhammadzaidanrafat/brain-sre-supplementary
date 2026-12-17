@@ -1,0 +1,114 @@
+{
+  "run_id": "74e128298366",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.4977,
+  "edge_token_in": 8840,
+  "edge_token_out": 5841,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address retrieval systems involving large language models and external or corpus-grounded information. The source focuses on scientific paper ranking, while the target surveys agentic retrieval-augmented generation; the domains overlap at the retrieval-and-LLM level but differ in task scope and system focus.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation.",
+      "reasoning": "Both backgrounds identify unreliability or hallucination arising when LLM understanding or generation lacks current, grounded information, and both motivate retrieval or corpus grounding as the remedy.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs.",
+      "reasoning": "The source specifies a concrete semantic-indexing and ranking pipeline, whereas the target surveys and taxonomizes agentic RAG architectures. Their shared use of retrieval and LLMs is only a broad domain overlap, not a methodological relation between the described approaches.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "target": "Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected.",
+      "reasoning": "Both identify limitations in retrieval-based LLM systems, but the source's gap is fine-grained scientific concept representation and corpus-grounded query understanding, while the target's gap is adaptive control and evidence-management in traditional RAG. The overlap is too general to establish a direct pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source aims to improve ranking for scientific paper retrieval through explicit corpus-grounded concepts, while the target aims to organize and explain the Agentic RAG field. These are distinct objectives with no direct convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

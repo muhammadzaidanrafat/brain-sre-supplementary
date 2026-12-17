@@ -1,0 +1,114 @@
+{
+  "run_id": "405ca2d6dac2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.2286,
+  "edge_token_in": 8600,
+  "edge_token_out": 3672,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns a Google Classroom intervention for teaching parabolic-motion kinematics and developing physics problem-solving skills in Computer Systems students, whereas the target concerns multilingual retrieval-augmented generation for open-domain question answering. They have no substantive shared research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "reasoning": "The backgrounds address unrelated subjects, populations, and research problems: physics education and student learning versus multilingual language-model retrieval and factuality.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages.",
+      "reasoning": "Both studies use empirical evaluation, but this is only a generic methodological resemblance. The source evaluates an educational intervention with student work and questionnaires, while the target benchmarks multilingual retrieval and generation systems; there is no substantive methodological connection supporting an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated.",
+      "reasoning": "The identified gaps are unrelated: one is a student physics-learning and instructional shortfall, and the other is a research and evaluation shortfall in multilingual RAG.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "reasoning": "The objectives target different outcomes and technical domains: improving physics problem-solving through a classroom platform versus characterizing and benchmarking multilingual RAG systems.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "d1df3c4b50e6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.6039,
+  "edge_token_in": 8456,
+  "edge_token_out": 3609,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor imagery for estimating corn leaf nitrogen content, while the target concerns document-level relation extraction in natural-language processing. They address different domains, data types, tasks, and scientific objectives, with no substantive cross-domain relation supported by the supplied narratives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important, while conventional sampling and laboratory testing are destructive, laborious, and delayed. The study addresses UAV-based monitoring using complementary RGB and multispectral information in corn.",
+      "target": "Document-level relation extraction identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most relations from a small evidence subset.",
+      "reasoning": "The backgrounds concern unrelated application domains and problem settings: agricultural remote sensing versus natural-language information extraction. Any shared notion of improving estimation or using informative inputs is generic and does not establish a substantive relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations. For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence. An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "reasoning": "The methods use unrelated inputs, models, and evaluation tasks. The source performs field data collection and regression-based remote-sensing analysis; the target performs neural document encoding, evidence supervision, axial attention, and relation classification. Shared use of machine learning or feature selection is generic.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Prior document-level relation extraction approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning.",
+      "reasoning": "The identified gaps are domain-specific and non-overlapping: sensor fusion and soil-background mitigation for crop nitrogen estimation versus evidence selection and global relational reasoning in document-level NLP. No meaningful comparison or convergence is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen.",
+      "target": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs. It seeks to improve both relation extraction and evidence prediction on DocRED.",
+      "reasoning": "The objectives target different outcomes and scientific problems: agricultural nitrogen estimation and soil-noise reduction versus document-level relation and evidence extraction. There is no substantive shared objective beyond the generic aim of improving a predictive method.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "5d97773802a5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.6729,
+  "edge_token_in": 8852,
+  "edge_token_out": 7419,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study artificial intelligence and digital/algorithmic capabilities as mechanisms that affect production, decision-making, and economic performance, although the source is a greenhouse-control application and the target is a cross-country digital-economy study.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit through integration of sensors, actuators, process computers, and horticultural expertise.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "The source gives a concrete production-sector implementation of AI-mediated control and decision-making, while the target describes the broader reorganisation of production and decision-making through digital and AI capabilities. The relationship is substantive rather than based only on the shared term AI.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop. Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation. Standard and optional sensors supplied feedback at five-minute intervals. AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs, while KASPRO and INTKAM generated artificial training data and supported yield analysis.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The source uses a controlled greenhouse experiment with remote control systems and multiple AI models, whereas the target uses an open-data OECD panel, composite-index construction, and fixed-effects estimation. These methodological designs do not provide a meaningful methodological relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before this challenge, the authors reported that, although many machine-learning methods had been studied for greenhouse climate control, machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice. The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "The source identifies an application and training-data gap in autonomous greenhouse control, while the target identifies an integrative measurement and descriptive gap in cross-country digital-economy analysis. The gaps concern different problems and evidence regimes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge therefore benchmarks state-of-the-art AI in remote greenhouse control using commercial equipment and standard sensing.",
+      "target": "Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes.",
+      "reasoning": "Both objectives evaluate the productive or economic implications of digital/AI capability by comparing performance-related outcomes: the source benchmarks AI-enabled greenhouse control, while the target compares digital and traditional economic blocks against productivity and entrepreneurship outcomes. The relationship is best treated as a cross-scale comparison, not identical convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 0,
+      "confidence": 0.76,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "Its stated forward-looking concern is to determine how AI-controlled climate, irrigation, and crop management can be improved, scaled, and made robust under commercial greenhouse constraints at scale.",
+      "target": "The paper also calls for better-identified studies of the joint configuration, given sensitivity to dynamics, survey-year estimation, outcome definitions, error structures, and the future-dated placebo. Longer panels with direct AI-adoption and FinTech observations would strengthen measurement.",
+      "reasoning": "Both future-work sections call for stronger and more robust evidence about digital or AI-enabled systems, but the source focuses on operational scaling in commercial greenhouses and the target focuses on econometric identification and measurement in macro panels. Their overlap is a generic aspiration for improved evidence and robustness, insufficient for a substantive pillar edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

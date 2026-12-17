@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2867213",
+  "doc_id": "045",
+  "file_name": "045.pdf",
+  "file_hash": "5a2136c618eada402e837a19ef20c4fda76ebaca2614e1c9ee74fbaa055461b6",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792499995180,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Scientific document processing: challenges for modern learning methods",
+      "keywords": [
+        "scientific document processing",
+        "neural networks",
+        "discourse structure",
+        "citation networks",
+        "multimodal data"
+      ]
+    },
+    "pillars": {
+      "background": "Rapid growth of scientific literature makes it difficult for researchers to find, read, synthesize, and summarize relevant publications. Scientific document processing can support these activities through search, filtering, citation tracking, summarization, recommendation, and extraction of figures, tables, and equations. However, scientific publications combine long text, conventionalized discourse structure, citation-based interconnections, and multimodal artifacts, creating distinctive demands for modern neural network methods.",
+      "methodology": "Within a literature-survey design, the study organizes scientific document processing research around three challenge areas: discourse structure, citation networks, and multimodal data. It reviews representative neural network approaches addressing these areas and examines indicative tasks rather than attempting exhaustive task coverage. The review also collates and compares recent tools, datasets, and other resources contributed by the scientific document processing community.",
+      "gap": "Conventional neural network models do not satisfactorily address several characteristics of scientific publications. LSTMs process only several hundred words at once despite the greater length of scientific articles, while many neural networks consider only one sentence or paragraph rather than information across related documents. Existing methods also require adaptation for hierarchical discourse structure and handle non-textual modalities poorly, leaving multimodal feature fusion and structured table representation unresolved.",
+      "objective": "Given distinctive challenges posed by scientific publications, the study aims to review literature on adapting modern neural network methods for scientific document processing. It identifies discourse structure, citation networks, and multimodal data as three central challenges, outlines techniques developed to address them, and collates relevant tools, datasets, and community resources. This synthesis provides a starting point for researchers investigating possible solutions to scientific document processing tasks.",
+      "futurework": "For multimodal scientific document processing, future methods can apply cross-modal representations to scientific charts by extracting features such as trends, minima, and maxima. Research must also address dimensional explosion, overfitting, and poor performance associated with bilinear pooling through approaches such as low-rank approximation and attention. Table modeling requires further work because linearization neglects two-dimensional structure, while table parsers leave effective fusion of extracted table and textual features as an ongoing challenge."
+    }
+  },
+  "metrics": {
+    "pages": 27,
+    "node_parse_latency": 5.21,
+    "time_retrieval": 35.17,
+    "time_llm": 11.65,
+    "time_db": 0.69,
+    "node_extract_latency": 46.82,
+    "total_latency": 55.79,
+    "latency_unit": "seconds",
+    "token_llm_in": 5975,
+    "token_llm_out": 633,
+    "token_embed_in": 411,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 411,
+    "token_in": 6386,
+    "token_out": 633,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

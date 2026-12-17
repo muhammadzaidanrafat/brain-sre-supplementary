@@ -1,0 +1,114 @@
+{
+  "run_id": "f037b08797e8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.2618,
+  "edge_token_in": 8549,
+  "edge_token_out": 5397,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns higher-education visual-programming instruction using flipped classrooms and traditional gamification, whereas the target concerns greenhouse irrigation control using reinforcement learning, sensors, and agricultural water management. They do not share a substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience. It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation. Flipped classroom preparation is linked to students' self-regulated learning skills and academic success.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "reasoning": "The source addresses student learning, visual programming, gamification, and self-regulation; the target addresses greenhouse irrigation, water use, sensors, and control dynamics. There is no substantive shared background problem or domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming. The experimental class (46 students) used a flipped classroom with traditional gamification, whereas the control class (46 students) used a flipped classroom without gamification. Self-regulated learning was measured through a questionnaire; 57 items were valid, reliability was 0.902. Data were checked for normality and homogeneity and analyzed with an independent t-test in SPSS 25.",
+      "target": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "reasoning": "Both studies are experiments with comparison conditions, but their populations, interventions, measurements, technologies, and outcomes are unrelated. The shared experimental structure is too generic to establish a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited. Existing findings on student performance were also mixed, and flipped learning did not consistently outperform conventional instruction. The study therefore addressed the underexamined use of traditional, in-class gamification within a flipped visual-programming course, focusing specifically on self-regulated learning.",
+      "target": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "reasoning": "Both narratives identify limited prior experimental evidence, but the source gap concerns gamified flipped higher-education instruction and self-regulated learning, while the target gap concerns reinforcement-learning irrigation in greenhouses. The overlap is only the generic form of a research gap and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification. The researchers also examined students' responses to the gamified flipped-classroom experience. The intervention was intended to support motivation and engagement during visual-programming learning, while testing the reported need for self-regulated learning in successful flipped-classroom participation.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "reasoning": "Both objectives test an intervention against alternatives and measure outcomes, but the interventions, settings, outcomes, and intended contributions are entirely different. This is a generic experimental-objective pattern rather than a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

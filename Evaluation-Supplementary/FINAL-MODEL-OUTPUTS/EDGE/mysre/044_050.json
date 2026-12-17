@@ -1,0 +1,119 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "044_050",
+  "edge_ref_id": "044__050",
+  "pair_doc": "044.pdf -> 050.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "050.pdf",
+  "resolved_source_doc_id": "044",
+  "resolved_target_doc_id": "050",
+  "source_node_id": "#14:2867212",
+  "target_node_id": "#14:2861059",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.57907,
+  "latency_unit": "seconds",
+  "token_in": 3373,
+  "token_out": 905,
+  "edge_token_in": 3373,
+  "edge_token_out": 905,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "External knowledge improves generated responses by supplying relevant or current information. Source frames this mechanism as producing more contextual, informed outputs; Target frames it as supporting factual knowledge-intensive responses. Source addresses RAG techniques broadly, while Target sets boundary at multilingual queries, datastores, and outputs.",
+      "relation_type": "convergent",
+      "confidence": 0.96,
+      "score": 0.79956079,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38986",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.96
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Missing integrated experimental evidence prevents clear assessment of available RAG components. Source identifies absent comprehensive comparison across advanced techniques; Target identifies absent evaluation of complete multilingual pipeline despite available component models. Deficiency differs between technique comparison in general RAG and end-to-end evaluation in multilingual RAG.",
+      "relation_type": "comparison",
+      "confidence": 0.93,
+      "score": 0.62983418,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32807",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.93
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Empirical performance assessment reveals which RAG configurations or components work under defined conditions. Source measures Retrieval Precision and Answer Similarity to clarify advanced configuration efficacy; Target tests comparable gains across English and non-English tasks while identifying needed components and adaptations. Measured outcomes and language populations differ.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.6949472400000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38975",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Better evaluation standards can make later RAG evidence more dependable and comparable. Source calls for stronger consensus on RAG evaluation frameworks; Target specifies multilingual metrics covering transliteration, code-switching, and semantic similarity. Source direction spans RAG systems generally, while Target requirements concern multilingual output phenomena and possible LLM-based evaluation.",
+      "relation_type": "convergent",
+      "confidence": 0.9,
+      "score": 0.5381177699999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10285",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.9
+    }
+  }
+}

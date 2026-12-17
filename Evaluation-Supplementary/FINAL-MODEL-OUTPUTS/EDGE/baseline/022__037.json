@@ -1,0 +1,114 @@
+{
+  "run_id": "533876f5b324",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.7206,
+  "edge_token_in": 8729,
+  "edge_token_out": 2913,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies deep-learning segmentation of crops and weeds in UAS imagery for precision agriculture, whereas the target studies synthetic question generation for enterprise RAG evaluation. They address different problem domains, objects, methods, and applications.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield, while broad herbicide application can cause environmental pollution and yield reduction. The study presents UAS remote sensing as a source of high-resolution imagery for precision agriculture.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. The paper addresses synthetic benchmark generation for specialized and general-knowledge RAG applications.",
+      "reasoning": "The source concerns agricultural weed mapping and sustainable herbicide treatment; the target concerns evaluation benchmarks for retrieval-augmented generation. There is no substantive shared background problem or domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, and in generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question.",
+      "reasoning": "The source evaluates image-segmentation architectures with remote-sensing datasets and classification metrics, while the target configures and evaluates LLM-generated questions for RAG benchmarks. The methods are unrelated and do not provide methodological convergence or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions.",
+      "reasoning": "The source identifies unresolved crop–weed separation and remote-sensing data limitations; the target identifies shortcomings in synthetic RAG question generation, including realism, control, and diversity. The gaps are specific to unrelated research problems.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "reasoning": "The source objective is agricultural image segmentation for localized weed treatment, whereas the target objective is synthetic Q&A benchmark generation for RAG evaluation. Neither objective supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery.",
+      "target": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations.",
+      "reasoning": "The source proposes multispectral imagery for agricultural segmentation, while the target proposes answer-generation analysis for RAG benchmarks. The future-work directions are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

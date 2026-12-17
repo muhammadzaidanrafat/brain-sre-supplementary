@@ -1,0 +1,43 @@
+{
+  "run_id": "005f18b2725a",
+  "system": "baseline",
+  "doc_id": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Retrieval-augmented generation in multilingual settings",
+      "keywords": [
+        "retrieval-augmented generation",
+        "multilingual retrieval-augmented generation",
+        "multilingual retrieval",
+        "multilingual generation",
+        "multilingual evaluation",
+        "large language models"
+      ]
+    },
+    "pillars": {
+      "background": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "methodology": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "gap": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "objective": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "futurework": "Future work should address the reported limitations by reducing code-switching, improving fluency, ensuring more accurate use of retrieved documents, and preventing irrelevant retrieval. The authors also indicate a need for better multilingual evaluation, including metrics robust to spelling variation and transliteration of named entities. These directions are intended to improve the zero-shot baseline and support further development of multilingual RAG systems."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 473,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.21,
+    "node_chunk_latency": 0.0073,
+    "node_extract_latency": 37.1138,
+    "ocr_latency": 0.0,
+    "total_latency": 37.3312,
+    "token_in": 32756,
+    "token_out": 5112,
+    "error": null
+  },
+  "error": null
+}

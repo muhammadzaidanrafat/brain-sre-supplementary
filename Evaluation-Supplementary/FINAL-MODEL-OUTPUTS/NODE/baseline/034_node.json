@@ -1,0 +1,41 @@
+{
+  "run_id": "93f16557dee4",
+  "system": "baseline",
+  "doc_id": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Evidence and Axial Attention Guided Document-level Relation Extraction",
+      "keywords": [
+        "Information extraction",
+        "Document-level Relation Extraction",
+        "Evidence retrieval",
+        "Axial attention"
+      ]
+    },
+    "pillars": {
+      "background": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset. Global interdependencies among relation triples also matter, because one relation can support inference of another.",
+      "methodology": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations. For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence. An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "gap": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning. Graph-based alternatives may introduce complex operations that impede textual-structure modeling. The paper addresses these limitations by combining evidence-guided attention with axial attention without an extra evidence-prediction network.",
+      "objective": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs. It seeks to improve both relation extraction and evidence prediction on DocRED, using direct guidance of top-k final-layer attention for evidence retrieval and axial attention over an entity-level relation matrix to support relations requiring multiple entity pairs.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 800,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1241,
+    "node_chunk_latency": 0.0068,
+    "node_extract_latency": 40.4865,
+    "ocr_latency": 0.0,
+    "total_latency": 40.6174,
+    "token_in": 35432,
+    "token_out": 4725,
+    "error": null
+  },
+  "error": null
+}

@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "034_035",
+  "edge_ref_id": "034__035",
+  "pair_doc": "034.pdf -> 035.pdf",
+  "source_doc": "034.pdf",
+  "target_doc": "035.pdf",
+  "resolved_source_doc_id": "034",
+  "resolved_target_doc_id": "035",
+  "source_node_id": "#14:2805763",
+  "target_node_id": "#14:2807814",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 16.85609,
+  "latency_unit": "seconds",
+  "token_in": 2912,
+  "token_out": 676,
+  "edge_token_in": 2912,
+  "edge_token_out": 676,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Scalability degrades when relation extraction carries growing auxiliary context or computation. Source identifies memory cost from added sentence-importance networks as entities and sentences multiply; Target identifies prompt-scaling cost from large, complex knowledge graph schemas. Boundary differs: Source concerns DocRE evidence estimation, while Target concerns schema-bearing large language model prompts.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.5446477000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32778",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Both objectives improve text-derived relation triples by imposing structure that addresses downstream quality. Source jointly models evidence and global interactions to improve document-level extraction and evidence prediction; Target canonicalizes extracted triplets to reduce knowledge-graph ambiguity and redundancy. Boundary differs: Source measures extraction and evidence quality, while Target seeks canonical graph form.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.5148666,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38959",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

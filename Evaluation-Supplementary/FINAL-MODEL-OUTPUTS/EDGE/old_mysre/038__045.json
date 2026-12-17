@@ -1,0 +1,48 @@
+{
+  "run_id": "65a5c7cb586a",
+  "system": "old_mysre",
+  "source_doc": "038.pdf",
+  "target_doc": "045.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.92,
+  "edge_token_in": 9887,
+  "edge_token_out": 2289,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Graph-Based Structure Aware Citation Intent Classification' dan 'Scientific document processing: challenges for modern learning methods' sama-sama berangkat dari kebutuhan untuk memahami jaringan sitasi sebagai bagian penting dari pemrosesan dokumen ilmiah, khususnya karena hubungan sitasi memiliki fungsi semantik yang berbeda dan dapat mendukung analisis, pencarian, serta sintesis literatur.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Graph-Based Structure Aware Citation Intent Classification' secara khusus mengatasi keterbatasan pemodelan jaringan sitasi yang diidentifikasi dalam 'Scientific document processing: challenges for modern learning methods', yaitu belum optimalnya pemanfaatan fungsi sitasi. Artikel 1 mengklasifikasikan maksud sitasi melalui struktur graf, sedangkan Artikel 2 menyoroti perlunya representasi jaringan sitasi yang memuat fungsi dan konteks hubungan sitasi.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

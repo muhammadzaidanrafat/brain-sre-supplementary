@@ -1,0 +1,114 @@
+{
+  "run_id": "4aefade39b4d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.0702,
+  "edge_token_in": 8354,
+  "edge_token_out": 3534,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address retrieval-augmented generation, but they target different subproblems: improving cue-memory retrieval versus generating evaluation benchmarks.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic.",
+      "reasoning": "Both backgrounds concern limitations of RAG systems, but the source addresses retrieval knowledge and memory-pool limitations while the target addresses benchmark and question realism limitations. The overlap is a generic RAG context rather than substantive convergence or a direct comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities.",
+      "reasoning": "The methodologies operate at different levels and solve different tasks: the source dynamically filters, reranks, and feeds back retrieval memories, whereas the target configures categories and prompts an LLM to generate benchmark questions. Neither method is evaluated against or directly supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "reasoning": "Both identify shortcomings in existing RAG-related approaches, but the source gap concerns improving the retrieval memory pool and the target gap concerns controllable, diverse synthetic question generation. This is topical similarity within RAG, not a substantive shared gap or direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "reasoning": "The objectives are distinct and complementary only at a broad RAG level: the source improves retrieval memory and generated content, while the target creates evaluation data. Neither objective directly advances, compares with, or depends on the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

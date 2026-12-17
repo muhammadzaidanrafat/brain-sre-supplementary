@@ -1,0 +1,50 @@
+{
+  "run_id": "ac9d692a9057",
+  "system": "old_mysre",
+  "source_doc": "052.pdf",
+  "target_doc": "053.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.03,
+  "edge_token_in": 9422,
+  "edge_token_out": 2520,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Dense X Retrieval: What Retrieval Granularity Should We Use?' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama berangkat dari masalah bahwa unit pengambilan yang terlalu kasar atau tidak selaras dengan batas informasi semantik dapat memasukkan konteks tidak relevan dan menurunkan ketepatan retrieval.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Dense X Retrieval: What Retrieval Granularity Should We Use?' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama mengatasi keterbatasan pendekatan retrieval yang menggunakan segmen teks tetap atau terlalu besar, yang tidak selalu bertepatan dengan unit informasi bermakna dan dapat menurunkan presisi konteks.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Dense X Retrieval: What Retrieval Granularity Should We Use?' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama bertujuan menentukan unit konteks yang paling efektif untuk meningkatkan relevansi retrieval dan kualitas jawaban, masing-masing melalui perbandingan proposition versus passage atau kalimat, serta evaluasi ukuran chunk dan model embedding pada tingkat token.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

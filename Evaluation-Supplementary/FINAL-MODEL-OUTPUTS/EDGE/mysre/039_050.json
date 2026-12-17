@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "039_050",
+  "edge_ref_id": "039__050",
+  "pair_doc": "039.pdf -> 050.pdf",
+  "source_doc": "039.pdf",
+  "target_doc": "050.pdf",
+  "resolved_source_doc_id": "039",
+  "resolved_target_doc_id": "050",
+  "source_node_id": "#14:2807827",
+  "target_node_id": "#14:2861059",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 11.49075,
+  "latency_unit": "seconds",
+  "token_in": 2959,
+  "token_out": 640,
+  "edge_token_in": 2959,
+  "edge_token_out": 640,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "GPT-assisted question construction plus human review supports controlled retrieval evaluation. Source generates citation questions and manually examines them; Target creates GPT-4-assisted, human-reviewed pairs and repeatedly tests chunking strategies. Procedures differ: Source filters citation-context questions for title overlap, while Target uses question-answer pairs and 10-run RAG tests.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.58752513,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:38915",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Comparative evaluation clarifies which retrieval approaches perform effectively. Source compares retrieval models and LLM-based reranking across broad and specific questions; Target measures advanced RAG configurations through Retrieval Precision and Answer Similarity. Scope differs: Source concerns scientific literature retrieval questions, while Target concerns RAG configurations and named retrieval-generation metrics.",
+      "relation_type": "comparison",
+      "confidence": 0.93,
+      "score": 0.5652227400000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38970",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.93
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "af59699af6d1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.879,
+  "edge_token_in": 8252,
+  "edge_token_out": 3156,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study evaluation and benchmarking of NLP/ML systems using language models, although they address different tasks: scientific literature retrieval versus topical text classification.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns scientific literature search and retrieval, while the target concerns assigning predefined topics to texts. Their shared NLP/ML setting is broad, but the application problems and motivating workflows are distinct; this is only a generic domain overlap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "LitSearch combines a scientific-paper corpus with question–target-paper pairs.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "reasoning": "Both papers construct benchmark resources and evaluate multiple model families, but the source benchmarks literature-search retrieval with question–paper pairs, whereas the target benchmarks topical classification over heterogeneous datasets. The methodological similarity is a generic benchmark-design pattern rather than a specific methodological relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "Both gaps motivate improved benchmarks, but they address different shortcomings and different tasks: realistic literature-search questions versus scale and task specialization for topical classification. The shared appeal to better evaluation is generic and does not establish a substantive cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks.",
+      "reasoning": "Each paper introduces a benchmark and evaluates model performance, but their objectives concern different tasks, data units, and evaluation outcomes. Benchmark introduction and comparative evaluation are generic research patterns, not a substantive convergent objective or direct comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

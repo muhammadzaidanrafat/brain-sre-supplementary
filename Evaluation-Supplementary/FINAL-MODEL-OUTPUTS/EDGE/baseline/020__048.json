@@ -1,0 +1,114 @@
+{
+  "run_id": "ee865f4d4878",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.3547,
+  "edge_token_in": 8507,
+  "edge_token_out": 3099,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies UAV multisensor imagery for estimating corn leaf nitrogen content, whereas the target studies zero-shot topical text classification with language models and benchmarks. They address different domains, data modalities, tasks, and evaluation objectives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set.",
+      "reasoning": "The source concerns agricultural nutrient estimation from UAV imagery, while the target concerns assigning topics to text. There is no substantive shared background beyond generic research motivation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels",
+      "reasoning": "The source uses field experiments and multisensor remote-sensing data for crop analysis; the target constructs a text benchmark and evaluates language-model approaches. The methods are unrelated and neither provides methodological support for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "The source gap concerns multisensor crop nitrogen estimation and soil-background noise, whereas the target gap concerns benchmark scale and task-specific language-model transfer. The gaps do not converge or form a comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark",
+      "reasoning": "The source objective is evaluation of a vegetation index for corn nitrogen estimation from UAV data; the target objective is creation and use of a topical text-classification benchmark and evaluation of language models. There is no shared objective or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

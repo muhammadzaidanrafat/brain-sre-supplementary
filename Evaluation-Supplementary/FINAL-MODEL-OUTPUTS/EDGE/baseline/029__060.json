@@ -1,0 +1,114 @@
+{
+  "run_id": "59aa8d7e6567",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "029.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.6138,
+  "edge_token_in": 8402,
+  "edge_token_out": 11079,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The studies are both empirical social-science/business research on contextual determinants of behavior, but their substantive objects, sectors, populations, and settings do not overlap: agricultural blockchain adoption in Australia versus sustainable entrepreneurship among Pakistani graduates. This permits a limited methodological and high-level behavioral comparison, but does not establish clear substantive domain compatibility.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context.",
+      "reasoning": "The source concerns blockchain adoption and agricultural supply chains, whereas the target concerns sustainable entrepreneurship among Pakistani graduates. Their settings, populations, technologies, and substantive outcomes do not overlap; the shared idea of studying engagement or adoption is too general to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated.",
+      "reasoning": "Both are empirical studies of contextual behavioral determinants, but they use clearly different designs: a quantitative survey of 385 organizational respondents versus qualitative semi-structured interviews with 20 graduates. This is a substantive methodological comparison despite the different research domains.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan.",
+      "reasoning": "Both narratives describe an underexamined, context-specific research gap, but the source focuses on factors affecting agricultural blockchain adoption in Australia and the target focuses on graduates' entrepreneurial career choice in Pakistan. The shared scarcity-of-research framing is generic rather than a substantive common gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees.",
+      "reasoning": "Both objectives identify determinants of a behavior in a defined context, but the behaviors and objects differ materially: blockchain implementation by agricultural-sector organizations versus sustainable entrepreneurship by graduates. This is only a generic determinant-identification bridge, not a meaningful pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

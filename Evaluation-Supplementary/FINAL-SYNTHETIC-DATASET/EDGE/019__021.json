@@ -1,0 +1,64 @@
+{
+  "edge_ref_id": "019__021",
+  "pair_doc": "019.pdf -> 021.pdf",
+  "source_doc": "019.pdf",
+  "target_doc": "021.pdf",
+  "source_doc_id": "019",
+  "target_doc_id": "021",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source presents scarce labeled data as a challenge for remote-sensing crop-yield prediction. Target presents small, condition-limited agricultural image datasets and costly expert labeling as constraints on weed identification. Both motivate learning strategies for agricultural imagery under limited supervision, while Source predicts county yields and Target distinguishes weed species in field scenes."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses dimension reduction, a 3D CNN, triplet metric learning, and multitask regression on multitemporal remote-sensing data. Target uses DCGAN image synthesis followed by transfer learning for weed classification. A general reliance on deep learning does not establish a shared methodological mechanism."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies limited labeled data and inadequate representation of temporal crop dynamics in yield prediction. Target identifies insufficient evaluation of deep-learning methods across varied real-world field images. Both expose inadequate data coverage for robust agricultural vision learning, while Source emphasizes spatiotemporal yield labels and Target emphasizes environmental variation in weed imagery."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims to regress county-level crop yield from time-series remote-sensing images. Target aims to improve tomato and black-nightshade identification through GAN augmentation and transfer learning. The outputs, success criteria, and agricultural decisions differ, leaving only a broad machine-learning application overlap."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes adapting its predictor to other crops and regions, adding image information, and seeking stronger networks. Target proposes new GAN architectures, improved training practices, and additional real-world weed datasets. Both extend model performance through broader data and architecture development, while one targets yield transfer and the other synthetic weed imagery."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Yet unavailable yield-related factors, variable input dimensions, complex growth dynamics, and scarce labeled data make remote-sensing-based prediction challenging and require stronger methods."
+      ],
+      "target_snippets": [
+        "available datasets for precision agriculture are usually small, and do not contain enough data covering images captured at variable conditions."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing remote-sensing crop-yield methods do not fully address inconsistent input dimensions, temporal crop-growth dynamics, and limited labeled data."
+      ],
+      "target_snippets": [
+        "Although aforementioned research works have evaluated GANs and transfer learning, there is still the need for increasing the experimental results of these deep learningbased techniques into dealing with different images taken on the field under real world conditions."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [
+        "For additional future work, using more information from the images and looking for a network with better performance to further improve the accuracy of the crop prediction are considered."
+      ],
+      "target_snippets": [
+        "The use of new GAN-based architectures, besides the implementation of new promising practices in DCGANS, such as the use of noisy labels, will also be examined."
+      ]
+    }
+  }
+}

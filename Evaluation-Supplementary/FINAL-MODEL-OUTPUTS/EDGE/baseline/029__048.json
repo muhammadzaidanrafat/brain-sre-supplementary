@@ -1,0 +1,114 @@
+{
+  "run_id": "60fc687768a0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "029.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.3993,
+  "edge_token_in": 8171,
+  "edge_token_out": 4023,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies blockchain adoption in Australia's agricultural supply chains, while the target studies zero-shot topical text classification with large language models. Their application domains, technologies, research problems, and evidence are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture. Despite these advantages, adoption remains limited because of unclear policies, inadequate regulatory and technical frameworks, high implementation costs, perceived risks, and insufficient knowledge. The study frames adoption through TAM, TPB, and TRI, including usefulness, ease of use, attitude, discomfort, and insecurity.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The narratives concern different technologies and application problems: agricultural blockchain adoption versus zero-shot text classification. Any overlap is limited to generic claims about technology benefits and applications, which does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector. Participants had to have experience with blockchain deployed in their supply chains, and purposive sampling recruited stakeholders with relevant expertise. Constructs were measured with existing instruments on five-point Likert scales, covering discomfort, insecurity, perceived usefulness, perceived ease of use, attitude, perceived behavioural control, and intention to use.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "Both are empirical quantitative studies, but the source uses a stakeholder survey to model blockchain adoption and the target evaluates language models on a text-classification benchmark. The shared use of quantitative evaluation is a generic methodological bridge, not a substantive methodological convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce. The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption. It therefore addresses both a contextual gap and an underexamined technology-readiness inhibitor.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "Both papers motivate themselves by identifying limitations in prior research, but the gaps are specific to unrelated domains, technologies, and research questions. The generic pattern of gap identification is insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector. It sought to clarify drivers and inhibitors of adoption, support improved supply-chain management, and extend theoretical knowledge by integrating the Technology Acceptance Model, Theory of Planned Behaviour, and Technology Readiness Index in a quantitative framework.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "The objectives address unrelated outcomes: explaining and improving agricultural blockchain adoption versus benchmarking and improving zero-shot topical text classification. There is no substantive shared objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

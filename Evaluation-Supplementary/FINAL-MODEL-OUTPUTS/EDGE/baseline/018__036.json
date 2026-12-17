@@ -1,0 +1,114 @@
+{
+  "run_id": "2013a208b51b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.0857,
+  "edge_token_in": 8324,
+  "edge_token_out": 4818,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses plant-disease diagnosis with convolutional neural networks, whereas the target addresses citation-function classification and semantic main-path analysis of scientific domains. They do not share a substantive research domain, dataset, task, or method that would support a meaningful scholarly edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "target": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "reasoning": "The source concerns agricultural disease diagnosis and leaf-image recognition, while the target concerns citation networks and scientific knowledge diffusion. Neither background supplies substantive context for the other; the shared framing of improving an existing process is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "target": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "reasoning": "Both are computational studies with learned representations and evaluation procedures, but the source's image-classification pipeline and the target's citation-context/network-analysis pipeline have no substantive methodological transfer or shared technique beyond generic machine-learning usage.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "target": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "reasoning": "Each gap lists limitations in a different research problem: plant-disease image classification versus semantic citation-network analysis. The generic observation that prior methods have shortcomings does not establish convergence or comparison between the documents.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "target": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "reasoning": "The objectives target unrelated outputs and evaluation criteria: disease-classification performance for the source and knowledge-evolution/path representation for the target. Their shared aims of efficiency, robustness, or improved representation are generic and do not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

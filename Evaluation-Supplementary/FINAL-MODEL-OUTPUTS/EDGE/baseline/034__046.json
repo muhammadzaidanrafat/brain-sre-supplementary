@@ -1,0 +1,114 @@
+{
+  "run_id": "bee52627b114",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.4189,
+  "edge_token_in": 8186,
+  "edge_token_out": 2928,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address machine-learning methods for extracting or ranking information from scientific text, but they target different tasks: document-level relation extraction versus scientific paper retrieval.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns identifying relations between entity pairs across documents, whereas the target concerns retrieving and ranking scientific papers for user queries. Their shared use of text-processing and information-access terminology is only a broad topical bridge, not a substantive shared research problem.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses evidence-supervised token attention, axial attention over an entity-level relevance matrix, and bilinear relation classification. The target uses an offline topic/key-phrase semantic index, LLM-based concept selection, and cosine-based concept matching combined with a base retrieval score. These are different pipelines with no sufficiently specific methodological correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses irrelevant sentences, costly evidence prediction, independent entity-pair modeling, and long-distance relation reasoning. The target addresses coarse dense representations, ungrounded or hallucinated LLM query understanding, and costly supervised retrieval annotations. Although both describe limitations of prior neural methods, the limitations and remedies are task-specific and do not establish a direct relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to improve document-level relation extraction and evidence prediction through evidence-guided attention and global entity-pair interaction. The target aims to improve scientific paper retrieval through corpus-grounded topic and key-phrase representations without annotated query data. Both seek better NLP performance, but this is a generic objective-level similarity rather than a substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": "f2b8e922bc60",
+  "system": "baseline",
+  "doc_id": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis",
+      "keywords": [
+        "main path analysis",
+        "citation context analysis",
+        "citation function classification",
+        "semantic citation networks",
+        "semantic main path network analysis"
+      ]
+    },
+    "pillars": {
+      "background": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "methodology": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "gap": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "objective": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 24,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 303,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1623,
+    "node_chunk_latency": 0.0097,
+    "node_extract_latency": 37.8381,
+    "ocr_latency": 0.0,
+    "total_latency": 38.0101,
+    "token_in": 29912,
+    "token_out": 5994,
+    "error": null
+  },
+  "error": null
+}

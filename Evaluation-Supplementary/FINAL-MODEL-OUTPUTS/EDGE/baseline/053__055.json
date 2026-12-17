@@ -1,0 +1,114 @@
+{
+  "run_id": "40d39ce3e6b0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "053.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.1881,
+  "edge_token_in": 8657,
+  "edge_token_out": 4269,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses domain-specific retrieval-augmented generation, token-level retrieval evaluation, and synthetic QA, whereas the target studies the causal effect of China's Belt and Road Initiative on regional total factor productivity. They are unrelated substantive domains and do not share a research problem, dataset, mechanism, or outcome.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth.",
+      "reasoning": "The source concerns information retrieval for technical documents; the target concerns international openness and regional productivity. The contexts and substantive motivations do not converge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth.",
+      "target": "Using a panel of 284 prefecture-level cities from 2007 to 2018, the study measures total factor productivity (TFP) with the DEA–Malmquist model",
+      "reasoning": "The source uses token-level retrieval metrics and embeddings, while the target uses productivity measurement and quasi-experimental panel econometrics. The methods are not substantively comparable within a shared problem and neither supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "target": "The literature therefore provides limited evidence on whether greater openness through the BRI improves Chinese regional productivity and through which channels.",
+      "reasoning": "The unresolved gaps concern different literatures, phenomena, and evidence needs: RAG evaluation and QA coverage versus regional productivity effects and mechanisms. Their generic identification of limitations does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach.",
+      "reasoning": "The objectives target unrelated outcomes and interventions. Shared proposal or aim language is only a generic research parallel and does not create convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

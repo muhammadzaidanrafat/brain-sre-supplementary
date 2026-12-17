@@ -1,0 +1,57 @@
+{
+  "doc_id": "041",
+  "source_file": "041.pdf",
+  "generated_at": "2026-10-18T20:54:26.216184+00:00",
+  "node": {
+    "title": "Modeling Structural Similarities between Documents for Coherence Assessment with Graph Convolutional Networks",
+    "abstract": "Coherence is an important aspect of text quality, and various approaches have been applied to coherence modeling. However, existing methods solely focus on a single documents coherence patterns, ignoring the underlying correlation between documents. We investigate a GCN-based coherence model that is capable of capturing structural similarities between documents. Our model first creates a graph structure for each document, from where we mine different subgraph patterns. We then construct a heterogeneous graph for the training corpus, connecting documents based on their shared subgraphs. Finally, a GCN is applied to the heterogeneous graph to model the connectivity relationships. We evaluate our method on two tasks, assessing discourse coherence and automated essay scoring. Results show that our GCN-based model outperforms all baselines, achieving a new state-of-the-art on both tasks.",
+    "keywords": [
+      "coherence modeling",
+      "structural similarity",
+      "Graph Convolutional Networks",
+      "discourse coherence assessment",
+      "automated essay scoring"
+    ],
+    "pillars": {
+      "background": "Coherence links sentences into logically connected text and supports downstream tasks including summarization, dialogue generation, machine translation, and document-level text generation. Existing neural models learn representations within individual documents, but overlook correlations across documents. Documents with similar connection structures may share coherence levels, making cross-document structural information relevant for coherence assessment.",
+      "methodology": "The method represents each document as a directed sentence graph, connecting sentence pairs when their strongest noun-embedding cosine similarity exceeds threshold δ. It mines bounded-distance, isomorphic k-node subgraphs, then builds a corpus-level undirected doc-subgraph graph with document and subgraph nodes linked through shared subgraphs. A Graph Convolutional Network learns document representations while incorporating these connectivity relationships.",
+      "gap": "Existing neural-based coherence methods focus solely on extracting features within single documents and ignore underlying correlations between documents. This omission leaves structural similarity unavailable as prior information, although documents with similar connection structures should tend toward similar coherence degrees and could support assessment of new documents through known structurally similar documents.",
+      "objective": "The study investigates whether structural similarity information between documents improves coherence modeling. It proposes connecting structurally similar documents through shared subgraphs and modeling their connectivity with a Graph Convolutional Network, evaluating the approach on discourse coherence assessment and automatic essay scoring.",
+      "futurework": "The study identifies two explicit extensions. Sentence-graph construction should incorporate discourse or rhetorical relations in addition to similar nouns, because coherence can arise through both mechanisms. The method should also examine more powerful graph neural networks, including advanced aggregation functions or attention mechanisms, beyond the plain GCN used here."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Coherence describes the relationship between sentences that makes a group of sentences logically connected rather than just a random collection of them (Jurafsky and Martin, 2021).",
+        "However, one drawback of existing neural-based methods is that they solely focus on extracting features within a single document, ignoring the underlying correlations between documents."
+      ],
+      "methodology": [
+        "Specifically, in our implementation, two sentences are semantically connected if there are strong semantic relations between nouns in the two sentences.",
+        "We build a corpus-level undirected graph (on the training dataset), named doc-subgraph graph, to explicitly connect structurally similar documents through their shared subgraphs (shown in Figure 2 )."
+      ],
+      "gap": [
+        "However, one drawback of existing neural-based methods is that they solely focus on extracting features within a single document, ignoring the underlying correlations between documents."
+      ],
+      "objective": [
+        "In this paper, we investigated the effectiveness of structural similarity information between documents for coherence modeling.",
+        "We proposed a graph-based method to connect structurally similar documents based on shared subgraphs, and model the connectivity relations with a GCN."
+      ],
+      "futurework": [
+        "So coherence can be achieved not only by describing similar entities but also by discourse (rhetorical) relations ( Jurafsky and Martin , 2021 ).",
+        "So another interesting direction is to explore the benefits of more powerful graph neural networks for our method, which we leave for future study."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.88,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.9,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

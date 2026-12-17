@@ -1,0 +1,114 @@
+{
+  "run_id": "08d730fe6ccd",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.35,
+  "edge_token_in": 8372,
+  "edge_token_out": 4029,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies comparative effectiveness of WhatsApp Group versus Google Meet for Grade XI economics learning during the COVID-19 pandemic, while the target presents OpenScholar and ScholarQABench for retrieval-augmented scientific literature synthesis. They address different research domains, problems, and objectives, with no substantive cross-document alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students. At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations. The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions. Large language models can assist but are constrained by hallucinations, outdated pre-training data, limited attribution and weak coverage. Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "reasoning": "The source concerns online delivery platforms for secondary-school economics instruction, whereas the target concerns AI-assisted synthesis of scientific literature. The shared notion of technology-mediated information access is generic and does not create substantive thematic convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. Purposive sampling selected 36 students from class XI IPA 6 as the experimental group and 36 from XI IPA 4 as the control group at SMA Negeri 1 Cerme. Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group. Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation. The datastore contains 45 million open-access papers and 236 million passage embeddings. The system generates citation-backed responses and iteratively refines them. The authors evaluated trained and proprietary models on ScholarQABench, using automatic measures and expert assessments of coverage, coherence, writing quality, factual correctness, usefulness and citation accuracy.",
+      "reasoning": "The source uses a small quasi-experiment comparing educational platforms and test scores; the target uses a large retrieval-and-generation system evaluated on a literature-synthesis benchmark. Their methods, units of analysis, measurements, and evaluation goals do not substantively align.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform. Several studies reported higher learning outcomes with Google Meet, whereas Fatkurrozi found effectiveness of 80% for WhatsApp Group versus 77% for Google Meet, and other work identified WhatsApp as pedagogically useful. At SMA Negeri 1 Cerme, video conferencing had not been implemented for economics because of internet data costs, parental financial capacity, and connectivity constraints. This local evidence gap motivated a direct comparison.",
+      "target": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models. Evaluation has typically focused on narrow disciplines, single-paper studies or simplified multiple-choice tasks. Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "reasoning": "Both pillars identify unresolved gaps motivating their respective studies, but the gaps concern different fields: online economics education platforms versus scientific literature-synthesis systems. This is only a generic structural similarity, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme. Both platforms were used with the same Contextual Teaching and Learning method, allowing the comparison to focus on the learning platform.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis. It aims to improve factuality, coverage and citation accuracy through domain-specialized retrieval, reranking and iterative self-feedback, while enabling training without proprietary language models. The work also evaluates performance against open, proprietary and expert-written baselines.",
+      "reasoning": "The source objective is to compare two platforms for secondary-school economics learning, while the target objective is to build and evaluate an open retrieval-augmented model and benchmark for scientific literature synthesis. There is no shared substantive objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "8c2092eef3b7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.0523,
+  "edge_token_in": 8246,
+  "edge_token_out": 4314,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies instructional media effectiveness for graphic-design education, whereas the target develops a framework for correcting inconsistencies in knowledge graphs. They address different problem domains, objects of study, methods, and outcomes, with no substantive cross-domain relation in the supplied narratives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials. The introduction contrasts Macromedia Flash, associated with interactive animation and complex navigation, with Microsoft PowerPoint, commonly used for static text-and-image presentations. It also notes Flash's declining support after 2020 and the availability of modern alternatives such as CSS, JavaScript, and HTML5.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The source concerns digital instructional media for graphic-design learning, while the target concerns knowledge-graph quality and inconsistent assertions. The narratives do not share a substantive background problem or domain-specific context; any connection through the generic notion of digital technology would be an overly broad bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design. It was conducted at SMK Negeri 1 Lumajang with students from two XI Multimedia classes, XI1 as the experimental group and XI2 as the control group, totaling 72 students. Cluster random sampling was used. Data came from multiple-choice post-test instruments, analyzed in SPSS through normality, homogeneity, and t-test procedures.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student post-tests and statistical tests. The target uses a computational knowledge-graph correction pipeline involving candidate generation, link prediction, embeddings, and constraint validation. The methods are substantively unrelated, not convergent, and not a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang. Earlier studies addressed Flash in science, foreign-language learning, or other contexts, PowerPoint in university mathematics, and combined tools in high-school art. The present work therefore addresses this institution- and subject-specific lack of evidence.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "The source gap is a local lack of evidence about two instructional media in a specific graphic-design education setting. The target gap is a missing general method for correcting multiple types of knowledge-graph inconsistency. These gaps concern different research objects and cannot support a substantive edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang. More specifically, it examined how each platform affected students' understanding and achievement and sought to determine which was more effective for meeting the established learning objectives in this instructional context.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The source objective is to compare Flash and PowerPoint for student learning outcomes. The target objective is to detect and correct inconsistent knowledge-graph triples. They have no shared objective, task, population, or outcome, and neither is a meaningful comparison of the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

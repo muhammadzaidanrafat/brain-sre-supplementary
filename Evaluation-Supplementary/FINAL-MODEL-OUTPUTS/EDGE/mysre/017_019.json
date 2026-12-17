@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "017_019",
+  "edge_ref_id": "017__019",
+  "pair_doc": "017.pdf -> 019.pdf",
+  "source_doc": "017.pdf",
+  "target_doc": "019.pdf",
+  "resolved_source_doc_id": "017",
+  "resolved_target_doc_id": "019",
+  "source_node_id": "#14:2754584",
+  "target_node_id": "#14:2760717",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 15.3109,
+  "latency_unit": "seconds",
+  "token_in": 2943,
+  "token_out": 735,
+  "edge_token_in": 2943,
+  "edge_token_out": 735,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Accessible observations enable predictive information for crop decisions. Source needs multilayer soil water potential for irrigation and identifies affordable tensiometers; Target uses low-cost, timely remote sensing to support yield-dependent planning. Boundary differs: field-level potato irrigation versus broad crop-yield and government decisions.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.54873478,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38940",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Restricted data representation and model design weaken practical crop prediction. Source reports single-depth studies and plot-specific models not directly transferable to commercial fields; Target reports methods avoiding full spatiotemporal data and losses producing insufficiently discriminative features. Boundary differs: sensor-depth and field transfer versus remote-sensing dimensions and feature learning.",
+      "relation_type": "comparison",
+      "confidence": 0.87,
+      "score": 0.53500485,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30771",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.87
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

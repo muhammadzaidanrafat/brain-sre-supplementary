@@ -1,0 +1,114 @@
+{
+  "run_id": "a0f70bf70828",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.7346,
+  "edge_token_in": 8615,
+  "edge_token_out": 3861,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address applied NLP systems that use large language models and embedding-based processing to improve access to structured or domain-specific information, although one focuses on knowledge graph construction and the other on retrieval-augmented generation.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "reasoning": "The papers share a broad NLP and knowledge-intensive information-processing setting, but the source concerns knowledge graph triplet construction while the target concerns domain-specific RAG and document extraction. The overlap is too general to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema.",
+      "target": "The evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks.",
+      "reasoning": "Both methodologies use language models, embeddings, and retrieval-like candidate selection, but they apply them to different units and purposes: schema-aware triplet canonicalization versus token-level chunking and passage retrieval evaluation. The shared components are generic rather than a substantive methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts.",
+      "reasoning": "Each paper identifies limitations in prior LLM or information-retrieval approaches, but the limitations concern different problems: schema dependence and canonicalization in KGC versus evaluation granularity and domain coverage in RAG. There is no specific shared unresolved gap beyond a generic motivation to improve NLP systems.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "Both objectives seek to improve LLM-based information systems, but the source optimizes schema-independent or schema-aligned knowledge graph construction, whereas the target optimizes domain-specific retrieval through synthetic QA and token-aware evaluation. The common goal is broad and generic, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

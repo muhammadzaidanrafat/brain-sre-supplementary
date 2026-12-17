@@ -1,0 +1,114 @@
+{
+  "run_id": "067780dd8ff6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "047.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.4801,
+  "edge_token_in": 8591,
+  "edge_token_out": 6264,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address retrieval-augmented systems for knowledge-intensive, domain-specific scientific or technical information work, including retrieval quality, evaluation, and shortcomings of existing RAG approaches.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Large language models can assist but are constrained by hallucinations, outdated pre-training data, limited attribution and weak coverage. Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents. The paper identifies three constraints: chunk boundaries may misalign with semantic concepts, conventional document-level metrics overlook information-density and precision trade-offs, and domain-specific question-answering datasets insufficiently cover long-tail enterprise concepts.",
+      "reasoning": "Both backgrounds motivate improved retrieval-augmented systems by identifying limitations in current approaches. The source emphasizes hallucination, attribution, coverage, openness, and evaluation limitations, while the target emphasizes precise domain extraction, chunking, metrics, and QA coverage; these are complementary problem framings rather than unrelated topics.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation. The datastore contains 45 million open-access papers and 236 million passage embeddings. The system generates citation-backed responses and iteratively refines them. The authors evaluated trained and proprietary models on ScholarQABench, using automatic measures and expert assessments of coverage, coherence, writing quality, factual correctness, usefulness and citation accuracy.",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth. An evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks. Experiments use SEC 10-K filings, PubMed abstracts, and APT reports, with BGE-M3, Nomic-Embed-Text, and All-MiniLM embeddings plus four reasoning models.",
+      "reasoning": "Both methodologies build and evaluate retrieval-augmented pipelines, using specialized retrieval components and explicit evaluation procedures. Their technical emphases differ—citation-backed synthesis with reranking and self-feedback in the source versus token-level chunk evaluation, embeddings, and synthetic-QA-oriented domain testing in the target—but they are methodologically convergent around improving and measuring domain-relevant retrieval.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "target": "The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "reasoning": "Both gaps identify inadequate evaluation and insufficient task or dataset coverage in existing retrieval-augmented systems. The source focuses on reproducible multidisciplinary long-form synthesis and citation-grounded assessment, whereas the target focuses on linguistically grounded token-level retrieval metrics and long-tail domain QA coverage. The specific gaps differ but converge on the need for more rigorous, domain-relevant evaluation and data.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "Both objectives propose open-ended or domain-specific retrieval-augmented solutions intended to improve the reliability or performance of knowledge-intensive tasks through better retrieval and evaluation. The source targets literature synthesis with citation accuracy and open resources, while the target targets chunk optimization, synthetic QA generation, and token-aware evaluation, making the objectives complementary rather than identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

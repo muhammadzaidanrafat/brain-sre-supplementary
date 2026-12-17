@@ -1,0 +1,114 @@
+{
+  "run_id": "386d5d0973da",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.8295,
+  "edge_token_in": 8567,
+  "edge_token_out": 5499,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address NLP systems built with large language models and embedding-based retrieval or representation, making them methodologically comparable, although one targets knowledge graph construction and the other targets dense document retrieval.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "reasoning": "The papers concern different primary tasks and application settings. Their shared focus on NLP systems is too broad to establish a substantive background relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema.",
+      "target": "An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "reasoning": "Both methods use language-model-generated text or representations together with embedding-based similarity to retrieve or align information. The shared mechanism is substantive, though the source performs schema-aware triplet canonicalization and the target performs zero-shot document retrieval.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "Each paper identifies a different missing prerequisite—schema availability versus relevance supervision. The general concern with dependence on resources is a generic parallel rather than a direct gap relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "reasoning": "Both objectives seek systems that operate with fewer predefined resources, but they optimize different tasks and remove different dependencies. The overlap is a broad flexibility or reduced-supervision goal and does not yield a sufficiently specific pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

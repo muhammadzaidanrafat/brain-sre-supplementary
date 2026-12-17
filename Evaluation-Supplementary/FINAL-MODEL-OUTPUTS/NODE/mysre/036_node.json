@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2807825",
+  "doc_id": "036",
+  "file_name": "036.pdf",
+  "file_hash": "0d0372e60ba56dfb27b05816322010c77017ffbfc09548385bc31e82acccfce9",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497960632,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis",
+      "keywords": [
+        "main path analysis",
+        "citation function classification",
+        "semantic citation networks",
+        "SciBERT",
+        "computational linguistics"
+      ]
+    },
+    "pillars": {
+      "background": "Main path analysis extracts major knowledge diffusion paths from citation networks to represent evolution of scientific domains. Traditional approaches weight citation edges primarily through traversal counts and remain largely insensitive to citation semantics. Consequently, they may select incidental background citations, favor long local paths, omit significant studies, and produce semantically incoherent representations of relationships among scientific ideas.",
+      "methodology": "Six computational linguistics citation-function datasets were merged and reannotated using an 11-class scheme derived from Teufel et al.’s taxonomy with added Future class. Thirty-four SciBERT-based model variants encoded citation representations, citances, and surrounding contexts, with selected classifiers identifying extension, motivation, usage, similarity, neutral, and future-work citations. Semantic citation networks were constructed, top-K paths from time slices were merged, and results were evaluated qualitatively and through three-way quantitative framework.",
+      "gap": "Existing main path analysis methods generally ignore semantic relationships between citing and cited publications, creating incoherent paths and inadequate coverage of significant studies. Adjustments based on disciplinary preferences, publication time, citing-paper prestige, abstract similarity, or binary citation importance do not directly capture authors’ stated citation rationales. Citation function classification had not previously been applied to main path analysis, and quantitative evaluation of main path analysis results also remained unaddressed.",
+      "objective": "Study proposes semantic main path network analysis to integrate citation function classification with main path analysis and alleviate deficiencies in coherence and study coverage. Approach seeks to represent distinct knowledge flows by constructing networks from extension, motivation, usage, and similarity citations or by removing background and future-work citations. Merging resulting semantic main path networks aims to provide more precise, coherent, and comprehensive representations of scientific domain evolution.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 24,
+    "node_parse_latency": 22.76,
+    "time_retrieval": 33.68,
+    "time_llm": 16.03,
+    "time_db": 0.39,
+    "node_extract_latency": 49.71,
+    "total_latency": 76.48,
+    "latency_unit": "seconds",
+    "token_llm_in": 6333,
+    "token_llm_out": 575,
+    "token_embed_in": 330,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 330,
+    "token_in": 6663,
+    "token_out": 575,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

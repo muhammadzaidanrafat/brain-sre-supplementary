@@ -1,0 +1,114 @@
+{
+  "run_id": "f1a8cae20ba5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.7167,
+  "edge_token_in": 8204,
+  "edge_token_out": 5268,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study computational natural language processing with learned sentence/document representations and relational structure, although they address different tasks: parallel-corpus mining versus coherence assessment.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation. Earlier approaches used entity transitions, graphs, or neural representations within individual documents. The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "reasoning": "The papers share a broad NLP setting and mention machine translation or relational text modeling, but their background problems and motivating literatures are different. The overlap is only a generic application-domain connection, not a substantive background relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "target": "For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph. The graph is converted into frequency-weighted, isomorphism-aware k-node subgraphs, filtered by sentence distance. A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI. A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "Both methods use embedding-based cosine similarities to derive relational structure rather than relying only on isolated text representations. The source uses neighborhood-relative margins for cross-lingual candidate retrieval, while the target uses cosine-defined sentence edges and graph convolutions for document coherence classification. This is a meaningful methodological comparison, though not convergence on the same task.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents. The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length.",
+      "reasoning": "Both papers identify a limitation in treating similarity or representation evidence without sufficient contextual comparison: the source criticizes globally fixed similarity thresholds, whereas the target criticizes document-isolated modeling that misses cross-document correlations. The shortcomings are distinct but directly comparable as motivations for context-sensitive relational modeling.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone.",
+      "target": "It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships.",
+      "reasoning": "Both objectives replace isolated or raw similarity evidence with relational context: neighborhood-relative evidence for alignment in the source and shared structural connectivity for coherence prediction in the target. They pursue different NLP tasks, so the relation is comparative rather than convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "e2a6ac5d16a2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.7661,
+  "edge_token_in": 8450,
+  "edge_token_out": 3135,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates PowerPoint and Scratch as instructional media for junior-secondary Informatics learning, whereas the target models textual coherence using sentence-graph structural similarity and graph convolutional networks. They do not share a substantive research domain or directly comparable problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "reasoning": "The source concerns engaging instructional media and student learning in computer-system education; the target concerns structural relationships among sentences and documents for text-coherence modeling. There is no substantive conceptual convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing.",
+      "target": "A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "Both describe research methods, but the source uses a two-group educational experiment with statistical testing while the target uses sentence graphs, subgraphs, document-level graph construction, and a GCN. This is only a generic methodological resemblance and does not establish a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length.",
+      "reasoning": "The source identifies a local lack of evidence about instructional media, while the target identifies the underuse of cross-document structural relationships in coherence modeling. The gaps are unrelated in subject, population, and technical problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "reasoning": "The objectives address different outcomes and mechanisms: student achievement from two classroom media versus predictive text-coherence modeling from document structural similarity. Neither objective supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "cf7b9e48f6d3",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "052.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.9271,
+  "edge_token_in": 8696,
+  "edge_token_out": 3156,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies retrieval granularity for dense-retrieval systems and open-domain question answering, whereas the target studies motivational determinants of sustainable entrepreneurial engagement among university graduates in Pakistan. The domains, research problems, and evidence are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context.",
+      "reasoning": "The source concerns information retrieval and open-domain NLP; the target concerns sustainable entrepreneurship and graduate engagement in Pakistan. They share no substantive background concept or research domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews.",
+      "reasoning": "The source evaluates dense retrievers and downstream QA models on benchmark datasets, while the target uses qualitative interviews and thematic analysis with Pakistani graduates. The methods are unrelated and provide no methodological support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan.",
+      "reasoning": "The source identifies an unresolved technical question about corpus segmentation and retriever generalization; the target identifies a social-science knowledge gap about graduates' motivations for sustainable entrepreneurship. The gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees.",
+      "reasoning": "The source aims to improve retrieval and question-answering performance through indexing granularity, whereas the target aims to explain graduates' motivation to start sustainable businesses. The objectives do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

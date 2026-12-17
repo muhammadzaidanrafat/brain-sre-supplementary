@@ -1,0 +1,114 @@
+{
+  "run_id": "27124ff74140",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.4646,
+  "edge_token_in": 8426,
+  "edge_token_out": 2883,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies instructional media and student cognitive styles in electronics education, while the target studies zero-shot dense information retrieval using language models and document embeddings. They have no substantive shared research domain or transferable problem framing beyond generic research language.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "reasoning": "The source concerns educational intervention and learner characteristics; the target concerns information retrieval without relevance labels. The generic notion of improving outcomes does not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "reasoning": "The source uses a classroom quasi-experiment with cognitive-style measurement and ANOVA, whereas the target presents a retrieval architecture based on hypothetical documents, contrastive encoding, and similarity search. These methods are unrelated across incompatible domains.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "The source identifies gaps in educational media and cognitive-style research; the target identifies the lack of relevance supervision and limitations of supervised retrieval transfer. The gaps do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "reasoning": "The source evaluates effects of instructional media and cognitive style on student learning outcomes; the target builds a zero-shot retrieval system. Their objectives, entities, outcomes, and evaluation settings are unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

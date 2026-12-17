@@ -1,0 +1,114 @@
+{
+  "run_id": "820ad6a83585",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.69,
+  "edge_token_in": 8354,
+  "edge_token_out": 2631,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns margin-based multilingual sentence-embedding methods for mining parallel corpora and improving machine translation, while the target surveys datasets and annotation procedures for scientific-article document layout analysis. They address different research domains, tasks, data, and evaluation goals.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "The backgrounds concern machine-translation bitext mining versus scientific-document layout analysis, with no substantive shared problem or evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "methodology": {
+      "source": "Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "reasoning": "The source presents a neighborhood-relative scoring method for parallel-sentence retrieval, whereas the target surveys document-layout datasets, annotations, and complexity. The methodological concepts do not substantively converge or form a comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "reasoning": "The identified gaps are domain-specific: unreliable raw similarity for bitext ranking versus scarcity, cost, diversity, and fidelity problems in document-layout annotations. Neither addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "The objectives target different outputs and research communities: improved parallel-corpus alignment scoring versus a dataset and annotation survey for document-layout analysis. There is no direct support or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "31c39e20909e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.1953,
+  "edge_token_in": 8294,
+  "edge_token_out": 2757,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns AI-controlled greenhouse climate, irrigation, and crop production, whereas the target concerns retrieval-augmented generation, cue memory, and language-model information retrieval. They do not share a substantive research problem, task, or application domain.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers.",
+      "target": "Large language models face constrained knowledge, hallucination, and inaccessible information.",
+      "reasoning": "The backgrounds address distinct application domains and problem contexts: resource-efficient greenhouse production versus knowledge access and hallucination in language models. No meaningful convergence or comparison is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop.",
+      "target": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder.",
+      "reasoning": "The source evaluates remote greenhouse control using sensors, actuators, process computers, and crop-management AI, while the target develops a retrieval and decoding architecture for RAG. The methods are not substantively related.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice.",
+      "target": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself.",
+      "reasoning": "The identified gaps concern autonomous greenhouse control and retrieval-memory quality respectively. Neither gap supports, compares with, or directly motivates the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources.",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "reasoning": "The objectives target different outcomes and systems: resource-efficient cucumber production versus improved retrieval memory and generated language-model content. A shared reference to artificial intelligence is too generic to create an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

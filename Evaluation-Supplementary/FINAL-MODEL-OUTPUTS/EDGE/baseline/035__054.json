@@ -1,0 +1,114 @@
+{
+  "run_id": "393197a5f932",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.0559,
+  "edge_token_in": 8390,
+  "edge_token_out": 2496,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns LLM-based knowledge graph construction, while the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They address unrelated research domains and do not share a substantive research problem, dataset, method, or objective.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance.",
+      "reasoning": "The backgrounds concern unrelated topics: automated knowledge graph construction versus digital financial inclusion and bank stability. No substantive convergence or comparison is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "target": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators.",
+      "reasoning": "The methodologies are unrelated. The source uses an LLM-based knowledge graph construction pipeline, whereas the target uses regional panel data, index construction, and econometric estimation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "Both pillars state domain-specific literature gaps, but the gaps concern unrelated fields and do not support, compare, or meaningfully connect the two studies.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020.",
+      "reasoning": "The objectives address unrelated aims: developing a knowledge graph construction framework versus estimating relationships among financial inclusion, competition, and bank stability.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

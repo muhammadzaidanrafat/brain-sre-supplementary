@@ -1,0 +1,92 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "007_009",
+  "edge_ref_id": "007__009",
+  "pair_doc": "007.pdf -> 009.pdf",
+  "source_doc": "007.pdf",
+  "target_doc": "009.pdf",
+  "resolved_source_doc_id": "007",
+  "resolved_target_doc_id": "009",
+  "source_node_id": "#14:2709523",
+  "target_node_id": "#14:2709525",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 9.53655,
+  "latency_unit": "seconds",
+  "token_in": 2832,
+  "token_out": 535,
+  "edge_token_in": 2832,
+  "edge_token_out": 535,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Quasi-experimental assignment enables treatment evaluation without full randomization. Source uses pretest–posttest experimental and control groups; Target gives treatment to intact group without random subject selection. Procedures differ: Source compares two 25-student classes, while Target uses one intact study group.",
+      "relation_type": "comparison",
+      "confidence": 0.97,
+      "score": 0.6039452599999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36880",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.97
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

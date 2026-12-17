@@ -1,0 +1,114 @@
+{
+  "run_id": "9fb6c2d4a38a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.7543,
+  "edge_token_in": 8138,
+  "edge_token_out": 2568,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns educational media and students' cognitive styles in electronics instruction, whereas the target concerns a benchmark for scientific literature retrieval and citation recommendation. They address different domains and research problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes.",
+      "target": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "reasoning": "The source addresses classroom instruction and student learning, while the target addresses scientific literature-search systems; there is no substantive shared background beyond generic problem-solving language.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure.",
+      "target": "LitSearch combines a scientific-paper corpus with question–target-paper pairs.",
+      "reasoning": "The source uses a quasi-experiment involving instructional media and cognitive-style measurements, whereas the target constructs and evaluates a literature-retrieval benchmark. The methods are not convergent or meaningfully comparable for an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education.",
+      "target": "Earlier citation-recommendation benchmarks commonly use the text surrounding an inline citation as the query and the cited paper as the target.",
+      "reasoning": "The identified gaps concern different fields: educational instruction and cognitive style versus information retrieval and citation-recommendation benchmarks. Neither gap addresses or supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style.",
+      "target": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "reasoning": "The source aims to test instructional-media and cognitive-style effects on student outcomes; the target aims to introduce and assess a scientific-literature retrieval benchmark. The objectives are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

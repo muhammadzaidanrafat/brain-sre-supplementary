@@ -1,0 +1,114 @@
+{
+  "run_id": "9adb4017eaab",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.6024,
+  "edge_token_in": 8150,
+  "edge_token_out": 2334,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns crop-yield prediction from multitemporal remote-sensing imagery using 3D CNNs, metric learning, and multitask learning, while the target concerns correcting inconsistent knowledge-graph triples through candidate generation, link prediction, and constraint validation. Their application domains, data, and research problems are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction using remote-sensing data for agricultural and food-security decisions.",
+      "target": "Knowledge-graph inconsistencies reduce the credibility and usability of graphs in downstream applications.",
+      "reasoning": "The source addresses agricultural yield estimation and the target addresses knowledge-graph quality; they do not present a shared research background or domain problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "A 3D CNN processes multitemporal, nine-channel MODIS imagery, with triplet loss, regression, and multitask optimization.",
+      "target": "The framework uses candidate generation, link prediction, semantic and local-context features, and constraint validation to correct inconsistent triples.",
+      "reasoning": "The methods operate on different data modalities and solve different tasks: remote-sensing crop-yield regression versus knowledge-graph inconsistency correction. There is no methodological convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Existing methods underuse joint dimension reduction and spatiotemporal information, while label imbalance and scarce labeled yield data remain challenges.",
+      "target": "Earlier knowledge-graph correction methods lack a general approach covering entity-, relation-, and type-related inconsistencies and may miss contextual semantics.",
+      "reasoning": "The identified limitations concern distinct research areas and evidence types, with no shared gap or meaningful comparison between the studies.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "Predict county-level soybean yield before harvest using multispectral image sequences and improve accuracy and feature discrimination.",
+      "target": "Detect and correct inconsistent knowledge-graph triples through substitution, link prediction, and global constraint validation.",
+      "reasoning": "The objectives target unrelated outputs and applications: agricultural yield prediction versus correction of knowledge-graph assertions.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

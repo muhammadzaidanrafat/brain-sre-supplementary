@@ -1,0 +1,114 @@
+{
+  "run_id": "ec4c989c13b7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.4331,
+  "edge_token_in": 8546,
+  "edge_token_out": 3810,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The documents address different application domains—greenhouse climate forecasting and scholarly citation-intent classification—but both study data-driven supervised or predictive machine-learning methods, making them broadly methodologically compatible while not directly comparable in task.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "Both establish a need for computational analysis in a domain-specific setting, but one concerns agricultural microclimates and the other concerns scientific citations. The shared motivation for data-driven analysis is too generic to establish a substantive citation relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system.",
+      "target": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links.",
+      "reasoning": "The source uses sensor time-series data with linear and support-vector regression, whereas the target uses a citation knowledge graph with neighborhood information and link prediction. Both are predictive machine-learning workflows, but they use different data, representations, and modeling tasks; that broad similarity is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting.",
+      "target": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible.",
+      "reasoning": "Each paper identifies limitations in prior approaches, but the limitations concern unrelated application problems: greenhouse forecasting versus text-dependent citation-intent classification. The generic observation that prior methods have constraints does not support a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The objectives target different outputs, datasets, and use cases. Although both develop predictive machine-learning models, the shared objective pattern is generic and does not indicate convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

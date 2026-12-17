@@ -1,0 +1,114 @@
+{
+  "run_id": "99530aa77382",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.5755,
+  "edge_token_in": 8249,
+  "edge_token_out": 6399,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers use data-driven machine-learning methods and quantitative evaluation, so they are methodologically comparable, although their application domains differ substantially: greenhouse climate forecasting versus multilingual corpus mining.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "The backgrounds establish different application needs and different problem contexts. Their shared emphasis on data-driven technology and AI is too broad to support a substantive pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "Both use machine learning and quantitative evaluation, but the source performs seasonal greenhouse temperature regression while the target trains multilingual embeddings and evaluates neighborhood-based retrieval margins. The overlap is only the generic use of ML experiments and metrics, not a shared method or directly comparable procedure.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "Both papers identify a concrete weakness in a conventional data-driven approach and seek a more reliable treatment of context-dependent cases: the source addresses predictors that struggle with dynamic nonlinear temporal data, while the target addresses globally unreliable similarity thresholds and candidate ranking. This is a convergent problem-solving theme, though the failure modes and domains are distinct.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "Each paper proposes a machine-learning solution with a practical downstream objective, but their predicted or mined objects, methods, and application outcomes are unrelated. The shared aim of improving performance through ML is a generic bridge rather than a substantive objective relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

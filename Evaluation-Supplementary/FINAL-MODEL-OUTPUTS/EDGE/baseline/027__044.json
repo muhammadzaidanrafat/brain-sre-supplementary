@@ -1,0 +1,114 @@
+{
+  "run_id": "209bafd5c94f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.1897,
+  "edge_token_in": 8624,
+  "edge_token_out": 4908,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns a green blockchain and IoT traceability platform for the Fontina PDO dairy supply chain, whereas the target concerns multilingual retrieval-augmented generation, multilingual QA, and evaluation of language models. They address distinct research domains with no substantive shared problem, method, gap, objective, or future-work direction.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies. Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls. The study situates these needs within the Fontina PDO cheese chain in Italy and examines how IoT-enabled data acquisition and distributed ledgers can provide immutable, real-time information while reducing blockchain energy consumption and transaction costs.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "The source addresses food traceability and sustainable distributed-ledger infrastructure in a dairy supply chain; the target addresses multilingual information retrieval and language-model generation. Their background problems and application contexts are unrelated. Any shared notion of information access or data management is too generic to establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group. They examined the Fontina Consortium's production regulations, investigated the existing traceability system in Aosta Valley dairies and mountain pastures, and interviewed 30 production-chain operators. Semistructured interviews addressed participating users and data to be tracked; a subsequent focus group gathered requirements concerning the platform's financial and environmental sustainability.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "The source uses requirements gathering and stakeholder research for a dairy traceability platform, while the target conducts computational baseline experiments for multilingual retrieval and generation. Although both use multiple evaluation or investigation steps, this is a generic methodological resemblance and does not create a domain-relevant relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials. The authors identify a specific unmet need for a blockchain traceability platform that combines lower environmental impact and lower transaction costs with comprehensive, immutable, real-time coverage of the Fontina PDO supply chain. The regulatory framework also leaves recording methods unspecified, enabling information loss between operators.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "The source identifies gaps in dairy-chain traceability, blockchain sustainability, and recording completeness; the target identifies gaps in multilingual RAG components and evaluation. The deficiencies, affected systems, and proposed problem spaces do not overlap substantively.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain. The study selects Algorand because its Pure Proof-of-Stake consensus requires minimal computational power, supports scalability, and reduces environmental impact. The platform is intended to digitize the complete production chain, make records immutable and available in real time, reduce transaction costs, and support Fontina Consortium operators and consumers.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The source aims to implement a sustainable blockchain traceability platform for dairy production, whereas the target aims to establish and study a multilingual RAG baseline for question answering. Both seek system improvement, but that high-level similarity is generic and provides no meaningful cross-document support or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

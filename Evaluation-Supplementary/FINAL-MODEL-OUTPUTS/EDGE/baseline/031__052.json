@@ -1,0 +1,114 @@
+{
+  "run_id": "dad1d5f271c7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.0022,
+  "edge_token_in": 8657,
+  "edge_token_out": 3720,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern machine-learning methods for improving automated information or knowledge retrieval/inference, but they address different tasks: cold-start knowledge-graph threshold calibration versus dense retrieval granularity for open-domain question answering.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "The papers share a broad machine-learning and information-access context, but the source concerns thresholding KGC predictions while the target concerns the unit of dense-retrieval indexing. This is not a substantive relation between the background claims.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions.",
+      "reasoning": "The methods operate on different problems and use different methodological objects: relation-specific calibration labels and thresholds versus corpus segmentation and dense-retriever evaluation. Their shared use of machine-learning models is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "reasoning": "Both papers describe an underexplored problem, but the source gap is constrained KGC calibration and the target gap is retrieval-unit selection and generalization. The overlap is generic problem-setting language rather than convergent or comparative evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "The objectives pursue different interventions: threshold estimation for KGC under limited labels versus inference-time retrieval granularity for QA. Evaluating models under constraints is a generic bridge and does not establish a relation between the objectives.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

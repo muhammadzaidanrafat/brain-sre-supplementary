@@ -1,0 +1,114 @@
+{
+  "run_id": "75376bbda698",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.9497,
+  "edge_token_in": 8393,
+  "edge_token_out": 3603,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns LLM-based knowledge graph construction, schema handling, and triplet canonicalization, whereas the target concerns enterprise AI adoption patterns across EU countries using Eurostat data, PCA, and K-means clustering. Their shared reference to artificial intelligence is too broad to establish substantive domain compatibility.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven.",
+      "reasoning": "The source addresses extracting and canonicalizing relational facts for knowledge graphs; the target addresses uneven organizational and national adoption of AI. The common AI framing is broad and does not create a substantive shared research background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema.",
+      "target": "Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source uses LLM extraction, embeddings, and schema canonicalization for text-based knowledge graph construction. The target uses PCA and K-means on Eurostat enterprise indicators to cluster EU countries. These are different methodological purposes and pipelines, with no direct methodological convergence or comparison supported by the narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI.",
+      "reasoning": "Both papers criticize limitations in prior research, but the source's gap concerns schema dependence and canonicalization in knowledge graph construction, while the target's gap concerns geographic coverage, study design, temporal coverage, and measurement of enterprise adoption. This is a generic gap structure rather than a shared research gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024.",
+      "reasoning": "The source seeks a flexible framework for constructing canonical knowledge-graph triplets, whereas the target seeks to characterize and explain enterprise AI adoption across EU countries. The objectives do not support one another or constitute a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "6310af6c93ef",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "004.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 51.9401,
+  "edge_token_in": 8534,
+  "edge_token_out": 5679,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both are higher-education studies of technology-supported instruction that use quantitative quasi-experimental comparisons to evaluate student-related outcomes, although they address different disciplines, interventions, and outcome measures.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation.",
+      "target": "The introduction reports that engaging, contextual technology-supported instruction can increase motivation, participation, creativity, and learning quality.",
+      "reasoning": "The excerpts share a broad rationale that technology-supported instructional design can improve motivation and engagement. The connection is generic because the source concerns gamified flipped visual-programming instruction and the target concerns Edmodo and Quizstar for electrical-installation instruction, with no more specific conceptual or contextual overlap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming.",
+      "target": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22).",
+      "reasoning": "Both studies use a quasi-experimental design with experimental and control groups to evaluate technology-supported instruction in higher education. Their samples, instructional technologies, disciplines, and measurements differ, but the methodological alignment is substantive rather than merely topical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited.",
+      "target": "Although prior studies cited in the introduction generally reported positive effects of Edmodo and online quizzes on motivation, interaction, and achievement, the authors identified a need for further investigation in the pandemic-era context.",
+      "reasoning": "Both narratives identify a need for additional evidence, but the unresolved problems are different: the source focuses on traditional gamification within flipped classrooms, whereas the target focuses on Edmodo and Quizstar in a pandemic-era electrical-installation course. Their shared claim of limited further investigation is too general to establish a substantive gap relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification.",
+      "target": "More specifically, it examined the effectiveness of this approach for third-semester students in Electrical Engineering Education during distance learning, comparing their outcomes with those achieved through blog-based online instruction in the same course.",
+      "reasoning": "Both objectives compare a technology-enhanced instructional condition with a control condition to assess student outcomes. However, the source tests gamified versus non-gamified flipped learning on self-regulated learning, while the target tests Edmodo with Quizstar versus blog-based instruction on course learning outcomes. The shared intervention-effectiveness framing is generic and does not create a specific objective-level link.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

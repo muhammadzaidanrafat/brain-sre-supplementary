@@ -1,0 +1,114 @@
+{
+  "run_id": "92ac292c975a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.92,
+  "edge_token_in": 8474,
+  "edge_token_out": 2727,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies IoT-based intelligent irrigation and water-use efficiency in grain maize, whereas the target studies multilingual sentence embeddings and margin-based mining of parallel corpora for machine translation. They address unrelated domains, tasks, data, and outcomes.",
+    "confidence": 1.0
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems.",
+      "reasoning": "The source concerns agricultural water management and irrigation under environmental pressure; the target concerns machine-translation data quality and parallel-corpus mining. There is no substantive thematic convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data.",
+      "reasoning": "The source uses agricultural sensors and irrigation-control procedures, while the target uses neural sentence-embedding training and machine-translation corpus retrieval. The methods are unrelated and do not provide comparison or convergent support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "further research was needed across different crops and regions.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "reasoning": "The source identifies an agricultural validation gap across crops and regions; the target identifies a scoring and ranking gap in multilingual sentence-pair retrieval. These are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings.",
+      "reasoning": "The source objective evaluates irrigation scheduling, maize yield, and water efficiency; the target objective develops and evaluates a method for mining parallel corpora to improve machine translation. There is no shared objective or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "462ccc1c77c2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "030.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.1591,
+  "edge_token_in": 8648,
+  "edge_token_out": 2988,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies blockchain-based traceability in European organic and fair-trade food supply chains, while the target studies graph-based citation-intent classification using scholarly citation networks. They do not share a substantive research problem, application domain, or method that would support a meaningful scholarly edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "The backgrounds concern different domains and problems: food-supply-chain traceability versus scholarly citation analysis. Any overlap is only the generic notion of information transparency or classification, which is insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain.",
+      "target": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "The source uses qualitative multiple-case research on blockchain projects, whereas the target uses a graph machine-learning model for citation links. Neither methodology directly supports, compares with, or extends the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation.",
+      "target": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The identified gaps are unrelated: empirical deployment of blockchain for organic food traceability versus text-free citation-intent classification and inductive prediction. Neither gap motivates or fills the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The objectives address distinct applications and research tasks. The source does not provide evidence for citation-intent classification, and the target does not address food traceability or blockchain deployment in organic supply chains.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "These limitations indicate the need for broader empirical investigation beyond the small-scale implementations examined in the four cases.",
+      "target": "Finally, they suggest combining graph-based and NLP-based methods, while noting that temporal information and further analysis remain possible research avenues.",
+      "reasoning": "The future-work directions are domain-specific and do not converge: the source calls for broader empirical study of organic-food blockchain implementations, while the target calls for expanded citation-intent graph experiments and hybrid models.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

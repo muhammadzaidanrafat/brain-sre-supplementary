@@ -1,0 +1,114 @@
+{
+  "run_id": "9eccbe51da60",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.2319,
+  "edge_token_in": 8432,
+  "edge_token_out": 4461,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor imagery for estimating corn leaf nitrogen content, whereas the target concerns multilingual sentence embeddings and margin-based mining of parallel corpora for machine translation. They address different research domains, data modalities, tasks, and outcomes.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "The source motivates agricultural nitrogen monitoring from UAV imagery; the target motivates parallel-data mining for machine translation. The shared high-level concern with improving data-driven estimation or system quality is too generic to establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "The methodologies use unrelated inputs, representations, models, and evaluation tasks: UAV crop imagery and regression/classification versus multilingual text embeddings and sentence-pair retrieval. Generic use of machine-learning methods does not create a methodological edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "The source identifies a gap in multisensor agricultural remote sensing and soil-noise mitigation; the target identifies a gap in similarity calibration and ranking for multilingual text alignment. These are domain-specific unresolved problems with no evidentiary overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "The source evaluates a vegetation-index adjustment for corn nitrogen estimation, while the target evaluates neighborhood-relative scoring for mining translation pairs. Their objectives, artifacts, and outcomes are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "d535d10d69ac",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.2626,
+  "edge_token_in": 8759,
+  "edge_token_out": 3501,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns generating synthetic Q&A benchmarks for enterprise RAG evaluation, whereas the target concerns graph-based citation-intent classification from scholarly citation structure. Both use machine-learning methods, but they address different tasks, data, and research problems without a direct domain connection supporting an edge.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "The source describes enterprise RAG benchmark needs, while the target describes citation-intent analysis. These backgrounds concern different application problems and do not establish a shared research context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process.",
+      "target": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "The source methodology generates questions with configurable categories and LLM prompting, whereas the target methodology performs graph-based link prediction for citation intent. The methods are not convergent, comparative, or mutually supporting.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "target": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The identified gaps are distinct: the source focuses on controllable and diverse synthetic RAG questions, while the target focuses on text-free structural citation-intent classification and unseen publications. Neither gap directly addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The objectives target different outputs and research settings: synthetic Q&A benchmark generation for RAG versus citation-intent prediction on a scholarly knowledge graph. There is no direct objective alignment or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "target": "They also identify multi-label citation-intent prediction as an open direction, since the present formulation treats links as multi-class and represents multi-intent links as separate samples.",
+      "reasoning": "The source proposes extending RAG benchmark evaluation to generated answers, while the target proposes multi-label citation-intent prediction and related graph extensions. These future-work directions are unrelated and do not form a supported research progression.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

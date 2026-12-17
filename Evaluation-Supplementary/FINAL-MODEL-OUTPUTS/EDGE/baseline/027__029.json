@@ -1,0 +1,114 @@
+{
+  "run_id": "f5527aa1bd4c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "029.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 43.3746,
+  "edge_token_in": 8216,
+  "edge_token_out": 4809,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies focus on blockchain applications in agricultural supply chains. The source addresses traceability implementation in the Fontina dairy chain, while the target addresses organizational and individual adoption of blockchain in Australia's agricultural sector; the contexts and research questions differ but are substantively compatible.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies. Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls. The study situates these needs within the Fontina PDO cheese chain in Italy and examines how IoT-enabled data acquisition and distributed ledgers can provide immutable, real-time information while reducing blockchain energy consumption and transaction costs.",
+      "target": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture. Despite these advantages, adoption remains limited because of unclear policies, inadequate regulatory and technical frameworks, high implementation costs, perceived risks, and insufficient knowledge. The study frames adoption through TAM, TPB, and TRI, including usefulness, ease of use, attitude, discomfort, and insecurity.",
+      "reasoning": "The two backgrounds converge on blockchain in agricultural supply chains and explicitly connect it with traceability and supply-chain improvement. They differ in emphasis: the source focuses on operational traceability in a dairy chain, whereas the target focuses on adoption barriers and behavioural constructs.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group. They examined the Fontina Consortium's production regulations, investigated the existing traceability system in Aosta Valley dairies and mountain pastures, and interviewed 30 production-chain operators. Semistructured interviews addressed participating users and data to be tracked; a subsequent focus group gathered requirements concerning the platform's financial and environmental sustainability.",
+      "target": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector. Participants had to have experience with blockchain deployed in their supply chains, and purposive sampling recruited stakeholders with relevant expertise. Constructs were measured with existing instruments on five-point Likert scales, covering discomfort, insecurity, perceived usefulness, perceived ease of use, attitude, perceived behavioural control, and intention to use.",
+      "reasoning": "The methods are materially different and do not provide a shared methodological approach: the source conducts qualitative and field-based requirements elicitation for a specific traceability platform, while the target uses a quantitative survey and psychometric constructs to model adoption.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials. The authors identify a specific unmet need for a blockchain traceability platform that combines lower environmental impact and lower transaction costs with comprehensive, immutable, real-time coverage of the Fontina PDO supply chain. The regulatory framework also leaves recording methods unspecified, enabling information loss between operators.",
+      "target": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce. The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption. It therefore addresses both a contextual gap and an underexamined technology-readiness inhibitor.",
+      "reasoning": "Both papers identify limitations in existing blockchain-related agricultural supply-chain research, but the unmet needs are distinct. The source addresses the design and sustainability of a comprehensive dairy traceability system, whereas the target addresses empirical adoption determinants, especially insecurity, in Australia. This is a topical convergence rather than a directly shared research gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain. The study selects Algorand because its Pure Proof-of-Stake consensus requires minimal computational power, supports scalability, and reduces environmental impact. The platform is intended to digitize the complete production chain, make records immutable and available in real time, reduce transaction costs, and support Fontina Consortium operators and consumers.",
+      "target": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector. It sought to clarify drivers and inhibitors of adoption, support improved supply-chain management, and extend theoretical knowledge by integrating the Technology Acceptance Model, Theory of Planned Behaviour, and Technology Readiness Index in a quantitative framework.",
+      "reasoning": "The objectives concern different intervention levels and outputs. The source develops a concrete green blockchain traceability platform for one dairy chain; the target estimates a behavioural adoption model for the agricultural sector. Their shared blockchain and supply-chain setting is too general to establish a substantive objective-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

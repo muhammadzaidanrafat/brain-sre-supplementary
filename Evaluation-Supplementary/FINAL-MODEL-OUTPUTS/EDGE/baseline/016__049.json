@@ -1,0 +1,114 @@
+{
+  "run_id": "f68651028c2c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.6335,
+  "edge_token_in": 9152,
+  "edge_token_out": 2949,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns IoT-based intelligent irrigation scheduling and water-use efficiency in grain maize, whereas the target is a survey of Agentic Retrieval-Augmented Generation for large-language-model systems. They address unrelated domains, problems, methods, and outcomes.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses.",
+      "reasoning": "The source establishes an agricultural water-management problem; the target establishes an information-retrieval and language-model problem. There is no substantive conceptual or topical correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems.",
+      "reasoning": "The source uses a field experiment with irrigation sensors and treatment comparisons, while the target uses an analytical survey and taxonomy of software architectures. The methodologies are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "further research was needed across different crops and regions",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "reasoning": "The source identifies an empirical agricultural application gap; the target identifies a taxonomy and standardization gap in Agentic RAG research. These gaps do not support or compare with one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source objective evaluates maize irrigation and water consumption, whereas the target objective structures and analyzes an AI retrieval paradigm. No cross-document objective relationship is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth.",
+      "target": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance.",
+      "reasoning": "Both passages mention future research, but their substantive directions concern different domains and problems. The shared future-work framing is only generic and does not constitute a meaningful relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

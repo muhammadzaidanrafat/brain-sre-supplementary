@@ -1,0 +1,114 @@
+{
+  "run_id": "9b8151502336",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.6121,
+  "edge_token_in": 8561,
+  "edge_token_out": 4668,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Quizizz-based gamification and student learning interest in higher education, whereas the target studies zero-shot dense information retrieval using hypothetical document embeddings and unsupervised encoders. They address distinct research problems, objects, and evaluation contexts.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "reasoning": "The source addresses technology-responsive higher-education learning and gamification; the target addresses zero-shot information retrieval without relevance labels. Any connection is only the generic fact that both concern technology-enabled improvement, which is not a substantive thematic relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Data were collected through Google Forms containing open questions. Fifteen questionnaire statements were assessed using a four-point Likert scale, and responses were summarized through arithmetic means and interval-based categories.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "reasoning": "The source uses a student questionnaire and descriptive summaries, while the target uses hypothetical-document generation, dense encoding, and similarity-based retrieval. Their methodological procedures do not meaningfully converge or form a substantive comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "The source identifies limited respondent coverage in an educational survey; the target identifies unavailable relevance supervision and limitations of supervised transfer in retrieval. Both state research limitations, but the limitations are domain-specific and provide no substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "reasoning": "The source evaluates a gamified learning platform's influence on student interest, whereas the target develops a retrieval system that operates without relevance labels. The objectives are unrelated beyond the generic goal of improving effectiveness.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Such support is intended to prepare future generations for learning processes that can adapt to advances in information and communication technology.",
+      "target": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "reasoning": "The source proposes educational support for adapting gamification to technological change; the target proposes extending a retrieval method to additional retrieval and search settings. These are unrelated future directions, with only a generic shared pattern of continued improvement.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

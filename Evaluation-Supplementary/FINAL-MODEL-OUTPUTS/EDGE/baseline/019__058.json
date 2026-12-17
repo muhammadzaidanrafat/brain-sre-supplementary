@@ -1,0 +1,114 @@
+{
+  "run_id": "eac9cef32feb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.7445,
+  "edge_token_in": 8702,
+  "edge_token_out": 3690,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies county-level soybean yield prediction from multitemporal remote-sensing imagery, while the target studies OECD digital-economy measurement and descriptive macroeconomic associations across digital infrastructure, FinTech, and AI/ML. Their substantive objects, data, and analytical questions do not provide a meaningful cross-document domain connection.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "Both concern technology-supported decision-making, but this is only a broad thematic overlap. The source addresses agricultural remote sensing and yield determinants; the target addresses economy-wide digital transformation and finance.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data.",
+      "reasoning": "The methodologies use unrelated data structures and analytical procedures: a 3D CNN with metric learning for remote-sensing imagery versus composite-index construction and two-way fixed-effects panels for OECD macrodata. The shared use of quantitative and computational methods is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks.",
+      "reasoning": "Both gaps identify limitations in combining components, but the components and research domains are entirely different: remote-sensing representations and spatiotemporal yield information versus economy-wide digital pillars. The parallel wording is generic rather than evidentially connected.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "The objectives concern different prediction and explanation targets. The source predicts agricultural yield at county level; the target evaluates digital-economy structure and associations with productivity and entrepreneurship. Neither objective supports or meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "876d4e141b85",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "028.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 45.3341,
+  "edge_token_in": 8537,
+  "edge_token_out": 4590,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain traceability adoption and regulatory coordination in agricultural supply chains, while the target concerns token-level retrieval evaluation and synthetic question-answer generation for domain-specific RAG. Their application domains, research problems, and substantive contributions do not overlap; shared computational terminology is only generic methodological similarity.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing. It emphasizes that effective implementation requires participation by producers, processors, and government agencies.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents. The paper identifies three constraints: chunk boundaries may misalign with semantic concepts, conventional document-level metrics overlook information-density and precision trade-offs, and domain-specific question-answering datasets insufficiently cover long-tail enterprise concepts. These limitations motivate token-resolution evaluation and synthetic data generation.",
+      "reasoning": "The backgrounds address different problems: agricultural supply-chain traceability and stakeholder participation versus domain-specific information retrieval and QA coverage. Neither provides substantive support for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation. The model specifies benefits, adoption costs, subsidies, penalties, free-riding benefits, regulatory costs, and government utilities. Replicator-dynamic equations describe strategy evolution, and stability analysis identifies evolutionary stable strategies under varying decision conditions.",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth. An evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks. Experiments use SEC 10-K filings, PubMed abstracts, and APT reports, with BGE-M3, Nomic-Embed-Text, and All-MiniLM embeddings plus four reasoning models.",
+      "reasoning": "Both use quantitative computational analysis, but the source models strategic adoption and regulation with evolutionary games, whereas the target evaluates retrieval and embeddings with token-level metrics. This is only a generic methodological resemblance and does not create a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members. The study therefore addresses the unresolved problem of promoting coordinated adoption while limiting opportunistic non-participation.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts. Prior heuristic fragmentation and supervised metric-learning approaches addressed only parts of the problem. The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "reasoning": "The gaps concern different literatures and unresolved problems: coordinated blockchain adoption in agricultural supply chains versus adaptive token-level RAG evaluation and domain-specific QA coverage. They do not converge or stand in a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios. It also seeks to examine the necessity of incentives and penalties and to guide stakeholders and policymakers in advancing transparent, efficient, and sustainable agricultural supply chains.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment. Its objectives are to introduce token-aware PrecisionΩ and IoU measures, use instruction-tuned reasoning models to generate context-anchored and multi-hop QA pairs with discontinuous references, and identify chunk-size configurations that balance information density, context preservation, and domain-specific vocabulary characteristics.",
+      "reasoning": "The objectives target unrelated systems and outcomes: stakeholder strategy and policy incentives for agricultural traceability versus chunking, retrieval metrics, and synthetic QA for RAG. There is no substantive shared objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

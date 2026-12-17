@@ -1,0 +1,114 @@
+{
+  "run_id": "fb0394b293d7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.307,
+  "edge_token_in": 8438,
+  "edge_token_out": 4614,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Edmodo- and Quizstar-assisted online instruction for electrical-installation education, whereas the target evaluates advanced retrieval techniques for Retrieval-Augmented Generation systems. Their research domains, interventions, outcomes, and evidence contexts are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digitalization and the need for technology-literate students have encouraged universities to adopt innovative online learning. The introduction reports that engaging, contextual technology-supported instruction can increase motivation, participation, creativity, and learning quality. During the pandemic, limited access to face-to-face classes strengthened the relevance of distance learning. Edmodo, complemented by Quizstar, is presented as an interactive medium for electrical-installation instruction.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "The source concerns technology-supported university instruction using Edmodo and Quizstar, while the target concerns retrieval architectures and evaluation for RAG systems. The shared general notion of technology improving outcomes is too broad to establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22). The experimental group used Edmodo with Quizstar, whereas the control group used a blog. Data came from pretests, posttests, direct observation, and documentary records. Normality, homogeneity, and independent-samples t tests were applied.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The source uses a classroom quasi-experiment comparing Edmodo with Quizstar against blog-based instruction, whereas the target constructs RAG retrieval datasets and vector databases and evaluates retrieval techniques. The methods do not support a substantive methodological connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although prior studies cited in the introduction generally reported positive effects of Edmodo and online quizzes on motivation, interaction, and achievement, the authors identified a need for further investigation in the pandemic-era context. Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "reasoning": "Both narratives state a need for further research, but the source gap concerns an educational intervention and student outcomes, while the target gap concerns comparative evaluation of RAG retrieval techniques. This is only a generic research-gap structure, not a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations. More specifically, it examined the effectiveness of this approach for third-semester students in Electrical Engineering Education during distance learning, comparing their outcomes with those achieved through blog-based online instruction in the same course.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "The source objective evaluates an online teaching intervention for electrical-installation students, whereas the target objective evaluates retrieval techniques for RAG performance. The interventions, populations, and outcomes are entirely different.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

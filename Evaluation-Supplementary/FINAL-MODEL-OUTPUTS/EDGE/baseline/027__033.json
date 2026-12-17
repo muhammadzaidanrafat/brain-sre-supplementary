@@ -1,0 +1,114 @@
+{
+  "run_id": "67e4910dcaed",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.803,
+  "edge_token_in": 8153,
+  "edge_token_out": 3843,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an IoT-enabled green blockchain traceability platform for the Fontina PDO dairy supply chain, while the target concerns cue memory and dynamic retrieval augmentation for large language models. Their problem domains, entities, and outcomes are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies. Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls. The study situates these needs within the Fontina PDO cheese chain in Italy and examines how IoT-enabled data acquisition and distributed ledgers can provide immutable, real-time information while reducing blockchain energy consumption and transaction costs.",
+      "target": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs. These limitations can produce repetitive, redundant, or low-level information and may restrict the model's ability to retrieve implicit knowledge and generate accurate responses.",
+      "reasoning": "The source addresses food-supply-chain traceability and blockchain sustainability; the target addresses language-model retrieval and memory management. There is no substantive shared background problem or application context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group. They examined the Fontina Consortium's production regulations, investigated the existing traceability system in Aosta Valley dairies and mountain pastures, and interviewed 30 production-chain operators. Semistructured interviews addressed participating users and data to be tracked; a subsequent focus group gathered requirements concerning the platform's financial and environmental sustainability.",
+      "target": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder. Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "reasoning": "The source uses qualitative requirements elicitation and field investigation for a dairy traceability platform, whereas the target uses neural encoding, filtering, reranking, truncation, and decoding for retrieval-augmented generation. The procedures are not methodologically comparable in a substantive cross-domain sense.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials. The authors identify a specific unmet need for a blockchain traceability platform that combines lower environmental impact and lower transaction costs with comprehensive, immutable, real-time coverage of the Fontina PDO supply chain. The regulatory framework also leaves recording methods unspecified, enabling information loss between operators.",
+      "target": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output. Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "reasoning": "The identified gaps concern different failure modes: supply-chain data capture and blockchain cost/environmental performance versus retrieval-memory quality, redundancy, and dynamic ranking for LLMs. No shared research gap is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain. The study selects Algorand because its Pure Proof-of-Stake consensus requires minimal computational power, supports scalability, and reduces environmental impact. The platform is intended to digitize the complete production chain, make records immutable and available in real time, reduce transaction costs, and support Fontina Consortium operators and consumers.",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation. Cue memory must be relevant to the input, including indirectly relevant information, while avoiding overlap and providing information gain. The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "reasoning": "The source aims to implement a sustainable blockchain traceability system for dairy production; the target aims to improve RAG memory and generated content using a dynamic neural framework. The objectives and intended outputs are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

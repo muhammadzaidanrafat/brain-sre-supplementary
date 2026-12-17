@@ -1,0 +1,114 @@
+{
+  "run_id": "8c675afe4978",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 43.7304,
+  "edge_token_in": 8288,
+  "edge_token_out": 6396,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies apply deep-learning methods to agricultural problems involving crop-related data, but they address different tasks: plant disease diagnosis from leaf images versus county-level soybean yield prediction from multitemporal remote-sensing data.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "reasoning": "Both backgrounds connect agricultural analysis to crop outcomes and food-system management, but this overlap is a broad agricultural-context bridge rather than a substantive shared research problem. The source concerns disease diagnosis; the target concerns yield prediction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets.",
+      "target": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features.",
+      "reasoning": "Both methods use CNN-based feature learning for agricultural data, creating a concrete methodological comparison. However, the source uses a 2D leaf-image diagnosis framework with multilevel and multiscale features, whereas the target uses 3D spatiotemporal remote-sensing representations, so the relationship is comparative rather than convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "limited training samples, dataset imbalance, computational complexity, scalability, and generalizability",
+      "target": "uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models",
+      "reasoning": "The papers identify materially overlapping gaps involving scarce labeled data and imbalanced data distributions in deep-learning agricultural applications. Their domain-specific manifestations differ, but the shared limitations provide a substantive convergent relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "reasoning": "Both studies seek improved agricultural prediction or recognition with learned models, but the source targets plant disease diagnosis and the target targets soybean yield prediction. The shared aim is too general to establish a substantive pillar-level relation beyond a generic machine-learning agricultural bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

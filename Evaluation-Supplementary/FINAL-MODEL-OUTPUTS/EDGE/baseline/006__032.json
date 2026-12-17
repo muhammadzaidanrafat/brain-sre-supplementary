@@ -1,0 +1,114 @@
+{
+  "run_id": "364d0d13706a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.2518,
+  "edge_token_in": 8135,
+  "edge_token_out": 4308,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Quizizz-based gamification and student learning interest in higher education, whereas the target addresses detecting and correcting inconsistent knowledge-graph triples. They do not share a substantive research domain, problem, or evidence basis.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0. It presents gamification as an information-and-communication-technology-based learning approach intended to increase student engagement, motivation, participation, problem-solving, and critical-thinking skills, with Quizizz identified as a commonly used online platform.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The source concerns technology-enhanced higher-education learning and gamification, while the target concerns knowledge-graph quality and inconsistency correction. The shared presence of technology-related language is only generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students. Data were collected through Google Forms containing open questions. Fifteen questionnaire statements were assessed using a four-point Likert scale, and responses were summarized through arithmetic means and interval-based categories.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "Both narratives describe structured analytical procedures, but the source uses a student questionnaire and descriptive statistics, whereas the target uses a computational knowledge-graph correction pipeline. This is a generic methodological resemblance without a shared method or research problem.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although the article reports positive effects of gamification-based e-learning on students' learning interest, it identifies a limitation in the limited number of respondents from the Department of Informatics and Computer Engineering. This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "The source identifies limited respondent coverage in an educational study, while the target identifies incomplete generality and contextual limitations in knowledge-graph correction methods. The gaps are unrelated and do not form a comparison or convergence relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest. The researchers specifically investigated the application's effectiveness, implementation, ability to make learning less monotonous, effects on student focus and enthusiasm, and usefulness in learning among students in the Department of Informatics and Computer Engineering.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The source objective evaluates Quizizz gamification and student learning interest, while the target objective develops a framework for correcting knowledge-graph triples. The objectives are distinct and neither supports or meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

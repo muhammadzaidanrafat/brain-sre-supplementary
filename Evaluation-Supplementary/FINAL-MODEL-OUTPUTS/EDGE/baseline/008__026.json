@@ -1,0 +1,114 @@
+{
+  "run_id": "6f5f4160b77e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "026.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.3434,
+  "edge_token_in": 8483,
+  "edge_token_out": 4578,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns elementary-school programming education and an Indonesian interactive learning module, whereas the target concerns blockchain-based traceability and food safety in Indian agricultural supply chains. They do not share a substantive application domain or research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability. The paper frames blockchain as a means to improve farm-to-fork safety, quality certification, transparency, and real-time product visibility. It focuses on agricultural products in India, where food-safety failures and fragmented, non-transparent networks create risks for consumers, producers, retailers, and other supply-chain stakeholders.",
+      "reasoning": "Both backgrounds describe problems involving technology limitations and argue for technological improvement, but this is only a generic similarity. The substantive problems, populations, settings, and desired outcomes are unrelated: elementary programming education versus agricultural food-supply safety and traceability.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants. Clients hash and encrypt event data, upload records to IPFS, and develop and sign transactions. The design defines roles for producers, suppliers, retailers, shippers, and customers; employs Istanbul Byzantine Fault Tolerance for consensus; and evaluates performance through hardware, block timing, network latency, bandwidth, throughput, and convergence time.",
+      "reasoning": "Both studies develop and evaluate a technology-based system, but the designs, technologies, participants, measurements, and purposes differ. This shared development-and-evaluation pattern is a generic methodological bridge rather than a substantive methodological relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data. Prior literature largely addresses theoretical blockchain applications or more complicated implementations, leaving a need for a less complex, practical framework that supports real-time monitoring, accessible verification, and coordinated traceability across agricultural supply-chain participants.",
+      "reasoning": "Each paper identifies limitations in existing practice and proposes a more practical technology, but the gaps concern unrelated domains and cannot substantively support or compare one another. The overlap is the generic pattern of addressing an implementation gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry. Specifically, the study designs and implements a blockchain-centered traceability system, introduces Ethereum-based smart contracts for agricultural supply chains, identifies the roles of major contributors, and analyzes system performance under variations in hardware, block timing, network latency, and bandwidth.",
+      "reasoning": "Both objectives involve developing a technology system and evaluating an intended improvement, but one targets elementary programming learning and the other targets agricultural supply-chain monitoring. The common develop-and-improve structure is generic and does not establish convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

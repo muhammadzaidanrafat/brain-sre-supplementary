@@ -1,0 +1,114 @@
+{
+  "run_id": "2b524f953e2d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.4491,
+  "edge_token_in": 8198,
+  "edge_token_out": 3714,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address scientific literature or paper retrieval, including query understanding, ranking, and the limitations of existing retrieval approaches.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "Both backgrounds describe scientific literature retrieval as a specialized information-access task involving research-oriented information needs and domain-specific query interpretation. The overlap is substantive rather than merely a generic mention of retrieval.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases.",
+      "reasoning": "The source presents a benchmark and evaluates several retrieval and reranking systems, whereas the target proposes a corpus-grounded semantic-index and LLM-guided ranking pipeline. These are distinct methodological contributions, but they are directly comparable as approaches to scientific-paper retrieval and ranking.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Such mentions can be noisy, overly broad, or highly context-dependent, and therefore do not necessarily represent realistic literature-search needs.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both papers identify shortcomings in existing scientific retrieval signals: the source criticizes citation-context queries as unrealistic or noisy, while the target criticizes holistic dense representations for obscuring query-relevant scientific concepts. The specific failure modes differ, but they converge on the need for more meaningful, fine-grained retrieval evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "The source objective is to create and evaluate a realistic benchmark, while the target objective is to improve retrieval through an unannotated, concept-based ranking framework. They address the same retrieval problem but pursue different goals and artifacts, making the relationship comparative rather than convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

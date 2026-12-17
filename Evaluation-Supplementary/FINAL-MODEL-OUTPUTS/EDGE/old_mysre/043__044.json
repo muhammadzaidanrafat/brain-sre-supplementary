@@ -1,0 +1,48 @@
+{
+  "run_id": "841b0fbe33e8",
+  "system": "old_mysre",
+  "source_doc": "043.pdf",
+  "target_doc": "044.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.02,
+  "edge_token_in": 10160,
+  "edge_token_out": 1779,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Precise Zero-Shot Dense Retrieval without Relevance Labels' dan 'Retrieval-augmented generation in multilingual settings' sama-sama berangkat dari keterbatasan sistem retrieval zero-shot yang harus bekerja tanpa data pelatihan khusus tugas atau label relevansi, termasuk tantangan pemetaan kueri dan dokumen lintas bahasa.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Precise Zero-Shot Dense Retrieval without Relevance Labels' bertujuan membangun dense retrieval zero-shot yang dapat menggeneralisasi lintas tugas dan bahasa, sedangkan 'Retrieval-augmented generation in multilingual settings' bertujuan membangun pipeline mRAG zero-shot yang efektif untuk pertanyaan lintas bahasa; keduanya mengejar retrieval tanpa fine-tuning khusus tugas pada skenario multibahasa.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

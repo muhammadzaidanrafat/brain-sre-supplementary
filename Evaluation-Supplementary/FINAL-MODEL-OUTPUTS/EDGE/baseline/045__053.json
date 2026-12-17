@@ -1,0 +1,114 @@
+{
+  "run_id": "9d648caabd4e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 40.7415,
+  "edge_token_in": 8708,
+  "edge_token_out": 6018,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address neural methods for processing and retrieving information from complex scientific or technical documents. The target narrows this broad scientific-document-processing scope to domain-specific retrieval-augmented generation, chunking, evaluation, and synthetic QA data.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents",
+      "reasoning": "The target presents a concrete domain-specific retrieval problem that falls within the source's broader concern with helping users process complex scientific literature. The overlap is substantive at the level of document-intensive neural information access, although the target emphasizes RAG and technical extraction rather than the full SDP task range.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "reviews neural architectures including recurrent, convolutional, graph, and pretrained language models",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth",
+      "reasoning": "The source surveys neural architectures and SDP resources, while the target contributes a specific token-level retrieval evaluation procedure. They are compatible in their general use of neural document-processing methods, but the supplied narratives do not establish a direct methodological correspondence or explicit comparison between the approaches.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts",
+      "reasoning": "Both narratives identify a mismatch between conventional processing or evaluation and the demands of complex, domain-specific documents. The unresolved problems differ—long structured multimodal scientific packages in the source versus token-level retrieval precision and QA coverage in the target—but the target is a focused instance of improving neural processing for such documents.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.76,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment",
+      "reasoning": "The target's proposal is a concrete neural document-processing intervention that fits within the source's broad objective of understanding and improving modern learning methods for scientific documents. The target adds RAG-specific mechanisms and metrics rather than merely restating the survey objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "future progress should incorporate advances in neural learning to achieve meaningful improvements in scientific document processing",
+      "target": "Future work will extend DeepSeek-R1 evaluation to larger or more specialized corpora, improve the efficiency of index construction for very large-scale collections, and investigate ensemble or hybrid approaches",
+      "reasoning": "The target's future directions are concrete extensions of neural document-processing work and are broadly consistent with the source's call for continued neural advances. However, the source futurework narrative is intentionally broad and does not specifically anticipate token-level RAG evaluation, indexing, or model ensembles, so the connection is mainly thematic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.67,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    }
+  }
+}

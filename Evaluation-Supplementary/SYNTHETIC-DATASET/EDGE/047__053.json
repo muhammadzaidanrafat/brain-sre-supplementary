@@ -1,0 +1,61 @@
+{
+  "edge_ref_id": "047__053",
+  "pair_doc": "047.pdf -> 053.pdf",
+  "source_doc": "047.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "047",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "The Source motivates reliable scientific synthesis through current retrieval and accurate citation, whereas the Target motivates sub-document evaluation for precise technical extraction. Their common use of RAG in knowledge-intensive domains is generic and does not establish one background problem."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "The Source builds an inference-time literature-synthesis pipeline with trained retrievers, generated queries, and rubric filtering, whereas the Target defines token-overlap metrics for chunking and retrieval evaluation. These procedures operate at different stages and do not share a transferable methodological mechanism."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source shows that single-paper datasets miss real questions requiring evidence across several papers, while the Target shows that document-level metrics miss precise evidence within technical documents. Both identify evaluation granularity mismatched to real retrieval needs, with cross-document synthesis versus sub-document extraction as opposite but directly comparable scopes."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The Source advances scientific literature review through an open RAG system and standardized benchmark, while the Target introduces synthetic data and multigranular metrics for domain-specific RAG optimization. Both create evaluation infrastructure for specialized RAG, with multi-paper scientific synthesis versus token-sensitive enterprise retrieval as the boundary."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "The Target futurework property is empty, so its side supplies no pillar-specific evidence that could support the Source's planned feedback, benchmark-update, or scaling directions."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing literature-understanding datasets largely use single-paper settings, whereas real-world scientific questions often require synthesis across several papers."
+      ],
+      "target_snippets": [
+        "Existing RAG evaluation uses document-level retrieval metrics that fail to measure sub-document extraction precision in specialized technical texts."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The study introduces OpenScholar and ScholarQABench to advance language-model systems for scientific literature review.",
+        "OpenScholar is presented as a fully open retrieval-augmented system using open-weight language models and trained retrieval models to iteratively refine scientific output, while ScholarQABench provides standardized evaluation across scientific domains."
+      ],
+      "target_snippets": [
+        "The paper introduces a framework combining synthetic data generation with multigranular evaluation metrics to optimize domain-specific RAG deployments."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "096ce48ea821",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.2825,
+  "edge_token_in": 8429,
+  "edge_token_out": 4287,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns remote-sensing image segmentation for precision agriculture, whereas the target concerns corpus-grounded scientific-paper retrieval and semantic ranking. Although both use machine-learning techniques, their application domains, tasks, data, and outputs are not substantively compatible for a direct pillar-level edge.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses weed and crop discrimination from UAS imagery for agricultural treatment, while the target addresses specialized scientific-literature retrieval. They do not share a specific problem context, and their only possible commonality is the generic use of computational methods.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source evaluates image-segmentation architectures with transfer learning, augmentation, class balancing, and cross-validation. The target builds a semantic index using topic classification, LLM extraction, concept matching, and retrieval-score fusion. Both involve machine-learning evaluation, but that is a generic bridge and there is no shared method, data, task, or evaluation construct supporting a meaningful relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies crop–weed confusion, high-resolution UAS processing, and limited labeled remote-sensing data as gaps. The target identifies missing explicit concept representations, lack of corpus grounding, hallucination risk, and costly annotation in scientific retrieval. These are task-specific gaps with no substantive correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to compare deep models for accurate crop–weed separation and localized herbicide treatment. The target aims to improve scientific-paper ranking using corpus-grounded topics and key phrases without annotated query data. The objectives differ in task, input, output, and application; generic goals such as improving accuracy or efficiency do not establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

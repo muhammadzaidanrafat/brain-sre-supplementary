@@ -1,0 +1,114 @@
+{
+  "run_id": "9ee456331416",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.729,
+  "edge_token_in": 8429,
+  "edge_token_out": 4419,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers present machine-learning methods for improving model-based scoring or ranking under limitations of conventional representations or labels, although their application domains differ: knowledge-graph completion versus scientific-paper retrieval.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "Both backgrounds concern ranking or scoring objects for a downstream information task, but this is a broad shared framing rather than a substantive domain-specific connection. KGC triple plausibility and scientific-paper retrieval address different objects and user tasks.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "target": "SemRank first builds an offline semantic index for each paper.",
+      "reasoning": "The methods are meaningfully comparable as multi-stage ways of augmenting model scores with additional evidence: ACTC combines selectively labeled and automatically labeled tuples to estimate thresholds, while SemRank builds corpus-grounded semantic representations for later ranking. The concrete mechanisms differ, so this is a methodological comparison rather than convergence on the same procedure.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both papers criticize limitations of established approaches, but the source addresses calibration data scarcity and validation assumptions in KGC, whereas the target addresses missing concept-level retrieval representations. The shared criticism pattern is too generic to establish a pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data,",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "Both objectives seek better model-based scoring or ranking with limited or absent task-specific annotation, using additional automatically derived evidence rather than requiring a large labeled set. Their targets differ—per-relation KGC decision thresholds versus paper retrieval ranking—but the shared objective-level direction is substantive and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

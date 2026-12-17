@@ -1,0 +1,114 @@
+{
+  "run_id": "9caf87c3156b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.6649,
+  "edge_token_in": 8396,
+  "edge_token_out": 4641,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns forecasting greenhouse internal temperature for agricultural climate control, whereas the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They do not share a substantive research domain or common research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "target": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance. Yet inclusion remains uneven, and bank stability is challenged by rising non-performing loans and differing levels of competition. The study situates these developments within debates over whether competition promotes stability or increases fragility, while emphasizing the region's large unbanked population.",
+      "reasoning": "The source addresses greenhouse microclimate prediction and crop outcomes; the target addresses digital finance and banking stability. Their contexts, entities, and substantive problems are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators. It constructs a digital financial inclusion index through three-stage principal component analysis of access and usage indicators. Bank stability is measured by non-performing loans and the logarithm of the bank Z-score, while competition is proxied by the Herfindahl–Hirschman Index. Two-step system GMM addresses dynamics and possible endogeneity, with Hansen and serial-correlation tests and static-model robustness checks.",
+      "reasoning": "Both studies use quantitative data and statistical methods, but their datasets, variables, estimators, outcomes, and research purposes differ. This is only a generic methodological resemblance and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "Prior research generally reports positive effects of financial inclusion on bank stability, but much of it examines traditional rather than digital inclusion, or focuses on Europe, Asia, ASEAN, Islamic regions, and other contexts. Evidence on bank competition and stability is also conflicting, supporting both competition-stability and competition-fragility views. The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "The source gap concerns forecasting and preventive greenhouse automation; the target gap concerns evidence on digital financial inclusion, competition, and bank stability in Sub-Saharan Africa. The identified limitations and missing evidence do not overlap substantively.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020. It develops a regional digital financial inclusion index and estimates the combined relationships using dynamic panel methods. Bank stability is evaluated through both non-performing loans and the bank Z-score, enabling the analysis to assess whether digital inclusion reduces default-related risk and whether competition is associated with greater stability or fragility.",
+      "reasoning": "The source objective is an agricultural temperature-forecasting and control application, while the target objective is a regional banking-stability analysis. They have no shared substantive objective or outcome.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

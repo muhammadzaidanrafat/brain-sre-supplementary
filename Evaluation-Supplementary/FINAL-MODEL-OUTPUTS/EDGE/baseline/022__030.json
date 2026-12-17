@@ -1,0 +1,114 @@
+{
+  "run_id": "2189eef519c4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "030.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.1528,
+  "edge_token_in": 8618,
+  "edge_token_out": 3342,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address agricultural systems and sustainability, but they focus on different layers: source-side crop/weed image segmentation for precision agriculture and target-side blockchain-enabled organic food traceability. The broad agri-food overlap makes the domains compatible, although it does not by itself establish a substantive pillar-level relation.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture.",
+      "target": "Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "reasoning": "The narratives concern different agricultural sustainability functions—field-level weed management versus supply-chain transparency and certification. Their overlap is only a broad agricultural-sustainability bridge and does not support a substantive convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain.",
+      "reasoning": "The source uses quantitative computer-vision benchmarking and the target uses qualitative multiple-case research. There is no shared method, methodological comparison, or complementary methodological support in the supplied narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "target": "The study addresses this empirical and sector-specific gap.",
+      "reasoning": "Both studies identify practical research gaps, but the source gap concerns crop–weed segmentation and labeled imagery, whereas the target gap concerns business implementation and sector-specific blockchain evidence. The similarity is a generic research-gap pattern, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations.",
+      "reasoning": "The objectives target different technologies, data layers, and operational outcomes: field image segmentation for weed extraction versus end-to-end traceability and blockchain adoption. A shared agricultural context is insufficient for convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery.",
+      "target": "These limitations indicate the need for broader empirical investigation beyond the small-scale implementations examined in the four cases.",
+      "reasoning": "The proposed future directions are unrelated: improved spectral sensing and segmentation versus broader empirical study of organic blockchain implementations. Neither direction supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

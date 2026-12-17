@@ -1,0 +1,114 @@
+{
+  "run_id": "d3c5df8a8436",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.2605,
+  "edge_token_in": 8528,
+  "edge_token_out": 2685,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses document-level relation extraction with evidence-guided and axial attention modeling, whereas the target addresses multilingual retrieval-augmented generation and multilingual question answering. They are distinct research tasks, problem settings, and methodological objectives, with no direct cross-paper relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction identifies semantic relations between entity pairs across a document, with evidence subsets and global interdependencies among relation triples.",
+      "target": "Retrieval-augmented generation combines retrieved context with large language models, and multilingual RAG considers queries and datastores spanning languages.",
+      "reasoning": "Both are broad NLP topics, but their problem definitions and research contexts are different. This is only a generic topical overlap and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "EAAGRE uses a Transformer backbone, evidence supervision from attention distributions, axial attention over an entity-level relevance matrix, and bilinear relation classification.",
+      "target": "The target builds a zero-shot multilingual RAG baseline using passage chunking, BGE-m3 retrieval, reranking, instruction-tuned generators, and multilingual evaluation settings.",
+      "reasoning": "The methods address different pipelines and objectives. Shared use of neural language-model components is generic and insufficient for convergence or meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Prior document-level relation extraction methods process irrelevant sentences, require extra evidence-prediction networks, overlook global relation-triple interdependencies, and face long-distance reasoning limitations.",
+      "target": "Prior RAG work is overwhelmingly English-focused and leaves multilingual pipeline evaluation insufficient, with unresolved retrieval, generation, document-use, code-switching, and evaluation weaknesses.",
+      "reasoning": "The identified gaps concern different failure modes in distinct application settings. Neither gap directly addresses, supports, or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE for evidence-focused document-level relation extraction while modeling global interactions among entity pairs.",
+      "target": "The study aims to assess multilingual RAG, identify required components and adaptations, and establish a reusable baseline for multilingual open-domain question answering.",
+      "reasoning": "The objectives are unrelated: one targets document-level relation extraction and the other targets multilingual retrieval-augmented question answering. There is no shared objective or directional support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

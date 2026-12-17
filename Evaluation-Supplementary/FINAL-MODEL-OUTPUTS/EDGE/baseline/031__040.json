@@ -1,0 +1,114 @@
+{
+  "run_id": "3de8fd6114e7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.3518,
+  "edge_token_in": 8408,
+  "edge_token_out": 6042,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address machine-learning systems that score candidate pairs or tuples and require reliable decision criteria; the applications differ (knowledge-graph completion versus parallel-corpus mining), but the thresholding, calibration, and relative-scoring issues are directly comparable.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "Both backgrounds describe retrieval or prediction systems that assign scores to candidate items and then depend on thresholds or ranking decisions to select reliable additions. The application domains differ, but the shared score-to-decision problem supports a substantive cross-domain comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "The methods independently replace or refine a globally raw score-based decision: ACTC estimates relation-specific thresholds using selected and automatically labeled examples, while the target uses neighborhood-relative margins and retrieval directions. This is a meaningful methodological convergence around context-sensitive score calibration, despite different models and tasks.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "Both gap statements identify the inadequacy of relying on a globally fixed or raw score for heterogeneous candidate sets. The source emphasizes sparse labels and constrained calibration budgets, while the target emphasizes inconsistent score scales and neighborhood effects; together they provide convergent evidence for adaptive, context-sensitive decision criteria.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "Both objectives seek more reliable candidate selection by moving beyond an uncalibrated global score: ACTC learns per-relation thresholds under limited labels, and the target derives neighborhood-relative alignment confidence. Their evaluation goals also test whether the revised decision rule improves downstream or task-level performance.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

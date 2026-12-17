@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "039_047",
+  "edge_ref_id": "039__047",
+  "pair_doc": "039.pdf -> 047.pdf",
+  "source_doc": "039.pdf",
+  "target_doc": "047.pdf",
+  "resolved_source_doc_id": "039",
+  "resolved_target_doc_id": "047",
+  "source_node_id": "#14:2807827",
+  "target_node_id": "#14:2875395",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 24.034,
+  "latency_unit": "seconds",
+  "token_in": 3060,
+  "token_out": 690,
+  "edge_token_in": 3060,
+  "edge_token_out": 690,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Growing literature and demanding reasoning make automated support necessary. Source identifies expertise and long-article reasoning burdens; Target identifies retrieval, evidence integration, attribution, and publication-growth burdens. Boundary: Source concerns literature search, while Target concerns multi-paper synthesis and attribution.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.67083693,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:40972",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Unrealistic benchmark inputs weaken real-world assessment. Source says citation mentions poorly reflect researchers’ actual search questions; Target says constrained settings miss questions requiring retrieval and synthesis across unspecified papers. Boundary: Source critiques query construction, while Target critiques benchmark scope and evidence setting.",
+      "relation_type": "comparison",
+      "confidence": 0.92,
+      "score": 0.56157827,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32819",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.92
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Structured benchmarks enable assessment of scientific-literature systems under demanding tasks. Source targets realistic evaluation of retrieval and citation recommendation; Target standardizes evaluation across disciplines and multiple task formats. Boundary: Source measures search and recommendation, while Target also measures reasoning, classification, answering, and generation.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.5741936000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38981",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

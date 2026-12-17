@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "038_045",
+  "edge_ref_id": "038__045",
+  "pair_doc": "038.pdf -> 045.pdf",
+  "source_doc": "038.pdf",
+  "target_doc": "045.pdf",
+  "resolved_source_doc_id": "038",
+  "resolved_target_doc_id": "045",
+  "source_node_id": "#14:2807824",
+  "target_node_id": "#14:2867213",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 13.49692,
+  "latency_unit": "seconds",
+  "token_in": 2946,
+  "token_out": 784,
+  "edge_token_in": 2946,
+  "edge_token_out": 784,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Structured publication analysis aids literature access because inferred citation meanings can improve relationship analysis, summarization, and related-work retrieval. Source motivates distinguishing citation intents; Target motivates scientific document processing for search, citation tracking, and summarization, but Source centers citation meanings while Target covers broader literature activities and artifacts.",
+      "relation_type": "convergent",
+      "confidence": 0.91,
+      "score": 0.6110676500000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38983",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.91
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Methods miss document-level and relational evidence when processing stays text-dependent, local, or structurally weak. Source identifies dependence on textual context and transductive embeddings that cannot process unseen nodes; Target identifies short-span processing and poor handling of discourse structure and non-textual modalities, but gaps concern citation-intent induction versus broad multimodal document processing.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.52432323,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32803",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

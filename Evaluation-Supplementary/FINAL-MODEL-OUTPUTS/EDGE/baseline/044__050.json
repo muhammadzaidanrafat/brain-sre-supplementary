@@ -1,0 +1,114 @@
+{
+  "run_id": "f6076a61b2ab",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "044.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.9375,
+  "edge_token_in": 8804,
+  "edge_token_out": 6228,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval-augmented generation systems that combine retrieved external information with large language models, although the source centers on multilingual RAG and the target centers on advanced retrieval techniques and grading.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness.",
+      "reasoning": "The two backgrounds describe the same general RAG paradigm and its purpose, but the overlap is a generic definition-level bridge rather than a substantive shared research focus: the source emphasizes multilingual access and evaluation, while the target emphasizes advanced retrieval methods.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise.",
+      "reasoning": "Both studies empirically evaluate RAG retrieval configurations, but their methodological overlap is limited: the source tests multilingual datastore, query, prompt, generator, and retrieval choices, whereas the target constructs a noisy corpus and compares advanced retrieval techniques under repeated evaluation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques.",
+      "reasoning": "Both identify shortcomings in RAG research, but the gaps are materially different: the source focuses on multilingual pipeline failures and multilingual evaluation, while the target focuses on comparative coverage of advanced retrieval techniques. Their common appeal to improving RAG research is too general to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability.",
+      "reasoning": "Both objectives evaluate how RAG design choices affect system performance and seek practical guidance, yielding a substantive convergent objective. The source varies multilingual pipeline components and establishes an mRAG baseline; the target varies advanced retrieval techniques and measures retrieval precision and answer similarity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "These directions are intended to improve the zero-shot baseline and support further development of multilingual RAG systems.",
+      "target": "The authors invite further investigation through the publicly accessible ARAGOG resources and encourage the community to extend this exploratory evaluation.",
+      "reasoning": "Both invite continued RAG research, but the source proposes multilingual quality and evaluation improvements while the target proposes broader datasets, question sets, model-selection analysis, and chunking-aware comparisons. The shared call for future work is generic and does not create a specific connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

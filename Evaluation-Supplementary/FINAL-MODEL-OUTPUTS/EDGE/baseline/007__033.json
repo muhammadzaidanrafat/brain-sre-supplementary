@@ -1,0 +1,114 @@
+{
+  "run_id": "49e1e11ec424",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.3441,
+  "edge_token_in": 8237,
+  "edge_token_out": 3726,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates Kahoot-supported Informatics instruction and student learning outcomes in a vocational school, whereas the target develops a cue-memory and dynamic retrieval framework for retrieval-augmented generation. Their research problems, objects, methods, and outcomes are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. The introduction attributes this condition to monotonous learning and conventional PowerPoint-based instruction, which reduce students' interest and engagement. It also presents digital technology and game-based platforms as opportunities to increase access, interactivity, enjoyment, participation, and the quality of learning and assessment.",
+      "target": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs. These limitations can produce repetitive, redundant, or low-level information and may restrict the model's ability to retrieve implicit knowledge and generate accurate responses.",
+      "reasoning": "The source concerns classroom engagement and Informatics learning outcomes; the target concerns knowledge retrieval and generation in large language models. The shared presence of digital technology is generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design. Participants were Accounting students at SMKN 1 Singingi Hilir, with XI AKT 1 serving as the experimental class and XI AKT 2 as the control class; each class had 25 students. A 30-item multiple-choice Informatics test was administered before and after instruction. Validity, reliability, normality, homogeneity, hypothesis testing, N-Gain, and effect size analyses were conducted.",
+      "target": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder. Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "reasoning": "The source uses a classroom quasi-experiment and statistical learning-outcome analysis, while the target uses an information-retrieval and neural-generation framework. They do not share a method that supports a meaningful cross-document relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest. Although prior studies had examined Kahoot in thematic, physics, mathematics, and evaluation contexts, the authors address its effectiveness specifically for Informatics learning among Accounting students at this vocational school.",
+      "target": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output. Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "reasoning": "The source gap is a school-specific instructional-media and learning-outcome problem; the target gap is a retrieval-memory and ranking problem in RAG. These gaps are unrelated, and the fact that both identify limitations in existing practice is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMK Negeri 1 Singingi Hilir, Riau. It compared students receiving Kahoot-supported instruction with a control class using conventional media, assessing differences in posttest performance, learning gains, and the magnitude of Kahoot's effect through inferential statistical procedures, N-Gain scores, and effect-size analysis.",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation. Cue memory must be relevant to the input, including indirectly relevant information, while avoiding overlap and providing information gain. The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "reasoning": "The source objective tests an educational intervention with human students, whereas the target objective develops a computational retrieval framework for language models. The intended interventions, subjects, and outcome measures do not overlap substantively.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "5accb3398bfa",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "027.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.1216,
+  "edge_token_in": 8351,
+  "edge_token_out": 3912,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address blockchain-enabled traceability and visibility in agricultural or food supply chains, with overlapping concerns about food safety, real-time records, and supply-chain stakeholders.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "target": "Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls.",
+      "reasoning": "Both pillars identify food-supply-chain traceability as a response to safety and recall-related risks, with overlapping emphasis on visibility and accountability.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants. Clients hash and encrypt event data, upload records to IPFS, and develop and sign transactions. The design defines roles for producers, suppliers, retailers, shippers, and customers; employs Istanbul Byzantine Fault Tolerance for consensus; and evaluates performance through hardware, block timing, network latency, bandwidth, throughput, and convergence time.",
+      "target": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group. They examined the Fontina Consortium's production regulations, investigated the existing traceability system in Aosta Valley dairies and mountain pastures, and interviewed 30 production-chain operators. Semistructured interviews addressed participating users and data to be tracked; a subsequent focus group gathered requirements concerning the platform's financial and environmental sustainability.",
+      "reasoning": "The source presents a technical blockchain architecture and performance evaluation, whereas the target presents empirical requirements elicitation. They do not provide a substantive shared methodological approach or direct methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data.",
+      "target": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials.",
+      "reasoning": "Both identify shortcomings in existing traceability arrangements, including incomplete or inefficient coverage and inadequate information practices, motivating a more comprehensive blockchain-enabled solution.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry.",
+      "target": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain.",
+      "reasoning": "Both objectives pursue a blockchain-based traceability or monitoring platform for a food or agricultural supply chain, with the shared aims of real-time information and improved transparency or record availability.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

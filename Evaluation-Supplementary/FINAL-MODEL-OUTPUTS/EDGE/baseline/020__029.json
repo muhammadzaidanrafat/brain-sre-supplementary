@@ -1,0 +1,114 @@
+{
+  "run_id": "20e9d0aac068",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "029.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.3824,
+  "edge_token_in": 8387,
+  "edge_token_out": 4386,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies concern agricultural applications, but they address substantially different subdomains: UAV multisensor crop nitrogen estimation versus organizational blockchain adoption in agricultural supply chains. The shared agricultural setting provides broad domain compatibility, but not strong topical alignment.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture. Despite these advantages, adoption remains limited because of unclear policies, inadequate regulatory and technical frameworks, high implementation costs, perceived risks, and insufficient knowledge. The study frames adoption through TAM, TPB, and TRI, including usefulness, ease of use, attitude, discomfort, and insecurity.",
+      "reasoning": "Both backgrounds concern agricultural improvement, but the source focuses on remote sensing and crop nitrogen measurement while the target focuses on blockchain adoption, organizational coordination, and supply-chain management. They do not establish a substantive shared problem or mutually supporting background claim.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector. Participants had to have experience with blockchain deployed in their supply chains, and purposive sampling recruited stakeholders with relevant expertise. Constructs were measured with existing instruments on five-point Likert scales, covering discomfort, insecurity, perceived usefulness, perceived ease of use, attitude, perceived behavioural control, and intention to use.",
+      "reasoning": "The source uses controlled field experiments, UAV imagery, image processing, feature selection, and regression for crop biophysical estimation. The target uses a cross-sectional survey, purposive sampling, Likert-scale constructs, and behavioral adoption modeling. The methods are unrelated and neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce. The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption. It therefore addresses both a contextual gap and an underexamined technology-readiness inhibitor.",
+      "reasoning": "Both texts identify underexplored issues in agriculture, but the source gap concerns multisensor UAV estimation of corn nitrogen and soil-noise mitigation, whereas the target gap concerns behavioral and contextual determinants of blockchain adoption in Australia. The resemblance is only the generic structure of identifying a research gap, not a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "target": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector. It sought to clarify drivers and inhibitors of adoption, support improved supply-chain management, and extend theoretical knowledge by integrating the Technology Acceptance Model, Theory of Planned Behaviour, and Technology Readiness Index in a quantitative framework.",
+      "reasoning": "The objectives target different outcomes and explanatory objects: the source evaluates a remote-sensing index for corn leaf nitrogen, while the target models organizational and individual factors affecting blockchain implementation. There is no shared objective, comparison, or directional support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

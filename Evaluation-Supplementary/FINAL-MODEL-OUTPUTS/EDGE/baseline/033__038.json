@@ -1,0 +1,114 @@
+{
+  "run_id": "bd1a6cf6ea3a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.0867,
+  "edge_token_in": 8330,
+  "edge_token_out": 2598,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies are in machine learning and NLP-oriented information access, but they address different tasks: retrieval-augmented generation with dynamic cue memory versus graph-based citation-intent classification.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns hallucination, constrained knowledge, and weaknesses of retrieval memory, whereas the target concerns citation semantics, annotation cost, and dependence on citation-context text. The shared theme of limitations in information-access systems is generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses dynamic filtering, truncation, reranking, and multi-output cue-memory feedback for RAG. The target constructs a citation knowledge graph and uses multi-hop message passing with link prediction. These methods have no direct methodological overlap or comparison supported by the texts.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies weaknesses in memory-pool construction, fixed cutoffs, and computationally costly selectors. The target identifies dependence on full text, sentence-level resource limitations, and the lack of structural citation-intent classification. The gaps are distinct; their broad concern with limitations is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to improve RAG memory quality and retrieval through dynamic multi-output cue memory. The target aims to classify citation intent through text-free graph link prediction in transductive and inductive settings. The objectives do not converge on the same task or provide a supported comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

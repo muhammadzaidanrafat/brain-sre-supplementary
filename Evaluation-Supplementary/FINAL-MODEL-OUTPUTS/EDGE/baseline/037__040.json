@@ -1,0 +1,114 @@
+{
+  "run_id": "7e33dd74756e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.8967,
+  "edge_token_in": 8462,
+  "edge_token_out": 3015,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern NLP systems and empirical evaluation of data or data-derived components, but they address different tasks: synthetic question generation for enterprise RAG benchmarks versus multilingual parallel-corpus mining for machine translation.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems.",
+      "reasoning": "The papers share a broad concern with corpus-derived data quality and evaluation of NLP systems, but the source concerns generating RAG evaluation questions while the target concerns mining machine-translation bitext. This is only a generic thematic overlap, not a substantive relation between the specific background claims.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data.",
+      "reasoning": "The source uses configurable category sampling and LLM question generation, whereas the target uses multilingual embedding training and neighborhood-based similarity scoring. The methods do not substantively converge or compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "reasoning": "Both gaps criticize limitations of existing automated NLP/data-processing approaches, but they identify different failure modes and require different solutions: controllable and diverse question generation versus context-relative alignment scoring. The overlap is generic rather than a meaningful comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings.",
+      "reasoning": "Both papers present tools or methods and evaluate them empirically, but their objectives, outputs, and application settings are distinct. Shared research structure alone does not establish a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

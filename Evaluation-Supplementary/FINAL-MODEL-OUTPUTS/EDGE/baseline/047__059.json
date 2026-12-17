@@ -1,0 +1,114 @@
+{
+  "run_id": "864238fd7520",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "047.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.6887,
+  "edge_token_in": 8330,
+  "edge_token_out": 3126,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns retrieval-augmented language models and scientific-literature synthesis, whereas the target concerns SME credit and economic growth in Kazakhstan. They address different substantive domains, research objects, and questions, with no meaningful cross-document relationship supported by the narratives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms.",
+      "reasoning": "The backgrounds concern different problems: scientific-literature synthesis with language models versus financial development, SME finance, and economic growth. Any resemblance is only the generic fact that both motivate research, which does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics.",
+      "reasoning": "The source uses retrieval-augmented language-model components and benchmark evaluation, while the target uses econometric time-series data and estimation procedures. These are distinct methodological settings; shared use of empirical evaluation is a generic bridge, not a meaningful comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "target": "For Kazakhstan, country studies emphasize SME output and macroeconomic factors, leaving limited evidence on the credit channel, dynamic short- and long-run effects, and sensitivity to structural breaks.",
+      "reasoning": "The identified gaps concern different literatures and unresolved questions: evaluation of literature-synthesis systems versus Kazakhstan-specific SME-credit dynamics. They do not address the same gap or provide complementary support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons.",
+      "reasoning": "The objectives are unrelated: the source develops and evaluates an open literature-synthesis system and benchmark, while the target estimates the economic effects of SME loans in Kazakhstan. Neither objective supports, compares with, or converges on the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

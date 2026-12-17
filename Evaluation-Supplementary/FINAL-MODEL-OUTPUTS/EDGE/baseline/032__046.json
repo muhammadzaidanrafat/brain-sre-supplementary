@@ -1,0 +1,114 @@
+{
+  "run_id": "89a578997737",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.419,
+  "edge_token_in": 8060,
+  "edge_token_out": 5457,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern AI methods for information retrieval or retrieval-adjacent semantic processing: the source addresses knowledge-graph quality for downstream search and information retrieval, while the target addresses scientific-paper retrieval and semantic ranking. Their specific tasks differ, but the domains are sufficiently related for comparison.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "The papers share a broad retrieval and semantic-information context, but the source discusses knowledge-graph quality and the target discusses scientific-paper search. This is only a generic application-level bridge, not a substantive pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "target": "At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "Both methods use semantic representations and candidate scoring, but they apply them to different problems: correcting inconsistent knowledge-graph triples versus ranking scientific papers. The methodological relationship is a substantive comparison rather than convergence or one-sided support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "may miss contextual semantics or fail when such evidence is weak or unavailable",
+      "target": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query",
+      "reasoning": "Both gaps identify limitations of representations that fail to capture sufficiently fine-grained or contextually grounded semantics. The domains differ, but the shared limitation is specific enough to support a convergent relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "detect and correct inconsistent knowledge-graph triples through a general substitution-based framework",
+      "target": "improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities",
+      "reasoning": "The objectives address different end tasks and success criteria—knowledge-graph error correction versus scientific-paper retrieval. Their general aim of improving AI system quality is too broad to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

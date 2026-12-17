@@ -1,0 +1,114 @@
+{
+  "run_id": "10913bf6621b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.3897,
+  "edge_token_in": 8438,
+  "edge_token_out": 3195,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns autonomous greenhouse climate, irrigation, and crop-production control, whereas the target concerns benchmarking scientific-literature retrieval and citation recommendation. Their shared use of AI is generic and does not establish substantive domain compatibility.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers.",
+      "target": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "reasoning": "The source addresses agricultural production constraints and greenhouse automation; the target addresses information retrieval for scientific research. There is no substantive shared background beyond generic AI relevance.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop.",
+      "target": "LitSearch combines a scientific-paper corpus with question–target-paper pairs.",
+      "reasoning": "The source uses a greenhouse field experiment with remote control and horticultural sensing; the target constructs and evaluates a literature-retrieval benchmark. The methodological resemblance is only the generic use of computational evaluation and does not support a cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "target": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "reasoning": "The source identifies a lack of varied greenhouse-control training data, while the target identifies deficiencies in citation-recommendation benchmarks and the need for realistic literature-search questions. These are unrelated gaps in different application domains.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources.",
+      "target": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "reasoning": "Both works evaluate AI-enabled systems, but the source optimizes greenhouse production and resource use while the target benchmarks scientific-literature retrieval. The shared AI framing is a generic bridge, not a substantive convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

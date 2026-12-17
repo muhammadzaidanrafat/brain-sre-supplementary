@@ -1,0 +1,114 @@
+{
+  "run_id": "273b10f2ec35",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.8854,
+  "edge_token_in": 8462,
+  "edge_token_out": 6441,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address machine-learning-based classification of semantic relations using structured representations, although one studies document-level relations and the other citation intent.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "Both backgrounds frame a classification problem over semantically meaningful relations, but the relation units and application domains differ: entity pairs across documents versus citations between scientific publications. This supports a substantive comparison rather than convergence on the same task.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "target": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "Both methods classify relations after constructing structured representations that capture dependencies beyond an isolated local instance: an entity-level relation matrix with axial attention in the source and citation-neighborhood message passing in the target. The architectures differ substantially, so the relation is methodological comparison, not identity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning.",
+      "target": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The source identifies missing global relational reasoning, while the target identifies the lack of structural, text-independent citation-intent classification and inductive prediction. Both motivate moving beyond narrowly local or text-dependent treatment toward relational structure, but they address different limitations and do not directly resolve one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The objectives share the broad aim of improving relation prediction with structured information, but the source remains an evidence-guided DocRE framework and the target is a text-free citation-intent link-prediction framework. The overlap is too general to establish a non-generic pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

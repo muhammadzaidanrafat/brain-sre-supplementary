@@ -1,0 +1,114 @@
+{
+  "run_id": "76bc5a2a5856",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.5588,
+  "edge_token_in": 8555,
+  "edge_token_out": 5043,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses threshold calibration for cold-start knowledge graph completion, while the target addresses semantic main-path analysis of scientific citation networks. Although both are computational studies, they operate on different problem domains, objects, and analytical goals without a substantive shared domain.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "reasoning": "The pillars concern different objects and problems: calibrated KGC triple predictions versus semantically coherent citation-network pathways. No specific conceptual or empirical relationship connects them.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "reasoning": "Both methodologies use computational models and labeled data, but the source calibrates relation-specific KGC thresholds through active and automatic labeling, whereas the target classifies citation functions and constructs semantic path networks. The overlap is generic and does not establish a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "reasoning": "Each paper identifies limitations in prior computational approaches and proposes a more informed alternative, but the limitations are domain-specific: annotation-constrained KGC calibration versus semantics-aware citation-path extraction. This is only a generic problem-solving parallel, not a substantive convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "reasoning": "The objectives target different outcomes and evaluation criteria: threshold estimation for KGC predictions versus representation and evaluation of scientific knowledge evolution in citation networks. There is no shared objective beyond the generic aim of improving an analytical method.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

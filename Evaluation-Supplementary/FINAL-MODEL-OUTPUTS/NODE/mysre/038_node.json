@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2807824",
+  "doc_id": "038",
+  "file_name": "038.pdf",
+  "file_hash": "8efd18ae095d534839d77231470c88d3a5ca4b627edc0258d02a41c64a3fb0f9",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497937022,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Graph-Based Structure Aware Citation Intent Classification",
+      "keywords": [
+        "citation intent classification",
+        "knowledge graph",
+        "SciCite",
+        "Semantic Scholar",
+        "link prediction"
+      ]
+    },
+    "pillars": {
+      "background": "Citations connect new scientific publications to prior contributions, but their meanings differ across Background, Method, and Result intents. Understanding these distinctions supports analysis of relationships among publications, research-domain evolution, scientific impact, document summarization, and retrieval of related work. Expert annotation remains costly and has produced scarce datasets, while established text-based classifiers require full text and complex pipelines that can propagate errors across document parsing, citation-context identification, and intent prediction.",
+      "methodology": "The study extends SciCite with multi-hop citation neighborhoods from Semantic Scholar and weakly labeled data, creating a multi-relational knowledge graph. Citation intent classification is reformulated as link prediction and examined in transductive and inductive settings. Experiments use TransE, ComplEx, RotatE, hybrid KGE-MLP models, and a multi-hop reasoning approach based on engineered graph and citation features. Evaluation assigns each link the relation type with highest likelihood and compares performance with text-based NLP methods.",
+      "gap": "SciCite focuses on individual citation links, ignores broader relational connections and features, and is tailored to sentence-classification methods. Existing feature-engineering and representation-learning approaches also depend heavily on textual context, restricting their use when full text is unavailable or improperly formatted. Traditional shallow knowledge graph embedding models introduce another limitation because their entity and relation embeddings operate only transductively and cannot process unseen nodes, leaving structural, text-free, and inductive citation-intent classification insufficiently addressed.",
+      "objective": "The study aims to develop a general, text-free citation intent classification method based purely on structural information. It seeks to extend SciCite through Semantic Scholar citation neighborhoods, construct a large-scale knowledge graph using weak labels, and convert sentence-based intent classification into graph link prediction. By adapting knowledge graph embedding and multi-hop reasoning models, the work targets citation-intent prediction in both transductive and inductive settings without requiring contextual sentences.",
+      "futurework": "Future research should extend the knowledge graph with additional scholarly information, including venues, institutions, and fields of study, to support further analysis of relational signals for citation intent classification. The study also leaves multi-label modeling of links with multiple citation intents for future investigation. Because normalization produced a more distinguishable Method-intent cluster, further studies should examine different normalization types and their effects; temporal information also warrants continued analysis despite potential bias in extracted weak labels."
+    }
+  },
+  "metrics": {
+    "pages": 8,
+    "node_parse_latency": 9.03,
+    "time_retrieval": 24.96,
+    "time_llm": 20.69,
+    "time_db": 0.77,
+    "node_extract_latency": 45.65,
+    "total_latency": 59.43,
+    "latency_unit": "seconds",
+    "token_llm_in": 5973,
+    "token_llm_out": 709,
+    "token_embed_in": 458,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 458,
+    "token_in": 6431,
+    "token_out": 709,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

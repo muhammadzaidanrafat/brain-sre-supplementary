@@ -1,0 +1,114 @@
+{
+  "run_id": "e1fb5a184b74",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.5886,
+  "edge_token_in": 8363,
+  "edge_token_out": 4698,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern computational methods for analyzing and classifying scientific or textual information, with machine-learning-based evaluation, although they address different tasks and application problems.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The source addresses semantic citation-network path extraction and the target addresses zero-shot topical text classification. Their backgrounds do not share a specific problem, object of analysis, or claimed knowledge relationship; any connection through general machine learning or text processing would be a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "Both methodologies use language-model-based classification and quantitative evaluation, but the source classifies citation functions to construct semantic citation networks while the target benchmarks zero-shot topical classification across datasets. The shared methodological pattern is too general to establish a substantive relation between the papers.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "Both papers identify limitations in prior approaches and call for more task-specific evaluation, but the limitations concern different research objects: citation-network traversal and semantic path evaluation versus zero-shot topical-classification benchmarking. This is a generic research-gap parallel, not a substantive cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "Both objectives include building evaluation resources and comparing model or method variants, but they pursue different outcomes and evaluate different phenomena. The overlap is only the generic aim of improving and measuring computational methods, so there is no substantive convergent or comparative edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

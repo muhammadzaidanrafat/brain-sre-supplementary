@@ -1,0 +1,114 @@
+{
+  "run_id": "d99badcde76b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "011.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.541,
+  "edge_token_in": 8501,
+  "edge_token_out": 4677,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both are empirical studies comparing technology-mediated instructional approaches in secondary-level education and measuring student learning outcomes, although the subjects, institutions, and specific tools differ.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations.",
+      "target": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "reasoning": "Both backgrounds situate digital tools in school instruction, but the substantive contexts differ: pandemic-era economics communication versus visual graphic-design media. The overlap is only a generic educational-technology bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. ... Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "The study employed an experimental, quasi-experimental post-test-only control-group design. ... Data came from multiple-choice post-test instruments, analyzed in SPSS through normality, homogeneity, and t-test procedures.",
+      "reasoning": "Both studies use quasi-experimental comparisons of instructional groups, assess learning with tests, and apply normality, homogeneity, and t-test analyses. These are substantive methodological parallels despite differences in design and instruments.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "This local evidence gap motivated a direct comparison.",
+      "target": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "reasoning": "Both state a local, context-specific lack of evidence motivating a comparison, but the shared pattern is primarily the generic framing of a research gap. The substantive missing evidence concerns different subjects, tools, and institutions.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme.",
+      "target": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "reasoning": "Both objectives compare two digital instructional platforms or media among secondary-level student groups and evaluate their relative effectiveness through learning outcomes. The subject matter and technologies differ, but the comparative educational objective is substantively aligned.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

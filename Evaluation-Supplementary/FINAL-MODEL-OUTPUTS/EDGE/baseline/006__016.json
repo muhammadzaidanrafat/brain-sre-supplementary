@@ -1,0 +1,114 @@
+{
+  "run_id": "edc2013566a9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "016.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 37.2745,
+  "edge_token_in": 8570,
+  "edge_token_out": 4611,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Quizizz-based gamified e-learning and student learning interest in higher education, whereas the target concerns IoT-based smart irrigation, maize yield, and water-use efficiency in agriculture. The technologies and generic evaluation framing do not establish a substantive cross-document research relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0. It presents gamification as an information-and-communication-technology-based learning approach intended to increase student engagement, motivation, participation, problem-solving, and critical-thinking skills, with Quizizz identified as a commonly used online platform.",
+      "target": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "reasoning": "Both backgrounds mention technology-enabled improvement, but they address unrelated substantive settings, outcomes, and problems: higher-education learning engagement versus agricultural water management. This is only a generic technological resemblance and does not support a meaningful edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students. Data were collected through Google Forms containing open questions. Fifteen questionnaire statements were assessed using a four-point Likert scale, and responses were summarized through arithmetic means and interval-based categories.",
+      "target": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "reasoning": "The methods differ in design, participants or experimental units, measurements, interventions, and analysis. Shared empirical evaluation is too generic to connect the studies methodologically.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although the article reports positive effects of gamification-based e-learning on students' learning interest, it identifies a limitation in the limited number of respondents from the Department of Informatics and Computer Engineering. This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "reasoning": "Both texts identify limits in prior evidence, but the gaps concern different domains, populations or systems, variables, and generalization targets. The parallel gap structure is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest. The researchers specifically investigated the application's effectiveness, implementation, ability to make learning less monotonous, effects on student focus and enthusiasm, and usefulness in learning among students in the Department of Informatics and Computer Engineering.",
+      "target": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "reasoning": "The objectives both evaluate a technology's effects, but the interventions, contexts, dependent variables, and practical aims are unrelated. This is a generic evaluation pattern rather than convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article indicates that continued assistance and guidance in using gamification for education should be provided in the future. Such support is intended to prepare future generations for learning processes that can adapt to advances in information and communication technology. The stated direction also implies the need to align gamification implementation with learners' educational needs and changing technological conditions.",
+      "target": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment. This recommendation is explicitly linked to the earlier harvest, reduced irrigation consumption, and lower water productivity observed under the tested moisture-stress regime.",
+      "reasoning": "The future-work recommendations address unrelated implementation and optimization problems in education and maize irrigation. Their shared forward-looking form does not provide substantive convergence, comparison, or support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

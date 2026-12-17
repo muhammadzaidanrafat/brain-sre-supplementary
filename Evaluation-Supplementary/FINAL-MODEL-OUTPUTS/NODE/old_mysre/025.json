@@ -1,0 +1,33 @@
+{
+  "run_id": "87ff0d88435f",
+  "system": "old_mysre",
+  "doc_id": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Industri rumah kaca berpotensi memenuhi meningkatnya permintaan pangan segar dengan produksi tinggi per satuan luas dan efisiensi penggunaan air. Namun, industri ini menghadapi kekurangan tenaga kerja terampil, meningkatnya kompleksitas pengelolaan rumah kaca, serta kelangkaan air dan energi. Pengendalian modern telah menggunakan komputer proses, sensor, dan aktuator, tetapi keputusan penting mengenai iklim, irigasi, dan pertumbuhan tanaman masih banyak bergantung pada pengalaman petani. Walaupun AI telah menunjukkan keberhasilan dalam berbagai bidang, penerapannya untuk mengendalikan iklim, irigasi, dan produksi tanaman rumah kaca secara otonom dalam jangka panjang masih terbatas.",
+      "methodology": "Penelitian menggunakan eksperimen komparatif pada enam kompartemen rumah kaca identik berukuran 96 m². Lima kompartemen dikendalikan dari jarak jauh oleh tim AI, sementara satu kompartemen dikelola petani sebagai referensi manual. Tanaman mentimun ditanam selama sekitar empat bulan dengan aktuator standar untuk pemanasan, ventilasi, layar, pencahayaan, pengabutan, CO2, irigasi, dan nutrisi. Setpoint dikirim melalui REST API ke komputer proses iklim, sedangkan data sensor dipertukarkan setiap lima menit. Tim menggunakan algoritme regresi dinamis, pembelajaran penguatan, DDPG, GAN, CNN, RNN, dan Bayesian reinforcement learning yang dilatih menggunakan data sintetis dari model KASPRO dan INTKAM. Evaluasi mencakup efisiensi energi, CO2, air, penggunaan pestisida, hasil panen, biaya, pendapatan, laba bersih, serta kebaruan, fungsionalitas, ketahanan, dan skalabilitas algoritme. Model iklim-tanaman juga digunakan untuk membandingkan dampak pertukaran strategi tanaman, pencahayaan, suhu, dan CO2.",
+      "gap": "Gap penelitian terletak pada masih terbatasnya penerapan machine learning untuk mengendalikan iklim dan irigasi sekaligus mengambil keputusan pengelolaan tanaman rumah kaca secara otonom dengan hasil setara praktik komersial. Data pelatihan nyata dengan variasi kondisi yang luas masih langka sehingga penelitian bergantung pada data sintetis. Eksperimen berlangsung pada satu komoditas dan lingkungan rumah kaca tertentu, dengan durasi relatif singkat. Beberapa keputusan tanaman, terutama pemangkasan daun, masih ditentukan oleh kebijakan ahli, bukan algoritme. Model analisis tidak mensimulasikan hama, penyakit, atau dampak irigasi sangat rendah, dan interaksi gabungan antara strategi tanaman, pencahayaan, serta iklim tidak dihitung. Gangguan koneksi kendali dan pengukuran manual juga menunjukkan keterbatasan operasional. Selain itu, tidak ditemukan hubungan yang jelas antara jumlah atau jenis sensor tambahan dan kinerja akhir tim, meskipun manfaat sensor khusus tanaman belum dapat disingkirkan.",
+      "objective": "Tujuan penelitian adalah membenchmark penerapan algoritme AI terkini untuk produksi mentimun di rumah kaca secara jarak jauh, serta mengevaluasi kinerja tim berdasarkan hasil panen, penggunaan sumber daya, dan laba bersih. Penelitian juga bertujuan menganalisis perbedaan strategi iklim, irigasi, pencahayaan, dan pengelolaan tanaman, kemudian mengidentifikasi pelajaran untuk mengoptimalkan hasil dan profitabilitas produksi rumah kaca di masa depan.",
+      "futurework": "Penelitian lanjutan perlu mengembangkan algoritme AI yang mampu melakukan pembelajaran berkelanjutan dan mengintegrasikan prediksi cuaca, pencahayaan, CO2, suhu, irigasi, serta keputusan pemangkasan dan pengelolaan tanaman dalam satu kerangka kendali. Diperlukan pula dataset pelatihan yang lebih beragam, eksperimen pada musim, varietas, dan komoditas berbeda, serta pengujian dalam kondisi komersial yang lebih panjang. Sensor yang robust dan secara langsung mengukur kinerja tanaman, seperti biomassa, status air, dan pertumbuhan buah, berpotensi meningkatkan kendali AI. Interaksi simultan antara strategi tanaman, pencahayaan, iklim, nutrisi, hama, dan penyakit juga perlu dianalisis secara lebih menyeluruh."
+    }
+  },
+  "metrics": {
+    "pages": 22,
+    "time_retrieval": 0.0,
+    "time_llm": 41.38,
+    "time_db": 0.0,
+    "node_parse_latency": 0.23,
+    "node_extract_latency": 41.38,
+    "token_in": 39194,
+    "token_out": 6414,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

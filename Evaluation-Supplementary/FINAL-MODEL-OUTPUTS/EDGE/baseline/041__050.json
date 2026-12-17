@@ -1,0 +1,114 @@
+{
+  "run_id": "07dfeeb4ae50",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.5629,
+  "edge_token_in": 8504,
+  "edge_token_out": 3516,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Both papers concern computational methods for language and documents, but they address different primary problems: cross-document structural coherence modeling versus evaluation of retrieval strategies in RAG systems. The shared NLP context is broad and does not establish a substantive research-domain connection.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns sentence-level coherence and structural similarity across documents, whereas the target concerns external-knowledge retrieval for RAG and its effects on retrieval precision and answer similarity. Their only connection is a broad NLP/document-processing context, which is a generic bridge rather than substantive support.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source builds sentence graphs, subgraphs, a document-subgraph graph, and a GCN for coherence classification. The target builds vector databases with multiple chunking strategies and evaluates retrieval techniques using human-reviewed question-answer pairs. These are distinct methodological objects and evaluation procedures, with no meaningful methodological convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies the neglect of cross-document structural correlations in neural coherence models. The target identifies the lack of broad experimental comparisons among advanced RAG retrieval techniques. The limitations and research gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to improve coherence modeling through document-level structural similarity and GCN connectivity. The target aims to compare advanced RAG techniques using retrieval precision and answer similarity. The objectives address different tasks, inputs, and outcomes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

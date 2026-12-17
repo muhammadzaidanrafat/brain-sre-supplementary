@@ -1,0 +1,114 @@
+{
+  "run_id": "387f7543c40a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 48.738,
+  "edge_token_in": 8588,
+  "edge_token_out": 6525,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers are computational-language/information-retrieval methodology studies involving semantic representations and quantitative evaluation, although the source analyzes citation-network knowledge diffusion and the target evaluates RAG retrieval techniques. This broad methodological overlap is insufficient by itself to establish a pillar-level edge.",
+    "confidence": 0.84
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "Both backgrounds concern improving the quality of information retrieval or knowledge integration, but the source addresses citation-network path extraction and the target addresses retrieval augmentation for LLM generation. They do not present the same problem, technique, or directly comparable system.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The methodologies use different data objects, representations, pipelines, and outputs: citation-function classification and network path extraction versus vector-database construction and RAG retrieval evaluation. Shared use of language-model or embedding-based processing is only a generic methodological similarity and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "reasoning": "Both papers state that prior work lacks adequate semantic or experimental evaluation, but the unmet needs are domain-specific: citation-network path coherence and evaluation in the source, versus comparative testing of RAG retrieval techniques in the target. The shared evaluation-gap framing is generic rather than a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "Both objectives compare alternative information-processing methods with quantitative evaluation, but they optimize and measure different objects: semantic citation paths and knowledge-evolution representation in the source, versus RAG retrieval and answer quality in the target. This is a broad shared research pattern, not a direct convergent or comparative objective.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

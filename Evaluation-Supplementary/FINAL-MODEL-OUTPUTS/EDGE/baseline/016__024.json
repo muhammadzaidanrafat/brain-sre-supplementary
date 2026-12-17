@@ -1,0 +1,114 @@
+{
+  "run_id": "077b89ad48de",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "024.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 39.2887,
+  "edge_token_in": 8582,
+  "edge_token_out": 6195,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address data-driven, sensor-enabled management in agriculture, but they study different operational settings: maize irrigation in Iran versus greenhouse-temperature forecasting in Mexico.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity.",
+      "target": "data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control.",
+      "reasoning": "Both backgrounds substantively frame smart agriculture around sensors, IoT, and automated monitoring/control. The applications differ, but the shared technological and agricultural-management context is meaningful rather than merely a shared topic label.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator.",
+      "target": "Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation.",
+      "reasoning": "Both methods instrument an agricultural environment and use measured environmental variables, but the source tests irrigation scheduling in maize while the target trains and evaluates temperature-prediction models. The overlap is methodological at a broad sensor/data-collection level and does not establish a strong pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "further research was needed across different crops and regions.",
+      "target": "The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data.",
+      "reasoning": "The source identifies an application and regional validation gap for intelligent irrigation, whereas the target identifies a forecasting-model limitation involving dynamic temporal data. Both are research gaps, but their substantive problems and proposed evidence needs do not converge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water",
+      "target": "The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop-specific microclimates while reducing energy consumption",
+      "reasoning": "Both objectives seek proactive, technology-assisted agricultural control that maintains production conditions while improving resource efficiency. The controlled variable and resource differ—irrigation water and maize yield versus greenhouse temperature and energy—so the relation is convergent but moderately broad.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

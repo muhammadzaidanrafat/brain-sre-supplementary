@@ -1,0 +1,114 @@
+{
+  "run_id": "e267a6e53701",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.7936,
+  "edge_token_in": 8486,
+  "edge_token_out": 5112,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address sensor-enabled intelligent irrigation in agriculture, with a shared focus on reducing water use and improving irrigation efficiency. They differ in crop, production setting, and control technique, but the domains are directly comparable.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "reasoning": "Both backgrounds independently motivate intelligent, sensor-based irrigation by freshwater scarcity and the need to regulate water application according to crop and environmental conditions. The source emphasizes IoT scheduling in maize production, while the target emphasizes closed-loop greenhouse control and limitations of conventional controllers; these are substantively convergent rather than merely generic agricultural context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle.",
+      "target": "The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "reasoning": "Both methodologies implement and experimentally compare sensor-informed irrigation control against conventional or simpler scheduling/control approaches, and both use soil-moisture information to determine irrigation. The control logic differs materially—threshold and growth-stage rules in the source versus reinforcement learning in the target—so the relation is a methodological comparison with meaningful overlap, not identity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "target": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "reasoning": "Both gap statements identify insufficient empirical evidence for intelligent irrigation in realistic, application-specific settings and motivate experimental validation beyond prior broad, simulated, or otherwise limited work. The source focuses on maize, regional conditions, yield, and water efficiency; the target focuses on experimentally deployed reinforcement-learning control over a full greenhouse crop cycle. The gaps are complementary and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "reasoning": "Both objectives evaluate intelligent irrigation as a way to reduce water use while maintaining productive crop conditions, and both include comparison with conventional or baseline control. The source measures maize yield and irrigation efficiency, whereas the target measures moisture regulation, water use, and plant health under adaptive greenhouse control; the shared outcome aims support a convergent relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

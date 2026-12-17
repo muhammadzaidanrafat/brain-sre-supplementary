@@ -1,0 +1,114 @@
+{
+  "run_id": "4e65b49545a4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "021.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.6117,
+  "edge_token_in": 8654,
+  "edge_token_out": 3315,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address precision agriculture through image-based crop or weed monitoring, but they investigate different targets and use substantially different technical approaches.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns UAV estimation of corn leaf nitrogen using RGB and multispectral imagery, whereas the target concerns weed identification using deep-learning image analysis. Their shared agricultural imaging context is only a broad topical bridge and does not establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses UAV RGB/multispectral processing, vegetation indices, random frog selection, random forest, and partial least squares regression. The target uses DCGAN-generated images, CNN transfer learning, and classifier comparisons. The methods are not convergent, and their coexistence as image-analysis methods is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies insufficient study of multisensor fusion for reducing soil noise in corn nitrogen assessment. The target identifies limited evidence for GAN and transfer-learning augmentation under complex field conditions. These are distinct unresolved problems; the general presence of limitations in prior agricultural image studies is not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source evaluates coverage-adjusted spectral indices for corn leaf nitrogen estimation, while the target evaluates GAN augmentation and transfer learning for tomato and black nightshade identification. Both seek improved agricultural image-based assessment, but this is a generic bridge rather than a shared objective or direct comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source broadly suggests applying CASIs to other crop physical and chemical parameters, while the target recommends more complex datasets and further transfer-learning and GAN augmentation research. The recommendations do not substantively support or compare one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

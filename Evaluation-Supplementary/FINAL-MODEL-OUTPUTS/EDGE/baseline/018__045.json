@@ -1,0 +1,114 @@
+{
+  "run_id": "4ee894c289bb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.9059,
+  "edge_token_in": 8372,
+  "edge_token_out": 4884,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses plant disease diagnosis from leaf images, while the target surveys scientific document processing. Although both mention neural learning at a broad methodological level, they do not share a substantive application problem, data type, or research objective sufficient for a baseline cross-document edge.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "reasoning": "Both describe the importance of applying computational methods to consequential domain problems, but the substantive contexts—agricultural disease and scholarly literature—are unrelated. The overlap is only a generic motivation for automated analysis.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets.",
+      "target": "It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models.",
+      "reasoning": "The source presents a concrete CNN system for plant images, whereas the target surveys multiple neural architectures for scientific-document tasks. The shared reference to convolutional or neural methods is too broad and does not establish convergence or a meaningful comparison between the documents.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability.",
+      "target": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "reasoning": "Both identify limitations in existing computational models, but the limitations concern different modalities, structures, and tasks. This is a generic problem-gap pattern rather than a shared research gap or direct contrast.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "reasoning": "The objectives both invoke neural methods to improve automated analysis, but they target different domains and contributions: a plant-disease classifier versus a survey of scientific-document processing. The common objective pattern is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

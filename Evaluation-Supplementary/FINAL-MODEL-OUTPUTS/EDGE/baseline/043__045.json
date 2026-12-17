@@ -1,0 +1,114 @@
+{
+  "run_id": "2142d8ed9f77",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "043.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.7653,
+  "edge_token_in": 8660,
+  "edge_token_out": 5529,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern natural-language information access and neural document processing. The source focuses on zero-shot dense retrieval, while the target surveys scientific-document processing and includes scholarly search among its tasks; the overlap is relevant but broad.",
+    "confidence": 0.88
+  },
+  "evaluations": {
+    "background": {
+      "source": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "reasoning": "Both motivate improved methods for finding and processing documents, but the source addresses label-free general retrieval and the target addresses the broader context of scientific-document processing. The shared motivation is too generic to establish a substantive pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data.",
+      "reasoning": "The source presents a specific zero-shot retrieval pipeline, whereas the target surveys organization and methods for scientific-document processing across structural, citation, and multimodal challenges. They do not share a substantive method or directly compare approaches.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "target": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "reasoning": "The source identifies the absence of relevance supervision and limitations of supervised transfer; the target identifies long, structured, linked, and multimodal scientific documents. These are distinct gaps with no direct support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "reasoning": "The source aims to build a specific label-free retrieval system; the target aims to survey neural approaches to scientific-document processing. Although retrieval can fall within the target's broad task scope, the objectives are not substantively aligned.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "target": "The authors conclude by discussing upcoming trends and recommending future directions for neural natural language processing in SDP.",
+      "reasoning": "Both mention future directions for neural methods, but the source names extensions of HyDE and the target gives only a broad future orientation for scientific-document processing. The overlap is generic and does not establish a specific relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "312eb1b49582",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.989,
+  "edge_token_in": 8372,
+  "edge_token_out": 3882,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns comparing instructional media for graphic-design education at a vocational school, whereas the target concerns a neural document-level relation-extraction framework for DocRED. Their research domains, entities, tasks, and outcomes do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "target": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences.",
+      "reasoning": "The source provides an educational and graphic-design-media background, while the target provides an information-extraction and cross-sentence reasoning background. A shared mention of technology is only generic and does not establish a substantive research relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student post-tests, whereas the target uses a neural architecture with attention, evidence supervision, and relation classification. The methods are unrelated beyond the generic fact that both are empirical studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "target": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction.",
+      "reasoning": "Both narratives describe limitations in prior work, but the limitations concern entirely different domains and problem settings. This is only a generic research-gap pattern, not convergent or comparative evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "target": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "reasoning": "The source evaluates instructional media for student achievement, while the target develops a DocRE framework for evidence retrieval and relation prediction. The generic presence of a research aim does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "b23bea78e681",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "030.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.039,
+  "edge_token_in": 8249,
+  "edge_token_out": 3918,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies blockchain-enabled traceability in European organic and fair-trade food supply chains, whereas the target develops a method for correcting inconsistent knowledge-graph triples. They address different objects, application domains, and research problems, with no substantive cross-domain relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties. European organic production emphasizes a no-chemical approach, whereas fair-trade certification concerns working conditions, pricing, and payment. Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "Both narratives mention information quality and downstream usefulness, but the source concerns food certification and supply-chain traceability while the target concerns knowledge-graph assertion errors. The overlap is generic and does not establish a substantive relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain. Evidence came from interviews, public project documentation, desk research, and case documents. One semistructured interview was conducted per case with business or information-technology participants. The analysis used data triangulation, pattern matching, explanation building, literature-based logic models, and Atlas.ti.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "The source uses qualitative multiple-case research and the target uses a computational correction framework. Their methods, evidence, and analytic purposes do not substantively converge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation. The literature also offered little detail on technical deployment, while organic traceability faced unresolved problems involving certification fraud, transparency, missing origin-data requirements, confidentiality, and interoperability. The study addresses this empirical and sector-specific gap.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "Both identify limitations in prior work, but the limitations concern unrelated technical and application domains. This is a generic research-gap structure rather than convergent evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations. Specifically, it analyzes four blockchain projects to clarify the challenges in organic supply chains, the drivers for adoption, and the difficulties encountered in current implementations. It also examines how chain discovery and data capture should align with the organic value chain.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The objectives address different artifacts and outcomes: food-supply-chain traceability adoption versus correction of knowledge-graph triples. Neither objective materially supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

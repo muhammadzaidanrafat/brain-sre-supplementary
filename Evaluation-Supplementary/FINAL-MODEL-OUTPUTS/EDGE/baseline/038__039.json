@@ -1,0 +1,114 @@
+{
+  "run_id": "662d79fb8290",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.6787,
+  "edge_token_in": 8474,
+  "edge_token_out": 5160,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern scientific-literature citation and retrieval workflows, including citation contexts, citation recommendation, and related-work search, although they address different tasks.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval.",
+      "target": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "reasoning": "The source identifies related-work retrieval as an application of citation-intent analysis, while the target describes scientific literature search and related-work collection. This is a broad topical connection rather than a substantive convergence of the papers' background claims.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "target": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "reasoning": "The methodologies use different representations, tasks, and evaluation setups: graph-based citation-intent link prediction versus literature-search retrieval and reranking. They do not establish a meaningful methodological convergence or direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible.",
+      "target": "Earlier citation-recommendation benchmarks commonly use the text surrounding an inline citation as the query and the cited paper as the target. Such mentions can be noisy, overly broad, or highly context-dependent, and therefore do not necessarily represent realistic literature-search needs.",
+      "reasoning": "Both papers identify limitations in approaches centered on citation-context text: the source emphasizes access and pipeline constraints, while the target emphasizes noise and mismatch with realistic search questions. Their proposed remedies differ, but the underlying gap is convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "target": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "reasoning": "The source proposes a citation-intent classification method, whereas the target proposes a benchmark for literature retrieval. Their shared citation and search context is insufficient to make the objectives convergent or comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

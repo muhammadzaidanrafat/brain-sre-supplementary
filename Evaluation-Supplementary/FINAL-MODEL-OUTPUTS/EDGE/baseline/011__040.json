@@ -1,0 +1,114 @@
+{
+  "run_id": "86b6f4fbfe1a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.8383,
+  "edge_token_in": 8348,
+  "edge_token_out": 3624,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns comparing instructional media for graphic-design education in an Indonesian vocational school, whereas the target concerns multilingual sentence embeddings and parallel-corpus mining for machine translation. Their research domains, tasks, populations, and outcomes do not provide a meaningful cross-document connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems.",
+      "reasoning": "Both backgrounds motivate the use of digital technology, but they address unrelated educational media and machine-translation data-mining problems. This is only a broad technological similarity and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data.",
+      "reasoning": "The source uses a quasi-experimental comparison of two instructional media, while the target trains and evaluates a neural representation and ranking method for corpus mining. The shared presence of experimentation is generic and does not connect the methods substantively.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "reasoning": "The source identifies a local lack of evidence about instructional media, whereas the target identifies limitations of cosine-similarity ranking in multilingual corpus mining. The gaps concern different problems and cannot support a cross-document relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings.",
+      "reasoning": "The objectives target different interventions and outcomes: instructional-media effectiveness for vocational graphic-design students versus improved confidence and downstream performance in machine-translation corpus mining. No convergence or meaningful comparison is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

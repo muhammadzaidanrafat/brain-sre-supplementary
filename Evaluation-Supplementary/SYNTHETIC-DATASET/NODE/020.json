@@ -1,0 +1,59 @@
+{
+  "doc_id": "020",
+  "source_file": "020.pdf",
+  "generated_at": "2026-10-18T20:53:21.956641+00:00",
+  "node": {
+    "title": "Estimating Leaf Nitrogen Content in Corn Based on Information Fusion of Multiple-Sensor Imagery from UAV",
+    "abstract": "With the rapid development of unmanned aerial vehicle (UAV) and sensor technology, UAVs that can simultaneously carry different sensors have been increasingly used to monitor nitrogen status in crops due to their ﬂexibility and adaptability. This study aimed to explore how to use the image information combined from two different sensors mounted on an UAV to evaluate leaf nitrogen content (LNC) in corn. Field experiments with corn were conducted using different nitrogen rates and cultivars at the National Precision Agriculture Research and Demonstration Base in China in 2017. Digital RGB and multispectral images were obtained synchronously by UAV in the V12, R1, and R3 growth stages of corn, respectively. A novel family of modiﬁed vegetation indices, named coverage adjusted spectral indices (CASIs (CASI VI/ ( 1 FV cover ) , where VI denotes the reference vegetation index and FV cover refers to the fraction of vegetation coverage), has been introduced to estimate LNC in corn. Thereby, typical VIs were extracted from multispectral images, which have the advantage of relatively higher spectral resolution, and FV cover was calculated by RGB images that feature higher spatial resolution. Then, the PLS (partial least squares) method was employed to investigate the relationships between LNC and the optimal set of CASIs or VIs selected by the RFA (random frog algorithm) in different corn growth stages. The analysis results indicated that whether removing soil noise or not, CASIs guaranteed a better estimation of LNC than VIs for all of the three growth stages of corn, and the usage of CASIs in the R1 stage yielded the best R 2 value of 0.59, with a RMSE (root mean square error) of 22.02 and NRMSE (normalized root mean square error) of 8.37. It was concluded that CASIs, based on the fusion of information acquired synchronously from both lower resolution multispectral and higher resolution RGB images, have a good potential for crop nitrogen monitoring by UAV. Furthermore, they could also serve as a useful way for assessing other physical and chemical parameters in further applications for crops.",
+    "keywords": [
+      "RGB",
+      "multispectral",
+      "coverage adjusted spectral index",
+      "vegetation index",
+      "vegetation coverage"
+    ],
+    "pillars": {
+      "background": "Corn leaf nitrogen content is important for characterizing crop nitrogen nutrition, yet conventional detection requires time-consuming, laborious, destructive, and lagging field sampling and laboratory testing. UAV remote sensing offers efficient, low-cost, convenient field-scale monitoring, but high-resolution imagery also makes soil-background influence more prominent, creating a need for accurate nitrogen estimation.",
+      "methodology": "The study used an eight-rotor UAV carrying synchronized digital RGB and multispectral cameras to survey 48 corn plots at the V12, R1, and R3 growth stages in 2017. HSV transformation and threshold segmentation identified vegetation in RGB imagery, while random forest classification differentiated vegetation and soil in multispectral imagery. Fractional vegetation coverage came from RGB pixels, vegetation indices from multispectral bands, and RFA-selected VI or CASI features were related to chemically measured LNC using PLS.",
+      "gap": "Existing crop-nitrogen assessments generally calculated vegetation indices from imagery acquired by a single sensor, even when synchronized multisensor imagery was available. Few studies considered simultaneous fusion of sensors with complementary spatial and spectral resolution for nitrogen evaluation, while the UAV adaptability of CASI for corn had received little research.",
+      "objective": "The study tested CASI for estimating corn LNC from UAV multisensor imagery, compared selected existing VIs with corresponding CASIs for reducing soil-noise influence, and provided a reference method for nitrogen monitoring through information fusion. Multispectral imagery supplied vegetation indices, whereas higher-spatial-resolution RGB imagery supplied fractional vegetation coverage.",
+      "futurework": "The study identified incomplete removal of soil and shadow caused by shooting and solar-irradiance angles, and noted that its training models used data from only three stages in one year. Further validation using data collected across multiple years or different areas was recommended."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Conventional methods for detecting crop nitrogen usually involve outdoor sampling and indoor testing, which is not only time-consuming and laborious but also destructive and lagging.",
+        "The spatial resolution of UAV images can reach centimeter or even millimeter scales, which has unparalleled advantages on the field scale for diagnosing crop nitrogen nutrition in family farms.",
+        "Knowing how to decrease the influence of soil noise as much as possible is vital to the accurate estimation of crop nitrogen by remote sensing."
+      ],
+      "methodology": [
+        "UAV surveys with two camera sensors collecting digital RGB and multispectral imagery were conducted under clear and cloudless weather conditions from 10:00 a.m. to 14:00 p.m. on 7 and 18 August, and 1 September in 2017.",
+        "In this study, the colors (red, green, blue) of digital RGB images from the UAV were converted into hue, saturation, and value by HSV, and then threshold segmentation was used to differentiate between vegetation and soil in the images.",
+        "Then, CASIs that integrate VIs with FV cover were acquired to estimate LNC in corn."
+      ],
+      "gap": [
+        "In the existing reports on crop nitrogen assessment, the selected VIs are usually calculated only using the UAV images from a single sensor, even if there are multi-sensor images acquired synchronously from an aerial platform, and it is seldom considered that, in terms of the complementary advantages of different sensors in spatial and spectral resolution, the multiple-sensor images could be simultaneously applied to extract some VIs for crop nitrogen evaluation.",
+        "Hence, it is worth discussing whether CASI is also adaptable to estimate LNC in corn when using UAV-based multi-sensor images, and at present little research on this has been conducted."
+      ],
+      "objective": [
+        "In this study, CASI was tested to evaluate LNC in corn using UAV multi-sensor images.",
+        "The objectives of this study were: (i) to evaluate the potential performance of CASI for LNC estimates using UAV-based data; (ii) to compare the ability of the selected existing VI and the corresponding CASI to reduce the influence of soil noise; (iii) to provide a new concept and method reference using UAV multi-sensor images to monitor nitrogen status in crops."
+      ],
+      "futurework": [
+        "Thus, further validation will be needed using data from many years or different areas in the future."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.885,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

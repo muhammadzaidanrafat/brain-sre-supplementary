@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "016_017",
+  "edge_ref_id": "016__017",
+  "pair_doc": "016.pdf -> 017.pdf",
+  "source_doc": "016.pdf",
+  "target_doc": "017.pdf",
+  "resolved_source_doc_id": "016",
+  "resolved_target_doc_id": "017",
+  "source_node_id": "#14:2754585",
+  "target_node_id": "#14:2754584",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 11.84254,
+  "latency_unit": "seconds",
+  "token_in": 2927,
+  "token_out": 663,
+  "edge_token_in": 2927,
+  "edge_token_out": 663,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Sensor data supports irrigation decisions by exposing soil-water conditions and crop water needs. Source presents affordable multi-depth tensiometers for observing soil-water dynamics; Target presents IoT sensors and real-time data for estimating needs and scheduling irrigation. Boundary: potato farming and tensiometers differ from broader IoT-based corn irrigation.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.5984342,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38938",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Context-bound evidence blocks reliable transfer of irrigation tools across production settings. Source identifies single-depth studies and small-plot models tied to specific conditions; Target identifies unestablished performance across crops and geographic settings. Boundary: Source concerns model transfer to commercial potato fields, while Target concerns intelligent irrigation for corn in semiarid conditions.",
+      "relation_type": "convergent",
+      "confidence": 0.96,
+      "score": 0.5126269,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30769",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.96
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

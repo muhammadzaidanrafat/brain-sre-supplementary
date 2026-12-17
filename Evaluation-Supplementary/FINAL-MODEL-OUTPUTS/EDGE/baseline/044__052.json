@@ -1,0 +1,114 @@
+{
+  "run_id": "eb2add8e843f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "044.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.9292,
+  "edge_token_in": 8753,
+  "edge_token_out": 7410,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval for knowledge-intensive language tasks and retrieval-augmented generation or open-domain question answering; the source emphasizes multilingual settings while the target emphasizes retrieval granularity.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "Both frame retrieval as a mechanism for supplying useful knowledge or context to language models for downstream NLP or QA tasks. The connection is direct, although the source focuses on multilingual RAG and the target on the retrieval unit.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators.",
+      "target": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "Both empirically evaluate retrieval pipelines and connect retrieval outputs to downstream question answering or generation. However, the source varies multilingual retrieval, translation, prompting, and generators, whereas the target compares retrievers and corpus granularities, so the overlap is methodological but not a shared specific technique.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "incorrect reading of supplied documents, and irrelevant retrieval.",
+      "target": "Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references.",
+      "reasoning": "Both identify retrieval-context quality as an unresolved problem: the source reports irrelevant retrieval and failures to use supplied documents, while the target specifies distraction and insufficient context caused by the chosen retrieval unit. The target offers a more granular diagnosis of a problem that is also present in the source.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "identify the components and adaptations required for effective mRAG",
+      "target": "whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "Both seek to improve retrieval-augmented QA by identifying retrieval-system choices that yield more precise and useful evidence. The objectives differ in scope—multilingual pipeline adaptations versus inference-time proposition-level granularity—so the relation is a broad but substantive convergence rather than an identical objective.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

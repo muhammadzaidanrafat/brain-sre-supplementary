@@ -1,0 +1,114 @@
+{
+  "run_id": "283e7a561fae",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 48.9532,
+  "edge_token_in": 8453,
+  "edge_token_out": 7923,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address document-level NLP with neural methods and evaluate downstream language tasks, but they study different central problems: coherence modeling versus dense-retrieval granularity.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "The pillars share only a broad document-level NLP setting and mention sentence/document units. They do not address the same phenomenon or provide complementary evidence for one another.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Each document is segmented into sentences with Stanza, and nouns are identified.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions.",
+      "reasoning": "Both pipelines use text segmentation, but the source constructs sentence graphs and cross-document subgraph relations while the target compares retrieval units and trains/evaluates dense retrievers. The shared preprocessing concept is too generic to establish a methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "target": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied.",
+      "reasoning": "The papers identify different unresolved limitations: cross-document structural information for coherence versus inference-time selection of retrieval units. Neither gap directly addresses or fills the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "target": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering.",
+      "reasoning": "The objectives target distinct tasks and interventions. Structural similarity and graph-based coherence prediction are not used to answer the target's retrieval-granularity questions, and retrieval granularity does not directly advance the source's coherence objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

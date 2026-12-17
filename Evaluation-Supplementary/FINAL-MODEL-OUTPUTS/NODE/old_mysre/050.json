@@ -1,0 +1,33 @@
+{
+  "run_id": "c145c3d2d902",
+  "system": "old_mysre",
+  "doc_id": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "ARAGOG: Advanced RAG Output Grading",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "LLM telah meningkatkan kemampuan pemrosesan bahasa, tetapi masih menghadapi keterbatasan dalam mengintegrasikan informasi eksternal yang dinamis dan menghasilkan jawaban yang benar-benar kontekstual. RAG mengatasi masalah tersebut dengan mengambil informasi dari sumber eksternal sebelum proses generasi. Meskipun minat terhadap RAG berkembang pesat, literatur yang tersedia terutama berfokus pada tinjauan sistematis dan perbandingan terbatas antar-model, sehingga masih terdapat kekurangan dalam perbandingan eksperimental yang luas terhadap berbagai teknik optimasi retrieval.",
+      "methodology": "Penelitian menggunakan dataset AI ArXiv yang terdiri atas 423 makalah, dengan 13 makalah utama sebagai sumber pembentukan pertanyaan dan 410 makalah tambahan sebagai noise. Evaluasi memakai 107 pasangan pertanyaan-jawaban yang dibuat dengan bantuan GPT-4 dan divalidasi manusia. Teknik yang diuji meliputi Sentence Window Retrieval, Document Summary Index, HyDE, Multi-query, MMR, Cohere Rerank, LLM Rerank, serta baseline Naive RAG. Strategi chunking disesuaikan dengan tiap metode. Setiap eksperimen dijalankan 10 kali. Retrieval Precision dan Answer Similarity digunakan sebagai metrik evaluasi, dengan GPT-3.5-turbo sebagai evaluator melalui Tonic Validate. Hasil dianalisis menggunakan boxplot, ANOVA, dan uji Tukey HSD.",
+      "gap": "Gap utama penelitian adalah belum tersedianya perbandingan eksperimental komprehensif terhadap berbagai teknik RAG. Keterbatasan studi meliputi penggunaan satu dataset dan hanya 107 pertanyaan, sehingga generalisasi hasil masih terbatas; penggunaan GPT-3.5-turbo yang mungkin kurang akurat dibandingkan model yang lebih maju; strategi chunking yang berbeda-beda sehingga perbandingan antar-metode tidak sepenuhnya setara; belum adanya konsensus mengenai metrik terbaik untuk mengevaluasi sistem RAG; serta cakupan teknik yang tidak lengkap karena metode seperti Step-back Prompting, Auto-merging Retrieval, dan Hybrid Search tidak dievaluasi. Selain itu, Answer Similarity dapat dipengaruhi kemampuan generatif LLM sehingga tidak sepenuhnya mencerminkan kualitas retrieval.",
+      "objective": "Tujuan penelitian adalah melakukan evaluasi eksperimental yang luas terhadap berbagai teknik dan kombinasi RAG, khususnya untuk membandingkan pengaruhnya terhadap Retrieval Precision dan Answer Similarity. Studi ini juga bertujuan mengisi kesenjangan penelitian berupa kurangnya perbandingan komprehensif antar-teknik RAG serta mengidentifikasi pendekatan yang paling efektif untuk meningkatkan ketepatan pengambilan informasi dalam sistem RAG.",
+      "futurework": "Penelitian masa depan diarahkan pada integrasi Knowledge Graph dengan RAG untuk memperkaya hubungan kontekstual dan meningkatkan presisi retrieval; pengembangan unfrozen RAG yang memungkinkan embedding model dan reranker disesuaikan dengan dataset tertentu; replikasi eksperimen pada beragam dataset; eksplorasi Auto-RAG untuk mengotomatisasi pemilihan konfigurasi seperti strategi chunking, ukuran jendela, dan parameter reranker; serta pengujian menggunakan LLM yang lebih kuat. Penulis juga menyarankan penyelidikan lebih lanjut terhadap Auto-merging Retrieval yang diperkirakan memiliki manfaat serupa dengan Sentence Window Retrieval."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "time_retrieval": 0.0,
+    "time_llm": 11.38,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 11.38,
+    "token_in": 25655,
+    "token_out": 4827,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "9fde5ee6cc67",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.3663,
+  "edge_token_in": 8579,
+  "edge_token_out": 4584,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns XMind-supported Mind Mapping and learning outcomes in Network Systems Administration education, whereas the target concerns multilingual retrieval-augmented generation, multilingual information retrieval, and large language model evaluation. They address unrelated domains and research problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "The source describes student learning outcomes and classroom instruction in Network Systems Administration, while the target describes multilingual RAG and its information-access and evaluation context. There is no substantive shared research background beyond generic references to learning or information, so no edge is warranted.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "The source uses a quasi-experiment on classroom instruction and student test scores; the target evaluates multilingual retrieval and generation systems on multilingual question-answering benchmarks. The methods, populations, interventions, and measurements do not support a methodological relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "The source identifies a local pedagogical and classroom-media deficiency, whereas the target identifies gaps in multilingual RAG components and evaluation. The gaps are distinct and do not converge on a shared problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The source tests an educational intervention for Network Systems Administration students, while the target studies multilingual RAG performance, components, and evaluation. Their objectives are unrelated and provide neither convergence nor a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

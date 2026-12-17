@@ -1,0 +1,114 @@
+{
+  "run_id": "0cc18d059a4a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "028.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.8338,
+  "edge_token_in": 8267,
+  "edge_token_out": 4785,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses blockchain traceability adoption and regulatory coordination in agricultural supply chains, whereas the target addresses LLM-based knowledge graph construction, schema definition, and relation canonicalization. Their substantive research domains, entities, and problems do not overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing. It emphasizes that effective implementation requires participation by producers, processors, and government agencies.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "reasoning": "Both backgrounds describe information-related technologies, but the source concerns agricultural traceability and multi-actor supply-chain participation while the target concerns extracting and canonicalizing textual relations for knowledge graphs. The shared high-level notion of information organization is only a generic bridge and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation. The model specifies benefits, adoption costs, subsidies, penalties, free-riding benefits, regulatory costs, and government utilities. Replicator-dynamic equations describe strategy evolution, and stability analysis identifies evolutionary stable strategies under varying decision conditions.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization. An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema. An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "reasoning": "The source uses evolutionary game modeling and simulation of adoption and regulation strategies; the target uses an LLM pipeline with embeddings and schema canonicalization for knowledge graph construction. These are different methods applied to different objects of study, with no methodological convergence or meaningful comparison supported by the narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members. The study therefore addresses the unresolved problem of promoting coordinated adoption while limiting opportunistic non-participation.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "reasoning": "Each paper identifies limitations in its own literature, but the source gap concerns strategic adoption, regulation, and free-riding in agricultural blockchain systems, while the target gap concerns schema dependence and relation ambiguity in LLM-based knowledge graph construction. The gaps do not address a shared unresolved problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios. It also seeks to examine the necessity of incentives and penalties and to guide stakeholders and policymakers in advancing transparent, efficient, and sustainable agricultural supply chains.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "reasoning": "The source seeks to explain and guide coordinated blockchain-traceability adoption through evolutionary strategies and policy incentives, whereas the target seeks to improve knowledge graph extraction and canonicalization across benchmark datasets. The objectives are unrelated and neither provides support for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

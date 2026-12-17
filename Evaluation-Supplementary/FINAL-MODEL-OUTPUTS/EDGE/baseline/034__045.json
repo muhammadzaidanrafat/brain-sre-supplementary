@@ -1,0 +1,114 @@
+{
+  "run_id": "9c603c4bc42e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.2422,
+  "edge_token_in": 8360,
+  "edge_token_out": 6906,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents address neural language processing of documents and document-level information, although the source focuses on relation extraction and the target surveys scientific document processing more broadly.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content.",
+      "reasoning": "Both discuss document-level neural processing and the importance of structure beyond isolated sentences, but the shared framing is broad and the target concerns scientific-document tasks rather than relation extraction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models.",
+      "reasoning": "The source presents a specific evidence-guided relation-extraction architecture, whereas the target surveys diverse architectures and scientific-document resources; there is no shared method or directly comparable methodological contribution.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning.",
+      "target": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "reasoning": "Both identify inadequate handling of long, structured documents and reasoning beyond isolated sentences. The overlap is a substantive convergent challenge, although the target extends it to citations and multimodal scientific content.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions.",
+      "reasoning": "Both pursue improved neural processing of documents, but the source develops a task-specific extraction model and the target synthesizes a broad research area. This is only a generic shared objective, not a direct relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

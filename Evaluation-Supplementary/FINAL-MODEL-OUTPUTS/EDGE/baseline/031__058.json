@@ -1,0 +1,114 @@
+{
+  "run_id": "2910ce4999ba",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.7128,
+  "edge_token_in": 8858,
+  "edge_token_out": 4146,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses cold-start per-relation threshold calibration for knowledge-graph completion, while the target studies macroeconomic measurement and descriptive panel associations among digital infrastructure, FinTech, and AI/ML capability. Their shared references to AI/ML and quantitative analysis are generic and do not establish a common research problem or substantive cross-document relation.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "The source concerns scoring and thresholding triples in a knowledge graph; the target concerns the macroeconomic role of digital infrastructure, finance, and AI/ML. The generic mention of AI/ML does not create substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data.",
+      "reasoning": "Both studies use quantitative procedures, but the source uses active annotation and classifier-based threshold estimation for KGC, whereas the target constructs composite indices and estimates two-way fixed-effects panels. This is only generic methodological similarity, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes.",
+      "reasoning": "The documents identify different domain-specific gaps: constrained calibration for KGC versus integrated, reproducible macroeconomic measurement. The fact that both discuss limitations in prior literature is a generic bridge and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "The source seeks effective per-relation decision thresholds under a KGC annotation constraint; the target compares digital and traditional economic blocks and their associations with macroeconomic outcomes. The objectives do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators.",
+      "reasoning": "Both mention limitations and future measurement improvements, but the source concerns annotation realism in KGC and the target concerns missing macroeconomic indicators and identification. This is a generic future-work pattern without a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

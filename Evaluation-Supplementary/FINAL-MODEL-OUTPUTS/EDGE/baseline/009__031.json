@@ -1,0 +1,114 @@
+{
+  "run_id": "800288b69d40",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.6023,
+  "edge_token_in": 8504,
+  "edge_token_out": 3498,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns using Google Classroom to develop university students' physics problem-solving skills in parabolic motion, whereas the target concerns threshold calibration for cold-start knowledge-graph completion. They share no substantive research domain, task, data object, or technical problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "reasoning": "The source addresses virtual physics education and student learning; the target addresses knowledge-graph prediction and score classification. The topics are unrelated, so there is no substantive convergence or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "reasoning": "The source uses a classroom quasi-experiment and questionnaires to assess student problem-solving, while the target uses active sampling, classifiers, and threshold estimation for knowledge-graph scores. Any shared empirical or quantitative character is generic and does not establish a methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Thus, the study responds to a documented instructional and skills-related shortfall in the target program.",
+      "target": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "reasoning": "Both narratives identify a problem or shortfall, but the source gap is educational and skill-related whereas the target gap is knowledge-graph calibration under annotation constraints. This is only a generic problem-framing similarity, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "target": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "reasoning": "The source aims to improve students' physics problem-solving through Google Classroom; the target aims to calibrate knowledge-graph embedding thresholds through ACTC. The improvement and evaluation language is generic and the objectives are otherwise unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

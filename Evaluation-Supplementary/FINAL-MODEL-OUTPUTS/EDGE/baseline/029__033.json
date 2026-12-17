@@ -1,0 +1,114 @@
+{
+  "run_id": "636145bf7f74",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "029.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.3225,
+  "edge_token_in": 7988,
+  "edge_token_out": 3666,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies blockchain technology adoption in the Australian agricultural sector and agricultural supply chains, whereas the target studies cue memory and dynamic retrieval mechanisms for retrieval-augmented generation with large language models. Their technologies, application domains, and research problems do not overlap sufficiently for a substantive scholarly relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture. Despite these advantages, adoption remains limited because of unclear policies, inadequate regulatory and technical frameworks, high implementation costs, perceived risks, and insufficient knowledge. The study frames adoption through TAM, TPB, and TRI, including usefulness, ease of use, attitude, discomfort, and insecurity.",
+      "target": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs. These limitations can produce repetitive, redundant, or low-level information and may restrict the model's ability to retrieve implicit knowledge and generate accurate responses.",
+      "reasoning": "The source concerns agricultural blockchain adoption and its organizational and technology-readiness barriers, while the target concerns information retrieval and memory design for large language models. They do not share a substantive background problem, technology, or application context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector. Participants had to have experience with blockchain deployed in their supply chains, and purposive sampling recruited stakeholders with relevant expertise. Constructs were measured with existing instruments on five-point Likert scales, covering discomfort, insecurity, perceived usefulness, perceived ease of use, attitude, perceived behavioural control, and intention to use.",
+      "target": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder. Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "reasoning": "The source uses a survey-based behavioral adoption model, whereas the target proposes an encoder, filtering, truncation, reranking, and decoder pipeline for retrieval-augmented generation. The methods are unrelated and do not provide methodological support or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce. The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption. It therefore addresses both a contextual gap and an underexamined technology-readiness inhibitor.",
+      "target": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output. Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "reasoning": "The identified gaps concern different literatures: empirical determinants of agricultural blockchain adoption versus memory-pool quality and dynamic retrieval in retrieval-augmented generation. There is no shared gap or direct gap comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector. It sought to clarify drivers and inhibitors of adoption, support improved supply-chain management, and extend theoretical knowledge by integrating the Technology Acceptance Model, Theory of Planned Behaviour, and Technology Readiness Index in a quantitative framework.",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation. Cue memory must be relevant to the input, including indirectly relevant information, while avoiding overlap and providing information gain. The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "reasoning": "The source aims to explain and model blockchain implementation factors in agriculture, while the target aims to improve retrieval memory and generation for large language models. The objectives address distinct technologies and outcomes, with no substantive convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

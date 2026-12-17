@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "019__022",
+  "pair_doc": "019.pdf -> 022.pdf",
+  "source_doc": "019.pdf",
+  "target_doc": "022.pdf",
+  "source_doc_id": "019",
+  "target_doc_id": "022",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source motivates timely remote-sensing crop-yield prediction for farm planning and food-security decisions. Target motivates low-cost high-resolution UAS monitoring of crops and weeds for sustainable farm management. Both place remote imagery in operational crop monitoring, while Source forecasts yield from temporal data and Target separates crop and weed pixels."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source learns spatiotemporal features from multichannel remote-sensing images with dimension reduction and a 3D CNN. Target fine-tunes and compares convolutional segmentation networks on UAS orthomosaics. Both extract crop information from remote imagery through convolutional representation learning, while Source performs yield regression and Target performs three-class semantic segmentation."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies limited labeled data as a constraint on learning crop-yield representations from remote sensing. Target identifies limited labelled remote-sensing images and small training sets as constraints on crop-weed model development. Both expose insufficient supervision for robust remote-image learning, while Source also faces temporal dimensionality and Target faces high-resolution processing and plant overlap."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source seeks county-level soybean-yield regression with dimension-reduced 3D convolution and metric learning. Target seeks pixel-level crop-weed separation by comparing transfer-learned segmentation models. Remote-sensing data are shared, but the research questions, predicted objects, and success criteria are not substantively equivalent."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source recommends more image information, better networks, and adaptation across crops and regions. Target recommends training and testing with more samples and adding crop-geometry constraints. Both call for broader evidence and model refinement to improve agricultural remote-imagery performance, while their transfer targets and proposed architectural cues differ."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Therefore, crop yield estimation based on remote sensing data is fast, timely, and has strong application prospects."
+      ],
+      "target_snippets": [
+        "Recently, unmanned aerial systems (UASs) have become effective platforms for crop and weeds monitoring due to their abilities to hover close to crops and weeds to acquire high-resolution imagery at a low cost."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "Then, we stack the extracted histogram matrix representations into the 3D histogram as the input of the 3D convolutional neural network to learn deep features."
+      ],
+      "target_snippets": [
+        "The U-Net model, which was initially proposed to segment medical images, was ﬁ ne-tuned to classify the CWFID and sugarcane orthomosiac UAS datasets into three classes (background, crops, and weeds) and compared its performance with SegNet, FCN-32s, FCN-16s, FCN-8s and DeepLabv3+ deep learning models to discriminate crop from weed."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Lack of labeled data."
+      ],
+      "target_snippets": [
+        "Study addresses need to compare deep-learning strategies using small optical training data and two open-source benchmark UAS datasets."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [
+        "For additional future work, using more information from the images and looking for a network with better performance to further improve the accuracy of the crop prediction are considered."
+      ],
+      "target_snippets": [
+        "Even though we achieved promising results on ﬁ ne-tuning these pre-trained models using small sample data, they should be trained and tested using more sample data to evaluate their performance further."
+      ]
+    }
+  }
+}

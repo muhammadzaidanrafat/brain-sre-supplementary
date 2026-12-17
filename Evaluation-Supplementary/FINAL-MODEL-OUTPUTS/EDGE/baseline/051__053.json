@@ -1,0 +1,114 @@
+{
+  "run_id": "c258e600ddcc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "051.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 52.2308,
+  "edge_token_in": 8726,
+  "edge_token_out": 7755,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works address computational analysis of technical documents and the data or evaluation challenges that affect document-focused models. The source centers on layout-analysis datasets for scientific articles, while the target centers on domain-specific retrieval and QA evaluation, so the compatibility is thematic rather than task-identical.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The documents share only a broad technical-document setting. The source concerns visual/layout regions in scientific articles, whereas the target concerns semantic retrieval and extraction in domain-specific RAG; neither background establishes a specific convergent or comparative relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source surveys dataset construction and annotation workflows, while the target evaluates chunking and retrieval with token-level metrics and embeddings. Their shared use of computational document-processing workflows is a generic bridge, not a pillar-level methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "unresolved problems in obtaining large, high-quality, and diverse annotated collections",
+      "target": "domain-specific question-answering datasets insufficiently cover long-tail enterprise concepts",
+      "reasoning": "Both gaps identify inadequate data coverage and quality as barriers to robust document-focused systems. The source emphasizes scale, annotation quality, and diversity, while the target emphasizes missing long-tail domain concepts; these are distinct but substantively convergent dataset-coverage limitations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both objectives seek to improve document-related research, but the source inventories and assesses layout-analysis datasets while the target introduces token-aware RAG metrics and synthetic QA generation. This is only a generic improvement goal and does not establish a specific pillar relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source points to realistic document generation, reliable labels, and greater layout variability; the target points to larger corpora, indexing efficiency, and hybrid retrieval approaches. Although both mention extending data or system capability, the directions are too general and technically different to form a specific edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

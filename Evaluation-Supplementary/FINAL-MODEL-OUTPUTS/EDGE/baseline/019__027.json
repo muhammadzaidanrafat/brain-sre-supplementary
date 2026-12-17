@@ -1,0 +1,114 @@
+{
+  "run_id": "d8284afdff1f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "027.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.2107,
+  "edge_token_in": 8372,
+  "edge_token_out": 3582,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses soybean yield prediction from multitemporal remote-sensing imagery using 3D CNNs and metric learning, whereas the target addresses a Green Blockchain traceability platform for the Fontina PDO dairy supply chain. They concern distinct application problems, data, and technical systems, with no substantive cross-document domain alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "target": "Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls.",
+      "reasoning": "Both backgrounds describe benefits of information systems for food-related management, but these are broad, generic motivations rather than a substantive shared research context. Crop-yield forecasting from remote sensing and dairy-chain traceability address different objects, stakeholders, and operational needs.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking.",
+      "target": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group.",
+      "reasoning": "The source develops a 3D deep-learning prediction pipeline over remote-sensing data, while the target gathers organizational and platform requirements through qualitative field methods. The methods do not converge or form a meaningful comparison for this pair.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms.",
+      "target": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials.",
+      "reasoning": "Both gaps criticize limitations in prior approaches, but the limitations concern unrelated technical and application domains: crop-yield representation learning versus dairy supply-chain traceability architecture. The shared gap format is not sufficient evidence of convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "target": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain.",
+      "reasoning": "The objectives target different outputs and problems. The source predicts soybean yield using remote sensing and metric learning; the target implements a blockchain traceability platform for dairy production. Neither objective supports, extends, or directly compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

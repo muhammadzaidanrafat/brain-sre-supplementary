@@ -1,0 +1,114 @@
+{
+  "run_id": "9c35c6df8f7f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.4569,
+  "edge_token_in": 8708,
+  "edge_token_out": 5253,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Kahoot-supported Informatics instruction and student learning outcomes in a vocational school, whereas the target studies multilingual retrieval-augmented generation for open-domain question answering. They address different research domains, tasks, populations, technologies, and outcome measures.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. The introduction attributes this condition to monotonous learning and conventional PowerPoint-based instruction, which reduce students' interest and engagement. It also presents digital technology and game-based platforms as opportunities to increase access, interactivity, enjoyment, participation, and the quality of learning and assessment.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "The source concerns low student engagement and Informatics learning outcomes addressed with a game-based classroom application. The target concerns multilingual knowledge access and factuality in RAG systems. Their backgrounds do not share a substantive problem, population, or research context; the broad mention of digital technology is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design. Participants were Accounting students at SMKN 1 Singingi Hilir, with XI AKT 1 serving as the experimental class and XI AKT 2 as the control class; each class had 25 students. A 30-item multiple-choice Informatics test was administered before and after instruction. Validity, reliability, normality, homogeneity, hypothesis testing, N-Gain, and effect size analyses were conducted.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "Both papers use empirical comparative evaluation, but the source uses a classroom quasi-experiment with student pretests, posttests, and effect-size analysis, while the target benchmarks an mRAG pipeline across languages, datasets, components, and retrieval settings. This superficial methodological similarity does not create a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest. Although prior studies had examined Kahoot in thematic, physics, mathematics, and evaluation contexts, the authors address its effectiveness specifically for Informatics learning among Accounting students at this vocational school.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "The source gap is a context-specific instructional and learning-outcome problem involving Kahoot in vocational Informatics education. The target gap is insufficient multilingual evaluation and weaknesses in multilingual RAG components. These gaps are unrelated and provide no convergent or comparative support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. It compared students receiving Kahoot-supported instruction with a control class using conventional media, assessing differences in posttest performance, learning gains, and the magnitude of Kahoot's effect through inferential statistical procedures, N-Gain scores, and effect-size analysis.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The objectives evaluate different technologies for different purposes: the source tests Kahoot's effect on student Informatics achievement, while the target develops and evaluates multilingual RAG for knowledge-intensive question answering. The shared idea of measuring gains from a technology is too generic to establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

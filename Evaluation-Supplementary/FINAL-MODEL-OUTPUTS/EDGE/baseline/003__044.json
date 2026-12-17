@@ -1,0 +1,114 @@
+{
+  "run_id": "456820393607",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.2918,
+  "edge_token_in": 8465,
+  "edge_token_out": 4335,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns visual versus audiovisual instructional media and cognitive styles in Indonesian vocational electronics education, whereas the target concerns multilingual retrieval-augmented generation systems, multilingual QA, and language-aware retrieval and evaluation. They do not share a substantive research domain or problem context.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes. In electronics instruction at SMK Swa Bina Karya, learning relied mainly on PowerPoint and textbooks, with limited use of attractive and varied media. Because students differ in how they receive and organize information, teachers need strategies aligned with these cognitive characteristics.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "Both backgrounds generally discuss improving how information is delivered or used, but the source is about classroom media and student cognitive styles in electronics education, while the target is about multilingual information retrieval and generation with large language models. The overlap is only a generic concern with information and outcomes, not a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure. From three classes of eleventh-grade students, two classes were selected through random sampling: a control class using visual media and an experimental class using audiovisual media. Cognitive style was measured with the GEFT, while learning outcomes were assessed using a valid and reliable 15-item test. Data were analyzed using two-way ANOVA.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "Both studies use empirical comparisons and outcome measures, but their methods investigate different objects: classroom interventions and cognitive-style groups versus multilingual retrieval, reranking, generation, and QA evaluation. Shared experimental structure is a generic methodological resemblance and does not establish a cross-document methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education. Although prior research had examined learning media and learning or cognitive styles, the authors identified a need to compare visual and audiovisual instruction while examining field-dependent and field-independent students within the same factorial investigation.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "Each paper identifies limitations in prior work and proposes a more focused investigation, but the source gap concerns educational media and cognitive-style factors, whereas the target gap concerns multilingual RAG components and evaluation. The shared gap structure is generic and provides no substantive support or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style. Specifically, it compared visual with audiovisual instruction and field-dependent with field-independent students in electronics learning.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The objectives address different research questions, variables, interventions, and outcomes. The source compares educational media and cognitive styles in electronics learning; the target evaluates multilingual RAG configurations and QA performance. There is no meaningful convergence or comparison beyond the generic fact that both studies evaluate alternatives.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

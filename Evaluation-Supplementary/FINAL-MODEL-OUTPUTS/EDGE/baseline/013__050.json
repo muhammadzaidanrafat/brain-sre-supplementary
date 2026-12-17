@@ -1,0 +1,114 @@
+{
+  "run_id": "8406d72430f2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.5085,
+  "edge_token_in": 8516,
+  "edge_token_out": 4470,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns XMind-supported Mind Mapping for Network Systems Administration learning outcomes in vocational education, whereas the target concerns retrieval techniques for Retrieval-Augmented Generation and Large Language Models. Their subject domains, research objects, and outcomes are unrelated, so no meaningful cross-document pillar relation is supported.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "Both backgrounds describe problems and evaluate techniques, but the source addresses student learning and classroom instruction while the target addresses information retrieval and LLM generation. The shared high-level structure is generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The methodologies are both empirical and comparative, but they use different populations, interventions, experimental designs, and outcome measures. This is only a generic methodological resemblance, not a meaningful cross-domain methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "reasoning": "The source identifies a local instructional deficiency in vocational education, while the target identifies a literature gap in comparative RAG evaluation. The gaps concern unrelated problems and cannot support a substantive relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "Both objectives compare techniques and measure effects, but the source evaluates an instructional intervention on student achievement and the target evaluates retrieval interventions in RAG systems. The shared comparative objective is generic and does not create a meaningful relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

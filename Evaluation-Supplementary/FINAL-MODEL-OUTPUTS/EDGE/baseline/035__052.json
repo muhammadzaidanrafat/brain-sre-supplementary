@@ -1,0 +1,114 @@
+{
+  "run_id": "536c2c8c2169",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.218,
+  "edge_token_in": 8492,
+  "edge_token_out": 3849,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study NLP systems that use learned representations and retrieval to improve downstream language-processing tasks, but they address different primary problems: knowledge-graph construction versus dense retrieval granularity for open-domain question answering.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "The papers are broadly situated in NLP and retrieval-supported information access, but their background problems are distinct and the shared framing is too general to establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "target": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "Both methodologies use retrieval to supply information to an NLP system, but the source retrieves schema-related candidates for knowledge-graph extraction while the target compares dense retrievers and indexing units for open-domain QA. The overlap is a meaningful methodological convergence, not merely a generic NLP reference.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied.",
+      "reasoning": "Both identify limitations in prior NLP system design, but the source concerns schema dependence in knowledge-graph construction and the target concerns retrieval-unit selection. There is no specific shared gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "Both seek improved flexibility and quality in NLP pipelines, but the source targets schema-independent canonical triplet construction and the target targets inference-time retrieval granularity and QA evidence. The shared goal is too broad to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

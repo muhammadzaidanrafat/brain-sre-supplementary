@@ -1,0 +1,114 @@
+{
+  "run_id": "29b651bbe42c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.4589,
+  "edge_token_in": 8651,
+  "edge_token_out": 4950,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works concern computational analysis of scientific publications and address practical limitations of scholarly data, but they study different tasks: citation-intent classification versus document-layout datasets and annotation.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results. Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval. Existing approaches commonly depend on citation-context text and expert-labeled data, limiting applicability when full text is unavailable and making large-scale annotation costly.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The source concerns the meaning and classification of citations, while the target concerns visual and structural regions in article documents. Their shared reference to scientific articles and annotation or access constraints is too general to establish a substantive background relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links. Publications are represented by normalized in-degree and out-degree features for citations and intent types. The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "The source develops and evaluates a graph-based citation link-prediction model. The target surveys layout-analysis datasets, annotation procedures, data formats, and representative methods. These methodologies do not share a specific technique or directly inform one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible. The original SciCite resource is sentence-oriented and does not represent broader relational connections. The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "Both gaps mention limitations involving document access, annotation, structured sources, and error propagation, but the source seeks text-free citation-intent prediction and the target seeks robust, diverse layout datasets. The overlap is a broad data-creation constraint rather than a task-specific convergent gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph. It extends SciCite with Semantic Scholar multi-hop neighborhoods, develops an adaptable model for both transductive and inductive evaluation, and tests whether relational patterns can approach text-based performance. The reported aim is to provide a scalable alternative when citation-context text is unavailable.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The objectives address different prediction and analysis tasks, representations, and outputs. The source proposes citation-intent link prediction, whereas the target inventories and evaluates layout-analysis datasets; neither objective materially supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors leave larger-scale experiments on the extracted two-hop graph for future work. They also identify multi-label citation-intent prediction as an open direction, since the present formulation treats links as multi-class and represents multi-intent links as separate samples. Finally, they suggest combining graph-based and NLP-based methods, while noting that temporal information and further analysis remain possible research avenues.",
+      "target": "The paper discusses open problems and challenges for strengthening datasets that support layout analysis of scientific articles. The supplied text points toward improving annotation approaches, increasing dataset variability, and developing document-generation methods that produce realistic layouts and content with reliable labels. It also highlights the need to address difficult regions, including tables and graphical illustrations, and to improve understanding of articles with non-common styles and layouts.",
+      "reasoning": "The future-work directions are task-specific: the source focuses on citation-intent modeling, graph scale, multi-label prediction, and graph–NLP combination, while the target focuses on layout-dataset annotation, realistic generation, variability, and difficult document regions. There is no substantive shared direction.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

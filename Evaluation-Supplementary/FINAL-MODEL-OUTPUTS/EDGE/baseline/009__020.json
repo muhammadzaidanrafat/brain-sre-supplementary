@@ -1,0 +1,114 @@
+{
+  "run_id": "ebfd56e8c004",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "020.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.2969,
+  "edge_token_in": 8528,
+  "edge_token_out": 4356,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Google Classroom, virtual physics instruction, and student problem-solving in parabolic motion; the target concerns UAV RGB/multispectral imagery and corn leaf-nitrogen estimation. Their research domains, objects, and intended contributions do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills. The introduction states that conventional face-to-face learning did not sufficiently engage students and that a learning medium was needed to support active knowledge construction without spatial or temporal limits. The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "reasoning": "The narratives address unrelated problems: online physics learning and student problem-solving versus agricultural nitrogen monitoring with UAV imagery. Any shared emphasis on improving effectiveness or overcoming conventional limitations is generic and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Conducted from January to August 2019 at STMIK STIKOM Indonesia, the study used a quasi-experimental design with an intact class rather than randomly selected participants. Data comprised students' work on parabolic-motion problems and closed questionnaires delivered online. Analysis was primarily qualitative and descriptive, supported by quantitative data, and examined problem-solving development and Google Classroom's effectiveness through pre-research, treatment, written-test evaluation, and questionnaire stages.",
+      "target": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "reasoning": "Both are empirical studies with multiple analysis stages, but the source uses classroom intervention and questionnaires while the target uses field plots, UAV imagery, feature selection, and regression. This is only a generic methodological resemblance and not a substantive methodological relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks, and they reported little interest in material they considered difficult. The introduction also frames the need for learning that is accessible anytime and anywhere, while the research question asks whether students' problem-solving skills develop through the kinematics topic. Thus, the study responds to a documented instructional and skills-related shortfall in the target program.",
+      "target": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "reasoning": "The identified gaps concern different fields, populations, variables, and unresolved questions: physics learning and problem-solving development versus multisensor crop-nitrogen estimation. Neither gap directly informs or complements the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom. It also aimed to test the effectiveness of Google Classroom in teaching parabolic-motion material. The stated purpose was consequently both developmental—improving students' use of problem-solving processes—and evaluative—determining whether the platform effectively supported physics learning.",
+      "target": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "reasoning": "The objectives target entirely different outcomes and technologies: student skill development and virtual physics instruction versus a spectral index and remote-sensing estimation of crop nitrogen. There is no convergent or comparative objective relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

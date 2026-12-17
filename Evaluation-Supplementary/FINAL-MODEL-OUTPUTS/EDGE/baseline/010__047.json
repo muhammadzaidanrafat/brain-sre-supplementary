@@ -1,0 +1,114 @@
+{
+  "run_id": "7ee57cea61c1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "010.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 54.8905,
+  "edge_token_in": 8045,
+  "edge_token_out": 3720,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Discord-supported online teaching and student learning outcomes in a Computer course, whereas the target concerns retrieval-augmented language models for scientific literature synthesis and citation-grounded evaluation. They do not share a substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The shift to online learning during the pandemic created challenges for lecturers, including limited familiarity with digital learning tools, reduced interaction when explaining course material, inefficient use of time, and student boredom. The study presents Discord as an alternative online-learning platform because it supports real-time text, voice, and video communication and provides features that can facilitate interaction and collaboration.",
+      "target": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions. Large language models can assist but are constrained by hallucinations, outdated pre-training data, limited attribution and weak coverage. Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "reasoning": "The source addresses challenges and affordances of an online classroom communication platform, while the target addresses literature growth and limitations of language-model-based scientific synthesis. Both mention digital tools and limitations at a very general level, but there is no substantive shared background problem or context.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a non-randomized pre-test–post-test control-group design. The study involved 40 students divided into an experimental group taught using Discord and a control group taught using WhatsApp. Data were collected through tests and questionnaires and analyzed with instrument testing, Kolmogorov–Smirnov normality testing, homogeneity testing, Wilcoxon testing, Mann–Whitney U testing, and Spearman correlation analysis using SPSS 23.0.",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation. The datastore contains 45 million open-access papers and 236 million passage embeddings. The system generates citation-backed responses and iteratively refines them. The authors evaluated trained and proprietary models on ScholarQABench, using automatic measures and expert assessments of coverage, coherence, writing quality, factual correctness, usefulness and citation accuracy.",
+      "reasoning": "The source uses a small quasi-experiment comparing teaching platforms and statistical tests, whereas the target develops and benchmarks a retrieval-augmented language-model system. Evaluation in both is not enough to establish a methodological relation because the designs, units of analysis, tasks and measures differ fundamentally.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    },
+    "objective": {
+      "source": "The study aims to explain the influence of the Discord application on students' learning outcomes and learning motivation in online learning for a Computer course. It also examines differences in learning outcomes between students taught through Discord and those taught through WhatsApp, including comparisons among students with high and low learning motivation and the relationship between motivation and learning outcomes.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis. It aims to improve factuality, coverage and citation accuracy through domain-specialized retrieval, reranking and iterative self-feedback, while enabling training without proprietary language models. The work also evaluates performance against open, proprietary and expert-written baselines.",
+      "reasoning": "The source objective is to assess Discord's effect on student outcomes and motivation, while the target objective is to develop and evaluate an open system and benchmark for scientific literature synthesis. The objectives are unrelated beyond the generic fact that both evaluate educational or information technologies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

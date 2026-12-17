@@ -1,0 +1,114 @@
+{
+  "run_id": "50ada5d11715",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.3165,
+  "edge_token_in": 8480,
+  "edge_token_out": 3330,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is a survey of neural methods for scientific document processing, while the target is an empirical economics study of the Belt and Road Initiative's effect on regional total factor productivity. They do not share a substantive research problem, domain, dataset, mechanism, or method that would support a cross-document relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns challenges in processing scientific publications; the target concerns China's economic openness, the BRI, and productivity growth. The shared context of being academic research is only generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source surveys neural architectures and resources for scientific-document-processing tasks. The target uses DEA–Malmquist TFP measurement, difference-in-differences, propensity score matching, and mechanism tests. These methods are unrelated in purpose and technical application; any connection through the generic idea of evaluating research methods is insufficient.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies limitations in processing long, structured, citation-linked, multimodal scientific documents. The target identifies limited evidence on regional TFP effects and causal mechanisms of the BRI. The gaps address different literatures and cannot support convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to synthesize neural approaches for scientific document processing, whereas the target aims to estimate the BRI's causal effect on TFP and test its mechanisms and heterogeneity. The objectives are substantively unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

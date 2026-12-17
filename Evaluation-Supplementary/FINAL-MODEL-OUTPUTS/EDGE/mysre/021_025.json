@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "021_025",
+  "edge_ref_id": "021__025",
+  "pair_doc": "021.pdf -> 025.pdf",
+  "source_doc": "021.pdf",
+  "target_doc": "025.pdf",
+  "resolved_source_doc_id": "021",
+  "resolved_target_doc_id": "025",
+  "source_node_id": "#14:2766854",
+  "target_node_id": "#14:2766872",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 13.33594,
+  "latency_unit": "seconds",
+  "token_in": 3138,
+  "token_out": 684,
+  "edge_token_in": 3138,
+  "edge_token_out": 684,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Operational credibility requires evidence from realistic agricultural practice. Source lacks enough experimental evidence for field-condition images; Target lacks practical benchmark for full-season autonomous management against experienced growers. Boundary differs: weed-image evidence versus integrated greenhouse control benchmark.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.5369010000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30789",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Comparative evaluation tests whether agricultural AI improves on established practice under applied conditions. Source tests GAN augmentation plus agricultural transfer learning against traditional techniques; Target benchmarks remote-production AI using commercial infrastructure. Boundary differs: weed-classification technique performance versus cucumber-production system performance.",
+      "relation_type": "comparison",
+      "confidence": 0.89,
+      "score": 0.5427203199999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38951",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.89
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader training data supports agricultural AI robustness under variable real conditions. Source proposes artificial-image experiments using DeepWeeds under complex real-world conditions; Target calls for robust, generalizable algorithms backed by large, complete datasets covering broad variation. Boundary differs: weed-image generation versus autonomous greenhouse operation.",
+      "relation_type": "convergent",
+      "confidence": 0.91,
+      "score": 0.5956909699999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10272",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.91
+    }
+  }
+}

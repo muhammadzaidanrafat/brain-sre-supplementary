@@ -1,0 +1,53 @@
+{
+  "doc_id": "040",
+  "source_file": "040.pdf",
+  "generated_at": "2026-10-18T20:54:22.484086+00:00",
+  "node": {
+    "title": "Margin-based Parallel Corpus Mining with Multilingual Sentence Embeddings",
+    "abstract": "Machine translation is highly sensitive to the size and quality of the training data, which has led to an increasing interest in collecting and filtering large parallel corpora. In this paper, we propose a new method for this task based on multilingual sentence embeddings. In contrast to previous approaches, which rely on nearest neighbor retrieval with a hard threshold over cosine similarity, our proposed method accounts for the scale inconsistencies of this measure, considering the margin between a given sentence pair and its closest candidates instead. Our experiments show large improvements over existing methods. We outperform the best results on the BUCC mining task and the UN reconstruction task by more than 10 F1 and 30 precision points, respectively. Filtering the EnglishGerman ParaCrawl corpus with our approach, we obtain 31.2 BLEU points on newstest2014, an improvement of more than one point over",
+    "keywords": [
+      "multilingual sentence embeddings",
+      "parallel corpus mining",
+      "margin-based scoring",
+      "cosine similarity",
+      "machine translation"
+    ],
+    "pillars": {
+      "background": "Machine translation depends strongly on training-data size and quality, creating demand for methods that collect and filter large parallel corpora. Existing multilingual-encoder mining retrieves nearest target sentences by cosine similarity and removes pairs below a fixed threshold. However, cosine similarity is not globally consistent across sentences, allowing incorrect alignments to score higher than correct ones and preventing reliable fixed-threshold filtering.",
+      "methodology": "The proposed method scores candidate sentence pairs through a margin between candidate cosine similarity and the average cosine similarity of k nearest neighbors in both language directions. It evaluates absolute, distance, and ratio variants, generates forward, backward, intersection, or maximum-score candidates, then sorts candidates by margin and applies a development-optimized or corpus-size threshold. Experiments use multilingual encoders trained on Europarl v7 and the UN corpus across BUCC, UN reconstruction, and filtered ParaCrawl tasks.",
+      "gap": "Nearest-neighbor mining with fixed cosine-similarity thresholds faces scale inconsistency across sentences: an incorrect alignment can have higher similarity than a correct alignment, while all nearest neighbors may share similarly high values. This limitation makes fixed-threshold filtering unreliable and motivates a score based on the margin between a candidate and its nearest alternatives.",
+      "objective": "",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Machine translation is highly sensitive to the size and quality of the training data, which has led to an increasing interest in collecting and filtering large parallel corpora.",
+        "While this approach has been reported to be competitive , we argue that it suffers from the scale of cosine similarity not being globally consistent across different sentences."
+      ],
+      "methodology": [
+        "We consider the margin between the cosine of a given candidate and the average cosine of its k nearest neighbors in both directions as follows:",
+        "These candidates are then sorted according to their margin scores, and a threshold is applied.",
+        "All experiments use an English/French/Spanish/German multilingual encoder trained on Europarl v7 for 10 epochs."
+      ],
+      "gap": [
+        "For instance, Table 1 shows an example where an incorrectly aligned sentence pair has a larger cosine similarity than a correctly aligned one, thus making it impossible to filter it through a fixed threshold.",
+        "In that case, all four nearest neighbors have equally high values."
+      ],
+      "objective": [],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.86,
+    "dimensions": {
+      "source_grounding": 0.8,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.1
+    },
+    "needs_evolution": false
+  }
+}

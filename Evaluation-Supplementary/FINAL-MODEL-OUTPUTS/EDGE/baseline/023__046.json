@@ -1,0 +1,114 @@
+{
+  "run_id": "720285df9bcd",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.0164,
+  "edge_token_in": 8624,
+  "edge_token_out": 3168,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns experimental reinforcement-learning irrigation control in greenhouse crop production, whereas the target concerns LLM-guided semantic ranking for scientific paper retrieval. They address different application domains, technical problems, evaluation settings, and intended outcomes, with no direct domain-level relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "The source frames sustainable greenhouse irrigation under water scarcity, while the target frames scientific literature search and query interpretation. These are unrelated problem contexts, and neither background establishes a shared application, challenge, or research motivation beyond broad scientific or technical concerns.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.).",
+      "target": "SemRank first builds an offline semantic index for each paper.",
+      "reasoning": "The source evaluates a reinforcement-learning controller using greenhouse sensors, actuators, and irrigation actions. The target constructs a semantic index and combines language-model topic extraction with retrieval scoring. Their methods operate on different data, systems, and outputs, so there is no methodological convergence or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "The source identifies missing experimental evidence for adaptive greenhouse irrigation, including full crop-cycle deployment. The target identifies missing concept-level representation in scientific retrieval. These gaps concern different evidence bases and unresolved limitations, without a shared gap or cross-document support relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "The source seeks water-efficient soil-moisture regulation through adaptive irrigation control. The target seeks more accurate scientific-paper ranking through explicit query concepts. The objectives have different users, performance criteria, inputs, and outputs, so they do not converge and cannot be meaningfully compared.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

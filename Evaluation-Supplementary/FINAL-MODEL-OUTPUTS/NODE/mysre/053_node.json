@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2852866",
+  "doc_id": "053",
+  "file_name": "053.pdf",
+  "file_hash": "3db2d1de83da0017e5425f77740c047d58cd76de153ab143d4f182c3323c4848",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792499069152,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models",
+      "keywords": [
+        "Chunk Optimization",
+        "Domain-Speciﬁc NLP",
+        "Evaluation Metrics",
+        "Reasoning Models",
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    "pillars": {
+      "background": "Retrieval-Augmented Generation systems support knowledge-intensive tasks in finance, healthcare, and cybersecurity by combining information retrieval with generative capabilities. Specialized applications require precise extraction of financial risk factors from 10-K filings, biomedical entities from research abstracts, and attack patterns from threat reports. Because these concepts occur at sub-document resolution, domain-specific RAG evaluation must account for granular retrieval accuracy and alignment between retrieved text and relevant technical information.",
+      "methodology": "For each query, evaluation compares ground-truth highlight tokens with tokens returned from chunks of a corpus. Recall measures captured highlight content, precision measures relevant content within retrieved chunks, Precision Ω assesses ideal precision under complete highlight retrieval, and Intersection-over-Union measures overlap relative to combined token sets. Together, these token-level metrics evaluate chunk-boundary alignment, irrelevant-text inclusion, missing relevant content, and precision–recall balance in RAG chunking and retrieval.",
+      "gap": "Traditional RAG evaluation relies mainly on document-level metrics such as MRR@k and nDCG, which inadequately represent specialized retrieval at sub-document resolution. Existing approaches fail to quantify trade-offs between information density and retrieval precision, while mismatches between chunk boundaries and semantic concept spans introduce irrelevant content. Domain-specific question-answering datasets also lack long-tail concept coverage, and prior heuristic fragmentation or supervised metric-learning methods did not provide adaptive evaluation grounded in linguistic structure analysis.",
+      "objective": "For domain-specific RAG deployments, study introduces a paradigm combining synthetic data generation with multigranular evaluation metrics. Work targets optimization of retrieval and chunking through token-level performance measurement and reasoning-model-driven synthesis. Instruction-tuned models from DeepSeek-R1 family and Phi-4 generate context-anchored question-answer pairs that preserve document-structure dependencies, enabling evaluation across specialized corpora while directly addressing precision-sensitive retrieval requirements.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 8,
+    "node_parse_latency": 12.52,
+    "time_retrieval": 19.98,
+    "time_llm": 11.12,
+    "time_db": 0.26,
+    "node_extract_latency": 31.1,
+    "total_latency": 46.03,
+    "latency_unit": "seconds",
+    "token_llm_in": 5457,
+    "token_llm_out": 517,
+    "token_embed_in": 362,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 362,
+    "token_in": 5819,
+    "token_out": 517,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

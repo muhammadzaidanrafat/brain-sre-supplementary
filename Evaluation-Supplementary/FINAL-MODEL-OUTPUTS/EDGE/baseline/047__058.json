@@ -1,0 +1,114 @@
+{
+  "run_id": "e4a067da8087",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "047.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.9185,
+  "edge_token_in": 8669,
+  "edge_token_out": 4884,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns retrieval-augmented language models for scientific literature synthesis, whereas the target concerns descriptive cross-country economic measurement of digital infrastructure, FinTech, and AI/ML. They do not share a substantive research domain or a study-specific research relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions. Large language models can assist but are constrained by hallucinations, outdated pre-training data, limited attribution and weak coverage. Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "The source frames scientific-literature growth and language-model limitations; the target frames digital-economy organization through infrastructure, finance, and AI/ML. There is no substantive topical overlap or directional support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation. The datastore contains 45 million open-access papers and 236 million passage embeddings. The system generates citation-backed responses and iteratively refines them. The authors evaluated trained and proprietary models on ScholarQABench, using automatic measures and expert assessments of coverage, coherence, writing quality, factual correctness, usefulness and citation accuracy.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "Both studies describe substantial empirical and evaluation procedures, and both value open or reproducible resources, but their methods address different objects: a retrieval-augmented language system versus an OECD economic panel and fixed-effects analysis. The overlap is only a generic methodological bridge and does not establish a cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models. Evaluation has typically focused on narrow disciplines, single-paper studies or simplified multiple-choice tasks. Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "Both pillars identify fragmentation in prior research and seek broader, more integrated evaluation or measurement. This is a generic scholarly-gap pattern, not evidence that either document supports, extends, compares with, or depends on the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis. It aims to improve factuality, coverage and citation accuracy through domain-specialized retrieval, reranking and iterative self-feedback, while enabling training without proprietary language models. The work also evaluates performance against open, proprietary and expert-written baselines.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source introduces an open literature-synthesis system and benchmark, while the target measures associations among economic and digital-economy constructs. Their shared use of open frameworks and comparative evaluation is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

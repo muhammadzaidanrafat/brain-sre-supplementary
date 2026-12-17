@@ -1,0 +1,114 @@
+{
+  "run_id": "73ae429216ca",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.0321,
+  "edge_token_in": 8558,
+  "edge_token_out": 4881,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern artificial intelligence or deep-learning technologies, but they address different application levels: image-based precision agriculture versus enterprise AI adoption and policy across EU countries.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven. The study identifies expertise shortages, high costs, infrastructure needs, regulatory uncertainty, data-protection risks, and workforce effects as central challenges. It also notes a persistent gap between leading and lagging EU countries and growing dependence on externally developed AI solutions.",
+      "reasoning": "The source concerns weed mapping and efficient UAS image processing in precision agriculture, whereas the target concerns enterprise-level AI adoption disparities and policy challenges. Their broad technology context overlaps, but there is no specific background-level convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "target": "The analysis uses Eurostat's annual EU survey on ICT usage and e-commerce in enterprises, examining AI adoption across EU countries during 2021–2024. From 611 collected variables, 136 directly related to AI adoption were selected and processed by year, with missing variables and incomplete country records removed. Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source evaluates supervised image-segmentation architectures on agricultural datasets, while the target applies dimensionality reduction and clustering to enterprise survey data. Both are empirical quantitative studies, but that methodological similarity is only a generic bridge and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI. Such approaches did not adequately measure adoption progress, latent country-level structures, barriers, bias-checking practices, or differences between EU members. This article addresses these limitations through a quantitative, enterprise-level, multi-country analysis using updated Eurostat data for 2021–2024.",
+      "reasoning": "The identified gaps are domain-specific and distinct: crop–weed image separation and remote-sensing data limitations versus shortcomings in country-level enterprise AI-adoption measurement. Neither gap addresses or materially supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024. Its stated objectives are to characterize adoption models and regional disparities; identify country clusters with similar patterns; track changes in technology use, purposes, and adoption rates; determine the main barriers and their dynamics; and formulate differentiated policies that can make adoption more efficient and equitable across the EU.",
+      "reasoning": "The source objective is agricultural image segmentation and localized weed treatment, while the target objective is measurement, clustering, and policy design for enterprise AI adoption across EU countries. They share only a broad AI connection and have no substantive objective-level convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

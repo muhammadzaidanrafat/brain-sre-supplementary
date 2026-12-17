@@ -1,0 +1,114 @@
+{
+  "run_id": "51a68c49f4d4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.6667,
+  "edge_token_in": 8621,
+  "edge_token_out": 7557,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern machine-learning workflows that depend on labeled data and address annotation or label-quality constraints, although their application domains differ substantially: knowledge-graph completion versus scientific-document layout analysis.",
+    "confidence": 0.83
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "The papers introduce different problem settings and prediction objects. Their shared emphasis on machine-learning prediction and annotation constraints is too general to establish a substantive background relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated.",
+      "reasoning": "Both mention manual and automatic annotation, but ACTC is an active calibration algorithm for knowledge-graph scores while the target surveys document-layout datasets and annotation workflows. The overlap is a generic annotation-process bridge, not a substantive methodological connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks.",
+      "reasoning": "Both identify annotation scarcity and cost as unresolved limitations, and both describe weaknesses of relying on limited or imperfect labels. The concrete manifestations differ by application, but the gap-level convergence is substantive rather than merely a shared generic topic.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The source seeks to develop and evaluate a per-relation threshold-calibration method, whereas the target seeks to survey and guide selection and development of document-layout datasets. Their shared concern with annotation is broad and does not align the objectives.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management.",
+      "target": "The paper discusses open problems and challenges for strengthening datasets that support layout analysis of scientific articles. The supplied text points toward improving annotation approaches, increasing dataset variability, and developing document-generation methods that produce realistic layouts and content with reliable labels.",
+      "reasoning": "Both discuss improving the realism or reliability of annotation and labels, but the source focuses on validation realism and knowledge-graph deployment while the target focuses on document-layout datasets, variability, and generation. The overlap remains a broad annotation-quality bridge rather than a specific shared future direction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

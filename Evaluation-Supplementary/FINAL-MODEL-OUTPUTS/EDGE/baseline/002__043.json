@@ -1,0 +1,114 @@
+{
+  "run_id": "7a0bb35ccd17",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.4794,
+  "edge_token_in": 8618,
+  "edge_token_out": 4632,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an empirical comparison of WhatsApp Group and Google Meet for high-school economics learning during COVID-19, while the target is a computer-science paper on zero-shot dense information retrieval using HyDE. They do not share a substantive research domain, task, or methodological objective.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students. At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations. The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification. Existing transfer-learning approaches commonly rely on richly supervised MS-MARCO data, whose availability and licensing cannot always be assumed. The paper therefore studies fully zero-shot retrieval that works out of the box, generalizes across tasks and languages, and does not require relevance supervision or test-corpus training.",
+      "reasoning": "The source concerns online economics education and platform interaction during a pandemic; the target concerns information retrieval without relevance labels. Shared notions such as online systems or difficulty are generic and do not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. Purposive sampling selected 36 students from class XI IPA 6 as the experimental group and 36 from XI IPA 4 as the control group at SMA Negeri 1 Cerme. Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group. Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings. Standard MIPS retrieves the most similar real documents.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student outcome tests and statistical tests, whereas the target specifies a retrieval architecture using language-model generation, contrastive encoding, and MIPS. The methods are unrelated; a generic comparison of methods is not an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform. Several studies reported higher learning outcomes with Google Meet, whereas Fatkurrozi found effectiveness of 80% for WhatsApp Group versus 77% for Google Meet, and other work identified WhatsApp as pedagogically useful. At SMA Negeri 1 Cerme, video conferencing had not been implemented for economics because of internet data costs, parental financial capacity, and connectivity constraints. This local evidence gap motivated a direct comparison.",
+      "target": "Conventional dense retrieval learns query and document encoders in a shared space where inner products capture relevance. Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic. The paper identifies a further limitation in multilingual settings: contrastive encoders can saturate as languages scale, whereas instruction-following language models may be under-trained for lower-resource languages.",
+      "reasoning": "Both pillars describe limitations motivating their respective studies, but the source addresses educational-platform evidence and access constraints while the target addresses retrieval supervision, multilingual representation, and model limitations. There is no shared substantive gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme. Both platforms were used with the same Contextual Teaching and Learning method, allowing the comparison to focus on the learning platform.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages. It introduces Hypothetical Document Embeddings (HyDE), which delegates relevance-pattern generation and instruction understanding to an instruction-following language model, then grounds the resulting representation in the real corpus through an unsupervised contrastive document encoder.",
+      "reasoning": "The source evaluates two learning platforms for economics students, while the target develops a zero-shot dense retrieval system. Their objectives, populations, outputs, and technical domains are distinct, so neither convergence nor comparison is substantive.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

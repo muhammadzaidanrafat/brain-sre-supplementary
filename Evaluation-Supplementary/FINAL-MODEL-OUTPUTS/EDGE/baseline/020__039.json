@@ -1,0 +1,114 @@
+{
+  "run_id": "048b3ec231e5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.7713,
+  "edge_token_in": 8468,
+  "edge_token_out": 2670,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor estimation of corn leaf nitrogen content in agricultural remote sensing, whereas the target concerns a benchmark for scientific literature retrieval and citation recommendation. Their research domains, problems, methods, and objectives do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses crop nitrogen monitoring and fertilizer management; the target addresses scientific literature search and retrieval. There is no substantive shared background beyond generic research motivation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses UAV RGB and multispectral imagery with vegetation-cover estimation, feature selection, and regression, while the target constructs and evaluates a literature-search benchmark using question generation, manual inspection, BM25, dense retrieval, and reranking. These methods are unrelated; shared references to data, evaluation, or machine learning would be generic bridges only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies limited study of combining multispectral vegetation indices with RGB-derived vegetation coverage for corn nitrogen assessment. The target identifies limitations of citation-context benchmarks and the need for realistic, manually examined literature-search questions. The gaps are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to evaluate a coverage-adjusted spectral index for corn leaf nitrogen estimation and multisensor UAV monitoring. The target aims to introduce and assess the LitSearch benchmark for scientific literature retrieval and citation recommendation. The objectives do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

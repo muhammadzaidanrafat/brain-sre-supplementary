@@ -1,0 +1,114 @@
+{
+  "run_id": "5e17cddf5137",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.2793,
+  "edge_token_in": 8855,
+  "edge_token_out": 4869,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses plant disease diagnosis from leaf images using convolutional neural networks, whereas the target surveys Agentic Retrieval-Augmented Generation systems for language-model retrieval, planning, tool use, and autonomous agents. Their research domains, problems, and technical contributions do not materially overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation. Traditional RAG, however, remains constrained by static, linear workflows that limit contextual integration, multi-step reasoning, iterative refinement, and timely handling of complex, real-world queries.",
+      "reasoning": "Both pillars describe limitations of existing approaches and motivate automated systems, but the source concerns agricultural disease diagnosis and image-based inspection while the target concerns language models and retrieval workflows. The shared problem framing is generic and does not establish a substantive research relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs. It also examines applications in healthcare, finance, education, and enterprise document processing, while reviewing agentic patterns and workflow structures.",
+      "reasoning": "The source presents a convolutional image-classification architecture and experiments, while the target presents a survey taxonomy and comparative analysis of retrieval-augmented language-agent architectures. There is no shared method or meaningful methodological complementarity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations. The introduction states that no unified taxonomy organizes these systems along principled design dimensions. Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected. These shortcomings hinder reliable multi-step reasoning, coordination, scalability, and contextual response refinement.",
+      "reasoning": "Both identify shortcomings in existing systems, including scalability and generalizability or adaptability, but the specific gaps are in unrelated technical fields: plant-disease image classification versus agentic retrieval and language reasoning. The overlapping vocabulary is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation. It seeks to explain the evolution of RAG paradigms, organize Agentic RAG architectures through a principled taxonomy, compare design trade-offs, examine practical applications, and distill lessons for system designers and practitioners. It additionally aims to identify open challenges that can guide future research and system development.",
+      "reasoning": "The source objective is to build and evaluate a plant-disease CNN classifier, whereas the target objective is to organize and analyze Agentic RAG architectures and applications. Both seek improved systems, but that broad objective is not a substantive relation between the documents.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

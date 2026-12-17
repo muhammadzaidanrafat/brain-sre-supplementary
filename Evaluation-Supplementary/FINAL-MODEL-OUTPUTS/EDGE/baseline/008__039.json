@@ -1,0 +1,114 @@
+{
+  "run_id": "c3bcdc437e9e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.3262,
+  "edge_token_in": 8429,
+  "edge_token_out": 3432,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian elementary-school JavaScript programming e-learning module, while the target concerns a scientific-literature retrieval benchmark for machine-learning and NLP research. They have no compatible research domain or substantive shared problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "\"limited interest in programming among children\"",
+      "target": "\"Scientific literature search requires systems to identify papers relevant to questions\"",
+      "reasoning": "The source addresses children's programming education; the target addresses scientific literature retrieval. The shared presence of an educational or research context is not a substantive domain connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "\"They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle.\"",
+      "target": "\"Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.\"",
+      "reasoning": "Both studies use computational systems and empirical evaluation, but the source evaluates an elementary programming-learning module and the target evaluates literature-retrieval methods. This is only a generic methodological resemblance and does not establish a cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "\"the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically\"",
+      "target": "\"a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles\"",
+      "reasoning": "The gaps concern different problems: elementary programming instruction versus scientific literature-search benchmarking. Both identify a need, but that rhetorical pattern is generic and provides no substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "\"develop an interactive e-learning learning facility for introducing programming to elementary pupils\"",
+      "target": "\"introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions\"",
+      "reasoning": "The source objective is an elementary programming-learning facility, whereas the target objective is a scientific literature-retrieval benchmark. Both introduce a technical artifact, which is a generic bridge only; their purposes and domains are unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

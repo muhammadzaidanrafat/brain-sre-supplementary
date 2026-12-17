@@ -1,0 +1,50 @@
+{
+  "run_id": "70f92c4cb995",
+  "system": "old_mysre",
+  "source_doc": "045.pdf",
+  "target_doc": "046.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.41,
+  "edge_token_in": 9728,
+  "edge_token_out": 2634,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama berangkat dari kesulitan menerapkan metode neural umum pada pemrosesan literatur ilmiah, khususnya kebutuhan untuk memahami informasi ilmiah secara lebih kontekstual daripada sekadar mencocokkan representasi dokumen secara umum.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' mengidentifikasi keterbatasan model neural dalam menangkap struktur dan makna spesifik dokumen ilmiah, sementara 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' mengatasi bentuk kesenjangan yang lebih khusus, yaitu kegagalan dense retriever dalam mengenali konsep ilmiah yang rinci dan multi-granular serta kerentanan LLM terhadap halusinasi tanpa pengetahuan korpus.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' menempatkan pencarian dan penemuan literatur sebagai tujuan penting pemrosesan dokumen ilmiah, sedangkan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' secara khusus mengembangkan SemRank untuk meningkatkan pencarian dan pemeringkatan artikel melalui pemahaman kueri berbasis konsep ilmiah.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

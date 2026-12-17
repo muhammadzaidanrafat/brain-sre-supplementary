@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2766867",
+  "doc_id": "023",
+  "file_name": "023.pdf",
+  "file_hash": "b436a46c0df1d84e5bb73f7e97e9788e1a0730964c84e66f7f77bb5b713b8dc1",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496658944,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Greenhouse Irrigation Control Based on Reinforcement Learning",
+      "keywords": [
+        "smart farming",
+        "controlled environment agriculture",
+        "advantage actor",
+        "critic",
+        "sensor-based irrigation"
+      ]
+    },
+    "pillars": {
+      "background": "Greenhouse irrigation must support crop productivity while conserving increasingly scarce freshwater resources. Fixed-time and manual schedules can waste water or expose plants to stress because they overlook nonlinear soil-moisture dynamics, climatic variability, crop growth, and sensor noise. Although feedback-based irrigation improves water management, maintaining root-zone moisture between field capacity and maximum allowable depletion remains difficult under stochastic conditions, creating a need for adaptive control.",
+      "methodology": "A 10-week greenhouse experiment evaluated irrigation of jalapeño green pepper, with two weeks for adaptation and eight weeks covering vegetative growth, flowering, and fruit development. Three drip lines applied time-based, on–off, and reinforcement learning control. ECH2O EC-5 sensors measured soil moisture, ESP32 modules handled sensing and actuation, and a Raspberry Pi 4 executed algorithms in Python 3.12. MQTT supported real-time communication among monitoring, climate, and irrigation modules.",
+      "gap": "Reinforcement learning application in greenhouse irrigation remains limited because prior work has focused mainly on climate control, crop management, decision optimization, and simulated or digital-twin environments. Few studies have examined closed-loop irrigation experimentally under realistic greenhouse conditions or across a complete crop cycle. Existing experimental evaluations have been short or scarce, while computational complexity has also constrained practical deployment on low-cost hardware platforms.",
+      "objective": "Within a greenhouse environment, this study investigates automated irrigation control using the advantage actor–critic reinforcement learning algorithm. The controller targets regulation of soil moisture near the maximum allowable depletion threshold while minimizing water consumption without compromising plant health. Its performance is evaluated against two common benchmarks—an on–off closed-loop controller and a time-based open-loop controller—to assess adaptive water management under changing environmental conditions and crop demand.",
+      "futurework": "Following evaluation of the reinforcement learning controller in one greenhouse and one horticultural crop, future research will investigate cross-site and cross-crop transferability. Planned work will assess whether the learned policy structure and state representations generalize effectively to other greenhouse environments and diverse horticultural crops, extending validation beyond the conditions used for jalapeño green pepper cultivation."
+    }
+  },
+  "metrics": {
+    "pages": 18,
+    "node_parse_latency": 5.57,
+    "time_retrieval": 27.71,
+    "time_llm": 14.11,
+    "time_db": 0.1,
+    "node_extract_latency": 41.82,
+    "total_latency": 49.93,
+    "latency_unit": "seconds",
+    "token_llm_in": 6296,
+    "token_llm_out": 635,
+    "token_embed_in": 407,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 407,
+    "token_in": 6703,
+    "token_out": 635,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

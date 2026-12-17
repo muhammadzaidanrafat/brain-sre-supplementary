@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "018_019",
+  "edge_ref_id": "018__019",
+  "pair_doc": "018.pdf -> 019.pdf",
+  "source_doc": "018.pdf",
+  "target_doc": "019.pdf",
+  "resolved_source_doc_id": "018",
+  "resolved_target_doc_id": "019",
+  "source_node_id": "#14:2754586",
+  "target_node_id": "#14:2760717",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 25.86168,
+  "latency_unit": "seconds",
+  "token_in": 3141,
+  "token_out": 1118,
+  "edge_token_in": 3141,
+  "edge_token_out": 1118,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Image-based automation supports timely, lower-cost agricultural assessment when labor-heavy approaches impede action. Source replaces costly, time-consuming remote inspection with digital-leaf diagnosis; Target uses timely, low-cost remote sensing and deep learning where statistical approaches depend on labor. Boundary differs: leaf infection recognition versus yield assessment from environmental and crop observations.",
+      "relation_type": "convergent",
+      "confidence": 0.92,
+      "score": 0.57480967,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38939",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.92
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Limited labeled examples and inadequate feature representation constrain robust agricultural image modeling. Source identifies limited samples and omitted multiscale features for early lesions; Target identifies scarce labeled yield data and weak use of full spatiotemporal, discriminative features. Boundary differs: disease-class and lesion-scale diagnosis versus regional yield modeling across image dimensions and time.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.51595497,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30770",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "CNN feature learning targets stronger agricultural inference by encoding task-relevant variation into useful representations. Source combines multilevel and multiscale extraction to diagnose early leaf disease across class and lesion-scale variation; Target extracts temporal information and constrains fixed-dimensional features to improve yield prediction. Boundary differs: disease diagnosis and computational robustness versus regional yield regression and feature similarity.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.53395104,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38936",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

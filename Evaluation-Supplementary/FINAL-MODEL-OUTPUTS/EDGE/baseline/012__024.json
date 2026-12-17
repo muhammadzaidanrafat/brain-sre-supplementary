@@ -1,0 +1,114 @@
+{
+  "run_id": "5d47e9ce2acd",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "024.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.2287,
+  "edge_token_in": 8495,
+  "edge_token_out": 4569,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns educational media and learning outcomes for junior-secondary Informatics instruction, whereas the target concerns supervised-learning forecasts of greenhouse temperature for smart agriculture. The domains, problems, populations, and applications are unrelated; shared references to technology or data science are only generic overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning. Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration. Computer-system content covers basic concepts, components, operation, and applications in daily life. Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "reasoning": "The source addresses engaging instructional media and student learning in school Informatics, while the target addresses greenhouse microclimate prediction and agricultural management. The general mention of digital technology is not a substantive shared research problem or domain link.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing. The population comprised all seventh-grade classes, while 14 students were sampled and divided into two treatment groups: PowerPoint and Scratch. After treatment, students completed a ten-item multiple-choice test on computer-system material, scored from 0 to 100. Normality was assessed with Shapiro–Wilk, followed by an independent-samples t test because the data were normally distributed.",
+      "target": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "reasoning": "Both studies use empirical data and quantitative analysis, but their methods serve different purposes: a small educational treatment comparison with a student test versus environmental time-series collection and regression forecasting. This is only generic methodological overlap and does not establish a meaningful edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak. Consequently, evidence was lacking on whether these media would benefit junior-secondary or madrasah students in the city. The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "reasoning": "The source identifies a local evidence gap in school teaching media, while the target identifies forecasting and automation gaps in greenhouse agriculture. They do not address the same literature, context, or unresolved problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material. It also sought to determine whether learning outcomes differed between students receiving PowerPoint-based instruction and those receiving Scratch-based instruction. The comparison was conducted among seventh-grade students at MTs Islamiyah Pontianak using an experimental approach and statistical analysis.",
+      "target": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "reasoning": "The objectives are unrelated: the source evaluates two instructional media on student outcomes, whereas the target develops a greenhouse-temperature forecasting model for preventive agricultural control. Any shared use of experiments or technology is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

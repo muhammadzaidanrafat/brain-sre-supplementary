@@ -1,0 +1,114 @@
+{
+  "run_id": "25fac2103647",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.2037,
+  "edge_token_in": 8261,
+  "edge_token_out": 4353,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Google Classroom as a virtual learning environment for developing university students' kinematics problem-solving skills, whereas the target concerns document-level relation extraction, evidence retrieval, and axial attention in NLP. They do not share a substantive research domain or directly comparable problem setting.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills. The introduction states that conventional face-to-face learning did not sufficiently engage students and that a learning medium was needed to support active knowledge construction without spatial or temporal limits. The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset. Global interdependencies among relation triples also matter, because one relation can support inference of another.",
+      "reasoning": "The backgrounds address different fields, populations, and research problems: virtual physics instruction and student problem solving versus NLP relation extraction and evidence-based document reasoning. Any shared notion of support or inference is only a generic conceptual overlap and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Conducted from January to August 2019 at STMIK STIKOM Indonesia, the study used a quasi-experimental design with an intact class rather than randomly selected participants. Data comprised students' work on parabolic-motion problems and closed questionnaires delivered online. Analysis was primarily qualitative and descriptive, supported by quantitative data, and examined problem-solving development and Google Classroom's effectiveness through pre-research, treatment, written-test evaluation, and questionnaire stages.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations. For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence. An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "reasoning": "The source uses a quasi-experiment, student work, questionnaires, and descriptive analysis in physics education, while the target uses a neural architecture, attention mechanisms, evidence supervision, and relation classification for NLP. The methods are neither comparable implementations nor mutually supporting techniques.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks, and they reported little interest in material they considered difficult. The introduction also frames the need for learning that is accessible anytime and anywhere, while the research question asks whether students' problem-solving skills develop through the kinematics topic. Thus, the study responds to a documented instructional and skills-related shortfall in the target program.",
+      "target": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning. Graph-based alternatives may introduce complex operations that impede textual-structure modeling. The paper addresses these limitations by combining evidence-guided attention with axial attention without an extra evidence-prediction network.",
+      "reasoning": "Both pillars describe limitations motivating their respective studies, but the limitations are in unrelated domains and concern different entities, tasks, and technical problems. This is a generic problem-gap pattern rather than a substantive relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom. It also aimed to test the effectiveness of Google Classroom in teaching parabolic-motion material. The stated purpose was consequently both developmental—improving students' use of problem-solving processes—and evaluative—determining whether the platform effectively supported physics learning.",
+      "target": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs. It seeks to improve both relation extraction and evidence prediction on DocRED, using direct guidance of top-k final-layer attention for evidence retrieval and axial attention over an entity-level relation matrix to support relations requiring multiple entity pairs.",
+      "reasoning": "The objectives target distinct outcomes and methods: improving physics learning and student problem-solving with Google Classroom versus improving NLP relation and evidence extraction with EAAGRE. The shared aim of improvement is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

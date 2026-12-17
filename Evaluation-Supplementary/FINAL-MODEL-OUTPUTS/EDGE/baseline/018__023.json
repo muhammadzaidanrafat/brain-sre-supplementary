@@ -1,0 +1,114 @@
+{
+  "run_id": "4538913ef673",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.752,
+  "edge_token_in": 8189,
+  "edge_token_out": 5520,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address agricultural production and use computational methods to improve crop-related operations, but they focus on distinct tasks: plant disease image diagnosis versus greenhouse irrigation control.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "reasoning": "The two backgrounds share only a broad agricultural-production context. One concerns disease diagnosis from leaf images and the other concerns greenhouse water regulation; neither provides specific background support for the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "target": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "reasoning": "The methodologies use different modalities, algorithms, inputs, outputs, and evaluation settings: CNN image classification for disease diagnosis versus reinforcement-learning sensor control for irrigation. Their shared use of computational methods is too generic to establish a substantive comparison or convergence edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "target": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "reasoning": "Both gaps mention computational or practical limitations, but the substantive unresolved problems are unrelated: visual disease-recognition robustness and feature representation versus experimental validation and deployment of irrigation control. The overlap is generic and does not support a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "reasoning": "The objectives both seek improved agricultural outcomes through computational systems, but they optimize different outcomes and operate on different problems: disease classification versus soil-moisture and water-use control. The shared efficiency and robustness language is a generic bridge, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

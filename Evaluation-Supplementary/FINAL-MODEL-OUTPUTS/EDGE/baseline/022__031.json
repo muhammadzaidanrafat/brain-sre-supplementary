@@ -1,0 +1,114 @@
+{
+  "run_id": "415cf7f81da5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.7578,
+  "edge_token_in": 8675,
+  "edge_token_out": 2649,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses deep-learning segmentation of weeds and crops in UAS imagery for precision agriculture, whereas the target addresses threshold calibration for knowledge-graph completion. They do not share a substantive research domain, problem, method, or application.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "reasoning": "The backgrounds concern unrelated application areas and problems; no substantive convergence or meaningful comparison is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "reasoning": "The source evaluates image-segmentation architectures with remote-sensing benchmarks, while the target uses active annotation, classifiers, and threshold estimation for knowledge graphs. The methods are not meaningfully convergent or comparable in the supplied narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses.",
+      "target": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets.",
+      "reasoning": "The identified gaps concern different technical problems: crop–weed image separation versus cold-start calibration of knowledge-graph scores. There is no shared gap or direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "reasoning": "The objectives target unrelated outputs and domains—agricultural image segmentation and knowledge-graph threshold calibration—so neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery.",
+      "target": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation.",
+      "reasoning": "The proposed or acknowledged future directions address unrelated limitations in remote-sensing segmentation and knowledge-graph evaluation. No cross-document relation is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

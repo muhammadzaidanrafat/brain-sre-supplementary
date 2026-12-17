@@ -1,0 +1,114 @@
+{
+  "run_id": "c353dd618cb9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.3418,
+  "edge_token_in": 8396,
+  "edge_token_out": 4179,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses supervised-learning prediction of greenhouse internal temperature for agricultural control, whereas the target addresses citation-function-based main path analysis for scientific knowledge evolution. They share only broad data-driven framing, which is not a substantive domain connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "target": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "reasoning": "The source concerns greenhouse microclimate management and crop outcomes, while the target concerns knowledge diffusion and citation semantics. No substantive background relationship is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "reasoning": "The methods use different data, representations, models, and evaluation purposes: environmental regression for greenhouse temperature versus citation-context classification and network path extraction. Any shared use of data and machine learning is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "reasoning": "The identified limitations concern unrelated problems: forecasting dynamic greenhouse temperatures and extracting semantically coherent citation paths. Neither gap addresses or supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "reasoning": "The source objective is an agricultural temperature-forecasting and control application; the target objective is a scientometric network-analysis method. They have no shared objective or direct methodological extension.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "c977c0278703",
+  "system": "old_mysre",
+  "doc_id": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Dense retrieval telah berhasil digunakan untuk pencarian web, question answering, dan fact verification, tetapi umumnya membutuhkan pembelajaran fungsi embedding query-dokumen dari pasangan yang memiliki label relevansi. Sistem zero-shot tanpa supervisi relevansi masih sulit dikembangkan, sementara dataset besar seperti MS-MARCO tidak selalu tersedia, tidak selalu dapat digunakan untuk kepentingan komersial, dan tidak merepresentasikan semua skenario pencarian nyata. Di sisi lain, language model besar memiliki kemampuan memahami instruksi dan menghasilkan teks untuk tugas yang belum pernah dilihat, sedangkan encoder contrastive mampu mempelajari kemiripan antardokumen tanpa label relevansi. Kondisi ini memotivasi penggabungan kedua kemampuan tersebut melalui dokumen hipotetis.",
+      "methodology": "Metodologi yang digunakan adalah HyDE, yang terdiri atas dua tahap. Pertama, query dan instruksi tugas diberikan kepada language model instruction-following, terutama InstructGPT, untuk menghasilkan satu atau beberapa dokumen hipotetis yang diperkirakan relevan terhadap query. Kedua, dokumen hipotetis tersebut dienkode menggunakan encoder dokumen berbasis pembelajaran contrastive tanpa supervisi, yaitu Contriever atau mContriever. Embedding hasil generasi, biasanya berupa rata-rata beberapa embedding sampel, digunakan untuk mencari dokumen nyata dalam ruang embedding korpus melalui inner product dan indeks pencarian inner-product standar. Evaluasi dilakukan menggunakan BM25, Contriever, mContriever, serta model terlatih seperti DPR, ANCE, dan ContrieverFT pada TREC DL19/DL20, BEIR, dan Mr.Tydi. Penelitian juga membandingkan beberapa language model generatif dan menguji penggunaan HyDE dengan encoder yang telah di-fine-tune.",
+      "gap": "Gap utama yang ditangani adalah belum efektifnya dense retrieval zero-shot ketika tidak tersedia label relevansi. Keterbatasan penelitian meliputi ketergantungan pada kualitas dan ukuran language model instruction-following, kemungkinan dokumen hipotetis mengandung halusinasi atau kesalahan faktual, serta asumsi bahwa query tidak ambigu. Performa multilingual juga masih tertinggal dari encoder yang di-fine-tune, kemungkinan karena bahasa non-Inggris kurang terwakili dalam tahap pretraining dan instruction learning. Encoder contrastive berukuran kecil dapat mengalami saturasi ketika jumlah bahasa bertambah. Selain itu, HyDE masih menunjukkan keunggulan yang tidak seragam pada semua dataset, dan penelitian belum sepenuhnya menjelaskan apakah peningkatan performa berasal dari kemampuan generasi, teknik pelatihan model, atau kualitas instruksi.",
+      "objective": "Tujuan penelitian adalah membangun sistem dense retrieval zero-shot yang efektif, dapat langsung digunakan, mampu menggeneralisasi lintas tugas dan bahasa, serta tidak memerlukan label relevansi, data pelatihan khusus tugas, atau akses ke korpus pengujian selama pelatihan. Penelitian ini juga bertujuan menguji apakah language model instruction-following dapat mengambil alih sebagian pemodelan relevansi melalui pembuatan dokumen hipotetis.",
+      "futurework": "Penulis mengusulkan penelitian lanjutan mengenai query yang ambigu dan keragaman dokumen hipotetis, karena penelitian ini mengasumsikan distribusi embedding query bersifat unimodal. Mereka juga menyarankan pengembangan instruksi yang lebih elaboratif untuk mengatasi under-specification, khususnya pada tugas finansial dan pencarian entitas. Arah lain yang disebutkan adalah generalisasi HyDE ke tugas yang lebih kompleks, seperti multi-hop retrieval, multi-hop question answering, dan conversational search. Secara praktis, sistem dapat dikembangkan secara bertahap: HyDE digunakan ketika log pencarian belum tersedia, kemudian retriever tersupervisi diluncurkan setelah data relevansi terkumpul."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "time_retrieval": 0.0,
+    "time_llm": 17.16,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 17.16,
+    "token_in": 26363,
+    "token_out": 5295,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

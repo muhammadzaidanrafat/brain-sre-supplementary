@@ -1,0 +1,114 @@
+{
+  "run_id": "eabc7d1af5ef",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.5363,
+  "edge_token_in": 8213,
+  "edge_token_out": 2922,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies an Edmodo- and Quizstar-assisted online-learning intervention for electrical-installation students, while the target studies zero-shot topical text classification with language models and the TTC23 benchmark. They do not share a substantive research domain, task, population, or technical problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The introduction reports that engaging, contextual technology-supported instruction can increase motivation, participation, creativity, and learning quality.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set.",
+      "reasoning": "The source concerns technology-supported university instruction and student learning, whereas the target concerns assigning topics to text. The shared presence of technology is only a generic bridge and does not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22).",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "reasoning": "The source uses a controlled educational intervention with student groups and learning assessments; the target builds a multi-dataset NLP benchmark and evaluates language models. The methods, units of analysis, and evaluation procedures are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "The source gap concerns validating an online teaching intervention for a specific university course and student population. The target gap concerns benchmark scale and task-specialized language-model evaluation. These are distinct unresolved problems with no meaningful convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks.",
+      "reasoning": "The source objective evaluates whether a particular online-learning platform combination improves student outcomes. The target objective introduces and uses an NLP benchmark to compare zero-shot language models and fine-tuning transfer. The objectives are not aligned and do not form a comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

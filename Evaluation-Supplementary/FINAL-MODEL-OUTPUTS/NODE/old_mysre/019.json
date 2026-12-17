@@ -1,0 +1,33 @@
+{
+  "run_id": "95802d0afcd2",
+  "system": "old_mysre",
+  "doc_id": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "3D Convolutional Neural Network with Dimension Reduction and Metric Learning for Crop Yield Prediction Based on Remote Sensing Data",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Prediksi hasil panen diperlukan untuk perencanaan budidaya, pengelolaan pertanian, alokasi sumber daya, distribusi bantuan, dan pengambilan keputusan perdagangan. Data penginderaan jauh menawarkan cakupan global, ketersediaan temporal yang tinggi, aksesibilitas, dan biaya yang lebih rendah dibandingkan pengumpulan data statistik lapangan. Meskipun demikian, prediksi berbasis penginderaan jauh masih sulit karena sebagian faktor yang memengaruhi hasil panen tidak dapat diamati langsung, ukuran citra tiap wilayah berbeda, pertumbuhan tanaman bersifat dinamis, dan data hasil panen berlabel relatif terbatas. Metode terdahulu juga belum sepenuhnya memanfaatkan dimensi temporal dan teknik reduksi dimensi. Oleh karena itu, diperlukan pendekatan pembelajaran mendalam yang dapat mengolah data spasiotemporal secara efektif sekaligus membentuk fitur yang sesuai dengan kemiripan hasil panen.",
+      "methodology": "Penelitian menggunakan rangkaian citra multispektral MODIS dengan sembilan kanal, yaitu tujuh kanal reflektansi permukaan dan dua kanal suhu permukaan. Data dikumpulkan 32 kali per tahun pada interval delapan hari dan diproses menggunakan data cropland USDA untuk menghapus piksel nonpertanian. Setiap citra diubah menjadi histogram 32 bin per kanal melalui metode reduksi dimensi berbasis histogram, kemudian seluruh histogram temporal ditumpuk menjadi input berdimensi tiga. Model utama berupa 3D CNN dengan lima lapisan Conv3D dan batch normalization serta dua lapisan fully connected. Metric learning diterapkan melalui triplet constraint: sampel anchor dan positif memiliki hasil panen serupa, sedangkan sampel negatif memiliki hasil panen yang berbeda. Pelatihan menggunakan multitask learning dengan kombinasi mean squared error untuk regresi dan triplet loss untuk embedding fitur. Optimasi dilakukan menggunakan stochastic gradient descent. Eksperimen mencakup data hasil panen kedelai tahun 2010–2021 dari 11 negara bagian Amerika Serikat, dengan validasi temporal bertingkat untuk tahun pengujian 2016–2021. Kinerja diukur menggunakan Root Mean Square Error (RMSE).",
+      "gap": "Penelitian ini masih memiliki keterbatasan cakupan validasi karena hanya berfokus pada hasil panen kedelai tingkat county di 11 negara bagian Amerika Serikat. Perbedaan karakteristik tanaman, kondisi geografis, iklim, dan ketersediaan data dapat membatasi generalisasi metode ke komoditas dan wilayah lain. Data penginderaan jauh juga tidak mencakup seluruh faktor yang memengaruhi hasil panen, sementara data hasil panen berlabel relatif langka, terutama di wilayah berkembang. Selain itu, penggunaan histogram sebagai representasi reduksi dimensi dapat membatasi informasi spasial rinci yang dipertahankan, sehingga masih terdapat ruang untuk mengeksplorasi representasi citra dan arsitektur model yang lebih kaya.",
+      "objective": "Penelitian ini bertujuan mengembangkan metode prediksi hasil panen berbasis data penginderaan jauh yang mampu memanfaatkan informasi spasial dan temporal secara bersamaan, menangani citra dengan ukuran wilayah yang berbeda melalui reduksi dimensi, serta menghasilkan fitur yang lebih diskriminatif menggunakan metric learning. Secara khusus, metode tersebut dievaluasi untuk memprediksi hasil panen kedelai tingkat county di Amerika Serikat dan dibandingkan dengan jaringan CNN, regresi ridge, serta decision tree.",
+      "futurework": "Penelitian lanjutan perlu menyesuaikan model dengan karakteristik tanaman dan wilayah yang berbeda karena metode yang divalidasi pada kedelai di negara bagian utama Amerika Serikat belum tentu langsung berlaku untuk komoditas atau kawasan lain. Penulis juga menyarankan pemanfaatan informasi yang lebih kaya dari citra penginderaan jauh serta pengembangan arsitektur jaringan dengan kinerja yang lebih baik untuk meningkatkan akurasi prediksi. Modifikasi model berdasarkan karakteristik tiap jenis tanaman dan wilayah menjadi salah satu arah pengembangan utama."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "time_retrieval": 0.0,
+    "time_llm": 12.47,
+    "time_db": 0.0,
+    "node_parse_latency": 0.03,
+    "node_extract_latency": 12.47,
+    "token_in": 30830,
+    "token_out": 4962,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

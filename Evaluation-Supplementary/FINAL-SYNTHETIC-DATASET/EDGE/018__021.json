@@ -1,0 +1,72 @@
+{
+  "edge_ref_id": "018__021",
+  "pair_doc": "018.pdf -> 021.pdf",
+  "source_doc": "018.pdf",
+  "target_doc": "021.pdf",
+  "source_doc_id": "018",
+  "target_doc_id": "021",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames crop disease as a cause of yield loss that requires faster automatic recognition from leaf images. Target frames weeds as a major cause of yield loss and notes that agricultural image datasets are small and costly to label. Both motivate automated visual recognition of crop threats, while disease symptoms and weed species are different targets."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source evaluates a CNN disease classifier with fivefold train-test rotations, while Target evaluates GAN configurations repeatedly across random seeds before stratified transfer-learning experiments. Both use repeated held-out evaluation to stabilize agricultural image-model assessment, while Source classifies leaf diseases and Target generates and classifies weed imagery through a two-stage pipeline."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source reports limited samples, class imbalance, class variation, and weak generalization in plant-disease recognition. Target reports insufficient empirical evidence for deep-learning methods on varied field images under real-world conditions. Both identify inadequate diversity and validation of agricultural vision data, while Source includes early disease detection and Target emphasizes complex-background weed imagery."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source proposes PDD-Net with augmentation and transfer learning to improve leaf-disease classification under limited data and class variation. Target evaluates GAN augmentation plus agricultural transfer learning to improve weed identification in real-environment images. Both aim to strengthen plant-threat image classification through learned augmentation and transfer, while their classes and architectures differ."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes boosting and adapting its framework for prediction and feature extraction in broader biological problems. Target proposes improved GAN architectures, new training practices, and additional complex real-world datasets. Both call for stronger models and broader evaluation data to extend agricultural vision performance, while Source emphasizes downstream feature reuse and Target emphasizes synthetic imagery."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Outbreaks of plant diseases impact the condition of crops and reduce their yield, resulting in significant losses ."
+      ],
+      "target_snippets": [
+        "Nowadays, the damage caused by pests such as weeds and insects accounts for about 40% of global yield losses and is expected to increase in the coming years (European Crop Protection (ECPA), 2017)."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "We utilized fivefold cross-validation, where the test set consisted of 20% of the total samples while the leftovers (i.e., 80% data samples) were used for training."
+      ],
+      "target_snippets": [
+        "To reduce the volatility of the experiments, each GAN conﬁguration was evaluated 5 times under different random seeds, and results reported the mean per conﬁguration."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "The literature highlights several research gaps in plant disease recognition using deep learning frameworks, including early stage detection, handling class variation, addressing dataset class imbalances, overcoming limited training data, managing model complexity, and improving scalability and generalizability."
+      ],
+      "target_snippets": [
+        "Although aforementioned research works have evaluated GANs and transfer learning, there is still the need for increasing the experimental results of these deep learningbased techniques into dealing with different images taken on the field under real world conditions."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "A novel CNN-based framework, PDD-Net, is proposed; it incorporates data augmentation techniques and transfer learning to efficiently handle limited data samples and enhance the model-training process."
+      ],
+      "target_snippets": [
+        "A two-stage methodology mixing GANs and transfer learning designed to improve weeds identification in real environment images with complex backgrounds."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "Some challenges must be addressed in future work developing CNN models for plant disease diagnosis, such as (1) utilizing boosting techniques as mentioned in [ 54 ] to improve the prediction performance, and (2) adapting the existing framework to perform predictions and feature extraction, followed by assessing the performance when these features are coupled with machine learning methods for problems in biology and medicine,"
+      ],
+      "target_snippets": [
+        "The use of new GAN-based architectures, besides the implementation of new promising practices in DCGANS, such as the use of noisy labels, will also be examined."
+      ]
+    }
+  }
+}

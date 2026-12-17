@@ -1,0 +1,114 @@
+{
+  "run_id": "677ade447e5e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.8174,
+  "edge_token_in": 8816,
+  "edge_token_out": 5274,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The documents both concern technology and sustainable development, but the source is an experimental agricultural irrigation study while the target is a macro-level econometric study of technological innovation and economic growth in developing countries. The broad thematic overlap does not establish a directly compatible research domain.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development, while identifying education, research and development, skilled human resources, patents, high-technology exports, and scientific publications as relevant dimensions.",
+      "reasoning": "Both backgrounds connect technology with productivity or sustainable development, but the source addresses IoT-enabled water management in maize production and the target addresses national technological innovation and economic growth. The overlap is only a generic technology-and-development bridge, not a substantive shared problem.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test.",
+      "reasoning": "The source uses a controlled field comparison with IoT sensors and irrigation thresholds, whereas the target uses panel macroeconometric time-series procedures and Granger causality. The methods do not converge, provide a comparison, or support an edge beyond the generic fact that both are empirical studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies. They also note that developing countries contribute less to the frontier of global knowledge and face weak technology content, poor education, inappropriate business activity, and governance barriers.",
+      "reasoning": "Both papers identify unresolved research questions, but the source gap concerns crop-specific irrigation scheduling and water efficiency while the target gap concerns macro-level innovation and growth in developing countries. The shared gap structure is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation.",
+      "reasoning": "The objectives both evaluate effects of technology, but they measure different outcomes at different levels: maize yield and irrigation-water efficiency in the source versus national economic growth and causal direction in the target. The general notion that technology can improve productivity is insufficient for convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment.",
+      "target": "The introduction explicitly encourages further research on technological innovation, particularly its relationship with sustainable development and competitiveness. It also calls for intensified research and development to change traditional structures in developing countries and generate new goods.",
+      "reasoning": "The future directions concern different extensions: optimizing drought-stress timing and water productivity for maize versus studying innovation, sustainable development, competitiveness, and structural change in developing economies. Any shared sustainability or technology language is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

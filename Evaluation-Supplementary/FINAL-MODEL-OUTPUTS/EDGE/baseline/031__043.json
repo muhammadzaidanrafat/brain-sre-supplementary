@@ -1,0 +1,114 @@
+{
+  "run_id": "bcb1323973bb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 45.2604,
+  "edge_token_in": 8732,
+  "edge_token_out": 7089,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern machine-learning systems that assign or compare scores using learned representations under limited or absent supervision. Their application domains differ—knowledge-graph completion versus dense retrieval—but the methodological and problem-level overlap is sufficient for comparison.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification. Existing transfer-learning approaches commonly rely on richly supervised MS-MARCO data, whose availability and licensing cannot always be assumed. The paper therefore studies fully zero-shot retrieval that works out of the box, generalizes across tasks and languages, and does not require relevance supervision or test-corpus training.",
+      "reasoning": "Both papers address score-based machine-learning systems in settings where conventional labeled supervision is unavailable or costly. The source focuses on calibrating ranked KGC scores, while the target focuses on retrieving documents without relevance labels; the shared issue is meaningful but remains at a broad problem level.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings. Standard MIPS retrieves the most similar real documents.",
+      "reasoning": "The pipelines are materially different. ACTC actively selects and labels tuples to estimate per-relation decision thresholds, whereas HyDE generates hypothetical documents and uses unsupervised dense document similarity for retrieval. Both use scores and learned representations, but that overlap is too generic to establish a methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic. The paper identifies a further limitation in multilingual settings: contrastive encoders can saturate as languages scale, whereas instruction-following language models may be under-trained for lower-resource languages.",
+      "reasoning": "Both identify conventional supervised or manually labeled approaches as inadequate when labels are unavailable, costly, or not broadly transferable. The specific failure modes differ—per-relation KGC calibration versus query-document representation learning and multilingual transfer—but they converge on the problem of reducing dependence on relevance or calibration labels.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages. It introduces Hypothetical Document Embeddings (HyDE), which delegates relevance-pattern generation and instruction understanding to an instruction-following language model, then grounds the resulting representation in the real corpus through an unsupervised contrastive document encoder.",
+      "reasoning": "Both objectives seek effective score-based behavior while substantially reducing reliance on manually supplied relevance labels. ACTC uses a small selectively annotated set plus automatically labeled data for threshold estimation, while HyDE removes relevance supervision and uses generated documents with an unsupervised encoder. This is a convergent objective at the level of low-supervision learning, not an identical application.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management. The datasets and predictions are biased toward North American cultural backgrounds. The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications.",
+      "target": "The authors leave ambiguous queries and diversity for future work, noting that their formulation estimates an expectation under a unimodal distribution and does not study multiple interpretations. They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search. More broadly, they call for further investigation into whether stronger language understanding can replace explicit numerical relevance modeling.",
+      "reasoning": "The future-work concerns do not materially overlap. The source emphasizes annotation realism, knowledge-graph deployment, cultural bias, and decision safety, whereas the target emphasizes query ambiguity, retrieval diversity, multi-hop and conversational retrieval, and language understanding.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

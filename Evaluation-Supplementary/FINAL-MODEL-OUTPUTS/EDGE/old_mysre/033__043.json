@@ -1,0 +1,48 @@
+{
+  "run_id": "72d2df5a877b",
+  "system": "old_mysre",
+  "source_doc": "033.pdf",
+  "target_doc": "043.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.16,
+  "edge_token_in": 10304,
+  "edge_token_out": 2292,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Precise Zero-Shot Dense Retrieval without Relevance Labels' sama-sama dilatarbelakangi keterbatasan mekanisme retrieval konvensional dalam menemukan informasi yang cukup relevan dan informatif, lalu memanfaatkan kemampuan generatif untuk memperkaya representasi atau memori yang digunakan dalam proses retrieval.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Precise Zero-Shot Dense Retrieval without Relevance Labels' sama-sama bertujuan meningkatkan kualitas retrieval melalui informasi yang dihasilkan model: Cue RAG menghasilkan beberapa cue memory untuk memperkaya memory pool secara dinamis, sedangkan HyDE menghasilkan dokumen hipotetis sebagai representasi query tanpa label relevansi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

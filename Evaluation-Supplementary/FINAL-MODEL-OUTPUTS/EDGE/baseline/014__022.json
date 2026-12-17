@@ -1,0 +1,114 @@
+{
+  "run_id": "9557b9266065",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "014.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.1288,
+  "edge_token_in": 8531,
+  "edge_token_out": 4695,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns e-learning designs for vocational programming education and student learning outcomes, whereas the target concerns deep-learning image segmentation for crop–weed discrimination in precision agriculture. They do not share a substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates programming education within 21st-century demands for communication, collaboration, critical thinking, and creativity. It emphasizes creativity and innovation because programming requires students to construct problem-solving algorithms. In vocational instruction using C++ and Code::Blocks, accuracy, focus, and understanding data types are important, yet assessment has often focused on final products rather than learning processes, potentially encouraging trial-and-error work and weak learning interest.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "Both backgrounds mention practical challenges and the value of improved problem-solving or processing, but these are generic similarities. The source addresses programming pedagogy and student creativity, while the target addresses agricultural remote sensing and weed management; neither substantively supports or compares the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study used a pretest–posttest control-group design with 99 tenth-grade students from three RPL classes at SMK TI Bali Global Denpasar. Classes learned through social-network-based, gamification-based, or content-based e-learning. Learning achievement and creative-thinking skills were measured with validated tests, administered before and after four meetings. Data were analyzed using MANCOVA at the 0.05 significance level.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Each study empirically compares multiple alternatives and evaluates outcomes quantitatively, but the experimental units, interventions, data, measures, and application domains are entirely different. This is only a generic methodological parallel, not a substantive methodological relation between the papers.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction identifies a practical and pedagogical gap in basic programming instruction: evaluation centered on final products does not adequately assess the process and may lead students to solve practical tasks through trial and error without attending to program flow. The study therefore addresses the need for learning media and e-learning designs that can support unrestricted access to material while improving programming achievement and creative thinking.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "Both papers identify shortcomings in existing practice and seek improved approaches, but the source gap is about assessment and e-learning in programming education, while the target gap is about crop–weed image segmentation and remote-sensing datasets. The shared gap structure is generic and does not establish a cross-document edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe differences in programming learning achievement and students' creative-thinking skills among learners using social-network-based e-learning, gamification-based e-learning, and content-based e-learning. More specifically, it examined whether the three e-learning designs produced different outcomes on the two dependent variables, using a quasi-experimental comparison of three instructional groups in a vocational-school setting.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "Both objectives compare alternative approaches to improve a practical outcome, but they concern different interventions, outcomes, populations or datasets, and domains. The parallel is a generic comparison-study pattern and does not support a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

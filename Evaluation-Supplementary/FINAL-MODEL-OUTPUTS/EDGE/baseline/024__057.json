@@ -1,0 +1,114 @@
+{
+  "run_id": "f0eb43b10a15",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 40.7086,
+  "edge_token_in": 8399,
+  "edge_token_out": 5454,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The papers share a broad data-driven artificial-intelligence theme, but their substantive domains differ: the source forecasts greenhouse microclimate temperature for agricultural control, whereas the target analyzes enterprise AI adoption and policy across EU countries. The overlap is too general to establish direct domain compatibility.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven. The study identifies expertise shortages, high costs, infrastructure needs, regulatory uncertainty, data-protection risks, and workforce effects as central challenges.",
+      "reasoning": "Both backgrounds mention artificial intelligence and data-driven technologies, but the source concerns applying them to greenhouse environmental control while the target concerns the uneven organizational and policy adoption of AI in EU enterprises. This is only a generic thematic overlap, not convergence on a shared research problem or a substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The analysis uses Eurostat's annual EU survey on ICT usage and e-commerce in enterprises, examining AI adoption across EU countries during 2021–2024. From 611 collected variables, 136 directly related to AI adoption were selected and processed by year, with missing variables and incomplete country records removed. Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "Both use quantitative data and machine-learning techniques, but they analyze different units, variables, time structures, and outcomes. Greenhouse sensor forecasting with regression is not a meaningful methodological comparison with country-level enterprise-adoption clustering using PCA and K-means; the shared use of data-driven methods is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI. Such approaches did not adequately measure adoption progress, latent country-level structures, barriers, bias-checking practices, or differences between EU members.",
+      "reasoning": "Each paper identifies limitations in prior work, but the source gap is about forecasting dynamic greenhouse temperatures and the target gap is about measuring cross-country enterprise AI adoption. These are parallel rhetorical structures rather than a shared gap or complementary treatment.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024. Its stated objectives are to characterize adoption models and regional disparities; identify country clusters with similar patterns; track changes in technology use, purposes, and adoption rates; determine the main barriers and their dynamics; and formulate differentiated policies that can make adoption more efficient and equitable across the EU.",
+      "reasoning": "The source seeks a greenhouse temperature forecasting model for preventive agricultural control, while the target seeks a descriptive and policy-oriented analysis of enterprise AI adoption across EU countries. The common aim of using data and AI to improve outcomes is too broad to constitute a convergent or comparative edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "ed2111c02b1f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.6166,
+  "edge_token_in": 8717,
+  "edge_token_out": 4638,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Indonesian elementary-school programming instruction and an interactive JavaScript learning module, whereas the target concerns zero-shot dense information retrieval using HyDE and language models. They do not share a substantive research domain, task, dataset, or technical problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification. Existing transfer-learning approaches commonly rely on richly supervised MS-MARCO data, whose availability and licensing cannot always be assumed. The paper therefore studies fully zero-shot retrieval that works out of the box, generalizes across tasks and languages, and does not require relevance supervision or test-corpus training.",
+      "reasoning": "Both backgrounds describe a motivation and a limitation, but the source addresses elementary programming education while the target addresses information retrieval without relevance labels. The overlap is only a generic research-background structure and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings. Standard MIPS retrieves the most similar real documents.",
+      "reasoning": "The studies use different methods for different purposes: the source develops and tests an educational module with pupils, while the target generates hypothetical documents and performs dense retrieval. A shared use of experiments or computational tools is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Conventional dense retrieval learns query and document encoders in a shared space where inner products capture relevance. Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic. The paper identifies a further limitation in multilingual settings: contrastive encoders can saturate as languages scale, whereas instruction-following language models may be under-trained for lower-resource languages.",
+      "reasoning": "The gaps concern unrelated deficiencies: access and pedagogy for elementary programming in the source versus unsupervised dense retrieval and multilingual representation learning in the target. No substantive gap correspondence is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages. It introduces Hypothetical Document Embeddings (HyDE), which delegates relevance-pattern generation and instruction understanding to an instruction-following language model, then grounds the resulting representation in the real corpus through an unsupervised contrastive document encoder.",
+      "reasoning": "The objectives target different outcomes and systems: elementary programming learning in the source and zero-shot document retrieval in the target. Neither objective supports, compares with, or otherwise substantively relates to the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that the e-learning module is highly promising for further development and could eventually be used in regular learning. They do not report a detailed future research program, but the experimental findings indicate that subsequent development should address the limited strength of interest gains and shortcomings in tutoring support. Further refinement and testing would therefore be needed before routine classroom adoption.",
+      "target": "The authors leave ambiguous queries and diversity for future work, noting that their formulation estimates an expectation under a unimodal distribution and does not study multiple interpretations. They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search. More broadly, they call for further investigation into whether stronger language understanding can replace explicit numerical relevance modeling.",
+      "reasoning": "The future work concerns refinement and deployment of an elementary programming-learning module in the source, versus ambiguity, diversity, and advanced retrieval applications in the target. These agendas are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "a439f22d091d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.573,
+  "edge_token_in": 8231,
+  "edge_token_out": 2838,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns experimental greenhouse irrigation control using reinforcement learning, whereas the target concerns retrieval-augmented language models for scientific literature synthesis. They do not share a substantive research domain, problem setting, or evaluated application; superficial overlap in adaptive/learning methods is generic.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production.",
+      "target": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions.",
+      "reasoning": "The backgrounds identify different problems: resource-efficient greenhouse irrigation versus information overload and evidence synthesis. Any similarity is only the generic idea that a difficult problem motivates improved methods.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.).",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation.",
+      "reasoning": "Both use adaptive computational methods, but the source controls irrigation in a greenhouse and the target retrieves and synthesizes scientific literature. The shared methodological abstraction is generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle.",
+      "target": "Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "reasoning": "The identified gaps concern unrelated evidence deficits: real-world agricultural controller trials versus benchmarks and evaluation for literature-synthesis systems. They neither converge nor compare the same research problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "reasoning": "The objectives target different outcomes and systems: irrigation water efficiency and soil-moisture regulation versus open literature synthesis and benchmarking. There is no meaningful convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

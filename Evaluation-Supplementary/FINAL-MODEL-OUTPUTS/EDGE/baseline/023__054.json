@@ -1,0 +1,114 @@
+{
+  "run_id": "121001260421",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.1831,
+  "edge_token_in": 8300,
+  "edge_token_out": 4638,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns experimental reinforcement-learning irrigation control in greenhouse crop production, whereas the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They address different substantive domains, entities, outcomes, and methods, so no meaningful cross-document evidence relation is established.",
+    "confidence": 1.0
+  },
+  "evaluations": {
+    "background": {
+      "source": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "target": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance. Yet inclusion remains uneven, and bank stability is challenged by rising non-performing loans and differing levels of competition. The study situates these developments within debates over whether competition promotes stability or increases fragility, while emphasizing the region's large unbanked population.",
+      "reasoning": "The source addresses sustainable greenhouse irrigation and soil-moisture control; the target addresses digital finance, bank stability, and competition. Although both mention resource or system challenges at a broad level, they have no shared substantive problem, mechanism, or outcome. Broad sustainability or challenge language would be a generic bridge, not an evidentiary relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "target": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators. It constructs a digital financial inclusion index through three-stage principal component analysis of access and usage indicators. Bank stability is measured by non-performing loans and the logarithm of the bank Z-score, while competition is proxied by the Herfindahl–Hirschman Index. Two-step system GMM addresses dynamics and possible endogeneity, with Hansen and serial-correlation tests and static-model robustness checks.",
+      "reasoning": "The source uses an experimental reinforcement-learning controller with sensors and actuators for greenhouse irrigation. The target uses macro-panel financial data, index construction, banking indicators, and system GMM. The methods, data, units of analysis, and estimands are unrelated; there is no methodological convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "target": "Prior research generally reports positive effects of financial inclusion on bank stability, but much of it examines traditional rather than digital inclusion, or focuses on Europe, Asia, ASEAN, Islamic regions, and other contexts. Evidence on bank competition and stability is also conflicting, supporting both competition-stability and competition-fragility views. The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "The source identifies gaps in experimental greenhouse irrigation reinforcement learning and affordable deployment. The target identifies gaps in digital financial inclusion, bank competition, and bank stability research in Sub-Saharan Africa. The gaps do not overlap in topic, evidence base, or research problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020. It develops a regional digital financial inclusion index and estimates the combined relationships using dynamic panel methods. Bank stability is evaluated through both non-performing loans and the bank Z-score, enabling the analysis to assess whether digital inclusion reduces default-related risk and whether competition is associated with greater stability or fragility.",
+      "reasoning": "The source objective evaluates adaptive irrigation control, water use, soil moisture, and plant health. The target objective evaluates digital financial inclusion, bank competition, and banking risk in a regional panel. The objectives have no shared variables, intervention, outcome, or comparison basis.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

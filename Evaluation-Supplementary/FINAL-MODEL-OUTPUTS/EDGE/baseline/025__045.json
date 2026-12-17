@@ -1,0 +1,114 @@
+{
+  "run_id": "557a6bc3fd62",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.2967,
+  "edge_token_in": 8597,
+  "edge_token_out": 4638,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns autonomous greenhouse climate, irrigation, and crop production, while the target concerns scientific document processing and neural methods for scholarly text, citations, and multimodal documents. Their application domains, research problems, and evidence are distinct; the shared use of AI/neural architectures is only generic overlap.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "reasoning": "The backgrounds address different societal needs and application problems. Any similarity is limited to broad problem-solving with computational methods and is not a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs, while KASPRO and INTKAM generated artificial training data and supported yield analysis.",
+      "target": "It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models.",
+      "reasoning": "Both passages mention recurrent/RNN and convolutional/CNN model families, but the source applies them in a greenhouse-control experiment and the target surveys them for scientific document processing. The shared architectures are generic methodological overlap, not a substantive comparison or convergence between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "target": "The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "reasoning": "The gaps concern unrelated data and modeling constraints: greenhouse-control training-data variation versus long, structured, citation-linked, multimodal scientific documents. They do not support a shared research gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit.",
+      "target": "Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions.",
+      "reasoning": "The objectives target different outcomes and objects of study: commercial cucumber production and resource efficiency versus scholarly document-processing methods, resources, and research directions. The verb 'compares' is incidental and does not establish a relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Its stated forward-looking concern is to determine how AI-controlled climate, irrigation, and crop management can be improved, scaled, and made robust under commercial greenhouse constraints at scale.",
+      "target": "future progress should incorporate advances in neural learning to achieve meaningful improvements in scientific document processing and to exploit the field's structural and multimodal characteristics.",
+      "reasoning": "Both passages broadly call for improved AI or neural methods, but they propose advancement in unrelated domains and do not share a specific future research direction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

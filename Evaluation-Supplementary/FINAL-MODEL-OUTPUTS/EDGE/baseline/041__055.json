@@ -1,0 +1,114 @@
+{
+  "run_id": "93d72fbea031",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.376,
+  "edge_token_in": 8348,
+  "edge_token_out": 2958,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses NLP-based text coherence modeling using sentence graphs and graph convolutional networks, while the target studies the causal effect of China's Belt and Road Initiative on regional total factor productivity using econometric panel methods. They share no substantive research domain, construct, mechanism, or task that supports a cross-document edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth.",
+      "reasoning": "The source concerns linguistic coherence and downstream language tasks; the target concerns international economic openness and productivity growth. The contexts and constructs are unrelated, and the shared high-level notion of relationships or effects is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "A two-layer GCN with XLNet document features then performs classification.",
+      "target": "It estimates a difference-in-differences model comparing designated key provinces with other provinces before and after 2014, with controls and propensity score matching–DID robustness analysis.",
+      "reasoning": "The source uses graph construction and neural classification for document coherence, whereas the target uses panel-data causal inference for regional productivity. These methods do not provide methodological convergence or a meaningful comparison under the baseline relation criteria.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "target": "Existing research has mainly examined the BRI's effects on trade, investment, industrial upgrading, innovation, and growth, while rarely evaluating domestic TFP in China's designated key provinces.",
+      "reasoning": "Both excerpts describe limitations in prior literature, but the source gap is about cross-document structural information in NLP and the target gap is about regional causal evidence on economic productivity. This is a generic gap-structure similarity, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach.",
+      "reasoning": "The objectives address different outcomes, data, theories, and application domains: text coherence from document structure versus regional productivity effects from economic openness. Neither objective supports or meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

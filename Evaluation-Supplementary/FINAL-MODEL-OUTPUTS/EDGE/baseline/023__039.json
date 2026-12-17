@@ -1,0 +1,114 @@
+{
+  "run_id": "75ec777906a6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.6017,
+  "edge_token_in": 8189,
+  "edge_token_out": 2676,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns experimental reinforcement-learning control for greenhouse irrigation and water-use efficiency, whereas the target concerns a benchmark for scientific literature retrieval and citation recommendation. They do not share a substantive research domain or task.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses sustainable greenhouse production, irrigation control, soil moisture, and crop-water dynamics. The target addresses scientific literature-search systems and research-question understanding. The only possible overlap is the generic notion of a difficult research problem, which is not substantive evidence of convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source experimentally evaluates an advantage actor–critic controller with sensors, actuators, and greenhouse baselines. The target constructs a question–paper benchmark and evaluates BM25, dense retrieval, and GPT-4o reranking. Both involve empirical evaluation, but that is a generic methodological resemblance and does not connect their specific methods or tasks.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies limited experimental evidence for reinforcement-learning irrigation under realistic, full-cycle greenhouse conditions and deployment constraints. The target identifies limitations of citation-context benchmarks and the need for realistic, manually examined literature-search questions. The gaps concern unrelated domains and cannot substantively support a relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to test adaptive irrigation control for moisture regulation and water savings in greenhouse production. The target aims to introduce and assess a literature-retrieval benchmark for citation recommendation and reranking. Their objectives are unrelated; any shared evaluation language is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

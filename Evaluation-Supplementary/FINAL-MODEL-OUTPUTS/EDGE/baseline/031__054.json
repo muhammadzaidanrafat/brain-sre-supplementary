@@ -1,0 +1,114 @@
+{
+  "run_id": "02eafcbbb605",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.4405,
+  "edge_token_in": 8555,
+  "edge_token_out": 4551,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns active threshold calibration for cold-start knowledge-graph completion, while the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They address different substantive domains with no shared research problem or direct evidence linkage.",
+    "confidence": 1.0
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance. Yet inclusion remains uneven, and bank stability is challenged by rising non-performing loans and differing levels of competition. The study situates these developments within debates over whether competition promotes stability or increases fragility, while emphasizing the region's large unbanked population.",
+      "reasoning": "The source addresses knowledge-graph prediction calibration, whereas the target addresses financial inclusion and banking stability. Their motivating contexts and substantive problems are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators. It constructs a digital financial inclusion index through three-stage principal component analysis of access and usage indicators. Bank stability is measured by non-performing loans and the logarithm of the bank Z-score, while competition is proxied by the Herfindahl–Hirschman Index. Two-step system GMM addresses dynamics and possible endogeneity, with Hansen and serial-correlation tests and static-model robustness checks.",
+      "reasoning": "Both narratives describe quantitative research methods, but the source calibrates knowledge-graph thresholds and the target estimates macro-financial panel relationships. This is only a generic methodological resemblance and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Prior research generally reports positive effects of financial inclusion on bank stability, but much of it examines traditional rather than digital inclusion, or focuses on Europe, Asia, ASEAN, Islamic regions, and other contexts. Evidence on bank competition and stability is also conflicting, supporting both competition-stability and competition-fragility views. The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "The identified gaps concern different literatures, variables, populations, and unresolved questions: KGC calibration under annotation constraints versus digital finance and bank stability in Sub-Saharan Africa.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020. It develops a regional digital financial inclusion index and estimates the combined relationships using dynamic panel methods. Bank stability is evaluated through both non-performing loans and the bank Z-score, enabling the analysis to assess whether digital inclusion reduces default-related risk and whether competition is associated with greater stability or fragility.",
+      "reasoning": "The objectives investigate unrelated phenomena and use different units of analysis: knowledge-graph scoring and threshold calibration versus country-level banking relationships and stability.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

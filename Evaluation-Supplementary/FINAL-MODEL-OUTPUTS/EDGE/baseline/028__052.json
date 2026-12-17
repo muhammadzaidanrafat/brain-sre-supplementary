@@ -1,0 +1,114 @@
+{
+  "run_id": "d414dad07deb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "028.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 45.3734,
+  "edge_token_in": 8414,
+  "edge_token_out": 4383,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain traceability adoption and regulation in agricultural supply chains, whereas the target concerns dense information retrieval granularity for open-domain question answering. Their research domains, problems, and evidence are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing. It emphasizes that effective implementation requires participation by producers, processors, and government agencies.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit. The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance. It introduces propositions as concise, self-contained expressions, each capturing one distinct factoid, to address irrelevant context and missing contextual information.",
+      "reasoning": "The source establishes an agricultural food-safety and blockchain-traceability context, while the target establishes an NLP dense-retrieval and corpus-segmentation context. They do not share a substantive research setting, problem, or background claim.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation. The model specifies benefits, adoption costs, subsidies, penalties, free-riding benefits, regulatory costs, and government utilities. Replicator-dynamic equations describe strategy evolution, and stability analysis identifies evolutionary stable strategies under varying decision conditions.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions. A Propositionizer is trained through two-step distillation: GPT-4 creates paragraph-to-proposition seeds from 42,000 passages, and a Flan-T5-large model is fine-tuned on them. Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "The source uses evolutionary-game mathematical simulation of agricultural stakeholders and government regulation; the target uses corpus preprocessing, propositionizer distillation, dense-retriever benchmarking, and QA evaluation. The methods are not substantively aligned.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members. The study therefore addresses the unresolved problem of promoting coordinated adoption while limiting opportunistic non-participation.",
+      "target": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied. Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references. The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "reasoning": "The source gap concerns strategic coordination, regulation, and free-riding in blockchain traceability adoption. The target gap concerns inference-time retrieval-unit granularity and generalization in open-domain QA. These unresolved problems are distinct and provide no direct support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios. It also seeks to examine the necessity of incentives and penalties and to guide stakeholders and policymakers in advancing transparent, efficient, and sustainable agricultural supply chains.",
+      "target": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering. They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "The source objective is to model and guide coordinated blockchain-traceability adoption through stakeholder incentives, penalties, and evolutionary stability. The target objective is to optimize retrieval granularity and QA performance. Their aims do not overlap in a substantive way.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "e15f7f2a9e24",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.4361,
+  "edge_token_in": 8348,
+  "edge_token_out": 4368,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns gamification-based e-learning and university students' learning interest, while the target concerns remote-sensing and deep-learning methods for county-level soybean yield prediction. They address unrelated application domains and research problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0. It presents gamification as an information-and-communication-technology-based learning approach intended to increase student engagement, motivation, participation, problem-solving, and critical-thinking skills, with Quizizz identified as a commonly used online platform.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "reasoning": "The source addresses higher-education learning media and student engagement; the target addresses agricultural yield prediction from remote sensing. There is no substantive shared background problem or domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students. Data were collected through Google Forms containing open questions. Fifteen questionnaire statements were assessed using a four-point Likert scale, and responses were summarized through arithmetic means and interval-based categories.",
+      "target": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "reasoning": "The source uses a student questionnaire and descriptive summaries, whereas the target uses remote-sensing preprocessing, a 3D CNN, metric learning, and joint regression optimization. The methods are not comparable in a way that establishes a methodological relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although the article reports positive effects of gamification-based e-learning on students' learning interest, it identifies a limitation in the limited number of respondents from the Department of Informatics and Computer Engineering. This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "reasoning": "The source identifies limited respondent coverage in a gamification and education study; the target identifies representation, geographic-similarity, label-distribution, and data-scarcity problems in crop-yield prediction. The gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest. The researchers specifically investigated the application's effectiveness, implementation, ability to make learning less monotonous, effects on student focus and enthusiasm, and usefulness in learning among students in the Department of Informatics and Computer Engineering.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "reasoning": "The source objective evaluates Quizizz and its influence on university students' learning interest; the target objective develops a predictive model for soybean yield. They pursue different outcomes and have no substantive objective-level relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "692df30ad223",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.0761,
+  "edge_token_in": 8699,
+  "edge_token_out": 5670,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers share a broad focus on data-driven artificial intelligence and predictive or automated decision support, but they address substantially different application domains: greenhouse microclimate control versus macroeconomic digitalization and financial technology.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "Both backgrounds invoke AI and digital technologies as enablers of monitoring, prediction, or reorganization, but this is a high-level technology overlap without a shared substantive problem or application.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "Both studies use quantitative empirical analysis, but the source uses supervised regression for greenhouse-temperature forecasting while the target uses composite-index construction and fixed-effects panel estimation. The shared empirical character is only a generic methodological bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks.",
+      "reasoning": "The source identifies a greenhouse forecasting and control gap, whereas the target identifies an integration and measurement gap across digital-economy pillars. The fact that both describe limitations in prior work is generic and does not establish a shared gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes.",
+      "reasoning": "The objectives concern different outcomes and levels of analysis: operational crop-climate control versus cross-country economic measurement. Both use data-driven methods, but that broad similarity is not a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

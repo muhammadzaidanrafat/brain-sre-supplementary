@@ -1,0 +1,114 @@
+{
+  "run_id": "eb17a96eab2b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 38.3034,
+  "edge_token_in": 8411,
+  "edge_token_out": 4827,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns a classroom intervention using XMind mind mapping to improve vocational students' learning outcomes in Network Systems Administration, whereas the target is a survey of neural methods for scientific document processing, including discourse structure, citation networks, and multimodal scientific data. They do not share a substantive research domain, problem, or method.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content. These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "reasoning": "The source describes low achievement and passive classroom participation in vocational education; the target describes challenges in processing scientific publications with neural methods. The problems, populations, and application settings are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models. Across the challenge sections, it compares approaches for identifying and leveraging structure, incorporating related documents, and processing visual and other scientific artifacts, while also collating datasets, tools, and resources.",
+      "reasoning": "The source uses a quasi-experimental classroom design with student testing and statistical comparison, while the target conducts a literature survey of neural architectures and scientific-document resources. There is no methodological convergence or substantive comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "The survey identifies a central mismatch between conventional neural processing and scientific publications. Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code. The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "reasoning": "The source gap is a local shortage of varied instructional media and its effect on vocational learners; the target gap is a technical limitation of neural processing for long, linked, multimodal scientific documents. These are distinct gaps and do not support one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions. Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "reasoning": "The source tests an educational intervention for student outcomes, whereas the target synthesizes neural approaches for scholarly document processing. Their objectives do not converge and are not meaningfully comparable beyond the generic use of learning-related terminology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "9ac2634b7208",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.1937,
+  "edge_token_in": 8360,
+  "edge_token_out": 4461,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern methods for improving or evaluating downstream AI and information-retrieval systems, but they address different artifacts: inconsistent knowledge graphs versus synthetic Q&A benchmarks for enterprise RAG.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The source addresses knowledge-graph data quality and inconsistency, whereas the target addresses synthetic benchmark generation and question realism for enterprise RAG. Their broad downstream-application context is only a generic bridge and does not establish a substantive background relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "The source uses candidate generation, link prediction, semantic and local-context scoring, and graph-constraint validation to correct triples. The target configures categories and prompts an LLM to generate diverse questions from sampled documents. The procedures, inputs, outputs, and validation mechanisms are substantively different; a shared staged-pipeline form is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The source identifies gaps in comprehensive correction of knowledge-graph inconsistencies, while the target identifies gaps in controllability, realism, and diversity of synthetic RAG questions. These are separate problem gaps with no direct complementarity or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "The source aims to correct inconsistent knowledge-graph triples, whereas the target aims to generate and evaluate diverse synthetic Q&A benchmarks for RAG. The objectives do not support one another and do not form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

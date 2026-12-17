@@ -1,0 +1,114 @@
+{
+  "run_id": "b7c1d7c10b58",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.7067,
+  "edge_token_in": 8237,
+  "edge_token_out": 5181,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address NLP systems using language-model-based semantic or topical representations, but one focuses on scientific-paper retrieval and the other on topical text classification. Their tasks differ, yet the shared topic-labeling and LLM-based semantic-processing domain supports a meaningful comparison.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content.",
+      "target": "The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult.",
+      "reasoning": "The papers describe different application tasks, but both motivate LLM-based semantic processing by pointing to limitations of conventional or fixed representations when concepts, categories, or domain needs vary. This is a substantive cross-task comparison rather than direct convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases.",
+      "target": "They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned.",
+      "reasoning": "Both methodologies use topic or label assignment with language-model-related semantic processing, but the source uses classification and LLM selection as components of retrieval while the target compares model families for zero-shot topical classification. The relationship is methodological comparison, not identical procedure.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "Both gaps criticize inadequate handling of task-relevant topical information, but the source addresses representation and corpus grounding in retrieval whereas the target addresses benchmark coverage and task-specific evaluation or specialization. The overlap is meaningful enough for comparison, though not convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "target": "More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "The objectives concern different outputs and evaluation settings: retrieval ranking versus transfer in topical classification. Their shared interest in operating beyond directly annotated or previously seen information is too general to establish a non-generic pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

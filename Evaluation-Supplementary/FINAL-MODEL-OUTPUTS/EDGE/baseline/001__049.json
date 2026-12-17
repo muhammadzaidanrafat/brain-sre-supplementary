@@ -1,0 +1,114 @@
+{
+  "run_id": "18b61d99d742",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.2553,
+  "edge_token_in": 9215,
+  "edge_token_out": 6267,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The source is a visual-programming pedagogy study centered on flipped classrooms, gamification, and self-regulated learning, while the target is a survey of Agentic RAG architectures. The target mentions educational applications, creating a broad contextual overlap, but the narratives provide no direct shared research problem, method, or technology.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience. It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation. Flipped classroom preparation is linked to students' self-regulated learning skills and academic success.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation. Traditional RAG, however, remains constrained by static, linear workflows that limit contextual integration, multi-step reasoning, iterative refinement, and timely handling of complex, real-world queries.",
+      "reasoning": "The source addresses instructional difficulty, gamification, flipped learning, and self-regulated learning; the target addresses LLM and RAG limitations. Their shared emphasis on improving learning or system performance is too generic to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming. The experimental class (46 students) used a flipped classroom with traditional gamification, whereas the control class (46 students) used a flipped classroom without gamification. Self-regulated learning was measured through a questionnaire; 57 items were valid, reliability was 0.902. Data were checked for normality and homogeneity and analyzed with an independent t-test in SPSS 25.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs. It also examines applications in healthcare, finance, education, and enterprise document processing, while reviewing agentic patterns and workflow structures.",
+      "reasoning": "The source uses a quantitative quasi-experiment and questionnaire-based statistical comparison, whereas the target uses an analytical survey, taxonomy, and architectural comparison. The methods are distinct and are not applied to a shared object of study, so this is not a meaningful comparison relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited. Existing findings on student performance were also mixed, and flipped learning did not consistently outperform conventional instruction. The study therefore addressed the underexamined use of traditional, in-class gamification within a flipped visual-programming course, focusing specifically on self-regulated learning.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations. The introduction states that no unified taxonomy organizes these systems along principled design dimensions. Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected. These shortcomings hinder reliable multi-step reasoning, coordination, scalability, and contextual response refinement.",
+      "reasoning": "Both pillars describe limitations in prior work, but the source gap concerns gamified flipped-classroom pedagogy and self-regulated learning, while the target gap concerns Agentic RAG taxonomy and adaptive retrieval control. The common notion of an underexamined area is a generic bridge, not substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification. The researchers also examined students' responses to the gamified flipped-classroom experience. The intervention was intended to support motivation and engagement during visual-programming learning, while testing the reported need for self-regulated learning in successful flipped-classroom participation.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation. It seeks to explain the evolution of RAG paradigms, organize Agentic RAG architectures through a principled taxonomy, compare design trade-offs, examine practical applications, and distill lessons for system designers and practitioners. It additionally aims to identify open challenges that can guide future research and system development.",
+      "reasoning": "The source objective evaluates a gamified flipped-classroom intervention's effect on self-regulated learning; the target objective organizes and analyzes Agentic RAG systems. They pursue different objects, outcomes, and research contributions, with no direct support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors indicate that additional challenges may give more students opportunities to earn rewards, responding to the finding that only some students obtained them. They also identify completion-time differences as a possible explanation for the groups' differing self-regulated-learning scores. Future implementation should therefore consider increasing challenge opportunities and examining how product-deadline arrangements affect self-regulated learning in traditionally gamified flipped classrooms.",
+      "target": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance. Its future direction is to guide the development of more reliable, scalable, and adaptable Agentic RAG systems. These priorities follow from the need to manage autonomous interactions, computational overhead, dynamic workflows, and real-time evidence while preserving contextual precision across complex, multi-domain applications.",
+      "reasoning": "The source proposes more gamification opportunities and study of deadline arrangements in flipped programming instruction; the target proposes research on Agentic RAG evaluation, coordination, memory, efficiency, and governance. Both discuss future improvement, but that is a generic scholarly pattern without a shared technical or educational issue.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "09a8f406b5a1",
+  "system": "old_mysre",
+  "source_doc": "017.pdf",
+  "target_doc": "024.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 4.9,
+  "edge_token_in": 10142,
+  "edge_token_out": 1635,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' dan 'Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions' sama-sama berangkat dari kebutuhan menggantikan pemantauan lingkungan pertanian yang reaktif dengan prediksi berbasis sensor dan pembelajaran mesin, sehingga pengelolaan kondisi tanaman dapat dilakukan secara lebih proaktif.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' bertujuan memprediksi potensi air tanah untuk mendukung penjadwalan irigasi, sedangkan 'Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions' bertujuan memprediksi suhu internal untuk mendukung pengendalian mikroklimat; keduanya menggunakan prediksi kondisi lingkungan pertanian untuk memungkinkan tindakan operasional preventif dan meningkatkan efisiensi sumber daya.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

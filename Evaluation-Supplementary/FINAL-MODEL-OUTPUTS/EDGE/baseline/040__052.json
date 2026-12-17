@@ -1,0 +1,114 @@
+{
+  "run_id": "373eb5fe2016",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 38.4888,
+  "edge_token_in": 8390,
+  "edge_token_out": 5904,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study neural embedding-based retrieval and methods for improving retrieval quality, although the source focuses on bilingual corpus mining and the target focuses on open-domain question answering.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source concerns mining bilingual training pairs for machine translation, whereas the target concerns selecting retrieval units for open-domain QA. Their broad use of retrieval and embeddings is a generic topical connection, not a substantive shared background claim.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions.",
+      "target": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "Both methodologies use learned dense representations and nearest-neighbor retrieval, but they address different retrieval objects and tasks: relative scoring of bilingual sentence pairs versus evaluating retrievers across corpus granularities for QA. This supports a methodological comparison rather than convergence on the same method.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments.",
+      "target": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied.",
+      "reasoning": "Both papers identify a limitation in conventional dense-retrieval practice that can impair selection of useful items, but the source targets globally unreliable similarity thresholds while the target targets fixed or predetermined retrieval granularity. The distinct failure modes make this a comparison edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone.",
+      "target": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "Both objectives seek better retrieval decisions by moving beyond a naive fixed or raw-similarity retrieval setup and using context-sensitive information, but they optimize different applications and mechanisms: neighborhood-relative bitext scoring versus inference-time corpus granularity for QA.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

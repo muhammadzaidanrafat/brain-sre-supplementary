@@ -1,0 +1,114 @@
+{
+  "run_id": "1bbdde73bb60",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.1837,
+  "edge_token_in": 8642,
+  "edge_token_out": 3534,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Kahoot-supported Informatics instruction and student learning outcomes in a vocational-school Accounting cohort, whereas the target studies graph-based citation-intent classification using knowledge graphs and link prediction. They share only broad academic/computational context, with no substantive overlap supporting a citation relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "The source addresses low student achievement and engagement in school Informatics instruction; the target addresses the meanings and analysis of scientific citations. The topics, problems, and intended applications are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design.",
+      "target": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links.",
+      "reasoning": "The source uses a classroom intervention and statistical comparison, while the target constructs a citation knowledge graph and applies graph-based link prediction. These methods do not provide a meaningful methodological convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest.",
+      "target": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The source gap concerns classroom media and learning outcomes in a specific vocational-school setting; the target gap concerns text-free citation-intent classification and prediction for unseen publications. No shared research problem or complementary gap is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMK Negeri 1 Singingi Hilir, Riau.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The source evaluates an educational technology intervention, while the target introduces a graph-based machine-learning method for classifying citation intent. Their objectives are distinct and neither supports, compares with, or extends the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

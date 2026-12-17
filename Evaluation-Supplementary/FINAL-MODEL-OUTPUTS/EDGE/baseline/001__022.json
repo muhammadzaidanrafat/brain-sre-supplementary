@@ -1,0 +1,114 @@
+{
+  "run_id": "09edacc59235",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.3702,
+  "edge_token_in": 8804,
+  "edge_token_out": 5013,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns flipped-classroom gamification and self-regulated learning in visual-programming education, whereas the target concerns deep-learning segmentation of weeds and crops from UAS imagery for precision agriculture. The methodological and high-level problem-solving similarities are generic and do not establish a substantive cross-document relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience. It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation. Flipped classroom preparation is linked to students' self-regulated learning skills and academic success.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "The two backgrounds address unrelated problems, populations, and application domains. Any shared emphasis on difficulty or improvement is generic and does not support a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming. The experimental class (46 students) used a flipped classroom with traditional gamification, whereas the control class (46 students) used a flipped classroom without gamification. Self-regulated learning was measured through a questionnaire; 57 items were valid, reliability was 0.902. Data were checked for normality and homogeneity and analyzed with an independent t-test in SPSS 25.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Both studies use comparative empirical evaluation, but one compares classroom interventions using questionnaire scores and the other compares image-segmentation architectures using benchmark performance metrics. This is only a generic methodological resemblance and not a meaningful relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited. Existing findings on student performance were also mixed, and flipped learning did not consistently outperform conventional instruction. The study therefore addressed the underexamined use of traditional, in-class gamification within a flipped visual-programming course, focusing specifically on self-regulated learning.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "Both narratives identify limitations in prior work and motivate further empirical investigation, but the unresolved gaps concern entirely different subject matter and evidence types. The overlap is a generic research-gap pattern, not a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification. The researchers also examined students' responses to the gamified flipped-classroom experience. The intervention was intended to support motivation and engagement during visual-programming learning, while testing the reported need for self-regulated learning in successful flipped-classroom participation.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "The objectives target different outcomes: learner self-regulation and engagement in a classroom intervention versus automated crop–weed segmentation for agricultural treatment. There is no shared substantive objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors indicate that additional challenges may give more students opportunities to earn rewards, responding to the finding that only some students obtained them. They also identify completion-time differences as a possible explanation for the groups' differing self-regulated-learning scores. Future implementation should therefore consider increasing challenge opportunities and examining how product-deadline arrangements affect self-regulated learning in traditionally gamified flipped classrooms.",
+      "target": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text.",
+      "reasoning": "The proposed future work addresses different domain-specific improvements: classroom reward and deadline arrangements versus multispectral agricultural imagery. The fact that both propose follow-up evaluation is generic and does not create an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

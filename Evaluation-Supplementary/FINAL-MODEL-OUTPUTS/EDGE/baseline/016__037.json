@@ -1,0 +1,114 @@
+{
+  "run_id": "08bc3aedfb28",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.8001,
+  "edge_token_in": 8795,
+  "edge_token_out": 4692,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The Source concerns IoT-based intelligent irrigation scheduling for grain maize, soil moisture, water consumption, and crop yield, whereas the Target concerns synthetic question-and-answer benchmark generation for enterprise RAG evaluation. They address different domains, problems, methods, and outcomes, with no substantive cross-document relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The Source provides an agricultural and irrigation-management background, while the Target provides an information-retrieval benchmark-generation background. They do not share a substantive problem context or research domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "The Source uses field experimentation with irrigation sensors, treatment plots, and statistical crop analysis. The Target uses configurable categorizations and LLM prompting to generate benchmark questions. The procedures and objects of study are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The Source identifies an evidence gap in crop-specific smart irrigation and water-use efficiency. The Target identifies a methodological gap in controllable, diverse synthetic questions for RAG benchmarks. These gaps are not substantively related.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "The Source objective evaluates maize irrigation strategies and agricultural water efficiency. The Target objective develops and evaluates a synthetic Q&A benchmark generator for enterprise RAG systems. No shared objective or comparable research contribution is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment. This recommendation is explicitly linked to the earlier harvest, reduced irrigation consumption, and lower water productivity observed under the tested moisture-stress regime.",
+      "target": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations. The paper focuses on question generation and evaluates question quality and diversity, while answer-generation behavior is not analyzed. Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "reasoning": "The Source future work concerns drought-stress timing and water productivity in maize, while the Target future work concerns evaluating generated answers in RAG benchmarks. The recommendations are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "2fa126be0beb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.0474,
+  "edge_token_in": 8483,
+  "edge_token_out": 4812,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers address different application domains—precision agriculture and topical text classification—but both study machine-learning model evaluation, transfer or fine-tuning, benchmark construction, and performance measurement. They are compatible for methodological comparison, though not for direct task-domain evidence transfer.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set",
+      "reasoning": "The source motivates precision weed mapping and sustainable agriculture, whereas the target motivates topical text classification and reusable zero-shot categorization. Their practical problem settings and substantive motivations do not converge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "reasoning": "Both studies use benchmark datasets to conduct systematic comparisons of multiple machine-learning models, and both incorporate fine-tuning or transfer-oriented evaluation. The shared evaluation methodology is substantive rather than merely the generic claim that experiments were performed, despite the different modalities and task types.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "limited labeled remote-sensing data",
+      "target": "an unmet need for a larger, heterogeneous evaluation",
+      "reasoning": "The source identifies labeled-data scarcity and crop–weed visual ambiguity in remote sensing, while the target identifies insufficient benchmark breadth and the need to test transfer to unseen categories. These are distinct domain-specific research gaps without a sufficiently direct shared problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "reporting a comprehensive comparison of zero-shot language models of different sizes",
+      "reasoning": "Both objectives include comparative model evaluation, but that overlap is a generic feature of empirical machine-learning studies and does not establish a meaningful substantive relation between weed segmentation and zero-shot topical text classification.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

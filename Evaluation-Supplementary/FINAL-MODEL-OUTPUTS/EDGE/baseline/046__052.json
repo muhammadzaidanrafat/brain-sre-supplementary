@@ -1,0 +1,114 @@
+{
+  "run_id": "5a395aea1d53",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.7559,
+  "edge_token_in": 8411,
+  "edge_token_out": 5697,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study information retrieval, specifically dense retrieval and representation or indexing choices that affect ranking and downstream use, although one focuses on scientific-paper search and the other on open-domain question answering.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit. The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance.",
+      "reasoning": "The papers share a broad concern with dense retrieval, but the source focuses on scientific query understanding and corpus grounding whereas the target focuses on the choice of retrieval unit. The overlap is a generic dense-retrieval bridge rather than a specific convergent claim.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions. A Propositionizer is trained through two-step distillation: GPT-4 creates paragraph-to-proposition seeds from 42,000 passages, and a Flan-T5-large model is fine-tuned on them.",
+      "reasoning": "Both methods construct and compare finer-grained indexing units to improve dense retrieval: SemRank uses corpus-grounded topics and key phrases, while Dense X Retrieval uses passages, sentences, and propositions. The mechanisms and data differ, but the methodological convergence is specific to representation and indexing granularity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "target": "Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references.",
+      "reasoning": "Both identify a limitation of coarse or insufficiently structured retrieval representations: the source emphasizes hidden scientific concepts, while the target emphasizes distracting or context-deficient units. These distinct observations converge on the need for more informative fine-grained retrieval units.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations.",
+      "target": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "Both objectives seek to improve an existing dense-retrieval pipeline through a plug-in, inference-time change to the retrieval representation rather than retraining the base retriever or relying on new query annotations. Their target domains and specific units differ, but the objective-level convergence is direct.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

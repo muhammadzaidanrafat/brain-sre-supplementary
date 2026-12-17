@@ -1,0 +1,114 @@
+{
+  "run_id": "96b2c893200e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.4612,
+  "edge_token_in": 8372,
+  "edge_token_out": 5718,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern scientific literature and natural-language processing: the source develops a benchmark for scholarly retrieval, while the target surveys scientific-document processing tasks and methods.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "reasoning": "Both establish scholarly literature discovery and synthesis as a central problem, with the source focusing on realistic search questions and the target presenting it as part of scientific-document processing.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data.",
+      "reasoning": "The documents address scholarly document methods at different levels: the source empirically evaluates retrieval and reranking systems, whereas the target surveys and organizes approaches to scientific-document processing. This is a methodological comparison rather than direct methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Such mentions can be noisy, overly broad, or highly context-dependent, and therefore do not necessarily represent realistic literature-search needs. The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "target": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "reasoning": "Both identify limitations caused by inadequate treatment of full scientific documents and their context. The source emphasizes realistic, whole-article research questions, while the target emphasizes long, structured, citation-linked, multimodal papers.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "It aims to provide a challenging, high-quality testbed for citation recommendation and retrieval systems, and to measure both conventional retrieval and LLM-based reranking.",
+      "target": "Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "reasoning": "Both aim to support the development or evaluation of systems for scholarly document tasks. The source provides a focused retrieval benchmark, while the target provides a broader survey and resource-oriented foundation; these objectives are complementary and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "079fb39f195f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "015.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.0652,
+  "edge_token_in": 8498,
+  "edge_token_out": 4590,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies YouTube as a learning resource and its effects on student motivation and learning outcomes in Database Design education, whereas the target studies graph-based citation-intent classification using knowledge graphs and link prediction. They do not share a substantive research problem, method, or objective that would support a meaningful citation relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the use of information and communication technology in higher education, focusing on YouTube as a learning resource for Database Design. Conventional lectures, textbooks, and PowerPoint materials at the Politeknik Negeri Madiun reportedly contributed to student boredom, low learning motivation, and less-than-optimal achievement. Because students already used YouTube independently and campus ICT infrastructure was adequate, the platform was considered educationally promising.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results. Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval. Existing approaches commonly depend on citation-context text and expert-labeled data, limiting applicability when full text is unavailable and making large-scale annotation costly.",
+      "reasoning": "The source concerns YouTube-mediated education and student learning, while the target concerns citation semantics and graph-based scientific-document analysis. Their backgrounds are substantively unrelated; a shared reference to information technology or research applications would be only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative experimental study involved 60 fourth-semester Accounting Computerization students at Politeknik Negeri Madiun: 30 in a control class and 30 in an experimental class. The control class did not use YouTube, whereas the experimental class used it as a utilization-based learning resource for SQL. Data came from questionnaires and posttests, with motivation assessed descriptively and outcomes analyzed through independent-samples testing and linear regression.",
+      "target": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links. Publications are represented by normalized in-degree and out-degree features for citations and intent types. The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "The source uses a controlled educational intervention, questionnaires, posttests, and regression, whereas the target constructs a citation knowledge graph and evaluates a link-prediction model. The methods do not support or compare with one another in a substantive way.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although YouTube was popular among students and suitable infrastructure was available, its use had not been integrated into the Database Design course as a utilization-based learning resource. The study therefore responds to a local instructional gap: conventional teaching relied mainly on lectures, reference books, and PowerPoint, while the potential relationship among YouTube use, learning motivation, and learning outcomes had not yet been examined systematically in this course.",
+      "target": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible. The original SciCite resource is sentence-oriented and does not represent broader relational connections. The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The source identifies an instructional and course-specific gap concerning YouTube, motivation, and achievement. The target identifies limitations of text-based citation-intent classification and the need for structural prediction. These gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe the learning motivation of students using YouTube as a utilization-based learning resource, determine whether YouTube use affected their learning outcomes, and determine whether motivation among students using YouTube significantly influenced those outcomes. The intervention was conducted in Database Design instruction, specifically SQL material, among fourth-semester Accounting Computerization students at Politeknik Negeri Madiun.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph. It extends SciCite with Semantic Scholar multi-hop neighborhoods, develops an adaptable model for both transductive and inductive evaluation, and tests whether relational patterns can approach text-based performance. The reported aim is to provide a scalable alternative when citation-context text is unavailable.",
+      "reasoning": "The source evaluates YouTube's effects in SQL education, while the target proposes and evaluates a graph-based citation-intent classifier. Neither objective provides meaningful support for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

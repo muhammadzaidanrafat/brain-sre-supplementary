@@ -1,0 +1,114 @@
+{
+  "run_id": "c745fd9d8970",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.0206,
+  "edge_token_in": 8579,
+  "edge_token_out": 3063,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Google Classroom as a virtual learning environment for developing students' physics problem-solving skills in parabolic motion, whereas the target studies causal relationships between technological innovation and economic growth in developing-country economies using macroeconomic panel methods. The shared references to technology and education are too general to establish a substantive scholarly connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries.",
+      "reasoning": "The source concerns technology-mediated physics pedagogy and student learning; the target concerns macroeconomic technological innovation and economic growth. These are different problem domains, and their broad technology-related wording is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM).",
+      "reasoning": "The source uses a classroom quasi-experiment with student work and questionnaires, while the target uses country-level time-series or panel econometric procedures. The methods do not converge or provide a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Thus, the study responds to a documented instructional and skills-related shortfall in the target program.",
+      "target": "The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The source addresses an instructional and student problem-solving deficit; the target addresses an empirical and theoretical gap concerning innovation-growth causality in developing countries. The gaps are unrelated at the substantive level.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018.",
+      "reasoning": "The objectives target different outcomes, populations, and analytical levels: student physics skills and platform effectiveness versus national economic growth and technological innovation. No convergent or comparative relation is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

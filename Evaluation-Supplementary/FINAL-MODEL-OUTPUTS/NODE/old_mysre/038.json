@@ -1,0 +1,33 @@
+{
+  "run_id": "99a4af53f3e5",
+  "system": "old_mysre",
+  "doc_id": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Graph-Based Structure Aware Citation Intent Classification",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penelitian berangkat dari kenyataan bahwa sitasi merupakan sarana utama untuk menghubungkan karya ilmiah, tetapi setiap sitasi dapat memiliki fungsi yang berbeda, misalnya memberikan latar belakang, menjelaskan metode, atau membandingkan hasil. Klasifikasi maksud sitasi penting untuk memahami hubungan antarpenelitian, evolusi bidang ilmu, dampak ilmiah, peringkasan dokumen, dan temu kembali literatur. Pendekatan sebelumnya sangat bergantung pada teks di sekitar sitasi dan teks lengkap dalam format yang sesuai. Ketergantungan ini menimbulkan kebutuhan akan pipeline pemrosesan yang kompleks serta risiko propagasi kesalahan, sementara dataset berlabel pakar juga terbatas karena anotasi memerlukan keahlian domain dan biaya tinggi. Kondisi tersebut memotivasi penggunaan pola struktural dalam jaringan sitasi sebagai alternatif bebas teks.",
+      "methodology": "Penelitian menggunakan pendekatan kuantitatif berbasis knowledge graph dan prediksi tautan. Dataset SciCite dipetakan ke entitas dalam Semantic Scholar berdasarkan SHA ID dan Corpus ID, lalu diperluas dengan lingkungan sitasi satu-hop dan dua-hop. Hubungan sitasi diberi label Background, Method, atau Result jika tersedia label lemah dari model structural scaffolds; hubungan lain diberi label tidak diketahui. Data direkonstruksi menjadi SciCiteorigin dan SciCiteresplit, dengan penghapusan sampel duplikat, tautan multi-intent, serta sampel yang berpotensi menyebabkan kebocoran data. Fitur yang digunakan meliputi derajat sitasi masuk, referensi keluar, dan derajat berdasarkan tiga jenis intent, yang dinormalisasi melalui transformasi logaritmik dan distribusi probabilitas. Model utama MHLR menerapkan agregasi representasi tetangga secara multi-hop, jaringan neural dengan ReLU, dan multilayer perceptron untuk mengklasifikasikan tautan. Kinerja dibandingkan dengan baseline Random, Most Common, TransE, ComplEx, RotatE, model hibrida KGE-MLP, serta model NLP seperti GloVe, Infersent, Structural Scaffolds, dan SciBERT menggunakan accuracy, precision, recall, dan macro F1.",
+      "gap": "Penelitian terdahulu memiliki keterbatasan karena bergantung pada konteks tekstual, teks lengkap, dan pipeline ekstraksi yang kompleks. Pendekatan yang diusulkan juga memiliki beberapa celah dan keterbatasan: label pada Semantic Scholar bersifat lemah dan dihasilkan oleh model yang berpotensi bias; klasifikasi pada tingkat tautan mengabaikan konteks kalimat dan dapat kehilangan perbedaan makna sitasi dalam konteks yang berbeda; eksperimen utama hanya dilakukan pada KG satu-hop meskipun KG dua-hop telah diekstraksi; dan tautan dengan banyak intent dihapus atau diperlakukan sebagai masalah multi-kelas, bukan multi-label. Dalam skenario induktif, publikasi baru hanya memiliki sedikit fitur, terutama jumlah referensi, sehingga representasinya sangat jarang. Selain itu, kinerja metode graf masih di bawah model bahasa besar seperti SciBERT dan Structural Scaffolds, sehingga integrasi informasi teks dan graf masih menjadi gap penelitian.",
+      "objective": "Tujuan penelitian ini adalah mengembangkan metode klasifikasi maksud sitasi yang hanya mengandalkan informasi struktural dan relasional dalam knowledge graph, tanpa memerlukan kalimat konteks atau teks lengkap publikasi. Penelitian secara khusus bertujuan memperluas SciCite menggunakan korpus Semantic Scholar, membangun knowledge graph sitasi multi-hop dengan label lemah, mengubah klasifikasi berbasis kalimat menjadi tugas prediksi tautan, serta mengevaluasi pendekatan tersebut dalam skenario transduktif dan induktif.",
+      "futurework": "Penulis mengusulkan perluasan knowledge graph dengan informasi akademik tambahan, seperti venue atau tempat publikasi, institusi, dan bidang studi, yang dapat diperoleh dari repositori seperti OpenAlex dan Microsoft Academic Graph. Penelitian temporal mengenai hubungan usia publikasi dan maksud sitasi juga perlu dilakukan lebih lanjut dengan mempertimbangkan kemungkinan bias pada label lemah. Selain itu, penulis menyarankan penggabungan metode berbasis graf dengan metode berbasis NLP agar informasi struktural dan konteks tekstual dapat dimanfaatkan secara bersamaan. Eksperimen pada knowledge graph dua-hop yang lebih besar serta penanganan klasifikasi multi-label juga merupakan arah pengembangan yang relevan."
+    }
+  },
+  "metrics": {
+    "pages": 8,
+    "time_retrieval": 0.0,
+    "time_llm": 34.83,
+    "time_db": 0.0,
+    "node_parse_latency": 0.03,
+    "node_extract_latency": 34.83,
+    "token_in": 27947,
+    "token_out": 5523,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

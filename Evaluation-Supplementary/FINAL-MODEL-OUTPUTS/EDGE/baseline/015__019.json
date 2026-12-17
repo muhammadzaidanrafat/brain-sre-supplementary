@@ -1,0 +1,114 @@
+{
+  "run_id": "6242d3ac1003",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "015.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.9699,
+  "edge_token_in": 8312,
+  "edge_token_out": 2901,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies YouTube as a learning resource, student motivation, and learning outcomes in higher education, while the target develops a remote-sensing and 3D-CNN method for county-level soybean yield prediction. Their application domains, research problems, data, and outcomes are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the use of information and communication technology in higher education, focusing on YouTube as a learning resource for Database Design.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "reasoning": "Both passages describe the importance of technology for addressing practical problems, but this is only a broad thematic overlap. The source concerns educational technology and student learning; the target concerns agricultural forecasting from remote sensing. There is no specific convergent research context or substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative experimental study involved 60 fourth-semester Accounting Computerization students at Politeknik Negeri Madiun: 30 in a control class and 30 in an experimental class.",
+      "target": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking.",
+      "reasoning": "The source uses a controlled educational experiment with students, questionnaires, and posttests, whereas the target processes multitemporal satellite imagery with a 3D CNN and metric learning. The methods do not converge and do not provide a meaningful methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study therefore responds to a local instructional gap: conventional teaching relied mainly on lectures, reference books, and PowerPoint, while the potential relationship among YouTube use, learning motivation, and learning outcomes had not yet been examined systematically in this course.",
+      "target": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms.",
+      "reasoning": "The identified gaps concern different problem settings: instructional integration and student learning in the source versus representation learning and spatiotemporal modeling for crop-yield prediction in the target. Neither gap addresses or informs the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe the learning motivation of students using YouTube as a utilization-based learning resource, determine whether YouTube use affected their learning outcomes, and determine whether motivation among students using YouTube significantly influenced those outcomes.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "reasoning": "The source objective evaluates an educational intervention and its effects on motivation and achievement. The target objective predicts soybean yield using multispectral imagery and a specialized neural architecture. The objectives are unrelated, so neither convergence nor comparison is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

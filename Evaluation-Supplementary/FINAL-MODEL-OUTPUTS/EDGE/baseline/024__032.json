@@ -1,0 +1,114 @@
+{
+  "run_id": "d1a1b759e6d1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.4375,
+  "edge_token_in": 8147,
+  "edge_token_out": 3915,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns forecasting internal greenhouse temperature for agricultural control, whereas the target concerns correcting inconsistent triples in knowledge graphs. They do not share a substantive application domain or research problem; any overlap is limited to generic computational or data-driven language.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The source addresses greenhouse microclimate prediction and agricultural productivity, while the target addresses knowledge-graph quality and inconsistency correction. Their backgrounds establish unrelated problems and application contexts.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "The methods use different data, representations, tasks, and evaluation purposes: supervised regression for greenhouse temperature forecasting versus candidate generation, link prediction, and constraint validation for knowledge-graph correction. Generic use of machine-learning techniques does not establish a substantive methodological relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "The source identifies shortcomings in temporal greenhouse forecasting and preventive control, while the target identifies shortcomings in comprehensive knowledge-graph inconsistency correction. The gaps are domain-specific and do not support or compare with each other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The objectives target unrelated outputs and uses: predictive temperature modeling for greenhouse actuation versus correction of inconsistent knowledge-graph triples. Neither objective materially supports, extends, or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

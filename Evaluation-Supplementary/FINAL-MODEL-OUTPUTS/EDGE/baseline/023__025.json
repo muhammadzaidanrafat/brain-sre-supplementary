@@ -1,0 +1,114 @@
+{
+  "run_id": "6e45bed006eb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.6172,
+  "edge_token_in": 8414,
+  "edge_token_out": 3087,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address AI-based control and resource-efficient management in greenhouse crop production, with overlapping focus on sensor-informed irrigation and adaptive greenhouse operations.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production.",
+      "target": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers.",
+      "reasoning": "Both backgrounds motivate intelligent greenhouse production through food-demand pressures and resource scarcity, including water scarcity, while also framing greenhouse automation as a response to operational challenges.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.).",
+      "target": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop.",
+      "reasoning": "Both are experimental greenhouse studies evaluating AI-related control of crop production, but they differ substantially in crop, experimental design, control scope, and AI methods. The shared experimental greenhouse-control context supports convergence rather than a direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle.",
+      "target": "machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice.",
+      "reasoning": "Both gaps identify insufficient real-world, longer-duration experimental evidence for autonomous AI control in greenhouses, including irrigation and crop management. The source emphasizes reinforcement-learning irrigation and complete crop cycles, while the target emphasizes integrated climate, irrigation, and crop decisions with commercial-level yields.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use.",
+      "target": "Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit.",
+      "reasoning": "Both objectives evaluate AI-enabled greenhouse management with attention to irrigation or resource use and production outcomes. The source focuses narrowly on soil-moisture regulation and irrigation water savings, whereas the target evaluates integrated climate, irrigation, crop strategy, net profit, and yield.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

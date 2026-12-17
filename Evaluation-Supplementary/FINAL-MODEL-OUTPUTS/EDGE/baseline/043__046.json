@@ -1,0 +1,114 @@
+{
+  "run_id": "24a488b58924",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "043.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.423,
+  "edge_token_in": 8486,
+  "edge_token_out": 4122,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study information retrieval using dense or language-model-based semantic representations; the target focuses on scientific-paper retrieval while the source addresses zero-shot dense retrieval more broadly.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content.",
+      "reasoning": "Both backgrounds identify limitations of dense retrieval and motivate language-model-assisted retrieval, but they focus on different difficulty sources: absent relevance labels versus scientific terminology, fine-grained concepts, and corpus grounding.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "Both methods use language models to transform query or generated text into retrieval signals and combine those signals with corpus-based representations, but HyDE relies on hypothetical documents and document embeddings whereas SemRank uses indexed topics and key phrases with concept matching. The relationship is therefore methodological comparison rather than direct convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "target": "Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate.",
+      "reasoning": "The target explicitly includes hypothetical-document generation, the source's central HyDE approach, in its account of limitations. The papers are linked by a direct comparison: the source addresses supervision-free retrieval through hypothetical documents, while the target argues that such approaches still depend on holistic representations and lack dynamic corpus grounding.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "reasoning": "Both objectives seek improved retrieval without query-level relevance annotations and use semantic representations to make retrieval effective. The source targets broad zero-shot transfer, whereas the target specializes the goal to scientific concepts and corpus-grounded ranking.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

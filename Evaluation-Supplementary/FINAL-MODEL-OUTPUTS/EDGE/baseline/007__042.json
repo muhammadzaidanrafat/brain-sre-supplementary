@@ -1,0 +1,114 @@
+{
+  "run_id": "87744a9ea034",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.1541,
+  "edge_token_in": 8420,
+  "edge_token_out": 3156,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates Kahoot as an instructional intervention for Informatics learning outcomes among vocational-school Accounting students, whereas the target presents an NLP scientific-literature exploratory search system. Their research domains, units of analysis, and intervention goals do not align; broad references to learning or digital tools are generic bridges.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "reasoning": "Both mention users seeking understanding or improved learning, but the source concerns classroom learning outcomes and engagement while the target concerns exploratory search of NLP literature. The overlap is generic and does not establish a substantive research relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design.",
+      "target": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations.",
+      "reasoning": "The source uses a controlled educational intervention and statistical outcome testing; the target describes knowledge-graph construction, information retrieval, and LLM-based system components. These methods are unrelated for baseline edge purposes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest.",
+      "target": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration.",
+      "reasoning": "Each paper identifies limitations in existing practices, but the source addresses classroom instruction and student outcomes while the target addresses scientific-literature search. The shared problem structure is generic rather than a substantive convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMK Negeri 1 Singingi Hilir, Riau.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "The source tests the effectiveness of a classroom game-based learning platform, whereas the target supports exploration and understanding of NLP research literature. Both concern improving understanding, but this is only a broad generic bridge and not a domain-compatible objective relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

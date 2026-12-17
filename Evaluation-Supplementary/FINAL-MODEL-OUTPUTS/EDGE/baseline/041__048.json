@@ -1,0 +1,114 @@
+{
+  "run_id": "94f9ee2f85fe",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.7205,
+  "edge_token_in": 8279,
+  "edge_token_out": 4257,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study machine-learning methods for analyzing and classifying natural-language documents, although one focuses on coherence assessment and the other on topical text classification.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult.",
+      "reasoning": "The papers address different background problems: discourse coherence versus assigning predefined topical labels. Their shared focus on natural-language text is only a generic connection and does not establish a substantive pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Each document is segmented into sentences with Stanza, and nouns are identified. For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph. The graph is converted into frequency-weighted, isomorphism-aware k-node subgraphs, filtered by sentence distance. A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI. A two-layer GCN with XLNet document features then performs classification.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "The source builds sentence and document graphs for coherence classification, whereas the target constructs a cross-dataset benchmark and compares zero-shot and fine-tuned classification models. Although both involve text classification and neural models, their methodological mechanisms and evaluation designs do not converge or form a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents. The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "reasoning": "Both papers identify limitations in prior work, but the source gap concerns missing cross-document structural information for coherence assessment and the target gap concerns benchmark scale and TTC-specific transfer evaluation. The shared claim that prior work is limited is a generic research-gap pattern, not substantive support or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study investigates whether document-level structural similarity can improve coherence modeling. It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks.",
+      "reasoning": "The objectives concern different outputs and research questions: exploiting graph-based structural similarity for coherence modeling versus benchmarking and improving zero-shot topical classification. No direct objective-level convergence or comparison is stated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

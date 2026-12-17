@@ -1,0 +1,114 @@
+{
+  "run_id": "39b9aeadd4e8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "026.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.3818,
+  "edge_token_in": 8498,
+  "edge_token_out": 4002,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address agricultural applications of technology, but they operate in different subdomains: UAS-based crop–weed segmentation versus blockchain-based food-supply-chain traceability. The shared agricultural context supports broad domain compatibility, not a specific research relationship.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction.",
+      "target": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "reasoning": "Both identify risks and inefficiencies in agricultural systems, but the source concerns field-level weed management and herbicide use while the target concerns food-supply-chain safety and traceability. The overlap is only a broad agricultural-problem bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "reasoning": "Both present technology-based methods, but one evaluates image-segmentation architectures on remote-sensing datasets and the other designs a blockchain transaction and storage framework. There is no substantive methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges.",
+      "target": "Prior literature largely addresses theoretical blockchain applications or more complicated implementations, leaving a need for a less complex, practical framework that supports real-time monitoring, accessible verification, and coordinated traceability across agricultural supply-chain participants.",
+      "reasoning": "Each paper identifies practical limitations in existing agricultural technology, but the gaps concern different data, processes, and research problems: remote-sensing segmentation in the source versus supply-chain traceability implementation in the target. Their shared concern with practical efficiency is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry.",
+      "reasoning": "Both objectives seek to improve agricultural processes through computational technology, but they target unrelated functions: crop–weed image separation and food-supply-chain monitoring. This is only a generic agriculture-and-technology bridge, not convergent or comparative support.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

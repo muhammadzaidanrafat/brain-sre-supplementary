@@ -1,0 +1,114 @@
+{
+  "run_id": "aaad892cc456",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 43.7518,
+  "edge_token_in": 8414,
+  "edge_token_out": 4413,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents address neural methods for processing and synthesizing scientific literature, with overlapping concerns about scholarly documents, retrieval, and evidence use.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "target": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions.",
+      "reasoning": "Both pillars identify the growth of scientific literature and the resulting need for computational assistance with understanding and synthesis. The target develops a concrete literature-synthesis system in response to the challenge described by the source.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models.",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation.",
+      "reasoning": "The source surveys neural architectures and scientific-document processing tasks, while the target applies neural retrieval, reranking, and generation to scientific literature synthesis. The methodological overlap is substantive, although the source is broad and survey-oriented and the target presents a specific implemented system.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "target": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models.",
+      "reasoning": "Both pillars identify limitations in existing computational approaches to scientific literature, especially inadequate handling of the domain's scale and complexity. The target narrows this broad problem to openness and domain-specific retrieval, so the relationship is supportive convergence rather than an identical gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "reasoning": "The source's objective is to organize and synthesize neural approaches for scientific document processing, while the target's objective is to provide and evaluate a concrete neural system and benchmark for scientific literature synthesis. The target is a specific realization of the broader research objective described by the source.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

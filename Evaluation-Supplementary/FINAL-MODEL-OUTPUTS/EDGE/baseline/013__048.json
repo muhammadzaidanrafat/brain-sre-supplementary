@@ -1,0 +1,114 @@
+{
+  "run_id": "f9006c3700d6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.3595,
+  "edge_token_in": 8291,
+  "edge_token_out": 6321,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies an instructional intervention for Network Systems Administration students, whereas the target studies zero-shot topical text classification with large language models. Their research problems, objects of study, and outcomes are unrelated, so no substantive cross-document pillar relation is established.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The source addresses student learning conditions and classroom instruction, while the target addresses a machine-learning task and its application contexts. Any overlap is only the generic notion that each study has a practical motivation, which is not a substantive topical connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "Both studies empirically evaluate alternatives, but the source uses a classroom quasi-experiment and statistical tests, whereas the target builds a text-classification benchmark and evaluates language models. The shared use of empirical evaluation is a generic methodological bridge and does not create a substantive relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "The source identifies a local classroom and instructional-media deficiency; the target identifies limitations in prior topical-classification benchmarks and model specialization. Both describe a research gap in a generic sense, but the gaps concern unrelated objects, settings, and remedies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "The source measures the effect of an educational software-supported instructional method on student outcomes, while the target evaluates language models, a benchmark, and transfer to unseen text-classification categories. Their objectives do not converge and are not a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

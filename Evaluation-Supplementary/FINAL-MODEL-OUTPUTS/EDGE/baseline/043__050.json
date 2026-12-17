@@ -1,0 +1,114 @@
+{
+  "run_id": "e011445948f8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "043.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 50.6799,
+  "edge_token_in": 8765,
+  "edge_token_out": 8106,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address information retrieval with dense/vector retrieval and share a direct focus on Hypothetical Document Embeddings (HyDE); the target evaluates HyDE as an advanced RAG retrieval technique while the source introduces it for zero-shot dense retrieval.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking.",
+      "reasoning": "The backgrounds converge on retrieval systems that improve relevance without relying only on conventional supervised retrieval, and they share the specific HyDE technique. The target is broader and RAG-focused, so the overlap is substantive rather than merely a generic mention of language models.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings. Standard MIPS retrieves the most similar real documents.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The target's experimental methodology evaluates HyDE among the retrieval techniques, while the source specifies the HyDE generation, encoding, and similarity pipeline. The methodologies are not identical: the target is a comparative RAG experiment rather than a new implementation of the source's zero-shot system, so this is a comparison/application relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic. The paper identifies a further limitation in multilingual settings: contrastive encoders can saturate as languages scale, whereas instruction-following language models may be under-trained for lower-resource languages.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined.",
+      "reasoning": "The source identifies the difficulty of zero-shot relevance modeling and multilingual transfer, whereas the target identifies the lack of broad comparative evaluation of RAG retrieval techniques. Both concern retrieval limitations, but their specific gaps and proposed remedies do not directly converge or compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "The target explicitly evaluates HyDE, the source's central proposed technique, but pursues a different objective: comparative assessment of advanced RAG methods rather than construction of a fully zero-shot retriever. This creates a direct comparison/application edge centered on the same retrieval technique.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "target": "The authors invite further investigation through the publicly accessible ARAGOG resources and encourage the community to extend this exploratory evaluation. They specifically note that broader datasets and question sets could improve generalizability, while future work should address model-selection constraints and the difficulty of comparing methods that require different chunking strategies.",
+      "reasoning": "Both future-work sections generally invite extensions of retrieval research, but the source proposes new HyDE application settings while the target proposes broader evaluation resources, datasets, model selection, and chunking comparisons. The shared call for future work is a generic bridge and does not establish a specific pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

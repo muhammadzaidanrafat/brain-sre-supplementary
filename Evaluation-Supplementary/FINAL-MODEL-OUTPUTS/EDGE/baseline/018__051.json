@@ -1,0 +1,114 @@
+{
+  "run_id": "30f16c2743e6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.3626,
+  "edge_token_in": 8390,
+  "edge_token_out": 2910,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns CNN-based plant disease diagnosis from leaf images, while the target concerns datasets and annotations for scientific-article document layout analysis. They address different application domains, data types, tasks, and research problems, with no substantive cross-domain relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses crop disease, food-supply impacts, and automated leaf-image diagnosis; the target addresses scientific-document regions, benchmark datasets, and document-layout annotation constraints. Any overlap is limited to the generic idea that automated analysis can reduce burdens, which is not a substantive thematic connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source presents a CNN architecture and image-training procedure for plant disease classification, whereas the target surveys document-layout datasets, annotation workflows, file representations, and layout-analysis methods. The methodologies do not converge on a shared technical approach or directly compare methods.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies gaps in lesion detection, disease variation, limited samples, imbalance, complexity, scalability, and generalizability. The target identifies gaps in large diverse annotated document collections, annotation reliability, synthetic-data fidelity, and layout generalization. Although both mention data limitations and generalization, this is only a generic bridge across unrelated domains.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source objective is to develop PDD-Net for efficient plant disease diagnosis and classification. The target objective is to survey scientific-article layout datasets and annotation procedures to guide DIAR research and benchmark selection. The objectives are unrelated and neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

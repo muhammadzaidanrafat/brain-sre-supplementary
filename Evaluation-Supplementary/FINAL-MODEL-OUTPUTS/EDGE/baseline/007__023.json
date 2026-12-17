@@ -1,0 +1,114 @@
+{
+  "run_id": "8517ee23d924",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.2038,
+  "edge_token_in": 8357,
+  "edge_token_out": 4389,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Kahoot-supported Informatics instruction and student learning outcomes in a vocational school, whereas the target concerns reinforcement-learning irrigation control for greenhouse crop production. They have no substantive shared application domain or research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. The introduction attributes this condition to monotonous learning and conventional PowerPoint-based instruction, which reduce students' interest and engagement. It also presents digital technology and game-based platforms as opportunities to increase access, interactivity, enjoyment, participation, and the quality of learning and assessment.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "reasoning": "The source addresses engagement and learning outcomes in Informatics education, while the target addresses water management and control dynamics in greenhouse agriculture. Their motivations, users, and substantive problems do not overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design. Participants were Accounting students at SMKN 1 Singingi Hilir, with XI AKT 1 serving as the experimental class and XI AKT 2 as the control class; each class had 25 students. A 30-item multiple-choice Informatics test was administered before and after instruction. Validity, reliability, normality, homogeneity, hypothesis testing, N-Gain, and effect size analyses were conducted.",
+      "target": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "reasoning": "Both studies are empirical and comparative at a very broad level, but the source uses educational quasi-experiment and test-score statistics while the target uses reinforcement learning, IoT control hardware, and greenhouse controller comparisons. The generic experimental similarity is insufficient for a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest. Although prior studies had examined Kahoot in thematic, physics, mathematics, and evaluation contexts, the authors address its effectiveness specifically for Informatics learning among Accounting students at this vocational school.",
+      "target": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "reasoning": "The source gap concerns a specific educational intervention and student population; the target gap concerns experimental reinforcement-learning irrigation, crop-cycle coverage, and deployability. The unresolved problems are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. It compared students receiving Kahoot-supported instruction with a control class using conventional media, assessing differences in posttest performance, learning gains, and the magnitude of Kahoot's effect through inferential statistical procedures, N-Gain scores, and effect-size analysis.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "reasoning": "The source evaluates a game-based teaching tool for student achievement, whereas the target evaluates an adaptive irrigation controller for water efficiency and plant-health preservation. The objectives and outcomes are distinct, with no meaningful convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "a887d03f9e3a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.1036,
+  "edge_token_in": 8465,
+  "edge_token_out": 2193,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns crop-yield prediction from remote-sensing data using 3D CNNs and metric learning, while the target concerns datasets and annotations for scientific-article document layout analysis. They address different application domains, data modalities, and research tasks.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "No substantive cross-document relation exists. Both texts describe broad research motivation, but the source addresses agricultural yield prediction and the target addresses scientific-document layout analysis; this is only a generic structural similarity.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The methodologies operate on unrelated data and tasks: the source uses multitemporal MODIS imagery, 3D CNNs, metric learning, and regression, whereas the target surveys document-layout datasets, annotations, and workflows. No convergent or comparative methodological relation is established.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both pillars mention data limitations, but the source concerns scarce and unevenly distributed crop-yield labels and representation assumptions, while the target concerns scale, quality, diversity, and reliability of document-layout annotations. The overlap is generic and does not support a domain-relevant edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The objectives concern different outputs and research communities: county-level soybean-yield prediction versus surveying and guiding datasets for scientific-article layout analysis. They are neither convergent nor a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

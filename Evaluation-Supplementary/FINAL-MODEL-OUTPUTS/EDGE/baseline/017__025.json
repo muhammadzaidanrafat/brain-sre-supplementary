@@ -1,0 +1,114 @@
+{
+  "run_id": "827808780dc0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.1917,
+  "edge_token_in": 8333,
+  "edge_token_out": 4419,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address agricultural production and irrigation/resource management using sensor data and machine-learning or artificial-intelligence methods, although the source concerns open-field potato farming and the target concerns remotely controlled greenhouse cucumber production.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently.",
+      "target": "It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit through integration of sensors, actuators, process computers, and horticultural expertise.",
+      "reasoning": "Both backgrounds frame intelligent irrigation and sensing as ways to improve agricultural production while using water or other resources efficiently. The crop and production environments differ, but the substantive agricultural-management theme is shared.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age.",
+      "target": "Standard and optional sensors supplied feedback at five-minute intervals. AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs, while KASPRO and INTKAM generated artificial training data and supported yield analysis.",
+      "reasoning": "Both methodologies use sensor feedback and computational learning for agricultural irrigation or crop-management decisions. However, the source performs short-term supervised SWP forecasting with low-cost field sensors, whereas the target remotely controls a greenhouse through setpoints, many actuators, and diverse AI approaches; the overlap supports a methodological comparison rather than a tightly convergent method.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge.",
+      "target": "Before this challenge, the authors reported that, although many machine-learning methods had been studied for greenhouse climate control, machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice.",
+      "reasoning": "Both gaps concern an underdeveloped application of machine learning to agricultural water or crop management, but they identify different missing capabilities: weekly soil-water-potential forecasting in the source and long-duration autonomous greenhouse control in the target. The shared application-level gap is meaningful but broad.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning.",
+      "target": "Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit.",
+      "reasoning": "The objectives share agricultural optimization and irrigation/resource-management concerns but pursue different endpoints: soil-moisture-potential forecasting for potato fields versus benchmarking and optimizing autonomous greenhouse climate, irrigation, and crop production. This is a substantive cross-setting comparison, not the same research objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

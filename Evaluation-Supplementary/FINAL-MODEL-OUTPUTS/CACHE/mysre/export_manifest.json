@@ -1,0 +1,64 @@
+{
+  "schema_version": "mysre_arcadedb_export_v1",
+  "mode": "export",
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "generated_at": "2026-10-20T19:58:59+07:00",
+  "pair_identity": {
+    "pair_id": "<source_doc_id>_<target_doc_id>",
+    "edge_ref_id": "<source_doc_id>__<target_doc_id>",
+    "ordering": "lexicographic document ID"
+  },
+  "pricing": {
+    "model": "claude-opus-5",
+    "version": "claude-opus-5-standard-global-v1",
+    "currency": "USD",
+    "input_usd_per_million_tokens": 5.0,
+    "output_usd_per_million_tokens": 25.0,
+    "embedding_input_usd_per_million_tokens": 0.02
+  },
+  "latency_units": {
+    "node": "seconds",
+    "edge": "seconds",
+    "arcadedb_edge_source": "milliseconds"
+  },
+  "counts": {
+    "nodes": 60,
+    "expected_pairs": 1770,
+    "pair_files": 1770,
+    "graph_relationship_rows": 395,
+    "edge_attempt_rows": 212,
+    "pairs_with_attempt": 210,
+    "pairs_with_persisted_edge": 205,
+    "positive_pillar_evaluations": 395
+  },
+  "telemetry_coverage": {
+    "node_by_status": {
+      "measured": 60
+    },
+    "edge_pair_by_status": {
+      "measured": 210,
+      "unavailable": 1560
+    },
+    "node_measured": 60,
+    "edge_measured": 210
+  },
+  "validation": {
+    "valid": true,
+    "node_files": 60,
+    "edge_files": 1770,
+    "doc_ids": 60,
+    "pair_ids": 1770,
+    "orphan_edges": 0
+  },
+  "files": {
+    "node_directory": "NODE",
+    "edge_directory": "EDGE",
+    "node_cache": "CACHE/mysre_node_cache.json",
+    "edge_cache": "CACHE/mysre_edge_cache.json",
+    "edge_attempts": "CACHE/edge_attempts.jsonl"
+  }
+}

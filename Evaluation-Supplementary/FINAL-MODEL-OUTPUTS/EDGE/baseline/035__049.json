@@ -1,0 +1,114 @@
+{
+  "run_id": "d2db251613e9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.8158,
+  "edge_token_in": 8921,
+  "edge_token_out": 5820,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study LLM-based systems for constructing or retrieving and organizing external knowledge, with an explicit overlap in retrieval augmentation, but they address different primary tasks: knowledge-graph construction versus a survey of agentic RAG.",
+    "confidence": 0.91
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "No direct pillar-level edge. The source focuses on extracting and canonicalizing relational triplets for knowledge-graph construction, whereas the target focuses on stale, hallucinated, and insufficiently adaptive LLM responses and the limitations of traditional RAG. The shared reference to LLMs is a generic bridge rather than a substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "target": "It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs.",
+      "reasoning": "Both pillars address retrieval-augmented system design and refinement: the source implements retrieval to improve knowledge-graph extraction, while the target analyzes how retrieval architectures evolve into agentic workflows and compares their design dimensions. The connection is a genuine methodological convergence at the retrieval-augmentation level, although the source does not address agent autonomy and the target does not propose the source's schema-canonicalization pipeline.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "No direct edge. The source identifies schema dependence, context-window scalability, ambiguity, redundancy, and the lack of a predefined-schema solution in knowledge-graph construction. The target identifies fragmentation, missing unified taxonomy, and inadequate adaptive control for retrieval and multi-step reasoning. Scalability and adaptability are broad shared concerns, but the specific gaps differ and do not establish a sufficiently direct relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "No direct edge. The source aims to produce canonical knowledge-graph triplets for large or absent schemas, while the target aims to survey, classify, and guide the Agentic RAG field. Both value flexible and high-quality LLM-based systems, but that overlap is generic and the objectives are not mutually supporting or directly comparable.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "ca5324ecabe3",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "055.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.6666,
+  "edge_token_in": 8735,
+  "edge_token_out": 7437,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study empirical economic transformation and productivity-related outcomes, although the source focuses on China's Belt and Road Initiative and the target focuses on the OECD digital economy.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "The pillars share a broad concern with productivity and economic reorganisation, but they address different drivers—international openness and the BRI versus digital infrastructure, FinTech, and AI/ML. The overlap is too general to establish a substantive source-to-target relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Using a panel of 284 prefecture-level cities from 2007 to 2018, the study measures total factor productivity (TFP) with the DEA–Malmquist model, using urban employment, capital stock estimated by the perpetual inventory method, and real GDP as inputs and output.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data.",
+      "reasoning": "Both studies use panel data and quantitative estimation, but the source uses city-level TFP measurement and causal difference-in-differences identification, whereas the target uses OECD composite indices and descriptive two-way fixed effects. This is only a generic methodological similarity, not a substantive methodological relation between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing research has mainly examined the BRI's effects on trade, investment, industrial upgrading, innovation, and growth, while rarely evaluating domestic TFP in China's designated key provinces.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks.",
+      "reasoning": "The source identifies a regional BRI and TFP evidence gap, while the target identifies an integrated measurement gap across digital-economy pillars. The gaps do not support one another or directly compare the same literature problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "Both objectives concern productivity-related economic transformation, but they investigate different explanatory constructs and designs: BRI-induced openness and causal TFP effects versus digital-economy reorganisation and descriptive associations. The shared productivity theme is a generic bridge only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

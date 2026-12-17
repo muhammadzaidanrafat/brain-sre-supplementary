@@ -1,0 +1,114 @@
+{
+  "run_id": "f6f9aff97565",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.523,
+  "edge_token_in": 8483,
+  "edge_token_out": 4134,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns multilingual sentence embeddings and parallel-corpus mining for machine translation, whereas the target concerns technological innovation and economic growth in developing countries using panel econometric methods. They address different research domains without a substantive shared problem, method, or outcome.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development, while identifying education, research and development, skilled human resources, patents, high-technology exports, and scientific publications as relevant dimensions. The introduction also emphasizes that weak knowledge, inadequate education, governance problems, and inappropriate business activity constrain development.",
+      "reasoning": "The source background is about data quality and alignment for machine translation; the target background is about technological innovation and macroeconomic development. The broad notion of improvement or quality is insufficient to establish a substantive connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test. Technological innovation is represented through education spending, resident and non-resident patents, R&D expenditure, R&D researchers, high-tech exports, and scientific and technical papers.",
+      "reasoning": "The source uses neural representation learning and neighborhood-based retrieval scoring, while the target uses panel time-series econometrics, ECM, and Granger causality to study macroeconomic variables. The methods are not convergent or meaningfully comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies. They also note that developing countries contribute less to the frontier of global knowledge and face weak technology content, poor education, inappropriate business activity, and governance barriers. The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The source gap concerns inconsistent similarity scores and unreliable threshold-based bitext alignment. The target gap concerns the systematic study of innovation and its causal relationship with economic growth in developing countries. These unresolved problems are distinct.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation. The stated hypothesis proposes a long-term, bidirectional causal relationship. The authors further seek to clarify how innovation can support sustainable growth and help transform traditional developing-country economies.",
+      "reasoning": "The source objective is improved multilingual bitext mining and machine-translation data filtering; the target objective is estimating the causal effect or relationship between technological innovation and economic growth. There is no shared objective or target outcome.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

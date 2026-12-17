@@ -1,0 +1,114 @@
+{
+  "run_id": "16b338867ed2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.441,
+  "edge_token_in": 8543,
+  "edge_token_out": 3816,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study LLM-based systems that use retrieval or external knowledge, but they address different application tasks: knowledge graph construction versus RAG retrieval evaluation.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness.",
+      "reasoning": "The backgrounds share a broad LLM-and-retrieval theme, but the source concerns extracting and canonicalizing graph relations while the target concerns retrieval techniques for generation. The overlap is a generic bridge rather than a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "target": "It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks.",
+      "reasoning": "Both methodologies incorporate retrieval, embeddings or vectorized representations, and LLM-oriented processing. However, the source retrieves schema-related entities and relations for knowledge graph extraction, whereas the target varies document chunking and evaluates RAG retrieval configurations; there is no direct method comparison or sufficiently specific shared technique.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques.",
+      "reasoning": "Both identify limitations in existing LLM-related systems, but the source's gap concerns schema dependence and canonicalization while the target's gap concerns comparative evaluation of retrieval techniques. This is only a generic problem-framing similarity.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability.",
+      "reasoning": "The objectives both seek to improve LLM-based information systems and provide practical evaluation, but they optimize different outputs and answer different research questions. The shared goal is too general to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

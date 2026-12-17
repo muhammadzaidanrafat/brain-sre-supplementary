@@ -1,0 +1,114 @@
+{
+  "run_id": "8cfbbbdce457",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "058.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.5886,
+  "edge_token_in": 8702,
+  "edge_token_out": 4599,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address economics, financial development or intermediation, and economic performance, although the source focuses on digital-economy pillars across OECD economies and the target focuses on SME credit in Kazakhstan.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "financial intermediation and inclusion",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms.",
+      "reasoning": "Both backgrounds frame finance as a mechanism connected to broader economic outcomes. The overlap is substantive, though the source emphasizes digital finance within a multi-pillar digital-economy framework while the target emphasizes SME credit in a transition economy.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3",
+      "reasoning": "Both studies use quantitative longitudinal macroeconomic data, but they differ materially in unit of analysis, frequency, geography, and identification strategy. This supports a methodological comparison rather than convergence of methods.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "few studies combine all three digital pillars in one framework using fully open, reproducible data",
+      "target": "Studies often examine aggregate credit, SME output, or broader indicators rather than SME-specific loans.",
+      "reasoning": "Both papers identify a literature gap caused by insufficiently specific or integrated treatment of financial mechanisms. The substantive gaps are distinct: the source concerns joint digital-pillar measurement, whereas the target concerns SME-specific credit and dynamic effects. The shared gap structure is meaningful but moderate.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.74,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "identify which layer is associated with productivity and entrepreneurship outcomes",
+      "target": "investigates whether SME loans contribute to economic growth in Kazakhstan",
+      "reasoning": "Both objectives test whether a financial or finance-related channel is associated with macroeconomic performance. The source compares digital layers and the target isolates SME loans, so the objectives converge at the finance-to-growth/productivity question without being identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

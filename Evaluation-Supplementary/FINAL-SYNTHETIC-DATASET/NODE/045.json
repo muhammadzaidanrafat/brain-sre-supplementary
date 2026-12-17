@@ -1,0 +1,59 @@
+{
+  "doc_id": "045",
+  "source_file": "045.pdf",
+  "generated_at": "2026-10-18T20:54:38.312623+00:00",
+  "node": {
+    "title": "Scientific document processing: challenges for modern learning methods",
+    "abstract": "Neural network models enjoy success on language tasks related to Web documents, including news and Wikipedia articles. However, the characteristics of scientiﬁc publications pose speciﬁc challenges that have yet to be satisfactorily addressed: the discourse structure of scientiﬁc documents crucial in scholarly document processing (SDP) tasks, the interconnected nature of scientiﬁc documents, and their multimodal nature. We survey modern neural network learning methods that tackle these challenges: those that can model discourse structure and their interconnectivity and use their multimodal nature. We also highlight efforts to collect large-scale datasets and tools developed to enable effective deep learning deployment for SDP. We conclude with a discussion on upcoming trends and recommend future directions for pursuing neural natural language processing approaches for SDP.",
+    "keywords": [
+      "scientific document processing",
+      "neural network learning methods",
+      "discourse structure",
+      "citation networks",
+      "multimodal data"
+    ],
+    "pillars": {
+      "background": "Scientific document processing addresses a rapidly expanding scholarly literature that researchers cannot efficiently find, read, synthesize, and summarize. Scientific publications also exceed conventional neural-network capabilities through long length, hierarchical discourse structure, interconnected citations, and multimodal artifacts, creating a need for methods tailored to scholarly documents and enabling tools such as digital libraries.",
+      "methodology": "This work provides a literature review of neural network methods for scientific document processing. It synthesizes techniques addressing three documented challenges—discourse structure, citation networks, and multimodal data—and compares tools, datasets, and other resources developed by the SDP community for investigating solutions to SDP tasks.",
+      "gap": "Scientific publications retain characteristics that conventional neural network models have not satisfactorily addressed. These include long documents beyond the processing capacity of common LSTMs, hierarchical discourse structure, information distributed across citation-linked documents, and non-textual modalities that neural methods currently handle poorly.",
+      "objective": "This review aims to identify the three challenges that scientific document processing poses to modern neural network learning models and outline techniques for addressing them. It also collates and compares tools, datasets, and other resources to support investigation of possible solutions for SDP tasks.",
+      "futurework": "The review closes by recommending future directions for neural natural language processing approaches to scientific document processing. Its multimodal discussion also identifies unresolved representation challenges, including effective fusion of extracted table features with textual features, motivating continued method development."
+    },
+    "evidence_snippets": {
+      "background": [
+        "A large number of scientific articles are published everyday, making it challenging for researchers to stay abreast of current developments in their fields.",
+        "Thismakesitdifficultforresearcherstofindandreadpublications, and synthesize and summarize them.",
+        "Automatic scientific document processing (SDP) is such an avenue that it can enhance and simplify research tasks."
+      ],
+      "methodology": [
+        "We provide a review of the literature that answers these questions.",
+        "We collate and compare recent tools, datasets, and other resources that have been contributed by the SDP community (Sect. 6), which can serve as a starting point for parties in investigating possible solutions for SDP tasks."
+      ],
+      "gap": [
+        "LSTMs , which are widely used, can process only a few hundred words at once, while scientific publications are much longer.",
+        "The interconnected nature of scientific documents requires combining information from multiple documents to solve tasks such as citation recommendation , paper recommendation, and summarization.",
+        "Multimodality forms a final challenge, as neural methods currently handle non-textual modalities poorly"
+      ],
+      "objective": [
+        "We identify three specific challenges (cf. Figure 1) that SDP poses to modern neural network learning models: discourse structure (Sect. 3), citation networks (Sect. 4), and multimodal data (Sect. 5).",
+        "Then we outline the techniques to adapt such methods to overcome these challenges."
+      ],
+      "futurework": [
+        "Table parsers [ 78 ] solve this problem by including the cell locations in the modeling process, but how to fuse the extracted table features and textual features effectively becomes a challenge."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.89,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.8,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

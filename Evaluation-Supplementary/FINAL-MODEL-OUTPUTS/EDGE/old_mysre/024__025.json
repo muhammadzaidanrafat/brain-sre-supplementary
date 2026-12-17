@@ -1,0 +1,48 @@
+{
+  "run_id": "09c11bb6ac91",
+  "system": "old_mysre",
+  "source_doc": "024.pdf",
+  "target_doc": "025.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.83,
+  "edge_token_in": 10292,
+  "edge_token_out": 1983,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions' dan artikel 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' sama-sama berangkat dari kebutuhan menggantikan pemantauan atau pengelolaan rumah kaca yang reaktif dan bergantung pada manusia dengan pengambilan keputusan berbasis sensor serta model komputasi untuk menghadapi dinamika iklim rumah kaca.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions' bertujuan memprediksi suhu internal agar pengendalian mikroklimat dapat dilakukan secara preventif dan hemat energi, sedangkan artikel 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' bertujuan menerapkan keputusan kendali iklim dan irigasi secara otonom untuk meningkatkan hasil panen serta efisiensi sumber daya; keduanya mengejar optimalisasi kondisi rumah kaca melalui kendali berbasis data.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

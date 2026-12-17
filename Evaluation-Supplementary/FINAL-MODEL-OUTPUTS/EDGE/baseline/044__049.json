@@ -1,0 +1,114 @@
+{
+  "run_id": "e3e388eb9dd5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "044.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.6358,
+  "edge_token_in": 9182,
+  "edge_token_out": 3471,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern retrieval-augmented generation with large language models, but they address different extensions: multilingual RAG versus agentic RAG.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "target": "Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation.",
+      "reasoning": "The excerpts express the same general motivation and mechanism for RAG, but the overlap is a broad definitional bridge rather than a specific connection between multilingual and agentic RAG.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source presents an empirical zero-shot multilingual RAG baseline and component experiments, whereas the target presents an analytical survey, taxonomy, and architectural comparison. These methods do not materially support or compare with each other at the methodology-pillar level.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies multilingual retrieval, generation, and evaluation weaknesses, while the target identifies fragmentation and missing adaptive control in Agentic RAG. Both discuss limitations of RAG-related systems, but the specific unresolved problems are distinct and do not establish a direct relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to evaluate and improve multilingual RAG for zero-shot knowledge-intensive question answering; the target aims to organize and analyze Agentic RAG architectures and applications. Their shared interest in advancing RAG is too general to support a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source proposes multilingual quality and evaluation improvements, whereas the target proposes research on agent coordination, memory, efficiency, and governance. The future-work directions are complementary in the broad RAG domain but not directly aligned.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

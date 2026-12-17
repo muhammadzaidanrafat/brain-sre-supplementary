@@ -1,0 +1,114 @@
+{
+  "run_id": "7bfc7f6e69c6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.7436,
+  "edge_token_in": 8735,
+  "edge_token_out": 6168,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address technology-enabled irrigation and crop production with the shared goals of improving water or resource-use efficiency and maintaining or increasing yield, although one studies IoT irrigation in field maize and the other studies AI control in greenhouse cucumber production.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "target": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers. It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit through integration of sensors, actuators, process computers, and horticultural expertise.",
+      "reasoning": "Both backgrounds frame scarcity and crop-production pressures as motivations for technology-enabled irrigation or production management, with explicit emphasis on sensors or intelligent control and resource efficiency. The contexts differ between semi-arid field agriculture and autonomous greenhouse production, but the thematic relationship is substantive.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle.",
+      "target": "Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation. Standard and optional sensors supplied feedback at five-minute intervals.",
+      "reasoning": "Both methodologies use sensor feedback and automated or remotely mediated irrigation control, enabling a meaningful methodological comparison. However, the source uses threshold-triggered field irrigation in maize, whereas the target uses remote AI-setpoint control of multiple greenhouse processes for cucumber, so the relation is comparative rather than convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency.",
+      "target": "Before this challenge, the authors reported that, although many machine-learning methods had been studied for greenhouse climate control, machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice. The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "reasoning": "The two gap statements concern different unresolved problems: local crop- and region-specific evidence for IoT irrigation versus long-duration autonomous AI greenhouse control and training-data limitations. Their shared research-gap framing is too general to establish a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources. Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit.",
+      "reasoning": "Both objectives evaluate intelligent management of irrigation or crop production against resource-use and production outcomes, especially yield. The source focuses on field-maize water savings and the target on AI-controlled greenhouse cucumber production, but their stated aims are strongly convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment.",
+      "target": "For future greenhouse production, the paper points toward learning from the competing strategies to optimize crop yields and net profit while reducing resource use. Its stated forward-looking concern is to determine how AI-controlled climate, irrigation, and crop management can be improved, scaled, and made robust under commercial greenhouse constraints at scale.",
+      "reasoning": "Both future-work statements seek improved production outcomes with lower resource use through better technology-enabled management, but they propose different next steps: drought-stress timing in field maize versus learning, scaling, and robustness of AI greenhouse control. This supports a comparative relation rather than direct convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    }
+  }
+}

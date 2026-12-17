@@ -1,0 +1,50 @@
+{
+  "run_id": "3554ac8723ed",
+  "system": "old_mysre",
+  "source_doc": "050.pdf",
+  "target_doc": "053.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.9,
+  "edge_token_in": 9269,
+  "edge_token_out": 1917,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'ARAGOG: Advanced RAG Output Grading' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama berangkat dari keterbatasan evaluasi RAG yang belum mampu membandingkan dan mengukur kualitas retrieval secara memadai, khususnya terkait pengaruh strategi chunking dan konfigurasi retrieval.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'ARAGOG: Advanced RAG Output Grading' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama mengatasi kesenjangan evaluasi RAG yang belum komprehensif: Artikel 'ARAGOG' membandingkan berbagai teknik retrieval menggunakan Retrieval Precision dan Answer Similarity, sedangkan artikel 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' memperluas evaluasi ke tingkat token untuk mengatasi keterbatasan metrik tingkat dokumen dan ketidakselarasan batas chunk dengan konsep semantik.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'ARAGOG: Advanced RAG Output Grading' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama bertujuan mengevaluasi serta mengoptimalkan ketepatan pengambilan informasi dalam RAG dengan membandingkan konfigurasi retrieval, model, dan ukuran atau strategi chunking.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

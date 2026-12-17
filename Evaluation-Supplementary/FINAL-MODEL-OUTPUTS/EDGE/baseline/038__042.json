@@ -1,0 +1,114 @@
+{
+  "run_id": "c1d0a7299961",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.9157,
+  "edge_token_in": 8513,
+  "edge_token_out": 3804,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address scholarly literature using knowledge-graph representations and Semantic Scholar-derived data, although they target different tasks: citation-intent classification versus exploratory literature search.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "reasoning": "Both motivate improved understanding and use of scientific literature, but the source concerns the meanings of citations whereas the target concerns exploratory search for unfamiliar users. The overlap is a broad scholarly-literature motivation rather than a substantive shared background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links.",
+      "target": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations.",
+      "reasoning": "Both construct knowledge graphs over scholarly entities and relations, and both use Semantic Scholar-related data, providing a concrete methodological convergence. However, the source predicts citation-intent link types while the target builds an NLP literature exploration and retrieval system.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "target": "The authors identify a need for an integrated system that helps unfamiliar users understand hierarchical relations, discover survey papers, search semantically, and ask grounded questions about concepts and individual publications.",
+      "reasoning": "The papers identify different underexplored needs: structure-only citation-intent prediction, including unseen publications, versus integrated exploratory search and grounded question answering. Their gaps are not the same and do not materially support one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "Both apply knowledge-graph-based approaches to scholarly literature, but their objectives are distinct: the source classifies citation intent without text, while the target supports exploratory search. The shared graph framing is a meaningful application-level comparison, not a shared objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

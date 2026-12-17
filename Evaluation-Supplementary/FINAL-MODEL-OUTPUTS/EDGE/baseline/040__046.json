@@ -1,0 +1,114 @@
+{
+  "run_id": "6fe683248474",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.2866,
+  "edge_token_in": 8162,
+  "edge_token_out": 4398,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address retrieval and ranking quality using representation-based similarity, although the source mines parallel sentences for machine translation and the target retrieves scientific papers.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "target": "Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content.",
+      "reasoning": "Both backgrounds motivate improved retrieval beyond a single generic representation or raw similarity signal, but they address different retrieval applications and failure modes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions.",
+      "target": "cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "Both methodologies modify similarity-based ranking by adding contextual or complementary signals, but the source uses neighborhood-relative margins for sentence pairs whereas the target combines concept matching, an LLM-selected semantic index, and a base retriever.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "target": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both gaps identify limitations of relying on undifferentiated or globally interpreted similarity representations for ranking: the source emphasizes context-dependent score scales, while the target emphasizes missing explicit concepts.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone.",
+      "target": "SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations.",
+      "reasoning": "Both objectives seek more reliable ranking by augmenting raw similarity or base retrieval with additional contextual information; the source uses neighborhood-relative confidence and the target uses corpus-grounded conceptual representations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

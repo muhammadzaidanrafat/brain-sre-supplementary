@@ -1,0 +1,114 @@
+{
+  "run_id": "2c2fb0b9aaeb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.1819,
+  "edge_token_in": 8537,
+  "edge_token_out": 4776,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns flipped-classroom traditional gamification and self-regulated learning in visual-programming education, while the target concerns multilingual sentence embeddings and margin-based mining of machine-translation parallel corpora. They address different research domains with no substantive shared problem, method, gap, objective, or future-work direction.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience. It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation. Flipped classroom preparation is linked to students' self-regulated learning skills and academic success.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "The source addresses learner difficulty, engagement, and self-regulated learning in visual-programming education; the target addresses data quality and retrieval methods for machine-translation corpora. These backgrounds are unrelated beyond being broad research contexts.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming. The experimental class (46 students) used a flipped classroom with traditional gamification, whereas the control class (46 students) used a flipped classroom without gamification. Self-regulated learning was measured through a questionnaire; 57 items were valid, reliability was 0.902. Data were checked for normality and homogeneity and analyzed with an independent t-test in SPSS 25.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "The source uses a quasi-experiment, questionnaire, and independent t-test to compare classroom interventions. The target trains neural sentence embeddings and evaluates margin-based retrieval variants for corpus mining. The methods have no substantive methodological correspondence supporting an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited. Existing findings on student performance were also mixed, and flipped learning did not consistently outperform conventional instruction. The study therefore addressed the underexamined use of traditional, in-class gamification within a flipped visual-programming course, focusing specifically on self-regulated learning.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "The source identifies an evidence gap about gamification within higher-education flipped classrooms and self-regulated learning. The target identifies shortcomings of cosine-threshold retrieval and candidate ranking in parallel-corpus mining. The gaps are domain-specific and do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification. The researchers also examined students' responses to the gamified flipped-classroom experience. The intervention was intended to support motivation and engagement during visual-programming learning, while testing the reported need for self-regulated learning in successful flipped-classroom participation.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "The source tests an educational intervention's effect on self-regulated learning and learner responses. The target proposes and evaluates a corpus-mining scoring method for machine translation. Their objectives are unrelated, so neither supports nor meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "2a1d67e42e15",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.3312,
+  "edge_token_in": 8471,
+  "edge_token_out": 4425,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns document-level relation extraction, evidence retrieval, and axial attention in NLP, whereas the target concerns motivational determinants of sustainable entrepreneurship among university graduates in Pakistan. They do not share a substantive research domain, problem, method, or objective that would support a meaningful scholarly relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset. Global interdependencies among relation triples also matter, because one relation can support inference of another.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context. Sustainable entrepreneurship is presented as the discovery and use of economic opportunities to advance prosperity, social cohesion, and environmental protection, integrating people, profit, and planet. Prior literature identifies entrepreneurial intention, academic entrepreneurship, and sustainable entrepreneurship as interconnected dimensions shaped by personal, social, educational, and contextual influences.",
+      "reasoning": "The source addresses NLP-based extraction of relations from documents, while the target addresses sustainable entrepreneurship and youth engagement in Pakistan. The superficial use of terms such as \"relations\" or \"interconnected\" does not establish a substantive connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations. For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence. An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated. Respondents were recruited through snowball sampling, and interviews were conducted online via Skype, Zoom, or WhatsApp. Transcripts underwent thematic analysis involving coding, categorization, and theme generation.",
+      "reasoning": "The source uses a neural NLP architecture with attention, evidence supervision, and relation classification; the target uses interviews, snowball sampling, and thematic analysis. The methodologies are unrelated and offer no valid comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning. Graph-based alternatives may introduce complex operations that impede textual-structure modeling. The paper addresses these limitations by combining evidence-guided attention with axial attention without an extra evidence-prediction network.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan. It notes that academic entrepreneurship is better established in developed countries than developing ones and that entrepreneurial motivations vary across living contexts, experiences, learning, and geography. The study therefore focuses on graduates' motivating factors in Hyderabad, where employment opportunities are marginal.",
+      "reasoning": "The identified gaps concern different objects of study: computational efficiency and reasoning in document-level relation extraction versus understanding entrepreneurial career motivation in a developing-country setting. Neither gap informs or evaluates the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs. It seeks to improve both relation extraction and evidence prediction on DocRED, using direct guidance of top-k final-layer attention for evidence retrieval and axial attention over an entity-level relation matrix to support relations requiring multiple entity pairs.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees. More specifically, the study sought to determine how family, society, academic experiences, entrepreneurship education, incubation, unemployment, career considerations, financial aspirations, and self-drive influence this choice, generating guidance for developing and sustaining sustainable entrepreneurship in developing and underdeveloped regions.",
+      "reasoning": "The source objective is to improve an NLP relation-extraction system and evidence prediction, while the target objective is to explain graduates' motivations for sustainable entrepreneurship. There is no shared research objective or meaningful support relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

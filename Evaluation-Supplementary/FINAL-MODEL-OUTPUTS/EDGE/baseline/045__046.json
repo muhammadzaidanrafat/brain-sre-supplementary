@@ -1,0 +1,114 @@
+{
+  "run_id": "849ddc1d5853",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.7247,
+  "edge_token_in": 8357,
+  "edge_token_out": 6639,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern scientific document processing and information retrieval using modern neural or language-model methods; the target addresses scientific paper retrieval as a concrete SDP task covered by the source.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content. These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "reasoning": "The source explicitly identifies scholarly search and the processing of scientific literature as SDP contexts, while the target addresses scientific paper retrieval and its specialized terminology, concepts, and neural-model limitations. The target is a concrete retrieval-focused instance of the source's broader scientific document processing domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models. Across the challenge sections, it compares approaches for identifying and leveraging structure, incorporating related documents, and processing visual and other scientific artifacts, while also collating datasets, tools, and resources.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "The source surveys neural methods and representative scientific-document tasks, and the target presents a specific LLM-, classifier-, and semantic-index-based method for the retrieval task. Their methodological connection is substantive because the target instantiates the source's broader review of modern neural approaches for scholarly processing.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The survey identifies a central mismatch between conventional neural processing and scientific publications. Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code. The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "reasoning": "Both documents identify shortcomings in applying general neural representations or processing assumptions to scientific documents, but they focus on different unmet needs: the source emphasizes long-range structure, citations, and multimodality, whereas the target emphasizes concept-level, corpus-grounded retrieval. The overlap is meaningful at the level of scientific-neural processing limitations, though the gaps are not identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions. Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "reasoning": "The source has a broad objective of developing and evaluating neural approaches for scholarly document tasks, while the target pursues a narrower retrieval objective using corpus-grounded semantic representations. Scientific paper retrieval and neural ranking fall directly within the source's stated scholarly-task scope.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

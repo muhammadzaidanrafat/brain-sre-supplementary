@@ -1,0 +1,44 @@
+{
+  "run_id": "838361657c94",
+  "system": "baseline",
+  "doc_id": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Graph-Based Structure Aware Citation Intent Classification",
+      "keywords": [
+        "citation intent classification",
+        "knowledge graph",
+        "link prediction",
+        "transductive learning",
+        "inductive learning",
+        "SciCite",
+        "Semantic Scholar"
+      ]
+    },
+    "pillars": {
+      "background": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results. Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval. Existing approaches commonly depend on citation-context text and expert-labeled data, limiting applicability when full text is unavailable and making large-scale annotation costly.",
+      "methodology": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links. Publications are represented by normalized in-degree and out-degree features for citations and intent types. The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "gap": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible. The original SciCite resource is sentence-oriented and does not represent broader relational connections. The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "objective": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph. It extends SciCite with Semantic Scholar multi-hop neighborhoods, develops an adaptable model for both transductive and inductive evaluation, and tests whether relational patterns can approach text-based performance. The reported aim is to provide a scalable alternative when citation-context text is unavailable.",
+      "futurework": "The authors leave larger-scale experiments on the extracted two-hop graph for future work. They also identify multi-label citation-intent prediction as an open direction, since the present formulation treats links as multi-class and represents multi-intent links as separate samples. Finally, they suggest combining graph-based and NLP-based methods, while noting that temporal information and further analysis remain possible research avenues."
+    }
+  },
+  "metrics": {
+    "pages": 8,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 1378,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.0481,
+    "node_chunk_latency": 0.0078,
+    "node_extract_latency": 50.7825,
+    "ocr_latency": 0.0,
+    "total_latency": 50.8384,
+    "token_in": 29450,
+    "token_out": 7386,
+    "error": null
+  },
+  "error": null
+}

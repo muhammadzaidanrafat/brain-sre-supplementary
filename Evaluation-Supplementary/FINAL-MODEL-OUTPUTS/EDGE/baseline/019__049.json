@@ -1,0 +1,114 @@
+{
+  "run_id": "a81102689aa9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.9437,
+  "edge_token_in": 8930,
+  "edge_token_out": 4731,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns crop-yield prediction from remote-sensing data using 3D CNNs and metric learning, whereas the target surveys agentic retrieval-augmented generation for large language model systems. They have no substantive shared research domain or directly transferable pillar-level relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation. Traditional RAG, however, remains constrained by static, linear workflows that limit contextual integration, multi-step reasoning, iterative refinement, and timely handling of complex, real-world queries.",
+      "reasoning": "The source addresses agricultural yield estimation and remote-sensing limitations, while the target addresses information retrieval and language-model workflows. The generic presence of machine-learning limitations is not a substantive convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs. It also examines applications in healthcare, finance, education, and enterprise document processing, while reviewing agentic patterns and workflow structures.",
+      "reasoning": "The source presents a specific remote-sensing representation and neural prediction method, whereas the target presents a survey taxonomy and architectural analysis of Agentic RAG. Their methods are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations. The introduction states that no unified taxonomy organizes these systems along principled design dimensions. Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected. These shortcomings hinder reliable multi-step reasoning, coordination, scalability, and contextual response refinement.",
+      "reasoning": "The identified gaps concern different technical problems: agricultural data representation, yield similarity, and label imbalance versus Agentic RAG taxonomy, retrieval control, and coordination. Shared references to limitations do not establish a relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation. It seeks to explain the evolution of RAG paradigms, organize Agentic RAG architectures through a principled taxonomy, compare design trade-offs, examine practical applications, and distill lessons for system designers and practitioners. It additionally aims to identify open challenges that can guide future research and system development.",
+      "reasoning": "The source objective is an agricultural prediction model, while the target objective is a survey and taxonomy of autonomous retrieval-augmented generation systems. There is no shared objective or direct support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

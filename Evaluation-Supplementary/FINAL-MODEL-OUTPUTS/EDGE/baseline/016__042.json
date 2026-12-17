@@ -1,0 +1,114 @@
+{
+  "run_id": "5e8ad8786511",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.2746,
+  "edge_token_in": 8549,
+  "edge_token_out": 4620,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns IoT-based smart irrigation scheduling for grain maize, while the target concerns an NLP scientific-literature search and knowledge-graph system. They address different application domains, research objects, and outcomes, with no substantive cross-domain connection beyond generic use of computational technology.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding. Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields. NLP-KG addresses this need by focusing on exploratory search of natural language processing literature.",
+      "reasoning": "The source frames agricultural water scarcity and sensor-driven irrigation management; the target frames exploratory search and learning relationships in NLP literature. The shared idea of an intelligent system is generic and does not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "target": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations. It combines semi-automated hierarchy construction, SciBERT-based PL-Marker extraction, expert validation, and rule-based classification with Semantic Scholar metadata. Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "reasoning": "The source uses field experiments, irrigation sensors, threshold-based scheduling, and statistical comparison; the target uses knowledge-graph construction, information extraction, semantic retrieval, reranking, and retrieval-augmented generation. These are distinct methods serving unrelated domains, not convergent or meaningfully comparative evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "target": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration. The authors identify a need for an integrated system that helps unfamiliar users understand hierarchical relations, discover survey papers, search semantically, and ask grounded questions about concepts and individual publications. NLP-KG is presented as a supplementary tool rather than a replacement for established engines.",
+      "reasoning": "Both texts describe a research gap and a proposed response, but the gaps concern unrelated subjects: maize irrigation and water productivity versus NLP literature exploration. This is only a generic research-gap pattern, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields. NLP-KG provides a Fields of Study hierarchy graph, semantic search, survey-paper filtering, conversational search with cited answers, and an Ask This Paper feature using publication full texts. Together, these functions are intended to help users investigate field relationships, understand unfamiliar concepts, and find relevant research literature.",
+      "reasoning": "The source objective is to optimize maize irrigation, yield, and water consumption; the target objective is to support exploration and retrieval of NLP literature. Their intended outcomes and evaluation subjects do not overlap, and the common goal of improving an intelligent system is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

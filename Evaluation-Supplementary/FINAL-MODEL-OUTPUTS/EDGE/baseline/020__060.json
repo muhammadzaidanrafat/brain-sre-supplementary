@@ -1,0 +1,114 @@
+{
+  "run_id": "74669c6d012e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.5556,
+  "edge_token_in": 8738,
+  "edge_token_out": 3306,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor imagery for estimating corn leaf nitrogen content, whereas the target concerns motivational determinants of sustainable entrepreneurial engagement among university graduates in Pakistan. Their research domains, entities, methods, and outcomes do not provide a substantive cross-document comparison or convergence.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for fertilizer management, using UAV RGB and multispectral imagery to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "Sustainable entrepreneurial engagement among university graduates in Pakistan integrates economic, social, and environmental aims and is shaped by personal, social, educational, and contextual influences.",
+      "reasoning": "The backgrounds address unrelated problems: agricultural remote sensing and crop nutrition versus sustainable entrepreneurship and graduate engagement. Any shared emphasis on practical importance or contextual influences is too generic to establish a meaningful relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates; synchronous UAV RGB and multispectral imagery was collected, and random forest classification, the random frog algorithm, and partial least squares regression supported processing and LNC estimation.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews of twenty graduates recruited through snowball sampling; transcripts underwent thematic analysis.",
+      "reasoning": "The studies use materially different designs, data, participants or experimental units, and analytical procedures. They do not share a methodological contribution that would support comparison beyond the generic fact that both are empirical studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery; adaptation of CASI to corn using UAV-derived multisensor data had received little study.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan.",
+      "reasoning": "The identified gaps concern different literatures, populations, and unresolved questions: multisensor crop nitrogen estimation versus graduate motivations for sustainable entrepreneurship. They neither converge nor provide a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees.",
+      "reasoning": "The objectives target unrelated outcomes and use different substantive concepts: crop nitrogen and soil-noise reduction versus entrepreneurial motivation and career choice. No convergent or comparative relationship is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "CASIs based on synchronously acquired multispectral and RGB imagery have potential for UAV crop-nitrogen monitoring and may be useful for assessing other physical and chemical crop parameters in further applications.",
+      "target": "The supplied article states that its findings provide guidelines for developing, engaging in, and sustaining sustainable entrepreneurship in developing and underdeveloped regions and indicates that the paper concludes with implications and directions for future studies.",
+      "reasoning": "The future-oriented statements remain confined to unrelated application areas: agricultural sensing and crop parameters versus entrepreneurship development. Their generic prospective wording does not create a substantive link.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

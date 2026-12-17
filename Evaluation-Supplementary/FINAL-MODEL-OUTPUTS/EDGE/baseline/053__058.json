@@ -1,0 +1,114 @@
+{
+  "run_id": "22db798af73c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "053.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.238,
+  "edge_token_in": 8963,
+  "edge_token_out": 5247,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers share broad engagement with AI/ML and finance-related applications, but the Source addresses domain-specific RAG evaluation while the Target addresses cross-country digital-economy measurement; the overlap is high-level rather than a substantive shared research domain.",
+    "confidence": 0.88
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "Both narratives mention finance and AI-related applications, but they frame fundamentally different background problems: precise retrieval from technical documents versus macroeconomic reorganisation through digital infrastructure and algorithmic capability. The overlap is a generic topical bridge, not substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data.",
+      "reasoning": "The Source uses token-level retrieval metrics and embedding-based experiments, whereas the Target uses composite indices and two-way fixed-effects panel estimation. Both are empirical evaluation procedures, but that generic methodological resemblance does not establish a substantive comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "target": "The paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes.",
+      "reasoning": "The gaps concern separate unresolved problems: retrieval evaluation and QA coverage in the Source, versus integrated digital-economy measurement and descriptive attribution in the Target. They do not support one another or define a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "The objectives target different objects and outcomes: optimizing retrieval-augmented-generation systems versus assessing the association between digital-economy layers and macroeconomic outcomes. Shared references to domain specificity or algorithmic capability are insufficient for an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Such combinations would exploit complementary strengths across embeddings and reasoning models to further optimize retrieval performance.",
+      "target": "Longer panels with direct AI-adoption and FinTech observations would strengthen measurement.",
+      "reasoning": "Both future-work statements mention improving AI-related research, but the Source proposes combining embeddings and reasoning models for retrieval, while the Target proposes longer macro panels and better AI/FinTech measurement. This is only a broad AI bridge and not a shared extension or substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

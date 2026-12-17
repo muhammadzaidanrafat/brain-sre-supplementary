@@ -1,0 +1,58 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2805763",
+  "doc_id": "034",
+  "file_name": "034.pdf",
+  "file_hash": "3552f35497d6d02c62600ab6cabf6248ec79c57297ef5c07e9dd19720443e3cd",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497806619,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Evidence and Axial Attention Guided Document-level Relation Extraction",
+      "keywords": [
+        "Information extraction"
+      ]
+    },
+    "pillars": {
+      "background": "Document-level relation extraction identifies semantic relations between entity pairs whose mentions may occur across multiple sentences. Unlike sentence-level relation extraction, documents such as blogs and Weibo posts often contain many entities, multiple mentions, and long-distance dependencies. Because more than 95% of DocRED instances require no more than three supporting sentences, processing irrelevant sentences can introduce noise, while modeling relation interdependencies can support inference across entity pairs.",
+      "methodology": "EAAGRE uses ATLOP as its backbone and comprises encoder, axial attention, and classification modules. A pre-trained language model produces entity embeddings and last-layer token attention, while KL divergence guides top-k token attention toward human-annotated evidence sentences without extra trainable evidence-prediction parameters. An entity-level relation matrix and axial attention encode global entity-pair interdependencies, after which a bilinear classifier predicts relations using balanced loss. Experiments use DocRED with BERT-base and RoBERTa-large encoders.",
+      "gap": "Existing evidence-enhanced DocRE models commonly introduce additional neural networks to estimate sentence importance for each relation triple, causing substantial memory consumption when documents contain many entities and sentences. Previous representation methods also emphasize token-level syntactic or contextual information while overlooking global interactions among entity pairs. This omission limits inference for cross-sentence relations involving long-distance dependencies, even though interdependencies among relation triples within the same document provide useful evidence.",
+      "objective": "EAAGRE aims to improve document-level relation extraction and evidence prediction by jointly modeling evidence information and global interactions among relation triples. The method directly guides attention from the final layer of a pre-trained language model toward evidence sentences without adding trainable evidence-prediction parameters. It also reformulates DocRE at entity level and applies axial attention to an entity-level relation matrix to capture relationships requiring inference across multiple entity pairs.",
+      "futurework": "Future work will transfer evidence knowledge learned by EAAGRE during training on DocRED to other document-level relation extraction datasets. The authors also intend to apply the proposed evidence-guided and axial-attention method to those datasets, extending evaluation beyond DocRED."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "node_parse_latency": 4.59,
+    "time_retrieval": 31.72,
+    "time_llm": 15.07,
+    "time_db": 0.24,
+    "node_extract_latency": 46.79,
+    "total_latency": 54.0,
+    "latency_unit": "seconds",
+    "token_llm_in": 6757,
+    "token_llm_out": 563,
+    "token_embed_in": 399,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 399,
+    "token_in": 7156,
+    "token_out": 563,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

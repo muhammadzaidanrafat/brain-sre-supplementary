@@ -1,0 +1,114 @@
+{
+  "run_id": "5f4c1b1114be",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.4296,
+  "edge_token_in": 8420,
+  "edge_token_out": 6780,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address technology-enabled, resource-conscious agricultural production, but they target different operational problems: weed segmentation from UAS imagery versus greenhouse irrigation control.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production.",
+      "reasoning": "Both backgrounds motivate more sustainable agricultural resource management, but the source concerns weed identification and herbicide targeting whereas the target concerns irrigation and water use. The overlap is only a broad sustainability framing, not a specific problem relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.).",
+      "reasoning": "The source evaluates image-segmentation architectures on UAS datasets, while the target evaluates a reinforcement-learning irrigation controller with greenhouse sensors and actuators. They do not share a methodological procedure, intervention, or evaluation setup beyond using computational methods in agriculture.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges.",
+      "target": "Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle.",
+      "reasoning": "Both identify practical evidence or deployment challenges for advanced agricultural systems, but the specific gaps are unrelated: remote-sensing computation and labels versus experimental validation of greenhouse irrigation control. Treating these as one gap would rely on a generic smart-agriculture bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use.",
+      "reasoning": "The objectives pursue different outputs and decisions: the source seeks accurate crop–weed segmentation for localized herbicide treatment, whereas the target seeks adaptive irrigation and water-efficiency evidence. Their shared precision-agriculture orientation is too broad to establish pillar-level convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

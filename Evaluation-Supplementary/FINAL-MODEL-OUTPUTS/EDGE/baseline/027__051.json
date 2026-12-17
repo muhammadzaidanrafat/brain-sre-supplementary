@@ -1,0 +1,114 @@
+{
+  "run_id": "eb426b75547e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.6445,
+  "edge_token_in": 8474,
+  "edge_token_out": 4287,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns a green blockchain and IoT traceability platform for a dairy supply chain, while the target concerns datasets, annotations, and document layout analysis for scientific articles. They address different research domains, objects, and technical problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies. Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls. The study situates these needs within the Fontina PDO cheese chain in Italy and examines how IoT-enabled data acquisition and distributed ledgers can provide immutable, real-time information while reducing blockchain energy consumption and transaction costs.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The backgrounds concern different application domains and different research problems: dairy-chain traceability versus scientific-article document layout analysis. Shared notions such as information, data, and complexity are too generic to establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group. They examined the Fontina Consortium's production regulations, investigated the existing traceability system in Aosta Valley dairies and mountain pastures, and interviewed 30 production-chain operators. Semistructured interviews addressed participating users and data to be tracked; a subsequent focus group gathered requirements concerning the platform's financial and environmental sustainability.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "Both pillars describe research methods, but the source uses field-based requirements elicitation for a dairy traceability platform and the target conducts a literature survey and taxonomy of document-layout datasets. The methodological similarity is generic and does not create a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials. The authors identify a specific unmet need for a blockchain traceability platform that combines lower environmental impact and lower transaction costs with comprehensive, immutable, real-time coverage of the Fontina PDO supply chain. The regulatory framework also leaves recording methods unspecified, enabling information loss between operators.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "Both identify limitations in existing approaches, but the unmet needs are unrelated: sustainable end-to-end dairy traceability versus scale, quality, diversity, and fidelity of scientific-document layout datasets. The common gap structure is generic rather than substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain. The study selects Algorand because its Pure Proof-of-Stake consensus requires minimal computational power, supports scalability, and reduces environmental impact. The platform is intended to digitize the complete production chain, make records immutable and available in real time, reduce transaction costs, and support Fontina Consortium operators and consumers.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The objectives target different artifacts, users, and outcomes. A blockchain traceability platform for a cheese supply chain does not converge with or meaningfully compare to a survey and benchmarking guide for scientific-article layout datasets.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "edge_ref_id": "038__045",
+  "pair_doc": "038.pdf -> 045.pdf",
+  "source_doc": "038.pdf",
+  "target_doc": "045.pdf",
+  "source_doc_id": "038",
+  "target_doc_id": "045",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames citation-intent analysis as support for navigating and synthesizing scientific literature, while Target frames scientific document processing as support for finding, reading, synthesizing, and summarizing expanding literature. Source emphasizes citation-purpose analysis; Target emphasizes broader document scale, structure, and multimodal complexity."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source performs graph-based link-prediction classification; Target performs literature review and resource synthesis. Shared scientific-document topic does not establish shared research design or transferable procedure."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies missing relational structure and dependence on unavailable citation context in citation-intent prediction, while Target identifies neural methods’ poor handling of information distributed across citation-linked documents. Source addresses graph structure for citation prediction; Target describes broader neural-processing limits across long, structured, and multimodal documents."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source seeks structural citation-intent classification with graph benchmarks; Target reviews challenges and techniques for scientific document processing. Their intended outcomes differ beyond broad method development."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source proposes richer citation graphs, temporal signals, and graph-NLP fusion; Target proposes neural scientific-document directions and table-text feature fusion. These are separate extensions without a specific shared next step."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Scientific publications use citations for distinct purposes, including providing background information and indicating methodology use, while citation-intent analysis supports research-domain evolution, scientific-impact analysis, document summarization, and related-work retrieval."
+      ],
+      "target_snippets": [
+        "Scientific document processing addresses a rapidly expanding scholarly literature that researchers cannot efficiently find, read, synthesize, and summarize.",
+        "Scientific publications also exceed conventional neural-network capabilities through long length, hierarchical discourse structure, interconnected citations, and multimodal artifacts, creating a need for methods tailored to scholarly documents and enabling tools such as digital libraries."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "The SciCite dataset focuses on individual citation links and omits broader relational connections and features, while sentence-classification methods depend on contextual text.",
+        "This leaves citation-intent prediction constrained when contextual information or properly formatted full text is unavailable, motivating a graph formulation that captures multi-hop relational structure."
+      ],
+      "target_snippets": [
+        "Scientific publications retain characteristics that conventional neural network models have not satisfactorily addressed.",
+        "These include long documents beyond the processing capacity of common LSTMs, hierarchical discourse structure, information distributed across citation-linked documents, and non-textual modalities that neural methods currently handle poorly."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

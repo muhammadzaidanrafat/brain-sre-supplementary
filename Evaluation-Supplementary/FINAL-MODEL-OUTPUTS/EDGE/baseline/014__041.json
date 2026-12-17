@@ -1,0 +1,114 @@
+{
+  "run_id": "d93ecf85021a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "014.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.8401,
+  "edge_token_in": 8327,
+  "edge_token_out": 3096,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies e-learning designs and programming education outcomes among vocational students, whereas the target studies graph-based text coherence assessment and document structural similarity. They do not share a substantive research domain or a meaningful cross-domain comparison basis.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates programming education within 21st-century demands for communication, collaboration, critical thinking, and creativity.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "reasoning": "The source concerns instructional needs and creative thinking in programming education; the target concerns computational text coherence and downstream language-processing tasks. There is no substantive thematic overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study used a pretest–posttest control-group design with 99 tenth-grade students from three RPL classes at SMK TI Bali Global Denpasar.",
+      "target": "A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "The source uses a controlled educational intervention with student outcome tests, while the target constructs sentence and document graphs and applies a graph convolutional classifier. The methods are unrelated and do not form a comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction identifies a practical and pedagogical gap in basic programming instruction: evaluation centered on final products does not adequately assess the process and may lead students to solve practical tasks through trial and error without attending to program flow.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "reasoning": "The source identifies a gap in assessing programming learning processes; the target identifies a gap in cross-document modeling for text coherence. The problem settings, objects of assessment, and proposed remedies do not meaningfully align.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe differences in programming learning achievement and students' creative-thinking skills among learners using social-network-based e-learning, gamification-based e-learning, and content-based e-learning.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "reasoning": "The source compares instructional designs for programming education outcomes, whereas the target investigates structural similarity for automated coherence prediction. They have distinct objectives with no meaningful comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

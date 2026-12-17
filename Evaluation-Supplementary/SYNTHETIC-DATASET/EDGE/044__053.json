@@ -1,0 +1,64 @@
+{
+  "edge_ref_id": "044__053",
+  "pair_doc": "044.pdf -> 053.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "044",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Both studies are motivated by gaps between general RAG practice and requirements that vary across deployment contexts. Source identifies English-centred query and datastore experiments as inadequate for multilingual access, while Target finds document-level retrieval metrics inadequate for precise technical extraction. The shared problem is insufficient adaptation to context-specific information needs, with language coverage and sub-document precision defining different boundaries."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Both concern RAG, but their evaluation mechanisms are not sufficiently equivalent: Source studies multilingual open-domain question answering and language-sensitive response metrics, whereas Target measures token overlap and chunk-boundary quality. Shared use of retrieval systems alone is topical overlap, not a common research design."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Each identifies an evaluation deficiency that leaves an important RAG capability insufficiently assessed. Source notes that an integrated multilingual pipeline had not been evaluated and that existing measures miss language-specific behavior; Target states that document-level metrics miss token-resolution accuracy and chunk-boundary mismatch. The common unresolved gap is inadequate evaluation coverage, although the omitted dimensions differ."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Both aim to develop and evaluate an adapted RAG approach for requirements that standard systems do not adequately address. Source builds a public multilingual baseline and studies components for 13-language question answering; Target introduces token-aware metrics and synthetic-data methods for domain-specific chunking and retrieval. Their framework-building objectives share an adaptation-and-evaluation pattern, while language access and technical precision are distinct targets."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source lists explicit multilingual follow-up directions, but Target has no futurework property or evidence snippet. A one-sided recommendation cannot establish a bilateral futurework relation."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Unfortunately, all listed efforts are focusing on English as the data language in their experiments, i.e. the language of the user queries and of the knowledge datastore."
+      ],
+      "target_snippets": [
+        "Traditional RAG evaluations focus primarily on documentlevel retrieval accuracy using metrics such as MRR@k or nDCG . This methodology proves insufficient for specialized applications where precise extraction of technical concepts like financial risk factors in 10-K filings, biomedical entities in research abstracts, or attack patterns in threat reports which require granular analysis at sub-document resolution."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Despite mRAG being not well studied in the literature, some of the individual components of the RAG pipeline were rather well developed for multilingual settings, e.g. multilingual retrievers and generator LLMs; we discuss them in Section 3."
+      ],
+      "target_snippets": [
+        "Previous work attempted partial solutions through heuristic fragmentation strategies or supervised metric learning, but none addressed these issues through adaptive evaluation frameworks grounded in linguistic structure analysis ."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The main contribution of our work is (1) building a publicly available baseline mRAG pipeline, to foster research on multilingual RAG in a zeroshot setting, and (2) conducting an initial study of mRAG in open question answering with user queries and retrieval datastores in 13 languages."
+      ],
+      "target_snippets": [
+        "This paper introduces a novel paradigm combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployments."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

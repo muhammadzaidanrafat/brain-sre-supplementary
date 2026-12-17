@@ -1,0 +1,114 @@
+{
+  "run_id": "6d5cceadc93f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 39.6337,
+  "edge_token_in": 8291,
+  "edge_token_out": 5319,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Indonesian elementary-school programming education and an interactive JavaScript learning module, whereas the target concerns correcting inconsistent triples in knowledge graphs. They do not share a substantive research domain, problem setting, or evidence base.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The backgrounds address unrelated problems: elementary programming education in Indonesia versus knowledge-graph quality. Any shared reference to information technology or downstream usefulness is too generic to establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "Both papers use computational methods and empirical or quantitative evaluation, but their methods solve different problems with different objects, populations, and evaluation criteria. This is only a generic methodological resemblance, not a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "The identified gaps concern different fields and different limitations: access to programming education and instructional tooling versus comprehensive correction of knowledge-graph inconsistencies. They do not converge on a shared research gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The objectives are not aligned: the source develops and evaluates an elementary programming learning facility, while the target develops a knowledge-graph triple-correction framework. General development and evaluation language is insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

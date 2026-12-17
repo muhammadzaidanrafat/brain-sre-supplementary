@@ -1,0 +1,104 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "004_014",
+  "edge_ref_id": "004__014",
+  "pair_doc": "004.pdf -> 014.pdf",
+  "source_doc": "004.pdf",
+  "target_doc": "014.pdf",
+  "resolved_source_doc_id": "004",
+  "resolved_target_doc_id": "014",
+  "source_node_id": "#14:2701342",
+  "target_node_id": "#14:2719759",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 13.44879,
+  "latency_unit": "seconds",
+  "token_in": 3136,
+  "token_out": 799,
+  "edge_token_in": 3136,
+  "edge_token_out": 799,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Quasi-experimental pretest-posttest comparisons estimate instructional effects by measuring change across treatment conditions. Source uses Electrical Engineering Education experimental and control classes plus multiple records; Target uses Software Engineering classes assigned three e-learning designs and validated tests. Boundary: samples, treatment structures, and supplementary instruments differ.",
+      "relation_type": "comparison",
+      "confidence": 0.97,
+      "score": 0.6943965000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36912",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.97
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "llm_reasoning",
+      "attempt_outcome_has_edge": false,
+      "attempt_relation_type": "none",
+      "attempt_confidence": 0.96
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Testing alternative e-learning designs against student outcomes shows whether instructional design changes educational performance. Source tests Edmodo with Quizstar for electric-lighting learning outcomes; Target tests three designs for vocational achievement and creative thinking. Boundary: applications, students, compared designs, and measured outcomes differ.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.5353949,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38928",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

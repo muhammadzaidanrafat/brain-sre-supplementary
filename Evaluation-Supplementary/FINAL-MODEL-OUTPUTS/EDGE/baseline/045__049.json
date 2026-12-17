@@ -1,0 +1,114 @@
+{
+  "run_id": "183e5a4b28fb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "045.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.3277,
+  "edge_token_in": 9014,
+  "edge_token_out": 4191,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both are scholarly NLP/neural-learning surveys concerned with improving information access and processing over complex document or knowledge sources. The target is focused on Agentic RAG, while the source focuses on scientific document processing, so the domains are related but not identical.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "target": "Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation.",
+      "reasoning": "The pillars share a broad concern with neural methods for retrieving and processing information, but the source addresses the distinctive structure and modalities of scientific publications whereas the target addresses stale or hallucinated LLM responses through RAG. The overlap is too general to establish a specific cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems.",
+      "reasoning": "Both papers are surveys, but that is a generic publication-form similarity rather than substantive methodological convergence. The source organizes scientific-document processing by discourse, citations, and modalities; the target develops an Agentic RAG taxonomy and compares agentic architectures and workflows. They do not use the same method or analyze the same methodological object.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "target": "Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected.",
+      "reasoning": "Both gaps identify limitations of conventional neural information-processing pipelines and call for more integrated handling of complex evidence. The source emphasizes long, linked, multimodal scientific documents; the target emphasizes adaptive retrieval, validation, and stopping control. This is a substantive convergent relation at the level of robust multi-source context integration, although the target does not specifically address scientific-document multimodality.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "Both objectives seek to structure and clarify an emerging research area for practitioners, but this is a generic survey objective. The substantive targets differ: scientific-document processing in the source and autonomous retrieval-augmented generation in the target.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "future progress should incorporate advances in neural learning to achieve meaningful improvements in scientific document processing and to exploit the field's structural and multimodal characteristics.",
+      "target": "Its future direction is to guide the development of more reliable, scalable, and adaptable Agentic RAG systems.",
+      "reasoning": "Both future-work statements broadly call for improved neural systems, but the source's direction is structural and multimodal scientific-document processing while the target's is reliability, scalability, and adaptability in Agentic RAG. The shared aspiration is too broad and generic to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "22e1d0f8204d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.58,
+  "edge_token_in": 8348,
+  "edge_token_out": 3024,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Google Classroom and problem-solving skills in parabolic-motion physics education for Computer Systems students, while the target concerns a 3D CNN, metric learning, and remote-sensing-based soybean-yield prediction. They have no substantive shared research domain, task, method, gap, objective, or future-work direction.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "reasoning": "The source addresses physics education and student problem-solving, whereas the target addresses agricultural prediction and food-security applications. The broad notion of practical importance is generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "target": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features.",
+      "reasoning": "The source uses quasi-experimental educational evaluation, while the target uses a deep-learning architecture for remote-sensing regression and representation learning. The methodologies are unrelated and do not support convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks.",
+      "target": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms.",
+      "reasoning": "The source identifies an instructional and physics problem-solving deficit; the target identifies technical limitations in remote-sensing representations, spatiotemporal modeling, and yield prediction. The gaps are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "reasoning": "The source objective is to improve physics learning through Google Classroom, while the target objective is pre-harvest soybean-yield prediction using multispectral imagery. They do not share a research objective or a meaningful comparative basis.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

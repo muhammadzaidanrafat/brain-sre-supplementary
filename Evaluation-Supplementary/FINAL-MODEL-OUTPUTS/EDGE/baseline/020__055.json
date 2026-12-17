@@ -1,0 +1,114 @@
+{
+  "run_id": "8be0effde10c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.2074,
+  "edge_token_in": 8576,
+  "edge_token_out": 4836,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor remote sensing for corn leaf nitrogen estimation, whereas the target concerns the causal effect of China's Belt and Road Initiative on regional total factor productivity. They do not share a substantive research domain, phenomenon, method application, or research objective that would support an evidence-based edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth. China's \"new normal,\" characterized by slower growth, overcapacity, and inefficient resource allocation, increases the importance of openness and structural transformation. The BRI's five-pronged approach—policy coordination, facilities connectivity, unimpeded trade, financial integration, and people-to-people bonds—provides the institutional context.",
+      "reasoning": "The narratives address unrelated problems: crop nitrogen monitoring versus international economic openness and regional productivity. Their shared high-level framing as research background is only generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "Using a panel of 284 prefecture-level cities from 2007 to 2018, the study measures total factor productivity (TFP) with the DEA–Malmquist model, using urban employment, capital stock estimated by the perpetual inventory method, and real GDP as inputs and output. It estimates a difference-in-differences model comparing designated key provinces with other provinces before and after 2014, with controls and propensity score matching–DID robustness analysis. Mechanism tests use infrastructure investment, FDI, and OFDI.",
+      "reasoning": "Both studies use quantitative empirical designs, but the source uses UAV imagery and statistical learning for crop sensing while the target uses city panels, productivity measurement, and quasi-experimental econometrics. This is only a generic methodological resemblance, not a meaningful comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Existing research has mainly examined the BRI's effects on trade, investment, industrial upgrading, innovation, and growth, while rarely evaluating domestic TFP in China's designated key provinces. Prior TFP studies have also relied largely on country-level data, leaving regional effects and causal mechanisms insufficiently established. The literature therefore provides limited evidence on whether greater openness through the BRI improves Chinese regional productivity and through which channels.",
+      "reasoning": "Each narrative identifies a literature gap, but the gaps concern different phenomena, evidence, and unresolved questions. The common pattern of identifying limited prior research is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach. It additionally examines heterogeneity by geographic location and local government efficiency, evaluates economic-development consequences using nighttime-light data as an alternative to GDP per capita, and tests the hypothesis that the BRI raises TFP through these channels.",
+      "reasoning": "The objectives are substantively unrelated: one develops a multisensor crop-nitrogen index and the other estimates an economic policy effect on regional productivity. Neither objective supports, compares with, or converges on the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "ffc66b3146c0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.0212,
+  "edge_token_in": 8264,
+  "edge_token_out": 6555,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study LLM-assisted processing of textual information using semantic representations and retrieval-like operations, although one targets knowledge-graph construction and the other targets scientific-paper retrieval.",
+    "confidence": 0.91
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "reasoning": "The two backgrounds concern different application problems and identify different failure modes: schema alignment and triplet quality for knowledge graphs versus scientific concept coverage and corpus grounding for retrieval. Their shared use of LLMs and semantic information processing is a generic bridge rather than a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema.",
+      "target": "A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "Both methods use an LLM to derive or select explicit semantic units and combine them with embedding- or retrieval-based candidate matching. The operations serve different downstream tasks—schema canonicalization versus query/document concept ranking—so the relation is a methodological comparison with meaningful convergence at the level of LLM-guided semantic representation and retrieval.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "reasoning": "Both gaps criticize limitations of existing LLM or representation-based systems, but the specific missing capabilities are not aligned: schema-free canonicalization and relation disambiguation in the source versus fine-grained, corpus-grounded scientific concept representation and affordable supervision in the target. The common criticism is too general to establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "reasoning": "The objectives share a broad aim of improving downstream quality with LLM-derived semantic representations while reducing dependence on predefined resources or annotations. However, the source optimizes canonical knowledge-graph triplets and schema flexibility, whereas the target optimizes retrieval ranking and efficiency; the overlap is not specific enough beyond a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

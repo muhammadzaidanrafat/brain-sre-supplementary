@@ -1,0 +1,114 @@
+{
+  "run_id": "f07156306a83",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "024.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.4914,
+  "edge_token_in": 8210,
+  "edge_token_out": 2781,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns educational media and cognitive styles in electronics instruction, whereas the target concerns supervised-learning forecasts of greenhouse temperature in smart agriculture. Their application domains, research problems, and substantive constructs do not align.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes.",
+      "target": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management.",
+      "reasoning": "Both address improving outcomes through appropriate approaches, but this is only a generic problem-solving similarity across unrelated domains. The source concerns students and instructional media; the target concerns greenhouse environments and temperature prediction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure.",
+      "target": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system.",
+      "reasoning": "The studies use different methodological paradigms and measures: a factorial educational experiment with a cognitive-style instrument versus environmental sensor data and supervised regression. Any shared quantitative orientation is too generic to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education.",
+      "target": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting.",
+      "reasoning": "The gaps address unrelated deficiencies: instructional design and cognitive-style analysis in electronics education versus forecasting capability in greenhouse environmental control. The general pattern of identifying limitations in prior work is not substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style.",
+      "target": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment.",
+      "reasoning": "The objectives target different phenomena and outcomes: student learning outcomes and media-by-cognitive-style interaction versus greenhouse temperature forecasting for agricultural control. There is no substantive shared objective beyond the generic aim of improving performance through research.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

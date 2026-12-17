@@ -1,0 +1,114 @@
+{
+  "run_id": "bd46d267589c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.958,
+  "edge_token_in": 8660,
+  "edge_token_out": 5757,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies are computational methods for organizing, selecting, or evaluating semantic information in technical/scientific text, although the source focuses on citation networks and the target on domain-specific retrieval-augmented generation.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "reasoning": "The source addresses semantic coherence in citation-network paths, while the target addresses precise extraction from technical documents in RAG. This is only a broad knowledge-processing similarity and does not establish a direct shared background problem.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants.",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth.",
+      "reasoning": "Both use computational semantic representations and quantitative procedures, but the source classifies citation functions and constructs semantic citation paths whereas the target evaluates token-level chunk retrieval. The overlap is a generic methodological analogy rather than a substantive relation between the methods.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts.",
+      "reasoning": "Both identify a limitation of coarse, non-semantic or insufficiently granular techniques: the source critiques topology-only citation traversal, while the target critiques document-level retrieval metrics for precise domain concepts. They converge on the need for more semantically precise evaluation or selection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "The objectives converge at a broad but substantive level: both propose semantically informed methods intended to improve the representation or retrieval of specialized knowledge beyond conventional approaches. Their concrete outputs differ—citation-evolution networks versus domain-specific RAG optimization—so the relation is weaker than the gap correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.76,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

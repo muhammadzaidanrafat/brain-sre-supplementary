@@ -1,0 +1,33 @@
+{
+  "run_id": "bf9f7377f7e3",
+  "system": "old_mysre",
+  "doc_id": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Margin-based Parallel Corpus Mining with Multilingual Sentence Embeddings",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Neural Machine Translation sangat bergantung pada ukuran dan kualitas data pelatihan, sehingga penambangan serta penyaringan korpus paralel menjadi penting. Metode terdahulu memanfaatkan metadata, fitur bag-of-words, terjemahan leksikal, cross-lingual document retrieval, atau machine translation. Metode berbasis multilingual sentence embeddings yang lebih baru menggunakan nearest-neighbor retrieval dengan cosine similarity dan ambang batas tetap. Namun, cosine similarity tidak memiliki skala global yang konsisten: kalimat yang tidak memiliki terjemahan benar dapat memperoleh skor tinggi dan mengalahkan pasangan yang benar. Masalah inilah yang menjadi motivasi utama pengembangan pendekatan berbasis margin.",
+      "methodology": "Penelitian menggunakan multilingual sentence embeddings yang dilatih dengan arsitektur encoder-decoder sequence-to-sequence berbasis bidirectional LSTM. Encoder bersama digunakan untuk semua bahasa, dengan max-pooling untuk membentuk embedding kalimat berdimensi 1024, vocabulary BPE bersama 40 ribu unit, optimisasi Adam, dropout 0,1, dan pelatihan pada korpus paralel Europarl atau UN. Setelah pelatihan, decoder dihapus. Pasangan kalimat diberi skor menggunakan margin antara cosine similarity kandidat dan rata-rata cosine similarity k tetangga terdekat pada kedua arah bahasa. Penulis menguji fungsi absolute, distance, dan ratio, dengan k=4, serta strategi forward, backward, intersection, dan max score. Ambang penyaringan dioptimalkan pada data pengembangan. Evaluasi dilakukan pada BUCC, rekonstruksi 11,3 juta pasangan kalimat korpus UN, dan pelatihan model Transformer pada korpus ParaCrawl yang telah disaring.",
+      "gap": "Keterbatasan yang disebutkan adalah bahwa pendekatan margin dapat memberikan penalti pada kalimat yang memiliki banyak parafrasa dalam korpus, meskipun penulis menilai kasus tersebut jarang dan dampaknya biasanya kecil. Metode juga bergantung pada pemilihan jumlah tetangga, fungsi margin, strategi pembangkitan kandidat, serta ambang penyaringan yang dioptimalkan pada data pengembangan. Evaluasi utama berfokus pada pasangan bahasa dan korpus tertentu, yaitu BUCC, UN, Europarl, dan English-German ParaCrawl, sehingga generalisasi ke domain, bahasa, dan kondisi data lain belum sepenuhnya ditunjukkan.",
+      "objective": "Tujuan penelitian adalah mengembangkan metode yang lebih andal untuk menambang dan menyaring pasangan kalimat paralel berukuran besar. Secara khusus, penelitian ini bertujuan mengatasi ketidakkonsistenan skala cosine similarity pada nearest-neighbor retrieval dengan menggunakan skor margin yang membandingkan kandidat kalimat dengan tetangga terdekatnya, serta mengevaluasi dampaknya pada bitext mining, rekonstruksi korpus, dan kualitas penerjemahan mesin.",
+      "futurework": "Artikel tidak memaparkan agenda penelitian lanjutan secara eksplisit. Berdasarkan kesimpulan dan penyediaan encoder LASER yang mencakup 93 bahasa, arah lanjutan yang tersirat adalah memperluas metode ke lebih banyak bahasa dan korpus, serta menguji ketahanannya pada kondisi penambangan data yang lebih beragam. Penelitian berikutnya juga dapat mengevaluasi cara mengurangi penalti terhadap kalimat yang memiliki banyak parafrasa dan mengembangkan strategi penentuan ambang yang lebih adaptif."
+    }
+  },
+  "metrics": {
+    "pages": 7,
+    "time_retrieval": 0.0,
+    "time_llm": 27.33,
+    "time_db": 0.0,
+    "node_parse_latency": 0.02,
+    "node_extract_latency": 27.33,
+    "token_in": 22178,
+    "token_out": 4233,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

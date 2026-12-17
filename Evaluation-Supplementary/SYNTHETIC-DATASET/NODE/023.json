@@ -1,0 +1,62 @@
+{
+  "doc_id": "023",
+  "source_file": "023.pdf",
+  "generated_at": "2026-10-18T20:53:43.660470+00:00",
+  "node": {
+    "title": "Greenhouse Irrigation Control Based on Reinforcement Learning",
+    "abstract": "Precision irrigation provides a sustainable approach to enhancing water efficiency while maintaining crop productivity. This study evaluates a reinforcement learning approach, us ing the advantage actorcritic algorithm, for closed-loop irrigation control in a greenhouse environment. The reinforcement learning control is designed to regulate soil moisture near the maximum allowable depletion threshold, minimizing water use without compromising plant health. Its performance is compared against two common strategies: an onoff closed loop controller and a time-based open-loop controller. The results show that the proposed controller consistently reduces irrigation water consumption relative to both benchmarks, while adapting effectively to environmental variability and the crops increasing water demand during growth. These findings highlight the potential of reinforcement learning to achieve a more efficient balance between water conservation and crop health in controlled agricultural systems.",
+    "keywords": [
+      "smart farming",
+      "controlled environment agriculture",
+      "advantage actor",
+      "critic",
+      "sensor-based irrigation"
+    ],
+    "pillars": {
+      "background": "Greenhouse agriculture faces pressure to increase production while conserving scarce freshwater. Conventional time-based or manual irrigation can waste water and produce suboptimal soil-moisture conditions, while fixed thresholds may ignore changing crop growth stages. Closed-loop feedback improves regulation, but greenhouse irrigation remains nonlinear and affected by climate variability, plant heterogeneity, and sensor noise. These conditions create need for adaptive control that preserves crop health while improving water-use efficiency.",
+      "methodology": "The study evaluated three irrigation algorithms in an experimental greenhouse cultivating jalapeño green pepper: time-based control, on–off closed-loop control, and reinforcement learning-based control. Nine ECH2O EC-5 sensors measured volumetric soil-water content, while ESP32 systems handled sensing and valve actuation; a Raspberry Pi 4 executed algorithms using Python 3.12. The experiment covered 10 weeks, including 2 weeks of adaptation and 8 weeks of evaluation across vegetative growth, flowering, and fruit development.",
+      "gap": "Reinforcement learning application in greenhouse irrigation remains limited. Existing studies mainly address climate control, crop management, or decision optimization in simulated and digital-twin environments, while few investigate closed-loop irrigation experimentally under realistic greenhouse conditions or across a complete crop growth cycle. Prior experimental work remains scarce, includes short evaluation periods, or reports computational complexity that limits deployment on low-cost hardware.",
+      "objective": "The study investigates an advantage actor–critic reinforcement learning approach for automated greenhouse irrigation. It evaluates whether the controller can maintain soil moisture near the maximum allowable depletion threshold while minimizing water use, then compares performance against an on–off closed-loop controller and a time-based open-loop controller. The work seeks experimental evidence and practical benchmarks for feasible reinforcement learning deployment on affordable hardware.",
+      "futurework": "Future research will examine cross-site and cross-crop transferability of the proposed irrigation method. The planned assessment will test whether learned policy structure and state representations generalize effectively across other greenhouse environments and diverse horticultural crops, extending validation beyond the reported jalapeño production setting."
+    },
+    "evidence_snippets": {
+      "background": [
+        "One of the major resource-intensive processes in greenhouse farming is irrigation. Conventional irrigation strategies, such as time-based or manual scheduling, often result in water waste due to suboptimal soil-moisture levels, which can affect crop health and productivity.",
+        "Irrigation is inherently nonlinear, as the relationship between applied water volume and soil-moisture dynamics depends on factors such as soil texture, compaction, and crop water needs.",
+        "Conventional irrigation schedules, such as fixed-time-based approaches, often overlook these dynamic interactions, resulting in inefficient water use or crop stress."
+      ],
+      "methodology": [
+        "Nine soil-moisture sensors ECH2O EC-5 (METER Group Inc., Pullman, WA, USA) were deployed to measure the volumetric water content, with three sensors assigned to representative plants on each irrigation line.",
+        "The controller module executes the three evaluated irrigation control algorithms: (1) time-based control, (2) on–off control, and (3) reinforcement learning-based control.",
+        "The experiment lasted 10 weeks, including a 2-week adaptation phase, followed by 8 weeks of evaluation."
+      ],
+      "gap": [
+        "Despite these advantages, the application of RL in greenhouse irrigation remains limited.",
+        "Only a small number of studies have addressed RL-based closed-loop irrigation control, and very few include experimental validation under realistic greenhouse conditions or across a complete crop growth cycle.",
+        "Nevertheless, the authors noted that computational complexity remains a barrier for practical deployment on low-cost hardware platforms."
+      ],
+      "objective": [
+        "The work presented in this paper investigates the application of a reinforcement learning approach, specifically the advantage actor–critic algorithm, for automated irrigation control in a greenhouse environment.",
+        "The reinforcement learning control is evaluated in terms of its ability to maintain soil moisture near the maximum allowable depletion threshold while minimizing water usage.",
+        "Its performance is compared with that of two commonly used approaches: an on–off closed-loop controller and a time-based open-loop controller."
+      ],
+      "futurework": [
+        "As part of future research, we plan to investigate the cross-site and cross-crop transferability of the proposed method, assessing whether the learned policy structure and state representations can generalize effectively to other greenhouse environments and diverse",
+        "horticultural crops."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.92,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 1.0,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.5
+    },
+    "needs_evolution": false
+  }
+}

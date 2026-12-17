@@ -1,0 +1,114 @@
+{
+  "run_id": "f38c14a29334",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.5445,
+  "edge_token_in": 8543,
+  "edge_token_out": 3066,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates WhatsApp Group versus Google Meet for Indonesian high-school economics learning during COVID-19, while the target studies dense-retrieval granularity for open-domain NLP question answering. They do not share a substantive research domain, task, or object of study.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "Both backgrounds mention choosing among alternatives to improve performance, but the source concerns instructional communication platforms and the target concerns information-retrieval units in NLP. This is only a generic decision-making analogy, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group.",
+      "target": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "The source compares two instructional platforms under a shared teaching method, whereas the target evaluates retrieval models and corpus granularities on NLP benchmarks. The shared use of comparative experiments is methodological generality only and does not establish a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "This local evidence gap motivated a direct comparison.",
+      "target": "The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "reasoning": "Each paper identifies an unresolved empirical question, but the source gap is about school-level evidence for online teaching platforms and the target gap is about retrieval granularity in NLP. The parallel gap structure is generic and supplies no substantive support or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme.",
+      "target": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering.",
+      "reasoning": "Both objectives compare alternatives and assess effects on performance, but they address different objects, populations, tasks, and outcome measures. This is a generic experimental pattern rather than a valid scholarly relation between the documents.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

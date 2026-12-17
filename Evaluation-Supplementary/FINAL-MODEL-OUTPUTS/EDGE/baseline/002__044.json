@@ -1,0 +1,114 @@
+{
+  "run_id": "40e815a540d0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.7641,
+  "edge_token_in": 9107,
+  "edge_token_out": 4890,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates WhatsApp Group versus Google Meet for economics learning during the COVID-19 pandemic, while the target studies multilingual retrieval-augmented generation systems for question answering. They address different research domains, problems, interventions, populations, and evaluation goals, so no meaningful cross-document relation is supported.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students. At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations. The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "The source concerns online economics instruction in Indonesian secondary schools, whereas the target concerns multilingual retrieval-augmented generation and language coverage in question answering. Although both mention technology and information access at a very general level, they do not share a substantive research background, problem setting, or scholarly context.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. Purposive sampling selected 36 students from class XI IPA 6 as the experimental group and 36 from XI IPA 4 as the control group at SMA Negeri 1 Cerme. Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group. Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "The source uses a quasi-experiment with student groups, instructional platforms, pretests, posttests, and statistical significance tests. The target constructs and benchmarks a multilingual RAG pipeline using retrieval, reranking, generators, language settings, and QA metrics. Their methods, units of analysis, experimental variables, and outcome measures are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform. Several studies reported higher learning outcomes with Google Meet, whereas Fatkurrozi found effectiveness of 80% for WhatsApp Group versus 77% for Google Meet, and other work identified WhatsApp as pedagogically useful. At SMA Negeri 1 Cerme, video conferencing had not been implemented for economics because of internet data costs, parental financial capacity, and connectivity constraints. This local evidence gap motivated a direct comparison.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "The source identifies a local evidence gap about comparative effectiveness and practical constraints of educational platforms. The target identifies technical and evaluation gaps in multilingual RAG, including retrieval, generation, code-switching, and metric limitations. These gaps do not converge on a common unresolved question or enable a substantive comparison between the studies.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme. Both platforms were used with the same Contextual Teaching and Learning method, allowing the comparison to focus on the learning platform.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The source objective is to compare two communication platforms for secondary-school economics learning. The target objective is to assess and improve multilingual retrieval-augmented generation for open-domain question answering. They pursue different interventions, participants or systems, outcomes, and research questions, with no meaningful objective-level relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

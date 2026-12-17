@@ -1,0 +1,114 @@
+{
+  "run_id": "f5309558d02b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.8214,
+  "edge_token_in": 8660,
+  "edge_token_out": 5091,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Indonesian elementary programming education and an interactive JavaScript learning module, whereas the target concerns deep-learning image segmentation of weeds and crops in UAS imagery for precision agriculture. They do not share a substantive research domain, task, data type, or application objective.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "The source frames a programming-education problem for elementary pupils, while the target frames a crop-weed mapping and sustainable herbicide-application problem. There is no substantive shared background beyond generic problem statements.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Both studies use empirical evaluation, but the source develops and tests an elementary programming-learning module with pupils, while the target benchmarks neural-network segmentation models on UAS imagery. The shared experimental structure is generic and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "The identified gaps concern unrelated settings and technical problems: elementary programming instruction versus remote-sensing segmentation for agriculture. Neither gap supplies meaningful support or comparison for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "The objectives target different outcomes, populations, methods, and application domains. The source seeks improved programming learning among elementary pupils; the target seeks accurate agricultural image segmentation for localized weed treatment.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that the e-learning module is highly promising for further development and could eventually be used in regular learning. They do not report a detailed future research program, but the experimental findings indicate that subsequent development should address the limited strength of interest gains and shortcomings in tutoring support. Further refinement and testing would therefore be needed before routine classroom adoption.",
+      "target": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text.",
+      "reasoning": "The source proposes refinement and classroom testing of an elementary programming module, while the target proposes multispectral imagery for agricultural segmentation. Their future directions are unrelated; the modal language in both texts does not create a substantive relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

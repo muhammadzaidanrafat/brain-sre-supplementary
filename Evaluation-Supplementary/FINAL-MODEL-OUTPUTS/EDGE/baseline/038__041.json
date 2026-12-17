@@ -1,0 +1,114 @@
+{
+  "run_id": "a452f2258ac1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 53.7969,
+  "edge_token_in": 8501,
+  "edge_token_out": 5526,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study machine-learning methods that represent relational or structural information with graphs and use graph-based learning for classification or assessment, although their application domains and prediction tasks differ.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "reasoning": "The papers address different linguistic phenomena and downstream motivations. Their shared discussion of structured information and applications is too broad to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "target": "A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "Both methods construct graph representations and apply neighborhood-based neural graph learning for a classification task. The graph objects and labels differ, but the methodological convergence is specific enough to support an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "target": "The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length.",
+      "reasoning": "Both gaps motivate using structural relationships, but the source focuses on text-free citation-intent prediction and unseen publications, whereas the target focuses on cross-document structure for coherence assessment. The overlap is not sufficiently specific to establish a direct relation between the stated gaps.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling. It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships.",
+      "reasoning": "Both objectives use graph structure to improve a language-related prediction task, but this is a broad methodological motif rather than a substantive shared objective: citation-intent link prediction and document-coherence modeling target different problems.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

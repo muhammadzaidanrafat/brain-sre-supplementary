@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2813963",
+  "doc_id": "042",
+  "file_name": "042.pdf",
+  "file_hash": "34538bb8d42626291c31ce8814e494318e964b001990af829662dd73863bff9b",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792498577837,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing",
+      "keywords": [
+        "natural language processing",
+        "knowledge graph",
+        "exploratory search",
+        "scientific literature",
+        "Retrieval Augmented Generation"
+      ]
+    },
+    "pillars": {
+      "background": "Natural language processing literature has grown rapidly across increasing numbers of journals and conferences. General scholarly search systems such as Google Scholar and Semantic Scholar cover many disciplines, potentially returning numerous irrelevant papers for NLP-specific queries. Moreover, researchers often explore unfamiliar fields or concepts, while commonly used systems emphasize targeted lookup through keyword searches and citation-based navigation, limiting dedicated exploration of NLP research literature.",
+      "methodology": "NLP-KG centers on a hierarchical, acyclic knowledge graph linking Fields of Study, publications, authors, and venues through semantic relations. Its construction combines automated extraction from 116,053 deduplicated ACL Anthology and arXiv cs.CL documents with SciBERT-based PL-Marker models, rule-based entity resolution, frequency thresholds, and expert validation. System evaluation includes a ten-researcher navigation study, Precision, Recall, F1, and MAPE metrics, plus RAGAS assessment of conversational responses for faithfulness and answer relevance.",
+      "gap": "Existing scientific literature search systems provide limited support for NLP-specific exploratory search. Broad systems may retrieve irrelevant results, while commonly used tools remain optimized for keyword-based lookup and citation-based exploration. NLP-KG also retains limitations: expert choices may bias its Fields of Study hierarchy, the graph may omit relevant fields, and its database excludes NLP research published outside covered sources, including work appearing at AAAI, NeurIPS, ICLR, or ICML.",
+      "objective": "NLP-KG aims to support exploration of NLP research literature from unfamiliar fields through a knowledge graph and advanced retrieval approaches. Its intended contribution combines hierarchical Fields of Study visualization, semantic search, conversational search grounded in academic publications through a Retrieval Augmented Generation pipeline, full-text question answering with an autoregressive Large Language Model, and filters for fields, venues, dates, citation counts, and survey papers as a supplement to general search engines.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 9,
+    "node_parse_latency": 14.68,
+    "time_retrieval": 10.78,
+    "time_llm": 14.48,
+    "time_db": 0.47,
+    "node_extract_latency": 25.26,
+    "total_latency": 43.48,
+    "latency_unit": "seconds",
+    "token_llm_in": 6006,
+    "token_llm_out": 551,
+    "token_embed_in": 368,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 368,
+    "token_in": 6374,
+    "token_out": 551,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

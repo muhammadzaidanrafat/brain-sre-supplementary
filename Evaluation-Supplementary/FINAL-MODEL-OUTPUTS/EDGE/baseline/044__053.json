@@ -1,0 +1,114 @@
+{
+  "run_id": "f4cf6de9f67c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "044.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.5525,
+  "edge_token_in": 8876,
+  "edge_token_out": 7161,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval-augmented generation and retrieval/evaluation pipelines, although the source focuses on multilingual settings and the target focuses on domain-specific systems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "reasoning": "Both establish RAG as the setting for knowledge-intensive tasks, but they address distinct application requirements: multilingual access versus domain-specific precision.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages.",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth.",
+      "reasoning": "Both evaluate RAG retrieval pipelines, including retrieval components and quantitative evaluation, but the source tests multilingual configurations while the target introduces token-level chunking and retrieval metrics for specialized domains.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts.",
+      "reasoning": "The papers converge on a shared gap in inadequate RAG evaluation, while identifying different causes and remedies: multilingual coverage in the source and token-level, domain-specific precision in the target.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "Both seek to improve and evaluate RAG through task-specific adaptations, but the source targets multilingual components and evaluation whereas the target targets synthetic domain QA data, chunking, and token-aware metrics.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "Future work should address the reported limitations by reducing code-switching, improving fluency, ensuring more accurate use of retrieved documents, and preventing irrelevant retrieval.",
+      "target": "Future work will extend DeepSeek-R1 evaluation to larger or more specialized corpora, improve the efficiency of index construction for very large-scale collections, and investigate ensemble or hybrid approaches.",
+      "reasoning": "The proposed future directions do not share a specific research extension: the source emphasizes multilingual generation and retrieval errors, while the target emphasizes scale, indexing efficiency, and model or embedding combinations. Their commonality is only the generic aim of improving RAG systems.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

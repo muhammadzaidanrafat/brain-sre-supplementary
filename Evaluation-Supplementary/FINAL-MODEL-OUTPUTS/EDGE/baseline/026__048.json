@@ -1,0 +1,114 @@
+{
+  "run_id": "f06b991e9744",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.4474,
+  "edge_token_in": 8306,
+  "edge_token_out": 2580,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain-based traceability and visibility for agricultural food-supply chains in India, whereas the target concerns zero-shot topical text classification with large language models. They address unrelated research problems, domains, methods, and outcomes.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set.",
+      "reasoning": "The source addresses food-safety and agricultural supply-chain visibility; the target addresses assigning topics to text. There is no substantive shared background beyond generic problem framing.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "reasoning": "The source uses blockchain infrastructure, smart contracts, IPFS, and supply-chain performance evaluation, while the target uses text-classification benchmarks and language-model evaluation. The methodologies do not converge or meaningfully compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets.",
+      "reasoning": "The identified gaps concern different fields: agricultural traceability and food-supply coordination versus the scope and specialization of zero-shot topical text-classification evaluation. Neither gap addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks.",
+      "reasoning": "The source aims to improve agricultural supply-chain monitoring and transparency, whereas the target aims to benchmark and improve zero-shot topical text classification. The objectives are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

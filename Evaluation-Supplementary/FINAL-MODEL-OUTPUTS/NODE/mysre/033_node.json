@@ -1,0 +1,61 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2799624",
+  "doc_id": "033",
+  "file_name": "033.pdf",
+  "file_hash": "36dc558d128b3441852ec1f202b82173063624d3b458dbea328bba53aaaafcc0",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497818199,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation",
+      "keywords": [
+        "RAG",
+        "Cue memory",
+        "LLM",
+        "H framework"
+      ]
+    },
+    "pillars": {
+      "background": "Large language models perform strongly across summarization, language modeling, and machine translation, but constrained knowledge, hallucination, and inaccessible information hinder practical use. Retrieval-Augmented Generation retrieves top-K chunks from external documents to support more reliable and contextually appropriate responses without frequent model updates. However, retrieval quality depends on memory-pool content, ranking, and truncation, particularly for knowledge-intensive tasks and long texts.",
+      "methodology": "H framework uses Elasticsearch for initial retrieval with beam width 40, then applies global encoder E to preserve contextual meaning and sorted information. Overlapping-information filter removes duplicates, while multilateral dynamic decoder truncates outputs to produce cue memories for feedback into memory pool M. Experiments use DailyDialog, private noise-validation data, and JRC-Acquis translation directions, with evaluation based on BLEU, Distinct, TER, METEOR, and chrF++ metrics.",
+      "gap": "Existing RAG systems rely on fixed memory pools that contain repetitive, redundant, and primarily low-level knowledge, limiting retrieval efficiency and general-summary reasoning. Current methods often refine outputs without enhancing memory pool, while web expansion can introduce irrelevant information. Existing feedback models select only best memory at high computational cost, and fixed ranking cutoffs ignore changing training performance, potentially retaining excessive candidates or overlooking high-quality memories.",
+      "objective": "Study introduces cue memory and H framework to improve retrieval-enhanced generation by identifying knowledge relevant to input but not redundant with information already learned. Framework targets simultaneous contextual ranking and dynamic truncation, enabling multiple high-quality memories rather than only best candidate to feed back into memory pool. It also evaluates proposed model across dialogue, question-answering, translation, noise, and hallucination settings to assess memory quality, generation performance, and robustness.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "node_parse_latency": 13.16,
+    "time_retrieval": 25.13,
+    "time_llm": 13.96,
+    "time_db": 0.21,
+    "node_extract_latency": 39.09,
+    "total_latency": 55.14,
+    "latency_unit": "seconds",
+    "token_llm_in": 6600,
+    "token_llm_out": 516,
+    "token_embed_in": 343,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 343,
+    "token_in": 6943,
+    "token_out": 516,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_NO_EDGES",
+  "edges_generated": true
+}

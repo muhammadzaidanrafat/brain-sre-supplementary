@@ -1,0 +1,114 @@
+{
+  "run_id": "aa6a596d7509",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.2641,
+  "edge_token_in": 8528,
+  "edge_token_out": 4527,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study machine-learning methods for representing and comparing documents, but they address different downstream problems: coherence assessment versus zero-shot information retrieval.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "reasoning": "Both backgrounds motivate using relationships or similarity between documents rather than treating document representations as entirely isolated. The overlap is substantive at the document-comparison level, although the source focuses on structural coherence and the target on retrieval relevance.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI.",
+      "target": "An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "reasoning": "The methods are meaningfully comparable because both construct document-level representations and use corpus-wide similarity or connectivity to support a downstream prediction task. They do not share the same representation, training signal, or retrieval/classification operation, so this is a methodological comparison rather than direct convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.85,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "The gaps identify different problems: missing cross-document structure in coherence modeling versus unavailable relevance supervision and limits of supervised transfer in retrieval. Both concern limitations of existing learning setups, but that generic similarity does not establish a pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships.",
+      "target": "It introduces Hypothetical Document Embeddings (HyDE), which delegates relevance-pattern generation and instruction understanding to an instruction-following language model, then grounds the resulting representation in the real corpus through an unsupervised contrastive document encoder.",
+      "reasoning": "Both objectives improve a document-level task by exploiting information beyond a single raw document representation, but the proposed mechanisms and goals differ substantially: graph-based coherence assessment versus zero-shot retrieval without relevance labels. The relationship is best treated as a comparison of cross-document representation strategies.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.73,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

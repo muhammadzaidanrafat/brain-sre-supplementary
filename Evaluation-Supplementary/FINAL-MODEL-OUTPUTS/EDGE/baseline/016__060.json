@@ -1,0 +1,114 @@
+{
+  "run_id": "a8f284ff6acb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.8513,
+  "edge_token_in": 8780,
+  "edge_token_out": 4293,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies IoT-enabled irrigation scheduling and water productivity in grain maize, whereas the target studies graduates' motivations for sustainable entrepreneurship in Pakistan. Their shared sustainability framing is too broad to establish substantive domain compatibility.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran.",
+      "target": "Sustainable entrepreneurship is presented as the discovery and use of economic opportunities to advance prosperity, social cohesion, and environmental protection, integrating people, profit, and planet.",
+      "reasoning": "Both narratives invoke broad environmental or sustainability concerns, but they address different objects: agricultural water management versus entrepreneurial engagement. The overlap is only a generic sustainability bridge and does not support a meaningful edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews.",
+      "reasoning": "The studies use unrelated empirical designs and instruments. Sensor-based irrigation experimentation cannot be meaningfully connected to interview-based thematic research on entrepreneurship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Further research was needed across different crops and regions.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan.",
+      "reasoning": "Both identify a need for additional context-specific research, but the source gap concerns crop, regional irrigation, yield, and water efficiency while the target gap concerns career choice and sustainable entrepreneurship. The shared need for research is generic and not an actionable cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees.",
+      "reasoning": "The objectives concern unrelated outcomes and mechanisms: irrigation performance and water efficiency versus entrepreneurial motivation and business entry. Sustainability does not create a substantive objective-level connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth.",
+      "target": "The provided text does not specify particular future research questions, populations, methods, or interventions; no more detailed future-work agenda can therefore be extracted from the available chunks.",
+      "reasoning": "The source offers a specific agronomic refinement, while the target supplies no specific future-work agenda. There is neither a shared recommendation nor a substantive comparison; the target's lack of detail also prevents one-sided support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

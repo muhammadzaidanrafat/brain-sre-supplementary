@@ -1,0 +1,42 @@
+{
+  "run_id": "34a69c6a78e4",
+  "system": "baseline",
+  "doc_id": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Zero-shot Topical Text Classification with LLMs - an Experimental Study",
+      "keywords": [
+        "Topical Text Classification",
+        "zero-shot classification",
+        "large language models",
+        "TTC23",
+        "fine-tuning"
+      ]
+    },
+    "pillars": {
+      "background": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "methodology": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "gap": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "objective": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 30,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 474,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1506,
+    "node_chunk_latency": 0.0118,
+    "node_extract_latency": 39.2777,
+    "ocr_latency": 0.0,
+    "total_latency": 39.4402,
+    "token_in": 30005,
+    "token_out": 6270,
+    "error": null
+  },
+  "error": null
+}

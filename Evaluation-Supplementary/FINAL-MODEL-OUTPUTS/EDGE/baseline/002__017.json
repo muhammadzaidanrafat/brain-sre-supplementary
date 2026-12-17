@@ -1,0 +1,114 @@
+{
+  "run_id": "8191344ba0af",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "017.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.9064,
+  "edge_token_in": 8225,
+  "edge_token_out": 4275,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies online economics education platforms for Indonesian secondary students during COVID-19, whereas the target studies machine-learning-based soil-moisture forecasting for potato irrigation. They address different application domains, entities, outcomes, and research problems, with no substantive cross-domain connection in the provided narratives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students. At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations. The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently. Soil Water Potential (SWP) indicates the effort required by plants to extract water and supports assessment of hydric stress. Because SWP changes dynamically, short-term forecasting from sensor observations could help growers plan irrigation quantities and schedules more effectively.",
+      "reasoning": "The source concerns online instruction and student learning in economics, while the target concerns agricultural irrigation and soil-water forecasting. They do not share a substantive background problem or application context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. Purposive sampling selected 36 students from class XI IPA 6 as the experimental group and 36 from XI IPA 4 as the control group at SMA Negeri 1 Cerme. Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group. Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors. Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age. Historical campaigns from 2016, 2018, and 2019 provide approximately 750 observations. Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student pretests and posttests, whereas the target uses sensor observations and supervised machine-learning models for agricultural forecasting. The methods are not substantively aligned beyond being empirical studies, which is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform. Several studies reported higher learning outcomes with Google Meet, whereas Fatkurrozi found effectiveness of 80% for WhatsApp Group versus 77% for Google Meet, and other work identified WhatsApp as pedagogically useful. At SMA Negeri 1 Cerme, video conferencing had not been implemented for economics because of internet data costs, parental financial capacity, and connectivity constraints. This local evidence gap motivated a direct comparison.",
+      "target": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge. Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "reasoning": "The source identifies an evidence gap about comparing educational communication platforms, while the target identifies a methodological and external-validity gap in agricultural sensor forecasting. The gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme. Both platforms were used with the same Contextual Teaching and Learning method, allowing the comparison to focus on the learning platform.",
+      "target": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning. It also seeks to automatically identify relevant features, compare models with and without feature selection, and assess different algorithms under varying climatic conditions. The study deliberately limits its scope to sandy clay loam soil.",
+      "reasoning": "The source objective is to compare WhatsApp Group and Google Meet for economics learning outcomes among secondary students. The target objective is to forecast soil-water potential and evaluate machine-learning features and algorithms for potato farming. They have no shared research objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

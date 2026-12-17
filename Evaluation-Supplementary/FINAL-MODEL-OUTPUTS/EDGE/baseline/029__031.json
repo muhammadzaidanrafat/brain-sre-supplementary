@@ -1,0 +1,114 @@
+{
+  "run_id": "91716a530a76",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "029.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.7599,
+  "edge_token_in": 8363,
+  "edge_token_out": 3177,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns empirical adoption of blockchain technology in the Australian agricultural sector, whereas the target concerns algorithmic threshold calibration for cold-start knowledge graph completion. Their domains, research objects, and technical problems are distinct, with no substantive cross-domain connection established by the narratives.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "reasoning": "The source presents blockchain for agricultural supply-chain coordination and the target presents knowledge graph completion and plausibility scoring. These are different technologies and application domains, and the shared high-level notion of improving information systems is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "reasoning": "The source uses a stakeholder survey to measure adoption constructs, while the target uses an algorithmic annotation and threshold-estimation procedure. The methods do not provide convergent evidence or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption.",
+      "target": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "reasoning": "Both narratives describe underexplored problems, but the source gap concerns insecurity and blockchain adoption in agriculture, whereas the target gap concerns knowledge-graph threshold calibration under limited annotation. The parallel is a generic research-gap pattern, not a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "reasoning": "The source aims to model factors influencing organizational blockchain adoption, while the target aims to calibrate knowledge-graph scoring thresholds under annotation scarcity. Their objectives address different objects, outcomes, and domains, so neither supports nor meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

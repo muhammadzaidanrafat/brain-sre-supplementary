@@ -1,0 +1,48 @@
+{
+  "run_id": "18a70813f7e3",
+  "system": "old_mysre",
+  "source_doc": "039.pdf",
+  "target_doc": "053.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.75,
+  "edge_token_in": 9686,
+  "edge_token_out": 2244,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama berangkat dari keterbatasan retrieval konvensional dalam menangani dokumen panjang dan kompleks yang memerlukan pencocokan semantik, bukan sekadar kecocokan kata atau tingkat dokumen.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama bertujuan mengevaluasi dan meningkatkan kualitas sistem retrieval melalui pengujian model representasi semantik serta metrik yang lebih informatif daripada pencarian berbasis kecocokan leksikal sederhana.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

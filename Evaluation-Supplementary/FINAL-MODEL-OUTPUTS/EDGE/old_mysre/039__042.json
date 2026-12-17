@@ -1,0 +1,48 @@
+{
+  "run_id": "55451811fe0c",
+  "system": "old_mysre",
+  "source_doc": "039.pdf",
+  "target_doc": "042.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.67,
+  "edge_token_in": 9983,
+  "edge_token_out": 2034,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing' sama-sama berangkat dari keterbatasan pencarian literatur konvensional yang mengandalkan kata kunci atau sitasi, terutama dalam menangkap makna semantik, konteks ilmiah, dan kebutuhan eksplorasi pengguna.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing' memiliki tujuan yang komplementer untuk meningkatkan temu kembali literatur ilmiah berbasis pemahaman semantik: LitSearch mengevaluasi kemampuan sistem pada pertanyaan pencarian yang realistis, sedangkan NLP-KG membangun sistem pencarian semantik dan konversasional untuk menemukan serta memahami artikel yang relevan.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

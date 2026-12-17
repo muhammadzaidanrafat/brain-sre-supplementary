@@ -1,0 +1,114 @@
+{
+  "run_id": "6f0790734074",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.0852,
+  "edge_token_in": 8552,
+  "edge_token_out": 3015,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain-based agricultural food-supply-chain traceability in India, whereas the target concerns synthetic question-and-answer benchmark generation for enterprise RAG evaluation. They address different problem domains, entities, methods, and evaluation goals, with no substantive cross-document alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "reasoning": "The source addresses food-safety and agricultural supply-chain visibility; the target addresses evaluation benchmarks for enterprise retrieval-augmented generation. The shared high-level concern with system quality or visibility is only generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities.",
+      "reasoning": "The source presents a blockchain and smart-contract architecture for agricultural traceability, while the target presents a configuration-and-generation workflow for synthetic Q&A benchmarks. The methods are unrelated and neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "reasoning": "The source identifies deficiencies in agricultural food-supply traceability; the target identifies deficiencies in synthetic question generation and benchmark control. These are distinct gaps with no meaningful alignment.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "reasoning": "The objectives target different outputs: a blockchain traceability system for food supply chains versus a tool for generating RAG evaluation benchmarks. Any shared emphasis on improving a system is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

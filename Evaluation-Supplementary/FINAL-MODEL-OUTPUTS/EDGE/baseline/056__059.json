@@ -1,0 +1,114 @@
+{
+  "run_id": "2a37bbf2e121",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "056.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.7039,
+  "edge_token_in": 8594,
+  "edge_token_out": 7857,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies examine determinants of economic growth through empirical analysis of developing or transition-economy settings. Their focal explanatory channels differ—technological innovation versus SME lending—but the growth nexus and development context are substantively compatible.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms. SMEs are important for employment, innovation, diversification, and resilience, yet restricted access to finance limits investment and expansion.",
+      "reasoning": "Both backgrounds connect economic growth with a development-enabling factor and describe mechanisms through which that factor may support broader development. The source centers technological innovation, whereas the target centers financial access and SME lending, so the convergence is substantive but broad rather than a shared specific mechanism.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test.",
+      "target": "Logarithmic transformations, unit-root tests, ARDL bounds testing, Bai–Perron break tests, an error-correction model, and FMOLS are combined to estimate short- and long-run relationships and assess robustness.",
+      "reasoning": "The studies use closely related time-series econometric procedures to evaluate long-run relationships and adjustment dynamics: both use unit-root or stationarity analysis and an error-correction model, while the target adds ARDL, structural-break, and FMOLS robustness procedures. This supports a methodological comparison, not identity of designs, because the source analyzes developing countries with Granger causality and the target analyzes Kazakhstan quarterly data.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies.",
+      "target": "Studies often examine aggregate credit, SME output, or broader indicators rather than SME-specific loans. For Kazakhstan, country studies emphasize SME output and macroeconomic factors, leaving limited evidence on the credit channel, dynamic short- and long-run effects, and sensitivity to structural breaks.",
+      "reasoning": "Both papers motivate a more focused examination than prior broad literature, but the source's gap concerns systematic technological-innovation measurement in developing countries while the target's gap concerns SME-specific credit evidence in Kazakhstan. The shared specificity-of-prior-research pattern is too generic to establish a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons.",
+      "reasoning": "Both objectives directly investigate whether a specified development-related factor affects economic growth and seek to clarify the relationship's dynamics or causality. The explanatory factors and geographic scopes differ, but the shared growth-nexus objective is substantive rather than merely terminological.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

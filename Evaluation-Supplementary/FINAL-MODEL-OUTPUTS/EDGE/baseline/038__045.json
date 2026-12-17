@@ -1,0 +1,114 @@
+{
+  "run_id": "a7790265e411",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 55.6408,
+  "edge_token_in": 8633,
+  "edge_token_out": 8196,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents address scientific literature and machine-learning approaches involving citation structure or citation networks; the target provides a broad scientific-document-processing context for the source's citation-intent classification problem.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results. Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval. Existing approaches commonly depend on citation-context text and expert-labeled data, limiting applicability when full text is unavailable and making large-scale annotation costly.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content. These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "reasoning": "Both backgrounds identify scientific literature and citation-related structure as important for scholarly information tasks. The source focuses specifically on citation meanings and the limitations of text-dependent intent analysis, while the target frames citation interconnection as one characteristic of scientific documents and one challenge for processing systems.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links. Publications are represented by normalized in-degree and out-degree features for citations and intent types. The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models. Across the challenge sections, it compares approaches for identifying and leveraging structure, incorporating related documents, and processing visual and other scientific artifacts, while also collating datasets, tools, and resources.",
+      "reasoning": "The source implements a graph-based citation method using multi-hop neighborhoods, message passing, and link prediction. The target's survey explicitly reviews citation networks, graph models, and methods for leveraging structure and related documents. The target is broader and does not evaluate the source specifically, but the methodological focus is substantively convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible. The original SciCite resource is sentence-oriented and does not represent broader relational connections. The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "target": "The survey identifies a central mismatch between conventional neural processing and scientific publications. Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code. The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "reasoning": "The source identifies sentence-level and text-access limitations and proposes structural, relational citation information as an alternative, including broader connections and unseen publications. The target independently identifies isolated-sentence processing and the need to exploit citation-linked related documents, so the source addresses a concrete part of the target's broader stated gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph. It extends SciCite with Semantic Scholar multi-hop neighborhoods, develops an adaptable model for both transductive and inductive evaluation, and tests whether relational patterns can approach text-based performance. The reported aim is to provide a scalable alternative when citation-context text is unavailable.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions. Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "reasoning": "Both objectives seek improved machine learning for scholarly document or citation-related tasks and explicitly involve citation networks or relational structure. The source offers a focused text-free citation-intent method, whereas the target surveys the wider SDP problem and its resources; their objectives therefore converge without constituting a direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "The authors leave larger-scale experiments on the extracted two-hop graph for future work. They also identify multi-label citation-intent prediction as an open direction, since the present formulation treats links as multi-class and represents multi-intent links as separate samples. Finally, they suggest combining graph-based and NLP-based methods, while noting that temporal information and further analysis remain possible research avenues.",
+      "target": "The authors conclude by discussing upcoming trends and recommending future directions for neural natural language processing in SDP. The supplied text does not specify a detailed agenda beyond this broad orientation, but it indicates that future progress should incorporate advances in neural learning to achieve meaningful improvements in scientific document processing and to exploit the field's structural and multimodal characteristics.",
+      "reasoning": "The source gives specific future directions for graph scale, multi-label intent, graph-NLP combination, and temporal information. The target only gives a broad recommendation for advances in neural learning and structural or multimodal processing, without a specific overlapping agenda. Any connection is therefore too general to establish a substantive pillar edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": true,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

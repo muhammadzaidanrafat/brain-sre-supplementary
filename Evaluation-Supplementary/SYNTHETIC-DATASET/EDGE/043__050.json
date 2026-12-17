@@ -1,0 +1,62 @@
+{
+  "edge_ref_id": "043__050",
+  "pair_doc": "043.pdf -> 050.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "050.pdf",
+  "source_doc_id": "043",
+  "target_doc_id": "050",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames useful document retrieval without relevance supervision as necessary for search and question-answering deployment. Target frames external-knowledge retrieval as necessary for contextually relevant language-model generation. Shared need concerns retrieval-grounded information access, with Source emphasizing zero-shot retrieval and Target emphasizing answer generation."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses generation plus document-embedding similarity for zero-shot retrieval; Target uses controlled RAG configurations, repeated runs, and metric evaluation. Shared vector retrieval terminology does not establish shared research design or transferable procedure."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source identifies missing relevance supervision or test-corpus training access as core deficiency. Target identifies missing broad technique comparison and unsettled evaluation design. Different deficiency types; no bilateral limitation pattern."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source builds one fully zero-shot retrieval system without relevance supervision. Target compares multiple RAG configurations using retrieval and answer metrics. Broad pursuit of better retrieval quality is generic and does not establish same research aim."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes extending retrieval into multi-hop question answering and conversational search. Target proposes broader datasets, question sets, evaluation, and emerging retrieval techniques for RAG. Both prescribe broader testing in richer retrieval settings, while Source prioritizes task extension and Target prioritizes coverage and evaluation expansion."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Dense retrieval succeeds across web search, question answering, and fact verification, yet fully zero-shot retrieval remains difficult because common transfer-learning systems depend on large judged datasets such as MS-MARCO.",
+        "The source therefore frames need for effective systems that operate without relevance supervision and generalize across tasks."
+      ],
+      "target_snippets": [
+        "Large Language Models support applications including text generation and question answering, but integrating dynamic external information remains challenging.",
+        "Retrieval-Augmented Generation addresses this problem by incorporating external knowledge into generation, supporting more contextually relevant responses."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [
+        "It recommends extending HyDE to more sophisticated settings, specifically multi-hop retrieval or question answering and conversational search, while describing gradual deployment of supervised dense retrieval as search logs grow."
+      ],
+      "target_snippets": [
+        "Future research should expand datasets and question sets, strengthen the evaluation framework for RAG systems, and examine excluded and emerging techniques such as Step back prompting, Auto-merging retrieval, and Hybrid search."
+      ]
+    }
+  }
+}

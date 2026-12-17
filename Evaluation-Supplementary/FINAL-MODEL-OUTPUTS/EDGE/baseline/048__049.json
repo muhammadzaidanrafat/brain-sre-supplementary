@@ -1,0 +1,114 @@
+{
+  "run_id": "2e0c5e7dc1fb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "048.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.311,
+  "edge_token_in": 8894,
+  "edge_token_out": 6093,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern large language model-based natural language systems and address adaptation or performance beyond fixed, task-specific settings, although the source focuses on topical text classification and the target on Agentic RAG.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses.",
+      "reasoning": "The excerpts share a broad concern with adapting LLM-based systems beyond fixed conditions, but they address different problems: unseen topical labels and dataset reuse versus stale knowledge and retrieval-augmented generation. The overlap is only a generic LLM adaptability bridge and does not establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs.",
+      "reasoning": "Both papers organize and evaluate families of language-model systems, but the source builds a topical-classification benchmark and conducts model experiments, whereas the target surveys, taxonomizes, and compares Agentic RAG architectures. This is a generic methodological resemblance rather than a direct comparison or convergence on the same method.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "reasoning": "Both identify fragmentation or insufficient evaluation structure, but the source gap concerns topical-classification benchmarks and task specialization, while the target gap concerns Agentic RAG taxonomy, terminology, and adaptive retrieval control. The shared high-level pattern is too generic to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source tests cross-dataset zero-shot transfer through fine-tuning, whereas the target structures and explains Agentic RAG systems. Their objectives are distinct and do not provide a specific comparison, convergence, or support relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

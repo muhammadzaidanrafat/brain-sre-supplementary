@@ -1,0 +1,48 @@
+{
+  "run_id": "2b4f12bec53f",
+  "system": "old_mysre",
+  "source_doc": "050.pdf",
+  "target_doc": "052.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.19,
+  "edge_token_in": 9248,
+  "edge_token_out": 1803,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'ARAGOG: Advanced RAG Output Grading' dan 'Dense X Retrieval: What Retrieval Granularity Should We Use?' sama-sama berangkat dari masalah bahwa kualitas konteks eksternal yang diambil—termasuk strategi retrieval dan pemecahan dokumen—menentukan ketepatan jawaban pada sistem retrieval-augmented generation.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'ARAGOG: Advanced RAG Output Grading' dan 'Dense X Retrieval: What Retrieval Granularity Should We Use?' sama-sama bertujuan mengidentifikasi konfigurasi retrieval yang meningkatkan relevansi konteks dan akurasi jawaban, meskipun Artikel 'ARAGOG: Advanced RAG Output Grading' membandingkan berbagai teknik RAG sedangkan Artikel 'Dense X Retrieval: What Retrieval Granularity Should We Use?' berfokus pada granularitas passage, kalimat, dan proposition.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

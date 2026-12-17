@@ -1,0 +1,114 @@
+{
+  "run_id": "bff9d6416e24",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "042.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.6666,
+  "edge_token_in": 8666,
+  "edge_token_out": 5178,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The documents share a broad connection to AI/ML-related technology, but the source concerns exploratory search of NLP literature while the target concerns macroeconomic measurement of digital infrastructure, FinTech, and AI/ML across OECD economies. The overlap is too general to establish a substantive cross-domain relationship.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding. Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields. NLP-KG addresses this need by focusing on exploratory search of natural language processing literature.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "Both narratives mention technology and AI/ML-related concepts, but they address different objects: an exploratory NLP literature-search system versus the economic role of digital infrastructure, FinTech, and AI/ML. The shared terminology is broad and does not create a substantive convergent or comparative relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations. It combines semi-automated hierarchy construction, SciBERT-based PL-Marker extraction, expert validation, and rule-based classification with Semantic Scholar metadata. Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The source uses knowledge-graph construction, information retrieval, and LLM-based retrieval-augmented generation, whereas the target uses open economic data, composite indices, and fixed-effects panel estimation. These methods are not convergent and the narratives do not establish a comparison between them.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration. The authors identify a need for an integrated system that helps unfamiliar users understand hierarchical relations, discover survey papers, search semantically, and ask grounded questions about concepts and individual publications. NLP-KG is presented as a supplementary tool rather than a replacement for established engines.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "Both papers articulate gaps in existing work, but the source gap is about exploratory NLP literature-search functionality and the target gap is about integrated economic measurement of digital pillars. This is a generic structural similarity, not a substantive connection or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields. NLP-KG provides a Fields of Study hierarchy graph, semantic search, survey-paper filtering, conversational search with cited answers, and an Ask This Paper feature using publication full texts. Together, these functions are intended to help users investigate field relationships, understand unfamiliar concepts, and find relevant research literature.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source objective is to enable exploration and question answering over NLP research literature, while the target objective is to measure and descriptively assess digital-economy components and economic outcomes. They have no shared research objective beyond broad references to technology and exploration/analysis.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

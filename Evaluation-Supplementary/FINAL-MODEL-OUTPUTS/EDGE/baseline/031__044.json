@@ -1,0 +1,114 @@
+{
+  "run_id": "14ac3d0de431",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 37.0187,
+  "edge_token_in": 8771,
+  "edge_token_out": 5118,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern machine-learning systems for knowledge-intensive information processing and address reliability or evaluation of model-generated outputs, although they study different tasks: knowledge-graph threshold calibration versus multilingual retrieval-augmented generation.",
+    "confidence": 0.92
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality. The paper extends this problem to multilingual RAG (mRAG), where user queries and datastores span languages. It emphasizes access to non-English and culture-specific information, while noting that multilingual retrieval, generation, and evaluation introduce requirements not adequately addressed by predominantly English-language research.",
+      "reasoning": "Both backgrounds concern machine-learning systems used to support knowledge-intensive predictions and identify reliability challenges, but the source focuses on calibration of knowledge-graph scores while the target focuses on multilingual retrieval and generation. The overlap is too broad to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages. Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators. Experiments compare monolingual, cross-lingual, and multilingual datastores, query translation, prompt languages, generator models, and retrieval settings, using character 3-gram recall and correct language rate.",
+      "reasoning": "The source describes active annotation, automatic labeling, and per-relation threshold estimation for KGC, whereas the target describes retrieval, reranking, generation, and multilingual evaluation. Although both are empirical ML pipelines with multiple evaluation choices, that is a generic methodological resemblance rather than a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Prior RAG studies and related efforts are described as overwhelmingly English-focused, leaving the complete multilingual pipeline insufficiently evaluated. The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval. Evaluation also remains inadequate when transliterated named entities or verbose zero-shot answers differ lexically from ground-truth labels.",
+      "reasoning": "The identified gaps are task-specific and non-overlapping: the source addresses annotation-efficient threshold calibration for KGC, while the target addresses multilingual RAG quality and evaluation. Neither gap substantively supports or contrasts with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline. Specifically, it investigates multilingual retrievers and generators, language-directed prompting, cross-lingual and multilingual retrieval, and evaluation methods suitable for zero-shot open-domain question answering across diverse user languages.",
+      "reasoning": "The objectives target different technical problems and experimental interventions: source calibration of KGE scores under label scarcity, target multilingual retrieval-augmented question answering. They share only a broad interest in improving AI systems for knowledge-intensive tasks, which is not enough for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management. The datasets and predictions are biased toward North American cultural backgrounds. The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications.",
+      "target": "Future work should address the reported limitations by reducing code-switching, improving fluency, ensuring more accurate use of retrieved documents, and preventing irrelevant retrieval. The authors also indicate a need for better multilingual evaluation, including metrics robust to spelling variation and transliteration of named entities. These directions are intended to improve the zero-shot baseline and support further development of multilingual RAG systems.",
+      "reasoning": "The future-work directions differ: the source emphasizes human-annotation realism, knowledge-graph deployment concerns, cultural bias, and decision safety, while the target emphasizes multilingual generation, retrieval quality, and evaluation metrics. No direct convergence or comparison is stated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

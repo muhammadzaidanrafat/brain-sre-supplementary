@@ -1,0 +1,114 @@
+{
+  "run_id": "508e6198640c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 20.273,
+  "edge_token_in": 8312,
+  "edge_token_out": 7458,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address computational semantic analysis of relational structures using language-based representations and relevance or semantic signals, although the applications differ: document-level relation extraction versus scientific citation-network analysis.",
+    "confidence": 0.86
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset. Global interdependencies among relation triples also matter, because one relation can support inference of another.",
+      "target": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies.",
+      "reasoning": "The papers both concern extracting meaningful relational structure from larger textual or network contexts and both motivate relevance-aware processing. However, one addresses entity relations within documents while the other addresses knowledge-diffusion paths in citation networks; the shared abstraction is broad rather than a sufficiently specific pillar-level convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations.",
+      "target": "SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants.",
+      "reasoning": "Both use pretrained Transformer-based language representations for semantic classification, but this is a common modeling choice and the surrounding procedures differ substantially: EAAGRE uses evidence-supervised token attention and axial attention over entity relations, whereas the target constructs citation-function networks and semantic paths. The overlap is therefore a generic methodological bridge, not a standalone edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning.",
+      "target": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations.",
+      "reasoning": "Both papers identify conventional relational-analysis methods as insufficiently sensitive to semantic relevance, allowing irrelevant or unimportant material to influence the extracted structure. Although the source focuses on document sentences and entity-pair interactions while the target focuses on citation edges and path topology, the criticism of semantically weak relational inference is a substantive convergent gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "target": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution.",
+      "reasoning": "Both objectives seek a more coherent relational representation by using semantic or relevance information rather than treating all contextual elements or links alike. Their targets differ—entity-pair relation extraction versus scientific knowledge evolution—but the shared objective of improving structure extraction through semantically informed modeling is substantive and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

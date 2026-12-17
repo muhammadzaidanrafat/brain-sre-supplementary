@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "050_053",
+  "edge_ref_id": "050__053",
+  "pair_doc": "050.pdf -> 053.pdf",
+  "source_doc": "050.pdf",
+  "target_doc": "053.pdf",
+  "resolved_source_doc_id": "050",
+  "resolved_target_doc_id": "053",
+  "source_node_id": "#14:2861059",
+  "target_node_id": "#14:2852866",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 12.57216,
+  "latency_unit": "seconds",
+  "token_in": 3151,
+  "token_out": 765,
+  "edge_token_in": 3151,
+  "edge_token_out": 765,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "External knowledge improves generated output only when retrieval supplies relevant context. Source motivates granular accuracy and technical-information alignment at sub-document resolution; Target motivates external-knowledge incorporation for contextually relevant outputs. Boundary differs: Source addresses specialized finance, healthcare, and cybersecurity concepts, while Target frames broad applications and evidence across techniques and tasks.",
+      "relation_type": "convergent",
+      "confidence": 0.87,
+      "score": 0.6704361400000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38979",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.87
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Inadequate metric foundations obstruct reliable RAG assessment. Source identifies document-level metrics that miss specialized sub-document retrieval; Target identifies absent consensus and unvalidated alignment between Retrieval Precision and Answer Similarity. Boundary differs: Source concerns granularity in specialized retrieval, while Target concerns metric validation and generalizable comparison across advanced techniques.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.7286555800000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32800",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Measuring retrieval performance enables selection or optimization of effective RAG designs. Source targets retrieval and chunking optimization through token-level measurement and reasoning-model synthesis; Target assesses Retrieval Precision and Answer Similarity to clarify efficacy and applicability of advanced configurations. Boundary differs: Source develops domain-specific synthetic evaluation, while Target compares named retrieval techniques and combinations for real-world scenarios.",
+      "relation_type": "comparison",
+      "confidence": 0.92,
+      "score": 0.686931,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38967",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.92
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "0be8113de18a",
+  "system": "old_mysre",
+  "source_doc": "039.pdf",
+  "target_doc": "045.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.64,
+  "edge_token_in": 9629,
+  "edge_token_out": 2232,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'Scientific document processing: challenges for modern learning methods' sama-sama berangkat dari kesulitan memproses dan menemukan informasi relevan dalam artikel ilmiah yang panjang, terstruktur, dan membutuhkan pemahaman semantik melampaui pencocokan kata.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' berupaya mengevaluasi sistem temu kembali melalui pertanyaan pencarian realistis dan pemahaman isi artikel secara menyeluruh, sedangkan 'Scientific document processing: challenges for modern learning methods' merumuskan teknik dan arah pengembangan sistem pemrosesan dokumen ilmiah yang lebih kontekstual untuk mendukung pencarian serta sintesis penelitian.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

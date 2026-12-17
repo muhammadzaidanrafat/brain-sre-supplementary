@@ -1,0 +1,114 @@
+{
+  "run_id": "0eae1c576dc3",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.3417,
+  "edge_token_in": 8489,
+  "edge_token_out": 4248,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Case Based Learning with Cisco Packet Tracer to develop secondary-school students' creative thinking, whereas the target evaluates advanced Retrieval-Augmented Generation techniques for LLM question answering. They address different research domains, populations, interventions, and outcomes, with no substantive domain bridge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes. It focuses on Informatics education and Internet-network material at SMAK Untung Suropati Krian, where conventional, teacher-centred instruction had left students passive, bored, insufficiently creative, and weak in understanding the subject matter. Case Based Learning and Cisco Packet Tracer are presented as active, practical alternatives.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "Both narratives mention technology and improvement, but the source concerns classroom pedagogy and student creative thinking while the target concerns RAG retrieval methods and LLM output quality. This is only a generic thematic resemblance and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design. Sixty-four Grade XI students were divided into an experimental group using Case Based Learning with Cisco Packet Tracer and a control group using conventional instruction and discussion, with 32 students in each group. Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The studies use different designs, data, experimental units, interventions, and evaluation measures. The fact that both are empirical and quantitative is a generic bridge, not a meaningful methodological relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods. Within the reported setting, students' creative thinking in Internet-network lessons also required development because conventional teaching encouraged passivity and limited independent problem solving. This study therefore addresses a local instructional and research gap.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "reasoning": "Both papers describe an underexplored research or practice problem, but the source gap concerns instructional methods and student creativity, while the target gap concerns comparative evaluation of RAG techniques. The shared notion of a research gap is generic and does not connect the subject matter.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian. The study specifically compared post-intervention performance between students receiving the case-based treatment and those receiving conventional instruction, using a creative-thinking test and an independent-samples t test.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "The objectives concern distinct interventions and outcomes: classroom instruction and creative thinking in the source versus retrieval techniques and RAG evaluation metrics in the target. There is no substantive objective-level relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

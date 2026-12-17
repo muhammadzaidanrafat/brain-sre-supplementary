@@ -1,0 +1,114 @@
+{
+  "run_id": "df27ec4d9ec2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.3502,
+  "edge_token_in": 8483,
+  "edge_token_out": 4740,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns XMind-supported instruction and student learning outcomes in Network Systems Administration, whereas the target concerns deep-learning image segmentation for crop–weed discrimination in UAS imagery. They lack a shared substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "The source addresses student learning and classroom instruction, while the target addresses agricultural weed mapping and environmental effects. No substantive problem convergence exists.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Both studies compare alternatives and quantitatively assess outcomes, but this is only a generic methodological similarity. The source evaluates instructional treatment effects, while the target evaluates image-segmentation architectures; it does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "The gaps concern unrelated deficiencies: classroom pedagogy and student achievement versus remote-sensing segmentation under agricultural conditions. There is no shared unresolved problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "Both objectives compare alternatives to improve measured performance, but the shared comparison structure is generic. Their interventions, outcomes, data, and application domains are unrelated, so there is no substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "e860741a8445",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 49.7783,
+  "edge_token_in": 8243,
+  "edge_token_out": 7776,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers are in NLP/AI and address extracting or grounding information from large textual collections, although the source focuses on document-level relation extraction and the target on literature synthesis.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The papers share a broad concern with finding useful evidence in large text collections, but the source concerns relation inference within documents while the target concerns synthesis across scientific literature. This is only a generic topical bridge, not a specific pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "top-k token attention weights are summed within sentences to estimate evidence importance",
+      "target": "adaptive retrieval modules, trained retrievers and rerankers",
+      "reasoning": "Both methods explicitly identify and prioritize relevant textual evidence before producing downstream outputs. The mechanisms differ—attention-based evidence supervision and axial attention in the source versus retrieval, reranking, and iterative generation in the target—but this is a substantive methodological convergence rather than merely sharing an NLP topic.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies irrelevant-sentence processing, evidence-prediction cost, and missing global relation dependencies as gaps. The target instead identifies proprietary or general-purpose systems, weak multidisciplinary evaluation, and insufficient citation and factuality assessment. These are distinct limitations without a direct comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The objectives address different outputs and levels of analysis: relation and evidence prediction for entity pairs in a document versus citation-backed, multidisciplinary literature synthesis. Their shared interest in evidence grounding is too general to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

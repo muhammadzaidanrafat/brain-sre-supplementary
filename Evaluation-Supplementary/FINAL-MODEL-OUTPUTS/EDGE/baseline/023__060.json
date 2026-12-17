@@ -1,0 +1,114 @@
+{
+  "run_id": "207be9f75f06",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "023.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.0707,
+  "edge_token_in": 8459,
+  "edge_token_out": 4869,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies reinforcement-learning control of greenhouse irrigation and water-use efficiency, whereas the target studies graduates' motivations for sustainable entrepreneurship in Pakistan. They do not share a substantive research domain, population, intervention, or outcome.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context. Sustainable entrepreneurship is presented as the discovery and use of economic opportunities to advance prosperity, social cohesion, and environmental protection, integrating people, profit, and planet. Prior literature identifies entrepreneurial intention, academic entrepreneurship, and sustainable entrepreneurship as interconnected dimensions shaped by personal, social, educational, and contextual influences.",
+      "reasoning": "Both narratives use sustainability-related framing, but the source concerns greenhouse irrigation control and water management while the target concerns entrepreneurial engagement, graduates, and socioeconomic context. The overlap is only a broad sustainability theme and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated. Respondents were recruited through snowball sampling, and interviews were conducted online via Skype, Zoom, or WhatsApp. Transcripts underwent thematic analysis involving coding, categorization, and theme generation.",
+      "reasoning": "The source uses experimental reinforcement-learning control with sensors, actuators, and controller comparisons; the target uses qualitative interviews and thematic analysis of graduates. The methods, units of analysis, data, and evaluation procedures are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan. It notes that academic entrepreneurship is better established in developed countries than developing ones and that entrepreneurial motivations vary across living contexts, experiences, learning, and geography. The study therefore focuses on graduates' motivating factors in Hyderabad, where employment opportunities are marginal.",
+      "reasoning": "Both texts identify limitations in prior research, but the source gap concerns experimental greenhouse irrigation and deployment of lightweight reinforcement-learning systems, while the target gap concerns motivations for sustainable entrepreneurship in a developing-country setting. The shared gap language is generic and does not create a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees. More specifically, the study sought to determine how family, society, academic experiences, entrepreneurship education, incubation, unemployment, career considerations, financial aspirations, and self-drive influence this choice, generating guidance for developing and sustaining sustainable entrepreneurship in developing and underdeveloped regions.",
+      "reasoning": "The objectives differ in subject, mechanism, and outcome: the source evaluates an irrigation controller for water efficiency and plant health, while the target explains graduates' motivations for entrepreneurship. The shared emphasis on sustainability and improvement is too broad to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

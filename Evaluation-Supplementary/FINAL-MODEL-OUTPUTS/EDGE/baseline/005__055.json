@@ -1,0 +1,114 @@
+{
+  "run_id": "329f34a9b6e8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.0279,
+  "edge_token_in": 8333,
+  "edge_token_out": 3897,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an education study of Case Based Learning and creative thinking among secondary-school students, whereas the target is an economics study of the Belt and Road Initiative and regional total factor productivity. Their substantive domains, populations, interventions, and outcomes do not overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth.",
+      "reasoning": "The backgrounds concern different substantive problems: student creative-thinking development in informatics education versus macroeconomic openness and regional productivity. The shared reference to change or development is too generic to establish a relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design.",
+      "target": "It estimates a difference-in-differences model comparing designated key provinces with other provinces before and after 2014, with controls and propensity score matching–DID robustness analysis.",
+      "reasoning": "Both studies use quasi-experimental quantitative designs to estimate effects, but they operationalize that approach differently: the source uses a nonequivalent student control-group pretest–posttest design, while the target uses panel difference-in-differences and matching-based robustness analysis. This is a genuine methodological comparison rather than a merely generic similarity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods.",
+      "target": "Existing research has mainly examined the BRI's effects on trade, investment, industrial upgrading, innovation, and growth, while rarely evaluating domestic TFP in China's designated key provinces.",
+      "reasoning": "Each article identifies a literature gap, but the gaps concern unrelated literatures and outcomes. Their shared gap structure is generic and does not connect the studies substantively.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach.",
+      "reasoning": "Both objectives estimate effects, but they study unrelated interventions, populations, settings, and dependent variables. The common effect-testing formulation is a generic bridge and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "70226d7b1f0e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "026.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.344,
+  "edge_token_in": 8522,
+  "edge_token_out": 2973,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern agricultural systems and monitoring or management, but they address different subdomains: UAV-based corn leaf-nitrogen estimation versus blockchain-based agricultural food-supply-chain traceability.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management",
+      "target": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "reasoning": "The papers share only a broad agricultural-management context. One addresses crop nitrogen and fertilizer management; the other addresses food safety and supply-chain visibility. This is a generic bridge rather than a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages.",
+      "target": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "reasoning": "The methods are unrelated in purpose, data, and technical mechanism: multisensor remote sensing and regression for crop nitrogen estimation versus blockchain, smart contracts, IPFS, and consensus for supply-chain traceability. There is no meaningful methodological convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor",
+      "target": "Existing conventional processes do not provide efficient end-to-end traceability",
+      "reasoning": "Both identify limitations in existing agricultural practices, but the limitations concern different systems and the proposed remedies are unrelated. The shared problem structure is generic and does not establish a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data",
+      "target": "The main objective is to enable real-time supply-chain monitoring through blockchain",
+      "reasoning": "The objectives target different outputs and operational levels: field-level crop nitrogen estimation versus end-to-end supply-chain monitoring and traceability. Neither objective supports, extends, or directly compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

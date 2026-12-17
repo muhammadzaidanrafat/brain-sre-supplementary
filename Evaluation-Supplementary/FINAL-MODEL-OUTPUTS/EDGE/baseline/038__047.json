@@ -1,0 +1,114 @@
+{
+  "run_id": "b332bbf3b26f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 57.7747,
+  "edge_token_in": 8516,
+  "edge_token_out": 8274,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works address computational support for scientific literature and citation-related information access, although they study different tasks and system designs.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval.",
+      "target": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions.",
+      "reasoning": "Both backgrounds motivate computational methods that help researchers understand, retrieve, and synthesize scientific literature. The overlap is substantive at the literature-understanding and evidence-synthesis level rather than merely sharing a general scientific context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links.",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation.",
+      "reasoning": "The methods use different mechanisms—citation-graph link prediction versus retrieval-augmented passage search and generation—but both construct computational systems for grounding scientific-literature information. This supports a methodological comparison, not convergence of the specific algorithms.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.75,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible.",
+      "target": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models.",
+      "reasoning": "The gaps concern different limitations: source focuses on dependence on full text and citation-context extraction, whereas target focuses on openness, domain specialization, and evaluation of synthesis systems. Their shared concern with limitations in scientific-information tools is too general to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "reasoning": "Both objectives introduce tools for scientific literature processing, but one classifies citation intent from graph structure while the other generates literature syntheses with retrieval augmentation. The shared aim is broad and does not provide a specific objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

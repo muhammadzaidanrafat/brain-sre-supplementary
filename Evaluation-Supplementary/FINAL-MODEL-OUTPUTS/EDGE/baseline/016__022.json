@@ -1,0 +1,114 @@
+{
+  "run_id": "222c817676ae",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.9974,
+  "edge_token_in": 8741,
+  "edge_token_out": 5220,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address precision and sustainable agriculture, but they focus on different agricultural management problems: irrigation-water management for grain maize versus crop–weed discrimination from UAS imagery.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "Both backgrounds motivate precision agriculture as a response to sustainability and productivity pressures: the source addresses water scarcity through precision irrigation, while the target addresses weeds and herbicide impacts through precise mapping. The shared framing is broad but directly relevant to agricultural sustainability and precision management.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "The studies use different technical methods, data types, experimental designs, and evaluation procedures. The source tests sensor-driven irrigation against conventional scheduling in field plots, whereas the target benchmarks deep-learning image-segmentation models on UAS imagery. Their shared use of data-driven agricultural automation is too general to establish a methodology relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "The identified gaps are distinct. The source calls for crop- and region-specific evidence on smart irrigation, yield, and water efficiency; the target calls for better crop–weed segmentation and efficient processing of UAS imagery with limited labels. A general claim that both address agricultural research needs is not a substantive gap relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "The objectives concern different interventions and outcomes. The source evaluates intelligent irrigation for maize yield and water savings; the target evaluates deep-learning segmentation for weed extraction and localized herbicide treatment. Both serve precision agriculture, but that broad common purpose does not create a substantive objective relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment. This recommendation is explicitly linked to the earlier harvest, reduced irrigation consumption, and lower water productivity observed under the tested moisture-stress regime.",
+      "target": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text.",
+      "reasoning": "The future-work directions are unrelated: the source proposes changing drought-stress timing to improve maize water productivity, while the target proposes multispectral imagery to improve crop–weed segmentation. Neither recommendation extends, tests, or compares the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

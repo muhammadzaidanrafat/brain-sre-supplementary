@@ -1,0 +1,48 @@
+{
+  "run_id": "133cbae7d9e8",
+  "system": "old_mysre",
+  "source_doc": "045.pdf",
+  "target_doc": "050.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.43,
+  "edge_token_in": 9212,
+  "edge_token_out": 2202,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' dan artikel 'ARAGOG: Advanced RAG Output Grading' sama-sama dilatarbelakangi kebutuhan untuk membantu pengguna memperoleh informasi yang relevan dan kontekstual dari literatur ilmiah yang terus bertambah melalui metode neural atau berbasis LLM.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' dan artikel 'ARAGOG: Advanced RAG Output Grading' sama-sama bertujuan meningkatkan ketepatan dan relevansi pengambilan informasi dari kumpulan dokumen ilmiah, meskipun artikel pertama membahas tantangan SDP secara umum sedangkan artikel kedua mengevaluasi teknik retrieval dalam sistem RAG.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

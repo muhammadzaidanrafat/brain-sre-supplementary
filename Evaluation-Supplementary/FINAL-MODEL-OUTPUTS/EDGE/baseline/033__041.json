@@ -1,0 +1,114 @@
+{
+  "run_id": "8caf88cac8e4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.6911,
+  "edge_token_in": 8096,
+  "edge_token_out": 4158,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern machine learning and natural-language processing, but they address different tasks: retrieval-augmented generation versus document coherence assessment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Large language models face constrained knowledge, hallucination, and inaccessible information.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "reasoning": "The papers share a broad NLP and generation context, but the source focuses on knowledge access and hallucination in RAG while the target focuses on sentence-level coherence and structural relationships. The overlap is only a generic application-domain bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder.",
+      "target": "A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "Both use learned representations and relational structure, but the source develops dynamic cue-memory selection and feedback for retrieval, whereas the target constructs sentence and document-subgraph graphs for coherence classification. The methodological resemblance is too general to establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "reasoning": "Both identify limitations in prior methods, but the source's gap concerns memory-pool quality and retrieval feedback while the target's gap concerns cross-document structural correlations for coherence. They are distinct problem statements rather than a meaningful comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "reasoning": "Both aim to improve an NLP system using additional information, but the source targets dynamic retrieval memory and generated content while the target targets coherence prediction from document structural similarity. This is only a generic improvement objective, not a substantive cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

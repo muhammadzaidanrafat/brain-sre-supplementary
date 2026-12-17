@@ -1,0 +1,114 @@
+{
+  "run_id": "c4b0fe78b6cc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.6756,
+  "edge_token_in": 8354,
+  "edge_token_out": 2415,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns LLM-based knowledge graph construction, schema definition, and triplet canonicalization, whereas the target concerns SME lending and economic growth in Kazakhstan using macroeconometric analysis. They do not share a substantive research domain or evaluable thematic relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms.",
+      "reasoning": "The source addresses computational knowledge representation and information extraction; the target addresses finance and macroeconomic growth. The topics are unrelated, so there is no convergent or comparative relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics.",
+      "reasoning": "The source uses an LLM-based knowledge graph construction pipeline, while the target uses time-series econometric tests and estimators. These methods have no substantive methodological alignment for an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Existing research generally supports a positive relationship between SME financing and growth, but evidence is uneven regarding magnitude, direction, persistence, and causality.",
+      "reasoning": "The identified gaps concern different research problems: schema dependence and canonicalization in knowledge graph construction versus uncertainty about the SME-credit growth relationship. Neither supports, compares with, or qualifies the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons.",
+      "reasoning": "The objectives target unrelated outcomes: constructing canonical knowledge-graph triplets versus estimating the economic effects of SME loans. There is no shared objective or meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

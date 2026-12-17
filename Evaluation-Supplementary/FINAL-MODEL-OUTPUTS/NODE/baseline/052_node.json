@@ -1,0 +1,43 @@
+{
+  "run_id": "4a192edb9c2d",
+  "system": "baseline",
+  "doc_id": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+      "keywords": [
+        "dense retrieval",
+        "retrieval granularity",
+        "proposition retrieval",
+        "open-domain question answering",
+        "retrieval-augmented language models",
+        "FACTOIDWIKI"
+      ]
+    },
+    "pillars": {
+      "background": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit. The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance. It introduces propositions as concise, self-contained expressions, each capturing one distinct factoid, to address irrelevant context and missing contextual information.",
+      "methodology": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions. A Propositionizer is trained through two-step distillation: GPT-4 creates paragraph-to-proposition seeds from 42,000 passages, and a Flan-T5-large model is fine-tuned on them. Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "gap": "Prior work and practice commonly predetermine retrieval units from model design or training, leaving inference-time granularity insufficiently studied. Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references. The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "objective": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering. They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 19,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 1327,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.3521,
+    "node_chunk_latency": 0.0223,
+    "node_extract_latency": 16.8874,
+    "ocr_latency": 0.0,
+    "total_latency": 17.2618,
+    "token_in": 31460,
+    "token_out": 6387,
+    "error": null
+  },
+  "error": null
+}

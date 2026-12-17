@@ -1,0 +1,114 @@
+{
+  "run_id": "d42a99bd6e24",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.2903,
+  "edge_token_in": 8423,
+  "edge_token_out": 5334,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns instructional media for graphic-design education at a vocational school, whereas the target concerns zero-shot topical text classification and language-model benchmarking. They do not share a substantive research domain, task, population, or application setting.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials. The introduction contrasts Macromedia Flash, associated with interactive animation and complex navigation, with Microsoft PowerPoint, commonly used for static text-and-image presentations. It also notes Flash's declining support after 2020 and the availability of modern alternatives such as CSS, JavaScript, and HTML5.",
+      "target": "Topical Text Classification (TTC) assigns a text example one or more topics from a predefined set. The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications, making reuse of labeled datasets difficult. It also identifies practical relevance across customer care, healthcare, and legal domains, alongside the potential of language models to achieve strong zero-shot performance.",
+      "reasoning": "The source frames digital instructional media for graphic-design education, while the target frames topical text classification and language models. Any overlap is limited to broad references to digital technology and practical applications, which is not a substantive topical connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design. It was conducted at SMK Negeri 1 Lumajang with students from two XI Multimedia classes, XI1 as the experimental group and XI2 as the control group, totaling 72 students. Cluster random sampling was used. Data came from multiple-choice post-test instruments, analyzed in SPSS through normality, homogeneity, and t-test procedures.",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels, and convert them into a unified text-and-label format. They evaluate S-BERT, QA-based, NLI-based, and instruction-tuned models, both off the shelf and fine-tuned. Fine-tuned evaluation uses leave-one-fold-out training on merged datasets, with in-domain and out-of-domain splits, and reports macro-F1 or macro-AUC-ROC.",
+      "reasoning": "Both studies use empirical evaluation and compare alternatives, but the source uses a quasi-experiment with student groups and post-tests, whereas the target uses a multi-dataset machine-learning benchmark with model evaluation and cross-dataset splits. The shared idea of evaluation is only a generic methodological bridge and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang. Earlier studies addressed Flash in science, foreign-language learning, or other contexts, PowerPoint in university mathematics, and combined tools in high-school art. The present work therefore addresses this institution- and subject-specific lack of evidence.",
+      "target": "Earlier zero-shot TTC studies generally addressed the task through broader zero-shot classification frameworks, including NLI, question answering, and instruction tuning, while one TTC-specific benchmark covered only four datasets. The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections. It therefore examines whether task-specific fine-tuning improves transfer to unseen categories and datasets.",
+      "reasoning": "Both narratives describe limitations in prior evidence, but the source identifies a local instructional-media gap and the target identifies a benchmark and model-transfer gap in NLP. The common pattern of stating a research gap is generic and lacks shared subject matter or problem continuity.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang. More specifically, it examined how each platform affected students' understanding and achievement and sought to determine which was more effective for meeting the established learning objectives in this instructional context.",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks. More specifically, it tests whether fine-tuning on some datasets improves performance on held-out datasets whose categories were never seen during training.",
+      "reasoning": "Both studies compare technological alternatives and assess performance, but they address unrelated objects, outcomes, populations, and tasks: instructional media and student achievement versus language models and topical-classification transfer. This is only a generic evaluation/comparison pattern, not a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

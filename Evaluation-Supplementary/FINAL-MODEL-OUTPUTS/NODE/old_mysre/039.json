@@ -1,0 +1,33 @@
+{
+  "run_id": "0f84e6b11dcd",
+  "system": "old_mysre",
+  "doc_id": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "LitSearch: A Retrieval Benchmark for Scientific Literature Search",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pencarian literatur merupakan kebutuhan penting dalam penelitian untuk menemukan karya terkait, menyusun tinjauan pustaka, memeriksa kebaruan metode, dan menemukan kembali artikel yang pernah dibaca. Tugas ini sulit karena pertanyaan pengguna sering memerlukan pemahaman konsep ilmiah, pencocokan semantik, dan penalaran terhadap artikel yang panjang. Pendekatan terdahulu yang menggunakan penyebutan sitasi langsung sebagai kueri cenderung menghasilkan pertanyaan yang terlalu luas, bising, atau sangat bergantung pada konteks. Karena itu, diperlukan benchmark yang mencerminkan cara peneliti sesungguhnya mencari literatur dan dapat menguji kemampuan retrieval secara lebih realistis.",
+      "methodology": "Penelitian membangun dataset dari dua sumber. Pertama, paragraf yang memuat sitasi dalam S2ORC diubah menjadi pertanyaan pencarian menggunakan GPT-4, lalu disaring berdasarkan tumpang tindih kata dan diperiksa secara manual. Kedua, penulis artikel ACL 2023 dan ICLR 2024 diminta menulis pertanyaan mengenai artikel mereka sendiri. Semua pertanyaan diberi anotasi tingkat spesifisitas dan kualitas, kemudian pertanyaan yang salah, terlalu umum, terlalu mudah, atau tidak realistis dikeluarkan. Korpus retrieval terdiri atas artikel ACL Anthology dan ICLR dari S2ORC. Evaluasi membandingkan BM25 dengan GTR-T5-large, Instructor-XL, E5-large-v2, dan GritLM-7B menggunakan recall@5, recall@20, serta nDCG@10 untuk perbandingan benchmark. Peneliti juga menguji vanilla reranking dan one-hop reranking menggunakan GPT-4o, serta membandingkan penggunaan judul-abstrak dengan teks lengkap dan kinerja mesin pencari komersial.",
+      "gap": "Penelitian ini mengisi kesenjangan pada benchmark pencarian literatur yang sebelumnya banyak bergantung pada sitasi langsung dan tidak selalu merepresentasikan pertanyaan pencarian nyata. LitSearch masih memiliki keterbatasan: sebagian pertanyaan sedikit berada di luar distribusi kebutuhan peneliti atau terlalu mudah karena memiliki tumpang tindih tinggi dengan artikel target; pertanyaan yang ditulis penulis lebih mudah daripada yang diharapkan; evaluasi sistem belum menyeluruh dan belum mencakup metode retrieval atau reranking yang lebih canggih; dataset hanya berfokus pada pertanyaan dan artikel berbahasa Inggris; serta terdapat bias karena pertanyaan inline-citation cenderung memiliki target artikel dengan jumlah sitasi tinggi dan pertanyaan author-written hanya berasal dari ACL 2023 serta ICLR 2024. Selain itu, penggunaan teks lengkap belum memberikan peningkatan yang konsisten karena keterbatasan konteks model.",
+      "objective": "Tujuan penelitian adalah memperkenalkan LitSearch sebagai benchmark baru untuk mengevaluasi sistem temu kembali literatur ilmiah berdasarkan pertanyaan pencarian yang realistis dan menuntut pemahaman terhadap keseluruhan artikel. Penelitian ini juga bertujuan membandingkan BM25, model retrieval berbasis embedding, dan strategi pemeringkatan ulang berbasis GPT-4o; mengukur kemampuan sistem pada pertanyaan broad dan specific; serta menilai apakah mesin pencari komersial dan benchmark retrieval yang sudah ada mampu merepresentasikan kebutuhan pencarian literatur secara memadai.",
+      "futurework": "Artikel tidak menyajikan bagian future work formal. Berdasarkan keterbatasan dan ruang lingkup penelitian, arah lanjutan yang relevan adalah menguji sistem retrieval dan reranking yang lebih canggih, memperluas korpus serta cakupan konferensi dan bidang ilmiah, memasukkan pertanyaan dalam bahasa selain Inggris, dan mengembangkan pertanyaan author-written yang lebih sulit. Penelitian lanjutan juga dapat mengeksplorasi pemanfaatan teks lengkap dengan strategi pemotongan atau representasi hierarkis yang lebih sesuai untuk artikel panjang, serta mengurangi bias akibat pemilihan artikel yang banyak disitasi dan keterbatasan sumber pertanyaan."
+    }
+  },
+  "metrics": {
+    "pages": 16,
+    "time_retrieval": 0.0,
+    "time_llm": 16.48,
+    "time_db": 0.0,
+    "node_parse_latency": 0.07,
+    "node_extract_latency": 16.48,
+    "token_in": 33896,
+    "token_out": 6330,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

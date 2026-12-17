@@ -1,0 +1,114 @@
+{
+  "run_id": "47394aa1f1ae",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.539,
+  "edge_token_in": 8447,
+  "edge_token_out": 5592,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses county-level soybean-yield prediction from remote-sensing imagery, while the target surveys scientific document processing and neural NLP. Although both mention neural learning, their application domains, data modalities, tasks, and research problems are different, so the shared machine-learning vocabulary is only generic.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature. It emphasizes that scientific publications differ from ordinary Web texts through conventionalized discourse structure, citation-based interconnection, and rich multimodal content. These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "reasoning": "Both backgrounds motivate machine-learning methods by describing challenges in their respective domains, but the source concerns agricultural remote sensing and yield estimation whereas the target concerns scholarly documents and NLP tasks. The overlap is a generic motivation for neural methods, not a domain-relevant connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data. It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models. Across the challenge sections, it compares approaches for identifying and leveraging structure, incorporating related documents, and processing visual and other scientific artifacts, while also collating datasets, tools, and resources.",
+      "reasoning": "The source presents a specific 3D CNN, histogram representation, metric-learning loss, and multitask regression pipeline for remote-sensing imagery. The target surveys neural architectures and resources for discourse, citation, and multimodal scientific-document processing. Mention of convolutional models and multimodality is generic and does not establish methodological convergence or a meaningful comparison between the works.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "target": "The survey identifies a central mismatch between conventional neural processing and scientific publications. Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code. The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "reasoning": "Both passages identify limitations of existing learning approaches, but the source's gaps concern remote-sensing representation, yield-similarity assumptions, label imbalance, and scarce agricultural labels, while the target's gaps concern long scientific documents, discourse, citations, and multimodal scholarly content. The shared claim that current models are insufficient is a generic bridge only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing. Specifically, it reviews techniques for modeling discourse structure, citation networks, and multimodal data; compares community tools and datasets; and frames future research directions. Its intended contribution is a structured starting point for researchers developing or evaluating neural approaches to scholarly document tasks.",
+      "reasoning": "The source aims to build and evaluate a concrete remote-sensing model for soybean-yield prediction, whereas the target aims to survey neural methods and resources for scientific document processing. Both pursue improved neural learning, but their objectives and outputs are not convergent and are not meaningfully comparative.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

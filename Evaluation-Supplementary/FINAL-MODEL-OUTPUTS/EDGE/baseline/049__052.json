@@ -1,0 +1,114 @@
+{
+  "run_id": "817576fb24ee",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "049.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 37.5788,
+  "edge_token_in": 9068,
+  "edge_token_out": 5943,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval-augmented language systems and address how retrieval affects contextual quality and downstream response performance, although the source focuses on agentic control and the target focuses on retrieval granularity.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Traditional RAG, however, remains constrained by static, linear workflows that limit contextual integration, multi-step reasoning, iterative refinement, and timely handling of complex, real-world queries.",
+      "target": "The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance. It introduces propositions as concise, self-contained expressions, each capturing one distinct factoid, to address irrelevant context and missing contextual information.",
+      "reasoning": "Both papers identify limitations in conventional retrieval-augmented systems caused by inadequate contextual handling and motivate more precise or adaptive retrieval support. The source emphasizes workflow-level limitations, while the target emphasizes the granularity of retrieved units.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions. A Propositionizer is trained through two-step distillation: GPT-4 creates paragraph-to-proposition seeds from 42,000 passages, and a Flan-T5-large model is fine-tuned on them. Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "reasoning": "The source uses a survey, taxonomy, and architectural comparison, whereas the target uses corpus transformation, propositionizer training, retriever benchmarking, and downstream QA evaluation. They concern related RAG systems but do not share a substantive method or directly compare methods, so broad topical overlap is insufficient for a pillar edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected.",
+      "target": "Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references. The paper therefore targets the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA, particularly when retrievers trained on passages must generalize across tasks and long-tailed entities.",
+      "reasoning": "Both gaps diagnose shortcomings in existing retrieval-augmented pipelines that impair evidence quality and contextual adequacy. The source frames the problem as missing adaptive control, while the target frames it as unresolved retrieval-unit selection and context distraction; these are distinct but convergent failure modes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "target": "The authors investigate retrieval granularity in two respects: first, how the granularity of the indexed corpus affects passage-retrieval performance; and second, whether fine-grained units can replace passages in downstream question answering.",
+      "reasoning": "Both objectives concern improving or clarifying retrieval-augmented systems, but the source organizes an agentic research field while the target experimentally studies corpus-unit granularity. The shared aim is too general to establish a specific pillar relation beyond their common domain.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

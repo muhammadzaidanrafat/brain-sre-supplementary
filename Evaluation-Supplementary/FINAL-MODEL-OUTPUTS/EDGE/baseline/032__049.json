@@ -1,0 +1,114 @@
+{
+  "run_id": "ab317aeed22c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.2765,
+  "edge_token_in": 8717,
+  "edge_token_out": 5109,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern AI systems that organize, retrieve, or use knowledge to support downstream reasoning and applications. The source focuses on knowledge-graph quality and correction, while the target focuses on retrieval-augmented generation and autonomous retrieval workflows; the domains overlap at the level of knowledge-intensive AI but not in a narrowly identical task.",
+    "confidence": 0.88
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation.",
+      "reasoning": "Both backgrounds motivate knowledge-intensive AI by identifying reliability limitations in the information available to downstream systems and by emphasizing the use of external or structured knowledge. However, the shared concern is broad: the source addresses erroneous knowledge-graph assertions, whereas the target addresses stale or insufficiently adaptive LLM responses and retrieval augmentation. This is a generic reliability bridge rather than a specific cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source presents a concrete inconsistency-correction pipeline using candidate generation, link prediction, embeddings, local context, and graph constraints. The target presents a survey taxonomy and architectural comparison of Agentic RAG systems. They are different methodological objects, and the narratives do not establish a specific methodological convergence or a direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations. The introduction states that no unified taxonomy organizes these systems along principled design dimensions.",
+      "reasoning": "Both gaps criticize limitations in existing approaches, but the source concerns coverage and evidence limitations in knowledge-graph inconsistency correction, while the target concerns fragmentation and absent taxonomy in Agentic RAG. The commonality is only the generic observation that prior work is incomplete or heterogeneous, which is insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "Both objectives seek to improve or clarify knowledge-intensive AI, but the source develops a substitution-based correction framework for inconsistent triples and the target surveys and organizes Agentic RAG. This is a broad thematic resemblance, not a specific convergent objective or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

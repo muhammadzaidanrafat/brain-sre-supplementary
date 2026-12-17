@@ -1,0 +1,53 @@
+{
+  "doc_id": "024",
+  "source_file": "024.pdf",
+  "generated_at": "2026-10-18T20:53:39.464806+00:00",
+  "node": {
+    "title": "Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions",
+    "abstract": "Agricultural greenhouses must accurately predict environmental factors to ensure optimal crop growth and energy management efﬁciency. However, the existing predictors have limitations when dealing with dynamic, non-linear, and massive temporal data. This study proposes four supervised learning techniques focused on linear regression (LR) and Support Vector Regression (SVR) to predict the internal temperature of a greenhouse. A meteorological station is installed in the greenhouse to collect internal data (temperature, humidity, and dew point) and external data (temperature, humidity, and solar radiation). The data comprises a one year, and is divided into seasons for better analysis and modeling of the internal temperature. The study involves sixteen experiments corresponding to the four models and the four seasons and evaluating the models performance using R 2 , RMSE, MAE, and MAPE metrics, considering an acceptability interval of 2 C. The results show that LR models had difﬁculty maintaining the acceptability interval, while the SVR models adapted to temperature outliers, presenting the highest forecast accuracy among the proposed algorithms.",
+    "keywords": [
+      "smart agriculture",
+      "data science",
+      "supervised learning"
+    ],
+    "pillars": {
+      "background": "Climate forecasting in controlled greenhouses addresses need for preventive microclimate management because temperature extremes can alter crop morphology and physiological processes, damage fruit quality, increase transpiration, and shorten crop life. Existing greenhouse techniques often monitor variables without forecasting, limiting automatic control to corrective rather than preventive mitigation. A predictive model can support actuator-based temperature control, disease mitigation, and lower energy consumption.",
+      "methodology": "The study develops supervised-learning forecasts from controlled-greenhouse weather data through four models: multiple linear regression using ordinary least squares, multiple regression using partial least squares, and support vector regression with polynomial and radial-basis-function kernels. Seasonal datasets use five independent variables and internal temperature as dependent variable, with 80% training, 20% testing, and ten-fold cross-validation. Python tools, Pandas, NumPy, Matplotlib, Seaborn, and Sklearn support analysis and modeling.",
+      "gap": "Greenhouse temperature techniques often use variable monitoring instead of forecasts, leaving automatic control dependent on corrective and non-preventive mitigation actions. This limitation may only partially satisfy greenhouse growers’ needs because systems cannot reliably anticipate microclimate changes across crop stages. The study therefore addresses an unmet need for precise internal-temperature forecasting suitable for rapid control decisions and preventive actuator adjustment.",
+      "objective": "This paper proposes supervised learning algorithms for weather data from a controlled greenhouse and seeks a model capable of understanding data structure to make precise internal-temperature forecasts. The intended contribution is accurate temperature prediction from variable trends, enabling greenhouse control systems to perform precise actuator actions that maintain optimal crop microclimate conditions with minimum possible energy consumption.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Climate forecasting in greenhouses to predict microclimate conditions has become highly relevant due to the numerous sensors and systems that allow for accurate measurements and evaluations of the microclimate within seconds .",
+        "Going to extreme temperatures could represent various crop problems like changing the crops’ morphology and physiological processes, such as floral formation, leaf burn, poor fruit quality, excess transpiration, and shortening crop life."
+      ],
+      "methodology": [
+        "In all models, the data set was divided by seasons and included the ﬁve independent variables: external temperature, external humidity, internal humidity, internal dew point, and solar radiation.",
+        "Besides, the data were divided into 80% training and 20% testing. In addition, the K-Folds method performs cross-validation to assess the model’s performance by applying k-10 subsets that work better for our models; this was also useful to detect overﬁtting in the model, which infers that the model is not effectively generalizing patterns and similarities in the new inputted data."
+      ],
+      "gap": [
+        "While different techniques have been developed to model temperature behavior inside greenhouses, they often only use variable monitoring instead of forecasts.",
+        "As a result, automatic control implementation to maintain optimal microclimate conditions during the different crop stages is limited to corrective and non-preventive mitigation actions, which may only partially satisfy the needs of greenhouse growers."
+      ],
+      "objective": [
+        "This paper proposes an approach involving supervised learning algorithms on weather data from a controlled greenhouse environment using LR and SVM models, as the literature shows their vast use in time series applications.",
+        "We aim to obtain a model capable of understanding the data structure to make a precise temperature forecast inside the greenhouse."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.885,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.9,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.5
+    },
+    "needs_evolution": false
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "5b7ad5d22828",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 39.0618,
+  "edge_token_in": 8705,
+  "edge_token_out": 6009,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address prediction or classification over knowledge-graph-style relational data, but they focus on different tasks: threshold calibration for KGC versus citation-intent link classification.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results. Citation-intent analysis supports studies of research-domain evolution, scientific impact, document summarization, and related-work retrieval. Existing approaches commonly depend on citation-context text and expert-labeled data, limiting applicability when full text is unavailable and making large-scale annotation costly.",
+      "reasoning": "The source establishes threshold calibration for KGC, while the target establishes citation-intent analysis and its text and annotation requirements. Although both concern graph-related prediction and costly labels, the background narratives do not state a substantive shared problem or direct relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The authors map SciCite publications to Semantic Scholar entities, add their one- and two-hop citation neighborhoods, and construct a knowledge graph containing unlabeled and weakly labeled Background, Method, and Result links. Publications are represented by normalized in-degree and out-degree features for citations and intent types. The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "Both methodologies use knowledge-graph or link-prediction machinery, but ACTC calibrates per-relation decision thresholds using selected and automatically labeled tuples, whereas the target constructs a citation graph and classifies link intent with neighborhood message passing. The shared graph-prediction vocabulary is a generic bridge rather than a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Text-dependent citation-intent systems require document parsing, citation-context identification, and suitable full-text formats, creating pipeline error propagation and restricting use when content is inaccessible. The original SciCite resource is sentence-oriented and does not represent broader relational connections. The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "Both papers identify limitations caused by restricted evidence or supervision and seek alternatives that exploit available relational or unlabeled structure. The concrete gaps differ—cold-start threshold calibration versus text-free citation-intent classification—so the relation is convergent at the problem-constraint level, not identical in task.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph. It extends SciCite with Semantic Scholar multi-hop neighborhoods, develops an adaptable model for both transductive and inductive evaluation, and tests whether relational patterns can approach text-based performance. The reported aim is to provide a scalable alternative when citation-context text is unavailable.",
+      "reasoning": "Both objectives propose graph-based prediction approaches intended to remain useful when conventional supervision or textual evidence is limited: ACTC combines selective and automatic labeling for calibration, while the target uses relational structure instead of citation-context text. They address different outputs but share a substantive objective of scalable prediction from constrained available evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management. The datasets and predictions are biased toward North American cultural backgrounds. The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications.",
+      "target": "The authors leave larger-scale experiments on the extracted two-hop graph for future work. They also identify multi-label citation-intent prediction as an open direction, since the present formulation treats links as multi-class and represents multi-intent links as separate samples. Finally, they suggest combining graph-based and NLP-based methods, while noting that temporal information and further analysis remain possible research avenues.",
+      "reasoning": "The future-work narratives list different limitations and extensions: the source emphasizes annotation validity, deployment context, bias, and decision risk, while the target emphasizes scale, multi-label modeling, hybrid methods, and temporal analysis. Their shared status as limitations is only generic and does not create a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

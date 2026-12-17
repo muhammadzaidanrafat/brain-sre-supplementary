@@ -1,0 +1,114 @@
+{
+  "run_id": "ea436b4406ff",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.1047,
+  "edge_token_in": 8924,
+  "edge_token_out": 5376,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an empirical smart-irrigation study in grain maize and agricultural water management, whereas the target is a cross-country study of digital infrastructure, FinTech, AI/ML, and macroeconomic outcomes. Their technologies are not substantively connected, and the shared high-level theme of digital tools is only a generic bridge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "The source concerns agricultural water scarcity and IoT-enabled irrigation, while the target concerns economy-wide digital infrastructure, finance, and AI/ML. They do not share a substantive background problem or domain-specific mechanism.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The source uses a controlled agricultural field comparison with soil-moisture sensors and a t test; the target uses an OECD panel, composite-index construction, and two-way fixed effects. The designs, units of analysis, measures, and estimation strategies are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions. The authors specifically identified a need to investigate corn under local conditions and to determine how smart irrigation affects crop yield across ripening periods and water-consumption efficiency. This study addresses that application and evidence gap.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "The source identifies an agricultural application and water-efficiency evidence gap, whereas the target identifies a cross-country measurement and integration gap in digital-economy research. Neither gap narrows, supports, or directly compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source evaluates an IoT irrigation strategy for maize yield and water consumption; the target evaluates digital-economy blocks and their associations with macroeconomic outcomes. The objectives have no substantive alignment beyond the generic idea of evaluating technology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth. The authors propose that this refinement could preserve the water savings achieved by intelligent irrigation while increasing physical water productivity, which declined in the reported treatment. This recommendation is explicitly linked to the earlier harvest, reduced irrigation consumption, and lower water productivity observed under the tested moisture-stress regime.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators. The paper also calls for better-identified studies of the joint configuration, given sensitivity to dynamics, survey-year estimation, outcome definitions, error structures, and the future-dated placebo. Longer panels with direct AI-adoption and FinTech observations would strengthen measurement.",
+      "reasoning": "The source proposes refining drought-stress timing in maize irrigation to improve water productivity; the target proposes direct macroeconomic measurement, stronger identification, and longer digital-economy panels. The recommendations address different unresolved problems and do not form a comparison or convergence relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

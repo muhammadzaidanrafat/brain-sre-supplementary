@@ -1,0 +1,114 @@
+{
+  "run_id": "a2acb7a9ff9f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "044.pdf",
+  "target_doc": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.3363,
+  "edge_token_in": 8582,
+  "edge_token_out": 4122,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval-augmented language-model systems for knowledge-intensive question answering or literature synthesis, with emphasis on improving factuality and grounding through retrieval.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality.",
+      "target": "Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "reasoning": "Both backgrounds motivate retrieval augmentation as a way to ground large language models in external, current, or domain-specific information and mitigate factuality limitations. The target applies this shared rationale to scientific literature synthesis, while the source applies it to multilingual knowledge access.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The authors build a publicly available zero-shot mRAG baseline from off-the-shelf components and evaluate it on MKQA and XOR-TyDi QA across 13 languages.",
+      "target": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation.",
+      "reasoning": "Both methodologies construct and evaluate retrieval-augmented systems using retrieval components and language-model generation, rather than merely discussing RAG conceptually. Their concrete components and task domains differ, but the shared system-building and evaluation methodology is substantive.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The paper identifies unresolved weaknesses in existing components: frequent code-switching in non-Latin-alphabet languages, occasional fluency errors, incorrect reading of supplied documents, and irrelevant retrieval.",
+      "target": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models.",
+      "reasoning": "The papers identify different primary gaps. The source focuses on multilingual pipeline behavior and evaluation, whereas the target focuses on openness, domain-specific infrastructure, and literature-synthesis benchmarking. The broad fact that both identify limitations in retrieval-augmented systems is only a generic bridge and does not establish a meaningful pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to determine whether RAG yields comparable gains in non-English knowledge-intensive tasks, identify the components and adaptations required for effective mRAG, and establish a strong reusable baseline.",
+      "target": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "reasoning": "Both objectives seek to establish reusable retrieval-augmented systems and assess the adaptations or resources needed for reliable knowledge-intensive use. The source targets multilingual question answering, while the target targets scientific literature synthesis, so the convergence is at the level of grounded RAG system development and evaluation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

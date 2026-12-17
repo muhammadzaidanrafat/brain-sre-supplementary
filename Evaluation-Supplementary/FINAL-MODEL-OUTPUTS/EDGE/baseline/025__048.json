@@ -1,0 +1,114 @@
+{
+  "run_id": "aee14e23ad0f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.1507,
+  "edge_token_in": 8477,
+  "edge_token_out": 3900,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study empirical use and evaluation of AI/ML systems, but they address different application domains: autonomous greenhouse control and topical text classification. The shared AI framing permits broad compatibility, while the lack of a common task or substantive technical problem limits cross-paper linkage.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production",
+      "target": "The paper emphasizes that zero-shot classification is especially important for TTC because category inventories change across downstream applications",
+      "reasoning": "Both motivate AI for practical downstream applications, but the source concerns autonomous agricultural control and the target concerns text classification. This is only a broad, generic AI motivation and does not establish a substantive convergent or comparative relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop",
+      "target": "The authors construct TTC23, a benchmark of 23 heterogeneous datasets spanning multiple domains, styles, and complexity levels",
+      "reasoning": "Both use multi-condition empirical evaluation, but the experimental objects, data, tasks, and measurements are unrelated. The shared use of benchmarks or multiple evaluation conditions is generic methodological similarity, not a meaningful comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period",
+      "target": "The paper identifies an unmet need for a larger, heterogeneous evaluation and for models specialized in TTC rather than optimized for wider task collections",
+      "reasoning": "Each paper states a research gap, but the gaps concern different fields and problems: autonomous greenhouse control versus the scale and specialization of topical text-classification evaluation. They do not support, compare, or converge with one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources",
+      "target": "The study has three stated contributions: introducing TTC23 as a new benchmark; reporting a comprehensive comparison of zero-shot language models of different sizes, including prediction and runtime considerations; and demonstrating that TTC23 can support models with enhanced zero-shot performance on new topical classification tasks",
+      "reasoning": "Both pursue improved AI performance in applied settings, but their objectives, domains, outputs, and optimization criteria differ. This is a generic bridge through AI application rather than a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

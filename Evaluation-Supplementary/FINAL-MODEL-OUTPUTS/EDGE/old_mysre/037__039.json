@@ -1,0 +1,50 @@
+{
+  "run_id": "64c2bd441e08",
+  "system": "old_mysre",
+  "source_doc": "037.pdf",
+  "target_doc": "039.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.56,
+  "edge_token_in": 9896,
+  "edge_token_out": 1758,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' sama-sama dilatarbelakangi kebutuhan akan benchmark evaluasi yang mencerminkan pertanyaan pengguna nyata, bukan hanya kueri sederhana atau data sintetis yang monoton dan tidak realistis.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' sama-sama mengatasi keterbatasan benchmark yang dibangun dari kueri atau pertanyaan sederhana, dengan menyediakan pertanyaan yang lebih beragam, relevan, dan merepresentasikan kebutuhan penggunaan nyata.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' sama-sama bertujuan membangun benchmark berbasis pertanyaan realistis untuk mengukur kemampuan sistem temu kembali atau tanya jawab secara lebih bermakna pada kebutuhan pengguna yang beragam.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

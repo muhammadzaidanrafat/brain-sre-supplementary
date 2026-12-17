@@ -1,0 +1,114 @@
+{
+  "run_id": "120505c221fb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 26.5013,
+  "edge_token_in": 8285,
+  "edge_token_out": 2574,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses short-term soil-water-potential forecasting for potato irrigation using sensors and machine learning, while the target addresses datasets and annotations for scientific-article document layout analysis. They have no substantive shared research domain or problem focus.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "The backgrounds concern unrelated application domains: agricultural irrigation and scientific-document layout analysis. A generic reference to efficient or structured analysis would not establish a meaningful research relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "reasoning": "The source evaluates supervised regression models for soil-water-potential forecasting, whereas the target surveys document-layout datasets, annotations, and complexity. Shared mention of machine-learning-related methods is generic and does not create methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "reasoning": "The gaps are specific to different fields: agricultural transferability and sensor coverage versus document-dataset scale, quality, diversity, and annotation. They do not address a common limitation or mutually inform one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "The objectives target unrelated outputs and research communities: agricultural water-management forecasting versus scientific-document dataset assessment. There is no substantive objective alignment or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

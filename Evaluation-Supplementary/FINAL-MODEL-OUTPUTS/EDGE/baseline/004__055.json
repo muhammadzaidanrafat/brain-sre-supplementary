@@ -1,0 +1,114 @@
+{
+  "run_id": "eca7d287fe37",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.607,
+  "edge_token_in": 8282,
+  "edge_token_out": 2481,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Edmodo- and Quizstar-assisted online learning for electrical-engineering students, while the target studies the Belt and Road Initiative's effect on regional total factor productivity in China. Their research domains, phenomena, populations, and outcomes do not meaningfully overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digitalization and the need for technology-literate students have encouraged universities to adopt innovative online learning.",
+      "target": "The study situates the Belt and Road Initiative (BRI) within debates over whether international trade and export-oriented policies generate long-term productivity growth.",
+      "reasoning": "The backgrounds address unrelated contexts: technology-supported university instruction versus international economic openness and productivity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22).",
+      "target": "Using a panel of 284 prefecture-level cities from 2007 to 2018, the study measures total factor productivity (TFP) with the DEA–Malmquist model.",
+      "reasoning": "Both use quantitative comparative or quasi-experimental analysis, but the shared methodological generality does not create a substantive cross-document methodological relation; the designs, units, measures, and analyses are otherwise distinct.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "The literature therefore provides limited evidence on whether greater openness through the BRI improves Chinese regional productivity and through which channels.",
+      "reasoning": "The identified gaps concern different unresolved questions, populations, interventions, and outcomes: online pedagogy and student achievement versus BRI openness and regional TFP.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations.",
+      "target": "The study aims to identify the causal effect of the BRI on TFP in China's 18 key provinces and to test whether the initiative promotes productivity through its five-pronged approach.",
+      "reasoning": "The objectives are unrelated in intervention, setting, unit of analysis, and dependent variable; improvement in student learning cannot support or converge with estimating BRI effects on provincial productivity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

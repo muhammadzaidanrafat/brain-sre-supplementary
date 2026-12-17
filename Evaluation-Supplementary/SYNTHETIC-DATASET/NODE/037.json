@@ -1,0 +1,60 @@
+{
+  "doc_id": "037",
+  "source_file": "037.pdf",
+  "generated_at": "2026-10-18T20:54:09.094078+00:00",
+  "node": {
+    "title": "Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings",
+    "abstract": "We introduce DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to RAG applications in enterprise settings. DataMorgana enables customization of the generated benchmark according to the expected diverse traffic of the RAG application. It allows for specifying question types and their associated distribution via a lightweight configuration mechanism. We demonstrate via a series of quantitative and qualitative experiments that DataMorgana surpasses existing tools in terms of lexical, syntactic, and semantic diversity of the generated benchmark while maintaining high quality. We run our experiments over domain-specific and general-knowledge public datasets, as well as two private datasets from governmental RAG applications one for citizens and the other for government employees. The private datasets have been shared with us by AI71, an AI company, which has integrated DataMorgana into its offerings. In addition, DataMorgana has been offered to about 150 researchers worldwide as part of the SIGIR2025 LiveRAG Challenge held in Spring 2025.",
+    "keywords": [
+      "RAG",
+      "DataMorgana",
+      "synthetic Q&A benchmarks",
+      "enterprise settings",
+      "question generation"
+    ],
+    "pillars": {
+      "background": "RAG systems for specialized and enterprise environments require evaluation against both domain content and diverse user needs. Without query logs, practitioners commonly generate question–answer pairs from randomly selected corpus documents, but such questions may be unrealistic, overly technical, or insufficiently diverse relative to real-user traffic. This creates need for benchmarks tailored to target environments and expected usage.",
+      "methodology": "DataMorgana generates synthetic benchmarks through configuration and generation stages. Administrators define mutually exclusive question categories within one or more categorizations, then an LLM uses this configuration to produce the desired benchmark. Study evaluates DataMorgana through qualitative and quantitative experiments on domain-specific and general-knowledge public datasets, plus two private governmental RAG datasets, comparing lexical, syntactic, and semantic diversity and quality against existing tools.",
+      "gap": "Existing question-generation practice often samples corpus documents and relies on LLMs to generate questions without sufficient control over expected user traffic. Resulting benchmarks may contain unrealistic or technically overloaded questions and fail to cover diverse user question types, leaving evaluation poorly aligned with target environments.",
+      "objective": "The work presents DataMorgana as a synthetic benchmark generation tool with lightweight, flexible customization, proposes multiquestion categorizations for highly diverse benchmark generation, and conducts extensive experiments on public and proprietary datasets to compare question quality and lexical, syntactic, and semantic diversity with existing methods.",
+      "futurework": "Future work will extend DataMorgana toward additional benchmark types, including conversations, and broaden diversity analysis for long documents containing multiple topics by checking whether generated questions cover all contained topics. The authors also leave generated-answer analysis for future work because it requires different metrics, baselines, and ablations."
+    },
+    "evidence_snippets": {
+      "background": [
+        "However, before adopting a RAG solution, it is critical to evaluate its effectiveness in the target environment, accounting not only for the environment’s specific content (the RAG corpus) but also for its diverse types of users’ needs.",
+        "The major risk in this approach is that the generated questions often have different properties than those that the experience owners envision."
+      ],
+      "methodology": [
+        "It operates in two stages: a configuration stage, during which the DataMorgana admin user specifies their needs, and a generation stage, during which DataMorgana leverages the input configuration to generate, with the assistance of an LLM, the desired benchmark.",
+        "We run our experiments over domain-specific and general-knowledge public datasets, as well as two private datasets from governmental RAG applications one for citizens and the other for government employees."
+      ],
+      "gap": [
+        "In the absence of question or query logs, a common practice is to use an LLM to generate Q&A pairs from randomly selected documents within the corpus.",
+        "In particular, generated questions may not be realistic (e.g., contain too many technical terms), or diverse enough (e.g., not covering the many types of questions that could be asked by real users)."
+      ],
+      "objective": [
+        "We present DataMorgana, a synthetic benchmark generation tool with lightweight and flexible customization capabilities;",
+        "We propose a novel technique based on multiquestion categorizations to support the generation of highly diverse benchmarks.",
+        "We conduct extensive experiments on both public and real-world proprietary datasets to assess how DataMorgana compares to existing benchmark generation methods in producing high-quality and more diverse questions across lexical, syntactic, and semantic dimensions."
+      ],
+      "futurework": [
+        "We intend to introduce soon additional capabilities for generating other types of benchmarks, such as conversations.",
+        "Additionally, we plan to extend our study of diversity, for example, to make sure that for long documents containing multiple topics, we generate questions covering all contained topics.",
+        "To keep our work focused, we leave for future work the analysis of the generated answers since this requires a completely different set of metrics, baselines, and ablations."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.85,
+    "dimensions": {
+      "source_grounding": 0.8,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.8,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

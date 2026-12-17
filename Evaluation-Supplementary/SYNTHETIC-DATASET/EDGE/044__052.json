@@ -1,0 +1,60 @@
+{
+  "edge_ref_id": "044__052",
+  "pair_doc": "044.pdf -> 052.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "052.pdf",
+  "source_doc_id": "044",
+  "target_doc_id": "052",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "The Source frames multilingual pipeline access and integration as the problem, whereas the Target focuses on retrieval-unit granularity and information density. Their common RAG and retrieval setting is broad topical overlap, not one shared background mechanism."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "The Source evaluates cross-language retrieval, reranking, generation, and language-sensitive metrics, while the Target compares passage, sentence, and proposition indexing under retrieval budgets. Open-domain question answering is only a shared task setting and does not establish a common methodological procedure."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source identifies an unevaluated integrated multilingual RAG setting despite available components, while the Target identifies evidence restricted to English Wikipedia and leaves multilingual retrieval unexamined. They expose the same evaluation-coverage deficiency at pipeline versus retrieval-granularity scope, with different focal mechanisms and study boundaries."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "The Source aims to build and diagnose a multilingual RAG baseline across thirteen languages, whereas the Target studies how indexing and prompt granularity affect retrieval and QA. Improving retrieval performance is too generic to unify these distinct intended outcomes."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "The Source calls for retrieval research beyond Wikipedia using multi-domain multilingual data, while the Target explicitly leaves non-English exploration and broader dense-retriever coverage to subsequent work. Both advance multilingual and broader retrieval evaluation, with the Source spanning domains and the Target extending languages and retriever families."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Multilingual RAG remains insufficiently studied even though individual multilingual retrievers and generator LLMs are developed."
+      ],
+      "target_snippets": [
+        "The paper also identifies unresolved scope limitations: experiments focus on Wikipedia, evaluate six mostly bi- or dual-encoder retrievers, and use English Wikipedia only, leaving broader retriever and multilingual evidence unexamined."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [
+        "Future evaluation should examine LLM-based metrics, while retrieval research should extend beyond Wikipedia toward multi-domain multilingual data."
+      ],
+      "target_snippets": [
+        "The authors plan to include and discuss a broader range of dense retrievers, and they leave exploration of languages beyond English to future work."
+      ]
+    }
+  }
+}

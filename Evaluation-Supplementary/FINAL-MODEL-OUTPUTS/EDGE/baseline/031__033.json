@@ -1,0 +1,114 @@
+{
+  "run_id": "99a5149c37a8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.1561,
+  "edge_token_in": 8300,
+  "edge_token_out": 4101,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address machine-learning systems for organizing, selecting, and using knowledge, but they target different tasks: cold-start threshold calibration for knowledge-graph completion versus dynamic memory and retrieval for retrieval-augmented generation.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph.",
+      "target": "Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs.",
+      "reasoning": "Both backgrounds identify limitations caused by score- or rank-based selection in knowledge-oriented machine-learning systems. The relationship is an informative comparison, not direct support, because one concerns triple-classification thresholds and the other concerns retrieval cutoffs.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores.",
+      "target": "Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked.",
+      "reasoning": "Both methods use model-derived scores to select or filter candidate knowledge before downstream use. They can be compared as adaptive knowledge-selection procedures, but neither methodology directly implements or validates the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "target": "Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "reasoning": "The stated gaps both challenge static or insufficiently adaptive selection under practical constraints, but the constraints differ substantially: sparse labels and relation coverage in the source versus cutoff dynamics and memory quality in the target. This supports a comparison rather than convergence or direct transfer.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "reasoning": "Both objectives seek to improve knowledge selection through adaptive mechanisms rather than fixed decisions, but they optimize different units and outcomes: per-relation KGC thresholds versus RAG memory and generated content. The connection is comparative and does not establish one-sided support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

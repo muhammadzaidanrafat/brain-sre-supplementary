@@ -1,0 +1,114 @@
+{
+  "run_id": "dac4d30edc18",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.8278,
+  "edge_token_in": 8030,
+  "edge_token_out": 3822,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Edmodo- and Quizstar-assisted online instruction for electrical-installation learning among university students, while the target develops a cue-memory and dynamic retrieval framework for retrieval-augmented generation with language models. Their research domains, objects, and technical problems do not overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digitalization and the need for technology-literate students have encouraged universities to adopt innovative online learning. The introduction reports that engaging, contextual technology-supported instruction can increase motivation, participation, creativity, and learning quality. During the pandemic, limited access to face-to-face classes strengthened the relevance of distance learning. Edmodo, complemented by Quizstar, is presented as an interactive medium for electrical-installation instruction.",
+      "target": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs. These limitations can produce repetitive, redundant, or low-level information and may restrict the model's ability to retrieve implicit knowledge and generate accurate responses.",
+      "reasoning": "The source concerns technology-supported university instruction and an educational platform, whereas the target concerns language-model knowledge retrieval and memory design. Shared references to technology or information limitations are too generic to establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22). The experimental group used Edmodo with Quizstar, whereas the control group used a blog. Data came from pretests, posttests, direct observation, and documentary records. Normality, homogeneity, and independent-samples t tests were applied.",
+      "target": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder. Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with statistical tests, while the target proposes an information-retrieval and neural-generation architecture. There is no shared method or methodological comparison beyond both being empirical or technical studies in a generic sense.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although prior studies cited in the introduction generally reported positive effects of Edmodo and online quizzes on motivation, interaction, and achievement, the authors identified a need for further investigation in the pandemic-era context. Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output. Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "reasoning": "Both pillars identify limitations in prior approaches, but the source gap is about evaluating an educational intervention and the target gap is about improving retrieval memory pools. This is a generic research-gap pattern rather than a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations. More specifically, it examined the effectiveness of this approach for third-semester students in Electrical Engineering Education during distance learning, comparing their outcomes with those achieved through blog-based online instruction in the same course.",
+      "target": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation. Cue memory must be relevant to the input, including indirectly relevant information, while avoiding overlap and providing information gain. The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "reasoning": "The source evaluates an online teaching intervention for student achievement, while the target develops a retrieval-augmented generation framework and cue-memory mechanism. Their objectives are unrelated and do not form convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

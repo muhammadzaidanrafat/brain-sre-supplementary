@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2861059",
+  "doc_id": "050",
+  "file_name": "050.pdf",
+  "file_hash": "123be90e64898e74ee719ec1ff932379996441880d3af7a90bb5e0dfe82a8656",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792499184814,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "ARAGOG: Advanced RAG Output Grading",
+      "keywords": [
+        "Retrieval-Augmented Generation",
+        "Retrieval Precision",
+        "Answer Similarity",
+        "Sentence Window Retrieval",
+        "Hypothetical Document Embedding"
+      ]
+    },
+    "pillars": {
+      "background": "Large Language Models support applications ranging from text generation to question answering, but integrating dynamic external information remains challenging. Retrieval-Augmented Generation addresses this limitation by incorporating external knowledge into generation, enabling more contextually relevant and informed outputs. Existing RAG literature largely emphasizes systematic reviews and comparisons between successive state-of-the-art models, creating a need for broad experimental evidence about relative strengths and weaknesses across techniques and tasks.",
+      "methodology": "Using 423 AI- and LLM-focused arXiv papers, the study selected 13 papers for question generation and retained 410 as retrieval noise. Researchers created 107 GPT-4-assisted, human-reviewed question-answer pairs and tested multiple chunking strategies over 10 runs per RAG technique. GPT-3.5-turbo supported generation and grading through Tonic Validate, while Retrieval Precision served as primary metric and Answer Similarity as complementary metric; ANOVA and Tukey’s HSD examined performance differences.",
+      "gap": "Existing research lacks comprehensive experimental comparison across broad range of advanced RAG techniques. Study scope also remains limited by single dataset, 107 questions, GPT-3.5-turbo grading, non-exhaustive technique selection, and method-specific chunking strategies that differ in context and information density. Moreover, no clear consensus establishes optimal RAG evaluation metrics, leaving Retrieval Precision and Answer Similarity conceptually aligned rather than empirically validated and constraining definitive or generalizable comparisons.",
+      "objective": "Against limited experimental comparison in RAG literature, study aims to evaluate multiple retrieval techniques and their combinations, including Sentence Window Retrieval, Document Summary Index, HyDE, Multi-query, MMR, Cohere Rerank, and LLM Rerank. It assesses effects on Retrieval Precision and Answer Similarity, with primary emphasis on retrieval effectiveness, to clarify relative efficacy and applicability of advanced RAG configurations in real-world scenarios.",
+      "futurework": "Given limits from one dataset, 107 questions, variable chunking requirements, and non-exhaustive technique coverage, future research should expand datasets and question sets to produce more comprehensive and generalizable evidence. Subsequent studies should examine excluded approaches such as Step back prompting, Auto-merging retrieval, Hybrid search, and other emerging methods, further enhance Document Summary Index, scrutinize underperforming Multi-query configurations, and help establish stronger consensus on evaluation frameworks for RAG systems."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "node_parse_latency": 3.54,
+    "time_retrieval": 23.18,
+    "time_llm": 13.04,
+    "time_db": 0.09,
+    "node_extract_latency": 36.22,
+    "total_latency": 42.72,
+    "latency_unit": "seconds",
+    "token_llm_in": 6427,
+    "token_llm_out": 675,
+    "token_embed_in": 470,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 470,
+    "token_in": 6897,
+    "token_out": 675,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

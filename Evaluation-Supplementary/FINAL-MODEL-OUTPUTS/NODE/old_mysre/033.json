@@ -1,0 +1,33 @@
+{
+  "run_id": "72ad2f744d41",
+  "system": "old_mysre",
+  "doc_id": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penelitian dilatarbelakangi oleh meningkatnya penggunaan LLM dalam tugas peringkasan, pemodelan bahasa, dialog, dan penerjemahan, tetapi model masih menghadapi keterbatasan pengetahuan, informasi yang tidak dapat diakses, serta risiko halusinasi. RAG digunakan untuk mengakses pengetahuan eksternal tanpa harus sering memperbarui atau melatih ulang model. Namun, RAG umumnya bergantung pada memory pool tetap dan mengambil dokumen berdasarkan relevansi langsung, sehingga hasil retrieval sering berisi informasi dangkal, berulang, atau tidak cukup membantu untuk menemukan pengetahuan implisit dan ringkasan umum. Pendekatan umpan balik sebelumnya juga cenderung hanya memilih keluaran terbaik, membutuhkan biaya komputasi tinggi, dan menggunakan titik pemotongan tetap yang dapat mengabaikan memori berkualitas atau memasukkan noise. Kondisi tersebut mendorong perlunya mekanisme yang mampu menemukan petunjuk pengetahuan yang relevan tetapi belum dimiliki model, menghindari redundansi, dan memperkaya memory pool secara dinamis.",
+      "methodology": "Penelitian menggunakan pendekatan pengembangan dan evaluasi eksperimental terhadap kerangka RAG. Prosesnya meliputi retrieval awal menggunakan Elasticsearch, pemodelan konteks melalui global dependency encoder, penyaringan informasi tumpang tindih menggunakan overlapping information filter, serta pemeringkatan dan pemotongan dinamis dengan sequential atau multilateral dynamic decoder. Cue memory dipilih berdasarkan dua kondisi: relevan terhadap input dan memiliki information gain tanpa tumpang tindih dengan memory pool. H framework mengubah keputusan truncation menjadi klasifikasi biner bertahap, mempertimbangkan informasi maju-mundur dalam daftar dokumen, lalu menghasilkan beberapa memori untuk dikembalikan ke memory pool. Evaluasi dilakukan pada DailyDialog untuk dialog dan tanya jawab, JRC-Acquis untuk penerjemahan Inggris-Jerman, Jerman-Inggris, Inggris-Spanyol, dan Spanyol-Inggris, serta data privat untuk pengujian noise. Model dan baseline meliputi H framework, H framework fixed, BART, ChatGLM, ChatGLM2, Vicuna, ChatGPT, TeleChat, XLM-R base, dan sistem pembanding lainnya. Metrik yang digunakan mencakup BLEU, TER, METEOR, chrF++, Distinct-1/2, dan akurasi pada berbagai tingkat noise.",
+      "gap": "Gap penelitian yang diidentifikasi adalah bahwa metode RAG dan sistem umpan balik sebelumnya lebih banyak mengoptimalkan keluaran akhir daripada memperbaiki memory pool itu sendiri. Pencarian web dapat memperluas memori, tetapi berisiko menambahkan informasi redundan atau tidak relevan. Metode yang hanya memilih memori terbaik dan melakukan pemeringkatan independen belum mampu memanfaatkan konteks antardokumen, menghasilkan beberapa memori berkualitas, atau menentukan ukuran keluaran secara dinamis. H framework juga memiliki keterbatasan: cue memory lebih efektif pada konteks panjang tetapi dapat memperkenalkan noise pada teks pendek, sementara infinite memory pool meningkatkan kebutuhan komputasi. Eksperimen masih terbatas pada arsitektur transformer, dataset tertentu, dan sumber daya yang relatif besar. Pada tugas penerjemahan, hubungan satu-ke-satu antara input dan output serta kemiripan dengan referensi dapat membuat ekstraksi cue memory menjadi kontraproduktif, sehingga kinerja tidak selalu mencapai state-of-the-art tertinggi.",
+      "objective": "Tujuan penelitian adalah mengatasi keterbatasan RAG konvensional berupa memory pool yang tetap, informasi redundan, pengetahuan dangkal, serta pemotongan daftar peringkat yang statis. Penelitian ini bertujuan mendefinisikan dan mengimplementasikan cue memory yang relevan serta informatif, mengembangkan H framework dengan dynamic truncation dan multiple outputs, meningkatkan kualitas memory pool melalui umpan balik berulang, dan mengevaluasi pengaruh pendekatan tersebut terhadap akurasi retrieval, kualitas generasi, keragaman keluaran, serta ketahanan model terhadap noise dan halusinasi.",
+      "futurework": "Penelitian lanjutan diarahkan pada pengurangan konsumsi sumber daya dan peningkatan skalabilitas infinite memory pool, khususnya untuk konteks yang lebih panjang dan tugas berskala besar. Penulis menyarankan perancangan model yang lebih disesuaikan dengan karakteristik tugas downstream karena kinerja sangat dipengaruhi oleh hubungan antara arsitektur model dan jenis tugas. Pengembangan berikutnya juga perlu menguji pendekatan pada arsitektur selain transformer, memperbaiki seleksi cue memory agar tidak menambahkan noise pada teks pendek, serta mengoptimalkan jumlah parameter dan penggunaan memori. Evaluasi dengan metrik semantik dan konteks yang lebih luas, termasuk pengujian pada domain dan bahasa tambahan, juga dapat memperkuat validasi metode."
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "time_retrieval": 0.0,
+    "time_llm": 44.03,
+    "time_db": 0.0,
+    "node_parse_latency": 0.32,
+    "node_extract_latency": 44.03,
+    "token_in": 40436,
+    "token_out": 4941,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

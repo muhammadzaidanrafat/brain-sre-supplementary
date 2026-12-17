@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "024_025",
+  "edge_ref_id": "024__025",
+  "pair_doc": "024.pdf -> 025.pdf",
+  "source_doc": "024.pdf",
+  "target_doc": "025.pdf",
+  "resolved_source_doc_id": "024",
+  "resolved_target_doc_id": "025",
+  "source_node_id": "#14:2766871",
+  "target_node_id": "#14:2766872",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 24.92977,
+  "latency_unit": "seconds",
+  "token_in": 3098,
+  "token_out": 1156,
+  "edge_token_in": 3098,
+  "edge_token_out": 1156,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Automated greenhouse regulation matters because sensor-driven action can maintain crop conditions before operational pressures cause losses. Source motivates preventive microclimate control against temperature damage; Target motivates autonomous climate and irrigation control for production and resource efficiency. Source centers temperature-related crop harm, while Target centers farm scale and scarce labor, water, and energy.",
+      "relation_type": "convergent",
+      "confidence": 0.95,
+      "score": 0.64543748,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38954",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.95
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Prior tools leave preventive greenhouse automation incomplete because restricted forecasting or decision scope cannot support timely, integrated control. Source identifies monitoring without forecasts and failure to capture season-specific trends; Target identifies restricted-variable AI without extended autonomous climate, irrigation, and crop management. Source concerns seasonal temperature prediction, while Target concerns full-season integrated management benchmarked against growers.",
+      "relation_type": "comparison",
+      "confidence": 0.97,
+      "score": 0.64965892,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30787",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.97
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "AI-supported greenhouse decisions seek productive operation with lower resource use by linking environmental data to control performance. Source develops temperature prediction for rapid actuator decisions and minimum energy consumption; Target benchmarks remote-production AI through profit, resource use, climate, and crop strategy. Source measures internal-temperature prediction and microclimate protection, while Target measures cucumber yield, profitability, and resource performance.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.52395725,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38950",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "1700e1883e40",
+  "system": "old_mysre",
+  "source_doc": "046.pdf",
+  "target_doc": "053.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.81,
+  "edge_token_in": 9785,
+  "edge_token_out": 1827,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama berangkat dari keterbatasan retrieval konvensional dalam menangkap informasi yang relevan pada tingkat konsep atau segmen teks yang lebih rinci daripada representasi dokumen secara keseluruhan.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama bertujuan meningkatkan ketepatan retrieval pada koleksi domain khusus dengan mengidentifikasi informasi relevan secara lebih terperinci, masing-masing melalui pencocokan konsep multi-granular dan evaluasi retrieval pada tingkat token.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

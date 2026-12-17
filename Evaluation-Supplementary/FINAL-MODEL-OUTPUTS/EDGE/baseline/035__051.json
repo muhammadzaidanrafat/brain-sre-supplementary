@@ -1,0 +1,114 @@
+{
+  "run_id": "154f11e85689",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.6964,
+  "edge_token_in": 8456,
+  "edge_token_out": 4371,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns LLM-based knowledge graph construction, schema canonicalization, and triplet extraction, whereas the target concerns datasets, annotations, and methods for scientific-article document layout analysis. Their research problems, objects of study, and technical contributions do not materially overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The source frames knowledge graph construction and relational triplet extraction; the target frames visual document-region detection and scientific-article dataset creation. Although both mention scientific or textual information at a broad level, they address different tasks and do not provide convergent or comparative evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization. An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema. An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "The source proposes an LLM and embedding-based pipeline for extracting and canonicalizing knowledge-graph triplets. The target surveys dataset construction, annotation procedures, document formats, and layout-analysis methods. The methodologies are distinct and neither establishes a meaningful comparison with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "The source identifies schema dependence and canonicalization limitations in knowledge graph construction. The target identifies scale, quality, diversity, annotation cost, synthetic-data fidelity, and layout variability problems. These are unrelated domain-specific gaps, not convergent evidence or a direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The source evaluates a framework for schema-flexible knowledge-graph extraction and canonicalization. The target inventories and assesses datasets for scientific-article layout analysis. Their objectives and evaluation subjects do not overlap sufficiently to support an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

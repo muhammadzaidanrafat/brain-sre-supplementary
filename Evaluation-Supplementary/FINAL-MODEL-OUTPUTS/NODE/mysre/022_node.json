@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2766859",
+  "doc_id": "022",
+  "file_name": "022.pdf",
+  "file_hash": "a84e328fcfb7acc794728a9e0a918ee58ee5569d6b58f1a93cf5a2feaf39bf4f",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496613113,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery",
+      "keywords": [
+        "remote sensing",
+        "image segmentation",
+        "precision agriculture",
+        "automation",
+        "high resolution"
+      ]
+    },
+    "pillars": {
+      "background": "Weeds compete with crops for nutrients, water, sunlight, and carbon dioxide, reducing farm productivity and harvested-crop quality. Conventional weed control applies herbicide across entire fields, including areas requiring no treatment, while uncontrolled application can cause environmental pollution and yield reduction. UAS platforms provide flexible, low-cost, high-resolution imagery for crop and weed monitoring, supporting weed-location mapping and localized treatment within precision agriculture.",
+      "methodology": "Two open-source benchmark UAS datasets, CWFID and a sugarcane orthomosaic dataset, supplied expert-labelled imagery for three-class segmentation into background, crops, and weeds. Transfer learning, fine-tuning, and data augmentation supported training with small optical datasets. U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ were compared, with performance assessed through confusion matrices, overall classification accuracy, and kappa coefficients.",
+      "gap": "Despite growing use of UAS platforms in precision agriculture, efficient processing of high-resolution imagery remains challenging, while limited labelled remote-sensing images constrain model training. Crop and weed segmentation is also difficult in images containing many weeds or overlapping plants. Some FCN architectures further lose vital information through repeated pooling and 32-fold downsampling, and their corresponding deconvolution operation imposes substantial memory costs.",
+      "objective": "Within UAS-based crop and weed mapping, this research aims to employ and compare state-of-the-art deep learning segmentation models based on transfer learning. U-Net, SegNet, FCN variants, and DeepLabV3+ are evaluated for separating crops from weeds using small optical training datasets and data augmentation. Two open-source benchmark UAS datasets enable comparable assessment of alternative approaches and identification of promising remote-sensing data analytics strategies.",
+      "futurework": "Although fine-tuned pretrained models produced promising crop and weed segmentation results from small samples, further evaluation requires training and testing with more sample data. Additional studies should assess machine learning models for crop and weed detection, particularly for large farms generating thousands of field images. Future research will also incorporate crop geometry constraints into the model to improve classification accuracy."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "node_parse_latency": 9.2,
+    "time_retrieval": 15.66,
+    "time_llm": 13.52,
+    "time_db": 0.45,
+    "node_extract_latency": 29.18,
+    "total_latency": 44.39,
+    "latency_unit": "seconds",
+    "token_llm_in": 5524,
+    "token_llm_out": 627,
+    "token_embed_in": 416,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 416,
+    "token_in": 5940,
+    "token_out": 627,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

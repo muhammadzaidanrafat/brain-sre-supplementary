@@ -1,0 +1,114 @@
+{
+  "run_id": "6572aef04172",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "035.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.5442,
+  "edge_token_in": 8318,
+  "edge_token_out": 4677,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern knowledge graphs and NLP-oriented information systems, but they address different applications: schema-aware knowledge graph construction from text versus exploratory search over scientific literature.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "target": "NLP-KG addresses this need by focusing on exploratory search of natural language processing literature.",
+      "reasoning": "The source concerns extracting relational facts for graph construction, while the target concerns exploratory literature search. Their broad knowledge-oriented context is compatible, but the background narratives do not establish a substantive shared problem or direct relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "target": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations.",
+      "reasoning": "Both methodologies construct knowledge graphs from heterogeneous textual or scholarly information and use semantic relation extraction or structuring. The specific pipelines differ, but this is substantive methodological convergence rather than a merely generic reference to knowledge graphs.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "target": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration.",
+      "reasoning": "The source identifies schema dependence and canonicalization problems in knowledge graph construction; the target identifies limitations of scholarly search exploration and NLP-specific support. These are distinct gaps without a direct shared deficiency or explicit comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "The source objective is schema-flexible canonical knowledge graph construction, whereas the target objective is user-facing exploration of NLP literature. The shared knowledge-graph context is too broad to establish objective-level convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

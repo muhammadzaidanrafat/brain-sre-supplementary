@@ -1,0 +1,114 @@
+{
+  "run_id": "5e07389af274",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.5412,
+  "edge_token_in": 8534,
+  "edge_token_out": 7530,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address domain-specific information retrieval with semantic or language-model-based techniques, although the source focuses on scientific-paper ranking and the target focuses on RAG chunking, retrieval evaluation, and synthetic QA data.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "reasoning": "Both identify domain-specific retrieval as harder than general retrieval because technical content and specialized information needs require more precise semantic handling. The applications differ, but the underlying motivation is substantively convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "target": "An evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks.",
+      "reasoning": "The papers use different mechanisms and optimize different units: the source performs LLM-guided concept ranking for scientific papers, while the target evaluates chunk-level passage retrieval with embeddings and token-aware metrics. These are concretely comparable retrieval pipelines, but they are not the same method or a direct extension of one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.79,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts.",
+      "reasoning": "Both criticize conventional retrieval or evaluation for failing to represent specialized concepts precisely, but the source's unresolved problem is concept exposure and corpus grounding, whereas the target's is token-level evaluation and long-tail QA coverage. The shared theme is too broad to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "Both seek better domain-specific retrieval, but the source targets corpus-grounded multigranular query ranking without annotations, while the target targets synthetic QA generation and token-aware evaluation for chunk optimization. The shared objective is a generic bridge rather than a specific convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

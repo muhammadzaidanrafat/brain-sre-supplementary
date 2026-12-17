@@ -1,0 +1,50 @@
+{
+  "run_id": "70d6872ecde1",
+  "system": "old_mysre",
+  "source_doc": "016.pdf",
+  "target_doc": "025.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.83,
+  "edge_token_in": 10064,
+  "edge_token_out": 2265,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Evaluating the Use of Intelligent Irrigation Systems Based on the IoT in Grain Corn Irrigation' dan 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' sama-sama dilatarbelakangi kelangkaan air dan kebutuhan meningkatkan efisiensi penggunaan sumber daya melalui pengendalian irigasi berbasis sensor serta teknologi cerdas.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Evaluating the Use of Intelligent Irrigation Systems Based on the IoT in Grain Corn Irrigation' dan 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' sama-sama menunjukkan keterbatasan validasi sistem kendali pertanian cerdas pada kondisi yang beragam: Artikel 1 terbatas pada satu lokasi, musim, dan komoditas, sedangkan Artikel 2 terbatas pada satu lingkungan rumah kaca, satu komoditas, dan durasi eksperimen yang singkat.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Evaluating the Use of Intelligent Irrigation Systems Based on the IoT in Grain Corn Irrigation' bertujuan meningkatkan efisiensi air dan produktivitas tanaman melalui penjadwalan irigasi berbasis sensor, sedangkan 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' bertujuan mengoptimalkan irigasi, hasil panen, dan penggunaan sumber daya melalui kendali AI jarak jauh.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

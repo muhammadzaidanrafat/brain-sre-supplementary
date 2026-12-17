@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "046_053",
+  "edge_ref_id": "046__053",
+  "pair_doc": "046.pdf -> 053.pdf",
+  "source_doc": "046.pdf",
+  "target_doc": "053.pdf",
+  "resolved_source_doc_id": "046",
+  "resolved_target_doc_id": "053",
+  "source_node_id": "#14:2830353",
+  "target_node_id": "#14:2852866",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.01503,
+  "latency_unit": "seconds",
+  "token_in": 3139,
+  "token_out": 762,
+  "edge_token_in": 3139,
+  "edge_token_out": 762,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Fine-grained concept resolution matters because holistic or coarse handling can miss query-relevant technical information. Source says dense retrievers miss fine-grained scientific concepts; Target requires granular retrieval accuracy for sub-document concepts. Scope differs: scientific paper retrieval versus domain-specific RAG evaluation.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.54856074,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38975",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Document-level treatment leaves granular retrieval needs inadequately represented. Source identifies dense representations that do not explicitly capture requested information; Target identifies document-level metrics that inadequately represent sub-document retrieval. Deficiency occurs in retrieval representation for Source but evaluation metrics for Target.",
+      "relation_type": "comparison",
+      "confidence": 0.96,
+      "score": 0.6015191,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32792",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.96
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Granular mechanisms improve retrieval by operating below broad document representations. Source combines LLM-guided understanding with multi-granular concept indexing; Target optimizes retrieval and chunking through token-level measurement and reasoning-model synthesis. Source targets scientific-paper ranking, while Target targets domain-specific RAG evaluation and chunking.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.52898896,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38963",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

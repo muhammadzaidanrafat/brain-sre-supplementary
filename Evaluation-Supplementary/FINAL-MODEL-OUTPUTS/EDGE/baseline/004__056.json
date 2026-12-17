@@ -1,0 +1,114 @@
+{
+  "run_id": "77b6f74ccf16",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.0667,
+  "edge_token_in": 8480,
+  "edge_token_out": 3537,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source evaluates an Edmodo/Quizstar instructional intervention for electrical-installation students, while the target studies macro-level causal links between technological innovation and economic growth across developing countries. Their research objects, units of analysis, outcomes, and methods are materially different; shared references to technology, education, and innovation are only generic.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digitalization and the need for technology-literate students have encouraged universities to adopt innovative online learning.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries.",
+      "reasoning": "Both passages mention technology, but the source concerns university online pedagogy and student learning, whereas the target concerns national technological innovation and economic growth. The overlap is generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22).",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM).",
+      "reasoning": "The methodologies operate at different levels and use different designs: a classroom quasi-experiment with students versus a country-panel time-series analysis using ECM and Granger causality. There is no methodological convergence or comparison relevant enough to create an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The gaps concern different unresolved questions: the source seeks evidence about a specific online teaching intervention and course, while the target seeks macroeconomic causality between innovation and growth. They do not support or compare one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018.",
+      "reasoning": "Both objectives measure an effect or impact, but the source evaluates student outcomes from a course-level intervention and the target evaluates country-level economic growth associated with technological innovation. The shared causal language is generic and not a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

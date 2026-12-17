@@ -1,0 +1,114 @@
+{
+  "run_id": "952b49f7dad6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.0901,
+  "edge_token_in": 8534,
+  "edge_token_out": 4692,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor imagery for estimating corn leaf nitrogen and the target concerns LLM-based knowledge graph construction; their research domains, problems, data, and technical contributions do not materially overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "reasoning": "The source addresses agricultural nitrogen monitoring with UAV imagery, whereas the target addresses textual knowledge graph construction. They do not share a substantive background problem or domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization. An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema. An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "reasoning": "The methodologies use different data, tasks, representations, and evaluation purposes: field UAV imagery and regression for crop nitrogen versus language-model extraction and schema canonicalization for knowledge graphs. Any shared use of machine learning is too generic to establish a relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "reasoning": "The identified research gaps concern unrelated application areas and unresolved questions: multisensor crop nitrogen estimation versus schema-free or scalable knowledge graph construction. There is no substantive gap correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "reasoning": "The source objective is a specific crop remote-sensing estimation and index-comparison study, while the target objective is a framework for canonicalized knowledge graph construction. Their goals and evaluation settings are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

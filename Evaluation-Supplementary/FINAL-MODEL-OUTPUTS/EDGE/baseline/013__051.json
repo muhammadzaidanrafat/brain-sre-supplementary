@@ -1,0 +1,114 @@
+{
+  "run_id": "dd56aa2eacc2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "013.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 38.2511,
+  "edge_token_in": 8429,
+  "edge_token_out": 4236,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies an educational intervention using XMind mind mapping for Network Systems Administration learning outcomes, while the target surveys datasets and annotations for scientific-article document layout analysis. They address different research domains, objects, methods, and outcomes, with no substantive topical connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "At SMK N 04 Payakumbuh, many XI TKJ students achieved low learning outcomes, particularly cognitively. Instruction was teacher-dominated, relied on limited teaching models, and used few creative learning media, contributing to passive student participation. In Network Systems Administration, students also reported boredom with lectures, insufficient motivation and curiosity, and difficulty meeting the minimum mastery criterion.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The source concerns student achievement, classroom instruction, motivation, and learning media in vocational education. The target concerns scientific-document image analysis and dataset creation constraints. Any resemblance is limited to generic statements about problems or limitations and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative quasi-experimental approach with a pretest–posttest control-group design. The population comprised 90 students across XI TKJ1, XI TKJ2, and XI TKJ3. Purposive sampling produced 60 students in two classes, divided into experimental and control groups. The experimental group received Mind Mapping using XMind, while the control group received conventional instruction. Multiple-choice pretests and posttests were analyzed with SPSS 22.0, including homogeneity, normality, and t-tests.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "Both texts describe research methods, but the source reports a quasi-experiment testing an instructional treatment and the target performs a survey and classification of document-layout datasets and methods. This is only a generic methodological similarity, not convergent or comparative evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The reported instructional problem was not an explicitly stated literature gap but a practical gap at the study site: Network Systems Administration learning was dominated by lectures, with limited use of varied software and creative media. Students consequently showed weak motivation, reduced curiosity, passivity, boredom, and low achievement. The research therefore examined whether XMind-supported Mind Mapping could address this local instructional deficiency.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "The source gap is a local deficiency in classroom pedagogy and student learning outcomes; the target gap is a dataset and annotation problem in scientific-document layout analysis. The problems, causes, and proposed research contexts are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to determine whether using Mind Mapping with XMind affected the learning outcomes of XI TKJ students studying Network Systems Administration at SMK N 04 Payakumbuh. More specifically, the study compared outcomes from XMind-supported instruction with conventional learning through pretest and posttest measurements and hypothesis testing between the experimental and control classes.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The source evaluates an educational intervention's effect on student learning outcomes, whereas the target inventories and assesses datasets for document-layout algorithms. They have different objects, outcomes, and research aims, so neither supports nor compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

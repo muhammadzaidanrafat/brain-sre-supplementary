@@ -1,0 +1,114 @@
+{
+  "run_id": "815a0aa83a7b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.8531,
+  "edge_token_in": 8399,
+  "edge_token_out": 3207,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns crop-yield prediction from multitemporal remote-sensing imagery using 3D CNNs and metric learning, whereas the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They have no substantive shared research domain or outcome.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction from remote sensing supports agricultural and food-security decisions.",
+      "target": "Digital financial inclusion and bank stability in Sub-Saharan Africa.",
+      "reasoning": "Both backgrounds describe the importance of their respective applied problems and note practical challenges, but the substantive domains, phenomena, and decision contexts are unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features.",
+      "target": "Two-step system GMM addresses dynamics and possible endogeneity.",
+      "reasoning": "The source uses deep learning on remote-sensing image representations, while the target uses dynamic panel econometrics for banking data; neither method informs or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information",
+      "target": "The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "Each paper states a research gap, but the gaps concern unrelated technical and substantive literatures. The shared gap-reporting structure is only a generic rhetorical similarity and does not establish a relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020.",
+      "reasoning": "The objectives address different outcomes, predictors, data domains, and analytical questions, so neither objective supports or meaningfully compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

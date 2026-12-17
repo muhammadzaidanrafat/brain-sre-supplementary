@@ -1,0 +1,114 @@
+{
+  "run_id": "bb9818c13030",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.6833,
+  "edge_token_in": 8405,
+  "edge_token_out": 4188,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies online economics instruction platforms (WhatsApp Group and Google Meet) during the COVID-19 pandemic, whereas the target develops a remote-sensing and 3D-CNN method for county-level soybean yield prediction. They address different domains, tasks, data, and outcomes, with no substantive cross-document alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "During the COVID-19 pandemic, Indonesian schools adopted online learning to protect teachers and students. At SMA Negeri 1 Cerme, Grade XI economics instruction used WhatsApp Group, but communication was largely one-way and students received assignments without explanations. The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "reasoning": "The source concerns pandemic-era online economics education and platform interaction, while the target concerns agricultural yield prediction from remote sensing and deep learning. Their background problems and application contexts are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design. Purposive sampling selected 36 students from class XI IPA 6 as the experimental group and 36 from XI IPA 4 as the control group at SMA Negeri 1 Cerme. Both groups received Contextual Teaching and Learning, but the experimental group used Google Meet and the control group WhatsApp Group. Learning outcomes were measured with 20-item pretests and posttests and analyzed using SPSS 21: normality, homogeneity, paired t-test, and independent t-test.",
+      "target": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student tests and statistical tests; the target uses remote-sensing preprocessing, a 3D CNN, metric learning, and multitask optimization. The methods do not share a substantive methodological relation beyond generic empirical study structure.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research did not establish a consistent advantage for either platform. Several studies reported higher learning outcomes with Google Meet, whereas Fatkurrozi found effectiveness of 80% for WhatsApp Group versus 77% for Google Meet, and other work identified WhatsApp as pedagogically useful. At SMA Negeri 1 Cerme, video conferencing had not been implemented for economics because of internet data costs, parental financial capacity, and connectivity constraints. This local evidence gap motivated a direct comparison.",
+      "target": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "reasoning": "Both pillars identify limitations in prior work, but the limitations concern entirely different research problems: educational platform effectiveness versus agricultural remote-sensing prediction. The shared notion of a research gap is only a generic bridge and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them among Grade XI students studying fiscal and monetary policy during the COVID-19 pandemic at SMA Negeri 1 Cerme. Both platforms were used with the same Contextual Teaching and Learning method, allowing the comparison to focus on the learning platform.",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "reasoning": "The source objective compares two online learning platforms for economics students, whereas the target objective predicts soybean yield using multispectral imagery and machine learning. The aims, populations, inputs, and outcomes are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

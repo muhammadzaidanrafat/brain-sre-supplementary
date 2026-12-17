@@ -1,0 +1,114 @@
+{
+  "run_id": "dd19f396baae",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.5829,
+  "edge_token_in": 8510,
+  "edge_token_out": 3996,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address knowledge graph completion or construction, but they focus on different subproblems: per-relation score-threshold calibration under cold-start annotation constraints versus text-based triplet extraction and schema canonicalization.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "reasoning": "The excerpts share only the broad idea of adding or producing knowledge-graph triples; the source focuses on scoring and threshold decisions, while the target focuses on extracting triples from text. This is a generic domain bridge rather than a substantive relationship between the background problems.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "reasoning": "Both describe multi-stage KGC-related workflows, but their stages solve different problems: calibration of prediction thresholds and labels versus extraction and schema alignment. The shared workflow framing does not establish convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "reasoning": "The gaps concern distinct limitations: annotation-constrained threshold calibration in the source and schema dependence, ambiguity, and scalability in the target. Neither text directly addresses or evaluates the other's gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "reasoning": "Both propose and evaluate approaches for KGC, but the source objective is threshold estimation under limited labels and the target objective is schema-flexible extraction and canonicalization. The common KGC objective is too broad to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

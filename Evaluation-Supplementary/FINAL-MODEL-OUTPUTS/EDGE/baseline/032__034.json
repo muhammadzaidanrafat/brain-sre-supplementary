@@ -1,0 +1,114 @@
+{
+  "run_id": "36a90fc15cb0",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.8988,
+  "edge_token_in": 8063,
+  "edge_token_out": 5016,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers address related information- and relation-processing problems: the source corrects inconsistent knowledge-graph assertions, while the target extracts document-level relations. Their tasks and representations differ, but they share a semantic relation-inference domain.",
+    "confidence": 0.88
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making",
+      "target": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document",
+      "reasoning": "Both papers situate their work in semantic relation processing for downstream knowledge or information applications. The shared background is substantive enough to indicate convergence at the broad problem-domain level, although the source concerns knowledge-graph quality and the target concerns document-level extraction.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The framework performs three stages: candidate generation, link prediction, and constraint validation.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules.",
+      "reasoning": "Both use learned relation-oriented inference, but the source's substitution and constraint-validation pipeline is not methodologically aligned with the target's evidence-guided attention and axial-attention architecture. The overlap is generic machine-learning functionality rather than a meaningful methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "may miss contextual semantics or fail when such evidence is weak or unavailable",
+      "target": "overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning",
+      "reasoning": "Both identify inadequate contextual evidence or context modeling as a limitation of prior approaches. The source frames this as a weakness in knowledge-graph inconsistency correction, while the target frames it as a weakness in document-level relation extraction; the shared gap is meaningful but remains cross-task.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.82,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "detect and correct inconsistent knowledge-graph triples through a general substitution-based framework",
+      "target": "develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs",
+      "reasoning": "The source seeks correction of erroneous graph triples and the target seeks extraction of document-level relations with evidence and global interaction modeling. Although both perform relation-level inference, their objectives are distinct and neither directly supports the other's stated goal.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

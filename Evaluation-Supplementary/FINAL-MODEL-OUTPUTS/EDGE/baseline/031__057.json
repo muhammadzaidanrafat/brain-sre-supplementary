@@ -1,0 +1,114 @@
+{
+  "run_id": "dd3ceb37e632",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 70.909,
+  "edge_token_in": 8558,
+  "edge_token_out": 4896,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern artificial-intelligence-related research, but they address different applications: knowledge-graph threshold calibration versus enterprise AI adoption in EU countries. The shared AI umbrella provides only broad topical compatibility, not a substantive cross-paper connection.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven. The study identifies expertise shortages, high costs, infrastructure needs, regulatory uncertainty, data-protection risks, and workforce effects as central challenges. It also notes a persistent gap between leading and lagging EU countries and growing dependence on externally developed AI solutions.",
+      "reasoning": "The source addresses technical calibration of knowledge-graph completion predictions, while the target addresses enterprise-level AI adoption disparities and barriers. Their only overlap is the broad and generic notion of artificial intelligence; neither narrative supports the other's specific background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The analysis uses Eurostat's annual EU survey on ICT usage and e-commerce in enterprises, examining AI adoption across EU countries during 2021–2024. From 611 collected variables, 136 directly related to AI adoption were selected and processed by year, with missing variables and incomplete country records removed. Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source uses active sample selection, automatic labeling, and per-relation threshold estimation for knowledge-graph scores. The target uses Eurostat survey data, variable filtering, PCA, and K-means clustering for country-level adoption analysis. These are distinct methods with no methodological dependency or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI. Such approaches did not adequately measure adoption progress, latent country-level structures, barriers, bias-checking practices, or differences between EU members. This article addresses these limitations through a quantitative, enterprise-level, multi-country analysis using updated Eurostat data for 2021–2024.",
+      "reasoning": "The source identifies a cold-start and annotation-budget problem in KGC threshold calibration. The target identifies limitations in prior empirical studies of EU enterprise AI adoption. The problems, literatures, and proposed remedies are unrelated, aside from a broad AI context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024. Its stated objectives are to characterize adoption models and regional disparities; identify country clusters with similar patterns; track changes in technology use, purposes, and adoption rates; determine the main barriers and their dynamics; and formulate differentiated policies that can make adoption more efficient and equitable across the EU.",
+      "reasoning": "The source objective is to calibrate KGC scoring thresholds under label scarcity. The target objective is to characterize and explain EU enterprise AI adoption and inform differentiated policy. They pursue different research questions, units of analysis, and outputs, with no substantive convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

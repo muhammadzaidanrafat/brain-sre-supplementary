@@ -1,0 +1,114 @@
+{
+  "run_id": "e970800f35b2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.0929,
+  "edge_token_in": 8243,
+  "edge_token_out": 4041,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns the effectiveness of the Kahoot educational application for improving Informatics learning outcomes among vocational-school students, whereas the target concerns correcting inconsistent triples in knowledge graphs. They address different domains, problems, methods, and objectives, with no substantive cross-document connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. The introduction attributes this condition to monotonous learning and conventional PowerPoint-based instruction, which reduce students' interest and engagement. It also presents digital technology and game-based platforms as opportunities to increase access, interactivity, enjoyment, participation, and the quality of learning and assessment.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The source addresses student engagement and learning outcomes in Informatics education using a game-based application; the target addresses data quality and inconsistency in knowledge graphs. The contexts and substantive problems are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design. Participants were Accounting students at SMKN 1 Singingi Hilir, with XI AKT 1 serving as the experimental class and XI AKT 2 as the control class; each class had 25 students. A 30-item multiple-choice Informatics test was administered before and after instruction. Validity, reliability, normality, homogeneity, hypothesis testing, N-Gain, and effect size analyses were conducted.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "The source uses an educational quasi-experiment and statistical learning-outcome analyses, while the target uses a knowledge-graph correction pipeline involving candidate generation, link prediction, embeddings, and constraints. There is no shared methodological relation beyond generic empirical or analytical activity, which is insufficient for an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest. Although prior studies had examined Kahoot in thematic, physics, mathematics, and evaluation contexts, the authors address its effectiveness specifically for Informatics learning among Accounting students at this vocational school.",
+      "target": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "reasoning": "The source identifies a context-specific instructional and learning-outcome problem, whereas the target identifies limitations in knowledge-graph inconsistency-correction methods. The gaps are unrelated and do not form a comparison or convergent relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. It compared students receiving Kahoot-supported instruction with a control class using conventional media, assessing differences in posttest performance, learning gains, and the magnitude of Kahoot's effect through inferential statistical procedures, N-Gain scores, and effect-size analysis.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The source evaluates an educational intervention and its effect on student performance; the target develops a framework for repairing knowledge-graph triples. Their intended outcomes and units of analysis are entirely different.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

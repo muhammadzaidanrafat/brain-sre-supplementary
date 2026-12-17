@@ -1,0 +1,114 @@
+{
+  "run_id": "8751b99ad93a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.7544,
+  "edge_token_in": 8387,
+  "edge_token_out": 4143,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns PowerPoint and Scratch as instructional media for junior-secondary Informatics learning about computer systems, whereas the target concerns multilingual sentence embeddings and margin-based mining of parallel corpora for machine translation. They address different domains, tasks, populations, and outcomes.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning. Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration. Computer-system content covers basic concepts, components, operation, and applications in daily life. Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "The source addresses instructional media and student learning in junior-secondary computer-system education. The target addresses data quality and parallel-corpus mining for neural machine translation. There is no substantive shared problem, context, or concept beyond generic references to digital technology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing. The population comprised all seventh-grade classes, while 14 students were sampled and divided into two treatment groups: PowerPoint and Scratch. After treatment, students completed a ten-item multiple-choice test on computer-system material, scored from 0 to 100. Normality was assessed with Shapiro–Wilk, followed by an independent-samples t test because the data were normally distributed.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "The source uses a small educational intervention with statistical testing of student outcomes. The target trains and evaluates multilingual neural representations and retrieval-scoring variants for corpus mining. The methods, data, measurements, and purposes do not substantively align.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak. Consequently, evidence was lacking on whether these media would benefit junior-secondary or madrasah students in the city. The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "The source identifies a local evidence gap about classroom media in Pontianak, while the target identifies a technical ranking and thresholding problem in multilingual parallel-corpus mining. The gaps are unrelated and cannot support a substantive comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material. It also sought to determine whether learning outcomes differed between students receiving PowerPoint-based instruction and those receiving Scratch-based instruction. The comparison was conducted among seventh-grade students at MTs Islamiyah Pontianak using an experimental approach and statistical analysis.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "The source evaluates two classroom teaching media and their effects on student learning outcomes. The target proposes and evaluates a technical method for mining parallel text and improving machine translation. Their objectives and evaluation settings are entirely different.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

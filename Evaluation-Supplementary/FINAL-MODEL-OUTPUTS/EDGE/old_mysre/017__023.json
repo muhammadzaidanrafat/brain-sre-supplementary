@@ -1,0 +1,48 @@
+{
+  "run_id": "b53581c3475a",
+  "system": "old_mysre",
+  "source_doc": "017.pdf",
+  "target_doc": "023.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.0,
+  "edge_token_in": 10307,
+  "edge_token_out": 1644,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel \"Short term soil moisture forecasts for potato crop farming: a machine learning approach\" dan \"Greenhouse Irrigation Control Based on Reinforcement Learning\" sama-sama berangkat dari masalah pemborosan air dan risiko stres tanaman akibat strategi irigasi yang tidak memanfaatkan informasi kelembapan tanah secara adaptif, dengan dukungan sensor berbiaya rendah.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel \"Short term soil moisture forecasts for potato crop farming: a machine learning approach\" bertujuan memprediksi kondisi kelembapan tanah untuk mendukung penjadwalan irigasi, sedangkan \"Greenhouse Irrigation Control Based on Reinforcement Learning\" menggunakan kondisi kelembapan tanah untuk menentukan tindakan irigasi; keduanya secara komplementer bertujuan meningkatkan efisiensi penggunaan air dan mencegah stres air tanaman.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

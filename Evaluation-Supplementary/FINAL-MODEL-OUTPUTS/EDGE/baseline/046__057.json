@@ -1,0 +1,114 @@
+{
+  "run_id": "e618b7c2e605",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.717,
+  "edge_token_in": 8762,
+  "edge_token_out": 4536,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern applied artificial intelligence and data-driven computational systems, but they address different subdomains: scientific information retrieval versus enterprise adoption across EU countries. The shared AI focus supports broad domain compatibility, not pillar-level thematic alignment.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven.",
+      "reasoning": "Both discuss AI-related applications and practical challenges, but the source concerns retrieval quality for scientific queries while the target concerns enterprise adoption disparities. Their shared AI context is only a generic bridge and does not establish a common background problem or convergent research setting.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "SemRank first builds an offline semantic index for each paper.",
+      "target": "Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source uses corpus-grounded semantic indexing, LLM concept selection, and retrieval-score combination, whereas the target uses Eurostat variables, principal component analysis, and K-means clustering. Both are data-driven methods, but that generic methodological similarity does not support convergence or a substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI.",
+      "reasoning": "Each paper identifies limitations in prior research, but the source addresses missing conceptual grounding in scientific retrieval and the target addresses insufficient measurement of EU adoption. The common identification of research gaps is structural and generic, not evidence of a shared gap or complementary support.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024.",
+      "reasoning": "The objectives target different outcomes: the source seeks better ranking of scientific papers without annotations, while the target seeks measurement, clustering, barrier analysis, and policy guidance for EU enterprise adoption. Any shared goal of improvement is too broad to constitute a meaningful relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "a67f7a0e9f99",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "009.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.5323,
+  "edge_token_in": 8489,
+  "edge_token_out": 8229,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies concern technology-mediated education and evaluate digital learning interventions, although they address different learner populations and subject matter.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities.",
+      "target": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills. The introduction states that conventional face-to-face learning did not sufficiently engage students and that a learning medium was needed to support active knowledge construction without spatial or temporal limits.",
+      "reasoning": "Both backgrounds describe instructional shortcomings and motivate technology-supported learning, but the shared point is a generic educational rationale rather than a substantive connection between programming education and kinematics problem solving.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle.",
+      "target": "Conducted from January to August 2019 at STMIK STIKOM Indonesia, the study used a quasi-experimental design with an intact class rather than randomly selected participants. Data comprised students' work on parabolic-motion problems and closed questionnaires delivered online.",
+      "reasoning": "Both studies evaluate technology-supported instruction using an experimental or quasi-experimental approach and learner measures, but that is a generic methodological pattern and does not establish a substantive methodological relation between the interventions.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited.",
+      "target": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks, and they reported little interest in material they considered difficult.",
+      "reasoning": "Each paper addresses an instructional deficit, but the deficits are different: absent elementary programming provision versus weak university-level kinematics problem solving. The general presence of an educational gap is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils.",
+      "target": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "reasoning": "Both objectives explicitly use a digital learning environment to develop learner capabilities, and both evaluate the instructional intervention. Their shared intervention purpose is more specific than a merely incidental technology mention, supporting convergence despite different subjects and populations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

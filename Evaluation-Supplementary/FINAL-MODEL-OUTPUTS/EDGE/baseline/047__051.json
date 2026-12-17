@@ -1,0 +1,114 @@
+{
+  "run_id": "d6df7b11f61b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "047.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.549,
+  "edge_token_in": 8432,
+  "edge_token_out": 7281,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern scientific articles and research information infrastructure, but they address different primary tasks: retrieval-augmented literature synthesis versus document layout datasets and annotation.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions.",
+      "target": "Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure.",
+      "reasoning": "Both backgrounds concern scientific publications as research resources, but this is a broad shared context rather than a substantive alignment of problems. The source focuses on evidence synthesis and language-model limitations, while the target focuses on visual layout analysis and dataset-creation constraints.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The datastore contains 45 million open-access papers and 236 million passage embeddings.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "reasoning": "The source builds and evaluates a retrieval system using a large scientific-paper datastore, whereas the target surveys datasets, annotations, and layout-analysis methods. They can be compared as different ways of organizing and using scientific-article resources, but they do not describe a shared method or direct methodological dependency.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.75,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "reasoning": "Both identify shortcomings in the scale, quality, diversity, and reproducibility of resources used to evaluate or build systems for scientific documents. The specific missing resources differ—literature-synthesis benchmarks versus layout-annotation collections—but the gap statements are substantively convergent around research data and benchmark limitations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "Both objectives create or organize open research resources and benchmarks for scientific-article analysis. Their task objectives differ—literature synthesis and citation-backed generation versus layout-analysis dataset selection—so the relation is convergent at the research-infrastructure level without implying that either work directly supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

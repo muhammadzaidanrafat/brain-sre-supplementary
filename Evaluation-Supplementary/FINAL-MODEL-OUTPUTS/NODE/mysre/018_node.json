@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2754586",
+  "doc_id": "018",
+  "file_name": "018.pdf",
+  "file_hash": "971e9cbea61bcfbb982c2d4db4acd38316f38918e201755671da6c8223628ec2",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496423924,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "PDD-Net: Plant Disease Diagnoses Using Multilevel and Multiscale Convolutional Neural Network Features",
+      "keywords": [
+        "plant disease diagnosis",
+        "computer vision",
+        "multilevel features",
+        "multiscale features",
+        "leaf diseases diagnosis"
+      ]
+    },
+    "pillars": {
+      "background": "Plant disease outbreaks reduce crop yields, disrupt food supply chains, and cause major losses, particularly in developing countries dependent on agriculture. Early recognition can control infections and prevent widespread crop damage, but regular expert inspection in remote areas is costly, time-consuming, and less accurate. Because disease symptoms commonly appear on leaves, automatic diagnosis using digital leaf images offers a fast and cost-effective alternative.",
+      "methodology": "PDD-Net was trained on leaf images from PlantVillage and cassava leaf disease datasets using multilevel and multiscale CNN features, data augmentation, FTS activation, focal loss, and global average pooling. Training used 224 × 224 images, batch size 32, and SGD with 0.001 learning rate, 0.0005 weight decay, and 0.9 momentum. Fivefold cross-validation allocated 80% of samples to training and 20% to testing, with performance measured through precision, recall, F1 score, and accuracy.",
+      "gap": "Plant disease diagnosis remains constrained by early-stage lesions, disease-class variation, limited training samples, dataset class imbalance, high model complexity, and weak scalability and generalizability. Existing approaches may omit multiscale features needed for early lesion recognition, while traditional activation functions can cause gradient disappearance or dead neurons. Fully connected layers also require many parameters, slow training, and promote overfitting, creating need for robust feature extraction with lower computational complexity.",
+      "objective": "Within deep-learning-based plant disease recognition, this study proposes PDD-Net as robust and efficient CNN framework for diagnosing early-stage leaf diseases while handling disease-class and lesion-scale variation. Architecture combines dense connections for multilevel feature extraction, pyramid pooling for local and global multiscale features, FTS activation for stable backpropagation, focal loss for class imbalance, and global average pooling for lower complexity. Study also evaluates framework on PlantVillage and cassava leaf disease datasets.",
+      "futurework": "Following evaluation of PDD-Net on PlantVillage and cassava leaf disease datasets, future development should address remaining challenges in CNN-based plant disease diagnosis. Recommended work includes applying boosting techniques to improve prediction performance and adapting existing framework for prediction and feature extraction. Extracted features should then be coupled with machine-learning methods, with resulting performance assessed on problems in biology and medicine."
+    }
+  },
+  "metrics": {
+    "pages": 19,
+    "node_parse_latency": 11.87,
+    "time_retrieval": 23.59,
+    "time_llm": 10.36,
+    "time_db": 0.13,
+    "node_extract_latency": 33.95,
+    "total_latency": 48.67,
+    "latency_unit": "seconds",
+    "token_llm_in": 6549,
+    "token_llm_out": 599,
+    "token_embed_in": 449,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 449,
+    "token_in": 6998,
+    "token_out": 599,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_NO_EDGES",
+  "edges_generated": true
+}

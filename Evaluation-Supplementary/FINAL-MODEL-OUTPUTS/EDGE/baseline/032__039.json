@@ -1,0 +1,114 @@
+{
+  "run_id": "16ed6169e95a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.4171,
+  "edge_token_in": 8075,
+  "edge_token_out": 2265,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address computational methods for organizing or retrieving scientific/semantic information, but they study different artifacts and tasks: correcting inconsistent knowledge-graph triples versus retrieving scientific literature. The broad information-retrieval connection is sufficient for domain compatibility, not for a substantive pillar-level edge.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source discusses knowledge-graph quality and inconsistency, while the target discusses scientific literature search. Their only overlap is a broad information-retrieval context, which is a generic bridge rather than a substantive shared background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses candidate generation, link prediction, semantic/local-context features, and graph constraints to correct triples. The target constructs and manually validates a literature-search benchmark and evaluates BM25, dense retrieval, and LLM reranking. These are distinct methodological contributions without a direct methodological relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies the lack of a general method for correcting multiple kinds of knowledge-graph inconsistencies. The target identifies limitations of citation-recommendation benchmarks and the need for realistic, manually examined literature-search questions. The gaps concern different problems and are not convergent or comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to detect and correct inconsistent knowledge-graph triples, whereas the target aims to introduce and evaluate a benchmark for scientific-literature retrieval and citation recommendation. The objectives are unrelated beyond their broad computational-information setting.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

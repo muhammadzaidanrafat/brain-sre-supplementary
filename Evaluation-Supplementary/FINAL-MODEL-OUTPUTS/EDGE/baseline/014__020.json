@@ -1,0 +1,114 @@
+{
+  "run_id": "03bd5f56c3cc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "014.pdf",
+  "target_doc": "020.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.9127,
+  "edge_token_in": 8555,
+  "edge_token_out": 4164,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns e-learning design, programming education, learning achievement, and creative-thinking skills among vocational students, whereas the target concerns UAV multisensor imagery for estimating corn leaf nitrogen content. They address unrelated research domains, populations, outcomes, and methods.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates programming education within 21st-century demands for communication, collaboration, critical thinking, and creativity. It emphasizes creativity and innovation because programming requires students to construct problem-solving algorithms. In vocational instruction using C++ and Code::Blocks, accuracy, focus, and understanding data types are important, yet assessment has often focused on final products rather than learning processes, potentially encouraging trial-and-error work and weak learning interest.",
+      "target": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "reasoning": "The source addresses programming pedagogy and student cognition; the target addresses agricultural nitrogen estimation using UAV imagery. There is no substantive thematic convergence or document-level comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study used a pretest–posttest control-group design with 99 tenth-grade students from three RPL classes at SMK TI Bali Global Denpasar. Classes learned through social-network-based, gamification-based, or content-based e-learning. Learning achievement and creative-thinking skills were measured with validated tests, administered before and after four meetings. Data were analyzed using MANCOVA at the 0.05 significance level.",
+      "target": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "reasoning": "The source uses a quasi-experimental educational intervention with student tests and MANCOVA, while the target uses field plots, UAV imagery, image processing, feature selection, and regression. The methods are not substantively aligned and do not form a meaningful methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction identifies a practical and pedagogical gap in basic programming instruction: evaluation centered on final products does not adequately assess the process and may lead students to solve practical tasks through trial and error without attending to program flow. The study therefore addresses the need for learning media and e-learning designs that can support unrestricted access to material while improving programming achievement and creative thinking.",
+      "target": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "reasoning": "The source identifies a gap in programming instruction and assessment; the target identifies a gap in multisensor UAV-based crop nitrogen estimation. The unresolved problems and research contexts are unrelated, so neither gap supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe differences in programming learning achievement and students' creative-thinking skills among learners using social-network-based e-learning, gamification-based e-learning, and content-based e-learning. More specifically, it examined whether the three e-learning designs produced different outcomes on the two dependent variables, using a quasi-experimental comparison of three instructional groups in a vocational-school setting.",
+      "target": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "reasoning": "The source compares e-learning designs for educational outcomes, whereas the target evaluates spectral indices and multisensor UAV methods for crop nitrogen estimation. Their objectives have no meaningful overlap or comparative relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

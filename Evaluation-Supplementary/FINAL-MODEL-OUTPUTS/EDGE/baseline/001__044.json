@@ -1,0 +1,114 @@
+{
+  "run_id": "9ac4eda1780c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.0747,
+  "edge_token_in": 8900,
+  "edge_token_out": 2763,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns flipped-classroom traditional gamification and self-regulated learning in visual-programming education, whereas the target concerns multilingual retrieval-augmented generation for knowledge-intensive question answering. They do not share a substantive research domain, task, intervention, or technical method.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "visual programming education",
+      "target": "multilingual RAG (mRAG)",
+      "reasoning": "The source addresses programming education and learner engagement; the target addresses multilingual retrieval, generation, and access to non-English information. The topics are unrelated beyond broad educational or informational language.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "quantitative quasi-experimental study",
+      "target": "publicly available zero-shot mRAG baseline",
+      "reasoning": "The source uses a two-group educational intervention with a self-regulated-learning questionnaire and t-test. The target builds and evaluates an information-retrieval and language-generation pipeline across languages. These methods do not substantively converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited",
+      "target": "the complete multilingual pipeline insufficiently evaluated",
+      "reasoning": "The identified gaps concern different literatures: classroom gamification and flipped learning versus multilingual retrieval-augmented generation. A shared claim that prior work is limited is only generic and does not establish a research relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification",
+      "target": "determine whether RAG yields comparable gains in non-English knowledge-intensive tasks",
+      "reasoning": "The source tests an instructional intervention on student self-regulation; the target tests multilingual RAG performance and system components. Their objectives are distinct and neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "increasing challenge opportunities and examining how product-deadline arrangements affect self-regulated learning",
+      "target": "reducing code-switching, improving fluency, ensuring more accurate use of retrieved documents, and preventing irrelevant retrieval",
+      "reasoning": "The source proposes future classroom-design and deadline research, while the target proposes multilingual RAG engineering and evaluation improvements. These directions are unrelated; their shared future-oriented improvement framing is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

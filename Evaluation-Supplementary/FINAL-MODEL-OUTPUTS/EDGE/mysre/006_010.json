@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "006_010",
+  "edge_ref_id": "006__010",
+  "pair_doc": "006.pdf -> 010.pdf",
+  "source_doc": "006.pdf",
+  "target_doc": "010.pdf",
+  "resolved_source_doc_id": "006",
+  "resolved_target_doc_id": "010",
+  "source_node_id": "#14:2709522",
+  "target_node_id": "#14:2709531",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 13.42748,
+  "latency_unit": "seconds",
+  "token_in": 2921,
+  "token_out": 747,
+  "edge_token_in": 2921,
+  "edge_token_out": 747,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Implementation barriers weaken online learning by obstructing platform use and delivery. Source identifies connectivity problems and student difficulty implementing gamification; Target identifies lecturer difficulty understanding applications, inadequate distribution, low time effectiveness, and limited explanation. Constraints differ: Source centers internet access and student gamification use, while Target centers lecturer usability and course delivery.",
+      "relation_type": "comparison",
+      "confidence": 0.96,
+      "score": 0.53318167,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30750",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.96
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Platform effects matter because digital instruction may change student engagement or achievement. Source assesses Quizizz effectiveness for interest, boredom, focus, enthusiasm, and usefulness; Target assesses Discord influence on outcomes and motivation through before-after and platform comparisons. Scope differs in application and measured outcomes: Quizizz learning interest versus Discord achievement and motivation.",
+      "relation_type": "comparison",
+      "confidence": 0.97,
+      "score": 0.54155445,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38919",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.97
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

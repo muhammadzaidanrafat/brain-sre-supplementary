@@ -1,0 +1,114 @@
+{
+  "run_id": "babf1c3129c1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "004.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.0544,
+  "edge_token_in": 8510,
+  "edge_token_out": 4797,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Edmodo- and Quizstar-assisted online instruction for electrical-installation education, while the target develops and evaluates domain-specific retrieval-augmented generation using synthetic QA data, token-level retrieval metrics, and technical corpora. Their research domains, objects of study, and outcomes are distinct, with no substantive cross-document compatibility.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digitalization and the need for technology-literate students have encouraged universities to adopt innovative online learning. The introduction reports that engaging, contextual technology-supported instruction can increase motivation, participation, creativity, and learning quality. During the pandemic, limited access to face-to-face classes strengthened the relevance of distance learning. Edmodo, complemented by Quizstar, is presented as an interactive medium for electrical-installation instruction.",
+      "target": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents. The paper identifies three constraints: chunk boundaries may misalign with semantic concepts, conventional document-level metrics overlook information-density and precision trade-offs, and domain-specific question-answering datasets insufficiently cover long-tail enterprise concepts. These limitations motivate token-resolution evaluation and synthetic data generation.",
+      "reasoning": "Both narratives discuss technology-supported approaches, but the shared reference to technology and digital environments is generic and does not establish a substantive relation between online learning for electrical-installation students and retrieval-augmented generation for technical-document question answering.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with 43 third-semester Electrical Engineering Education students divided into an experimental class (21) and a control class (22). The experimental group used Edmodo with Quizstar, whereas the control group used a blog. Data came from pretests, posttests, direct observation, and documentary records. Normality, homogeneity, and independent-samples t tests were applied.",
+      "target": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth. An evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks. Experiments use SEC 10-K filings, PubMed abstracts, and APT reports, with BGE-M3, Nomic-Embed-Text, and All-MiniLM embeddings plus four reasoning models.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with student assessments, whereas the target uses token-level retrieval metrics, embeddings, corpora, and reasoning models. The generic fact that both evaluate an intervention or system is not a substantive methodological connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although prior studies cited in the introduction generally reported positive effects of Edmodo and online quizzes on motivation, interaction, and achievement, the authors identified a need for further investigation in the pandemic-era context. Specifically, evidence was needed on whether combining Edmodo and Quizstar was effective for the electrical-power-installation course among third-semester Electrical Engineering Education students, rather than relying on conventional or blog-based learning.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts. Prior heuristic fragmentation and supervised metric-learning approaches addressed only parts of the problem. The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "reasoning": "Both papers articulate unresolved research needs, but the source gap concerns the effectiveness of Edmodo with Quizstar in a specific educational course and student population, while the target gap concerns token-level RAG evaluation and domain-specific QA coverage. The gap structures do not converge substantively.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Edmodo-based online learning assisted by Quizstar improves student learning outcomes in electric-lighting installations. More specifically, it examined the effectiveness of this approach for third-semester students in Electrical Engineering Education during distance learning, comparing their outcomes with those achieved through blog-based online instruction in the same course.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment. Its objectives are to introduce token-aware PrecisionΩ and IoU measures, use instruction-tuned reasoning models to generate context-anchored and multi-hop QA pairs with discontinuous references, and identify chunk-size configurations that balance information density, context preservation, and domain-specific vocabulary characteristics.",
+      "reasoning": "The source objective tests an online teaching intervention on student learning outcomes, while the target objective designs and optimizes a retrieval-augmented generation evaluation and data-generation framework. They have different objects, interventions, and outcome measures, so there is no substantive objective relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

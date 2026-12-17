@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "050__052",
+  "pair_doc": "050.pdf -> 052.pdf",
+  "source_doc": "050.pdf",
+  "target_doc": "052.pdf",
+  "source_doc_id": "050",
+  "target_doc_id": "052",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "A common research need connects the papers: Source 050 states that Large Language Models support applications including text generation and question; Target 052 states that Open-domain NLP systems use dense retrieval to obtain relevant context or world knowledge. Their intersection is limited to this background connection, while Their research settings and populations differ."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Their studies use a comparable evaluation pattern: Source 050 states that The study uses 423 AI and LLM research papers from the AI ArXiv collection, with 13 papers; Target 052 states that The study evaluates passage-level retrieval while indexing corpora at passage, sentence. Their intersection is limited to this methodology connection, while Their instruments, samples, or implementation contexts differ."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Both papers identify a related unresolved limitation: Source 050 states that RAG literature primarily consists of systematic reviews and direct comparisons between; Target 052 states that Prior dense retrievers are trained on passage-level documents, while the study examines. Their intersection is limited to this gap connection, while Their specific systems and research contexts differ."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Their objectives address the same research axis: Source 050 states that This study seeks to bridge the limited experimental-comparison evidence by extensively; Target 052 states that The paper studies how corpus-indexing granularity and prompt-unit granularity influence. Their intersection is limited to this objective connection, while Their application settings and measured outcomes differ."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source 050 describes Future research should expand datasets and question sets, strengthen the evaluation; Target 052 describes Future research should extend evaluation beyond the study’s current scope. The authors plan. The supplied claims do not establish a specific bilateral futurework mechanism or shared comparison axis, so this overlap is insufficient for an edge."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Large Language Models support applications including text generation and question answering, but integrating dynamic external information remains challenging."
+      ],
+      "target_snippets": [
+        "Open-domain NLP systems use dense retrieval to obtain relevant context or world knowledge, but corpus indexing can operate at document, passage, sentence, or finer granularity."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The study uses 423 AI and LLM research papers from the AI ArXiv collection, with 13 papers selected for technical question generation and 410 additional papers retained as retrieval noise."
+      ],
+      "target_snippets": [
+        "The study evaluates passage-level retrieval while indexing corpora at passage, sentence, and proposition levels."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "RAG literature primarily consists of systematic reviews and direct comparisons between successive state-of-the-art models, while comprehensive experimental comparison across a broad spectrum of advanced RAG techniques remains missing."
+      ],
+      "target_snippets": [
+        "Prior dense retrievers are trained on passage-level documents, while the study examines whether finer-grained indexing can improve retrieval and downstream QA."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "This study seeks to bridge the limited experimental-comparison evidence by extensively evaluating multiple RAG techniques and combinations."
+      ],
+      "target_snippets": [
+        "The paper studies how corpus-indexing granularity and prompt-unit granularity influence retrieval and downstream QA performance."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

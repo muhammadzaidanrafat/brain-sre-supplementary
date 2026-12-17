@@ -1,0 +1,114 @@
+{
+  "run_id": "8d63aedbc896",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.3663,
+  "edge_token_in": 8333,
+  "edge_token_out": 7770,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers focus on retrieval-augmented generation for large language models, including retrieval design and its effect on generated answers.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness.",
+      "reasoning": "The papers share a direct RAG background premise: external retrieval is used to improve LLM outputs. The source emphasizes limitations of fixed memory and ranking, while the target frames advanced retrieval as the object of evaluation. This is a substantive convergent background link rather than a claim that one paper supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks.",
+      "reasoning": "Both methodologies experimentally or procedurally manipulate retrieval context and selection, but they do so through substantially different mechanisms: the source develops dynamic cue-memory feedback, whereas the target constructs controlled databases and compares chunking and retrieval configurations. This supports a methodological comparison, not one-sided support or a generic co-topic link.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques.",
+      "reasoning": "Both identify shortcomings in RAG research, but the source concerns improvement of the memory pool and dynamic selection, while the target concerns breadth and consistency of comparative evaluation. The shared notion of a research gap is only a generic bridge and does not establish a specific cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability.",
+      "reasoning": "The objectives overlap at the broad level of improving or assessing retrieval quality and generated content, but the source proposes a cue-memory framework and the target evaluates existing techniques. Without a shared specific intervention or result, the overlap is a generic RAG objective rather than an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

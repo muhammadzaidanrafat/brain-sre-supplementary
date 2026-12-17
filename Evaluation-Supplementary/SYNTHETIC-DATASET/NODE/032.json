@@ -1,0 +1,55 @@
+{
+  "doc_id": "032",
+  "source_file": "032.pdf",
+  "generated_at": "2026-10-18T20:54:04.289295+00:00",
+  "node": {
+    "title": "Correcting inconsistencies in knowledge graphs with correlated knowledge",
+    "abstract": "",
+    "keywords": [
+      "knowledge graphs",
+      "inconsistency correction",
+      "entity-related inconsistency",
+      "relation-related inconsistency",
+      "type-related inconsistency"
+    ],
+    "pillars": {
+      "background": "Large-scale knowledge graphs support search, question answering, information retrieval, and decision making, yet extraction and fusion from diverse data sources produce substantial quality variation, including constraint violations and erroneous assertions. Because inconsistent knowledge reduces graph credibility and usability, quality improvement requires progression from inconsistency detection and assessment toward correction rather than direct elimination of detected triples.",
+      "methodology": "The proposed correction framework addresses entity-related, relation-related, and type-related inconsistency through candidate generation, link prediction, and constraint validation. Candidate entities, relations, or types are obtained through semantic subnetworks or relation-similarity measurements, expanded with correlated graph context, ranked through semantic-embedding-based prediction, and filtered against cardinality and range constraints. Evaluation uses three synthetic, labelled datasets derived from FB15k.",
+      "gap": "Earlier correction methods address only specific error types, such as subject or object replacement, relation correction, or entity substitution, and may fail to capture contextual semantics or handle assertions that violate no explicit constraints. The source identifies this limitation as leaving diverse inconsistent knowledge uncorrected and positions simultaneous correction of entity-, relation-, and type-related inconsistency as the unresolved need.",
+      "objective": "The study proposes a general framework for correcting major inconsistent-triple types, covering entity-related, relation-related, and type-related inconsistency. It designs graph-metric and relation-similarity measures for candidate selection, uses semantic embeddings and observed features to verify candidate knowledge through local context, and evaluates the framework on three synthetic datasets originating from FB15k.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Nowadays knowledge graphs (KGs) are playing increasingly important role in many applications such as search engines, question answering, intelligent information retrieval and so on.",
+        "Errors and conflicts in KGs may come from the data sources, the extraction , or/and fusion stages . Being a kind of conflicts, inconsistency issues include constraint violations and erroneous assertions [3–5]."
+      ],
+      "methodology": [
+        "To correct inconsistent triples, based on substituting strategy, we propose a correction framework shown in Fig. 1, including candidate generation, link prediction and constraint validation .",
+        "The proposed framework is evaluated with three synthetic datasets, which origin from FB15k and contain inconsistent triples."
+      ],
+      "gap": [
+        "The above studies can be applied only for correcting specific type of error assertions, failing to dealing with diverse types of inconsistent knowledge contained in KGs.",
+        "However, the absence of explicit labeled conflicts or noises is another problem in hand to be solved."
+      ],
+      "objective": [
+        "We propose a general framework to correct major types of inconsistent triples, including entity-related inconsistency, relationrelated inconsistency and type-related inconsistency.",
+        "Both semantic embeddings and observed features are utilized to capture the local context, which is used for verifying the correctness of candidate knowledge."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.915,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.6
+    },
+    "needs_evolution": false
+  }
+}

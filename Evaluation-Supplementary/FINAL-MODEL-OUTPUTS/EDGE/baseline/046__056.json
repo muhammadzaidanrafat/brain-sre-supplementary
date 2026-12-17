@@ -1,0 +1,114 @@
+{
+  "run_id": "961d4c156186",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "046.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.5788,
+  "edge_token_in": 8504,
+  "edge_token_out": 4458,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns LLM-guided semantic ranking for scientific paper retrieval, whereas the target studies the causal relationship between technological innovation and economic growth in developing countries using panel econometrics. They do not share a substantive research domain or a specific problem connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development, while identifying education, research and development, skilled human resources, patents, high-technology exports, and scientific publications as relevant dimensions. The introduction also emphasizes that weak knowledge, inadequate education, governance problems, and inappropriate business activity constrain development.",
+      "reasoning": "The source provides background on information retrieval and semantic indexing, while the target provides background on innovation and economic development. The shared references to scientific concepts or knowledge are generic and do not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test. Technological innovation is represented through education spending, resident and non-resident patents, R&D expenditure, R&D researchers, high-tech exports, and scientific and technical papers.",
+      "reasoning": "The source uses an LLM-enhanced information-retrieval pipeline with semantic indexing and cosine matching; the target uses panel time-series econometrics, ECM, stationarity, cointegration, and Granger causality. The methods are unrelated and neither method supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies. They also note that developing countries contribute less to the frontier of global knowledge and face weak technology content, poor education, inappropriate business activity, and governance barriers. The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The source gap concerns representation and grounding limitations in scientific information retrieval; the target gap concerns the measurement and causal analysis of technological innovation and economic growth in developing countries. These are distinct unresolved problems with no direct complementarity or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation. The stated hypothesis proposes a long-term, bidirectional causal relationship. The authors further seek to clarify how innovation can support sustainable growth and help transform traditional developing-country economies.",
+      "reasoning": "The source aims to improve retrieval ranking, while the target aims to estimate causal effects between innovation and economic growth. Their objectives are different and do not form a meaningful support or comparison relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

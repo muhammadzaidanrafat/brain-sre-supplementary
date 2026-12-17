@@ -1,0 +1,114 @@
+{
+  "run_id": "46c40ebe078c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 38.8427,
+  "edge_token_in": 8360,
+  "edge_token_out": 5139,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns evaluating instructional media for graphic-design education, whereas the target concerns reinforcement-learning control of greenhouse irrigation. They share only broad research and technology framing, not a substantive application domain or research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials. The introduction contrasts Macromedia Flash, associated with interactive animation and complex navigation, with Microsoft PowerPoint, commonly used for static text-and-image presentations. It also notes Flash's declining support after 2020 and the availability of modern alternatives such as CSS, JavaScript, and HTML5.",
+      "target": "Global food demand and freshwater scarcity intensify the need for sustainable greenhouse production. Irrigation is a major resource-intensive process, while fixed schedules and manual decisions can cause overwatering, underwatering, and suboptimal soil moisture. Precision, sensor-based, closed-loop irrigation can apply water according to crop requirements, but conventional controllers may struggle with nonlinear soil–plant–water dynamics, environmental variability, and changing crop growth stages.",
+      "reasoning": "Both backgrounds motivate technology use to address practical problems, but the source addresses digital instructional media in graphic-design education and the target addresses adaptive irrigation under greenhouse production constraints. The overlap is only a generic technology-and-improvement framing, not a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design. It was conducted at SMK Negeri 1 Lumajang with students from two XI Multimedia classes, XI1 as the experimental group and XI2 as the control group, totaling 72 students. Cluster random sampling was used. Data came from multiple-choice post-test instruments, analyzed in SPSS through normality, homogeneity, and t-test procedures.",
+      "target": "The study experimentally evaluated an advantage actor–critic reinforcement-learning controller in a greenhouse growing jalapeño pepper (Capsicum annuum L.). The controller used a Markov decision process, soil-moisture regions as states, irrigation actions, and a reward emphasizing water conservation near the maximum allowable depletion threshold. ESP32-based sensors and actuators, a Raspberry Pi 4 controller, MQTT communication, and Node-RED supported comparison with time-based and on–off controllers.",
+      "reasoning": "Both studies use experimental evaluation and compare an intervention with alternatives or controls, but their populations, systems, interventions, measurements, and analytical designs are unrelated. Experimental comparison is a generic methodological bridge and does not establish a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang. Earlier studies addressed Flash in science, foreign-language learning, or other contexts, PowerPoint in university mathematics, and combined tools in high-school art. The present work therefore addresses this institution- and subject-specific lack of evidence.",
+      "target": "Prior research had largely addressed greenhouse climate control, crop-management optimization, or simulated and digital-twin environments. Few studies had examined reinforcement-learning closed-loop irrigation experimentally under realistic greenhouse conditions or throughout a complete crop cycle. Existing experimental evidence was limited to short-duration trials, while computational complexity and the practical deployment of lightweight algorithms on affordable hardware remained unresolved challenges.",
+      "reasoning": "Each document identifies limitations in prior evidence, but the source gap concerns educational media for graphic design at a particular school, while the target gap concerns experimental reinforcement-learning irrigation in greenhouses. The shared gap structure is generic and there is no common unresolved research question.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang. More specifically, it examined how each platform affected students' understanding and achievement and sought to determine which was more effective for meeting the established learning objectives in this instructional context.",
+      "target": "The objective was to determine whether advantage actor–critic reinforcement learning could maintain soil moisture near the maximum allowable depletion threshold while reducing irrigation water use. The study compared its performance with an on–off closed-loop controller and a time-based open-loop controller, seeking experimental evidence that adaptive control can improve water efficiency and moisture regulation without compromising plant health in greenhouse production.",
+      "reasoning": "Both objectives evaluate and compare technological interventions for effectiveness, but the source measures learning outcomes from presentation media and the target measures irrigation water use, soil moisture, and plant health from a control algorithm. The shared evaluate-and-compare framing is generic and does not support a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

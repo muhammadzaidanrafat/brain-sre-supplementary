@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2807828",
+  "doc_id": "040",
+  "file_name": "040.pdf",
+  "file_hash": "aad77f872e113a602d760032d38741ee0f8303ac35f2c1d7848b99357f4653ff",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792498012105,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Margin-based Parallel Corpus Mining with Multilingual Sentence Embeddings",
+      "keywords": [
+        "parallel corpus mining",
+        "multilingual sentence embeddings",
+        "margin-based scoring",
+        "cosine similarity",
+        "machine translation"
+      ]
+    },
+    "pillars": {
+      "background": "Machine translation is highly sensitive to training data size and quality, motivating increased interest in collecting and filtering large parallel corpora. Multilingual sentence encoders support parallel sentence mining through nearest-neighbor retrieval based on cosine similarity. This setting includes large multilingual collections such as BUCC, UN corpus, and English-German ParaCrawl, where reliable alignment and filtering are needed to construct useful parallel training data.",
+      "methodology": "A multilingual sentence encoder was trained on initial parallel corpora, and candidate sentence pairs were scored using margins between candidate cosine similarity and average similarity of k nearest neighbors in both directions. Absolute, distance, and ratio functions were examined alongside forward, backward, intersection, and maximum-score retrieval. Candidates were ranked and thresholded, then evaluated through BUCC mining, UN corpus reconstruction, and neural machine translation using filtered English-German ParaCrawl data.",
+      "gap": "Conventional parallel sentence mining retrieves nearest neighbors by cosine similarity and removes pairs below a fixed threshold, but cosine similarity is not globally consistent across sentences. Incorrect alignments can therefore receive higher cosine values than correct alignments, preventing dependable fixed-threshold filtering. Differing similarity scales among target candidates can also distort relative rankings and contribute to hubness, while sentences containing many paraphrases may be penalized by margin-based comparison.",
+      "objective": "This study proposes a parallel corpus mining method based on multilingual sentence embeddings that replaces sole reliance on fixed-threshold cosine similarity with margin-based scoring. The method targets cosine-scale inconsistencies by comparing each candidate pair with its nearest-neighbor context in both directions. Its contribution is assessed across BUCC bitext mining, reconstruction of 11.3 million UN sentence pairs, and downstream machine translation using filtered English-German ParaCrawl.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 7,
+    "node_parse_latency": 8.34,
+    "time_retrieval": 22.11,
+    "time_llm": 17.16,
+    "time_db": 0.19,
+    "node_extract_latency": 39.27,
+    "total_latency": 50.7,
+    "latency_unit": "seconds",
+    "token_llm_in": 5056,
+    "token_llm_out": 577,
+    "token_embed_in": 336,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 336,
+    "token_in": 5392,
+    "token_out": 577,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_NO_EDGES",
+  "edges_generated": true
+}

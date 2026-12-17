@@ -1,0 +1,33 @@
+{
+  "run_id": "b8d9b963e667",
+  "system": "old_mysre",
+  "doc_id": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Sistem RAG semakin banyak digunakan pada domain khusus dan lingkungan perusahaan, tetapi efektivitasnya harus diuji terhadap isi korpus serta beragam kebutuhan pengguna. Benchmark ideal berupa log pertanyaan pengguna nyata yang dipasangkan dengan jawaban acuan dari pakar sering kali tidak tersedia. Karena itu, pertanyaan sintetis yang dibuat LLM dari dokumen korpus menjadi alternatif umum. Namun, metode tersebut sering menghasilkan pertanyaan yang tidak realistis, terlalu teknis, monoton, atau tidak mencerminkan distribusi tipe pertanyaan yang diharapkan pemilik aplikasi. Penelitian ini dimotivasi oleh kebutuhan akan benchmark yang berkualitas, beragam, dan dapat dikendalikan oleh pakar domain tanpa memerlukan keahlian AI tingkat lanjut.",
+      "methodology": "Penelitian menggunakan pendekatan eksperimental komparatif. DataMorgana bekerja melalui dua tahap: konfigurasi dan generasi. Pengguna mendefinisikan beberapa kategorisasi pertanyaan, kategori yang saling eksklusif, serta distribusi probabilitasnya melalui berkas JSON atau antarmuka visual. Untuk setiap pertanyaan, sistem memilih dokumen dari korpus, mengambil satu kategori dari setiap kategorisasi, lalu meminta LLM menghasilkan pertanyaan berdasarkan dokumen dan kombinasi kategori tersebut. Eksperimen membandingkan DataMorgana dengan Vanilla, Know Your RAG, dan DeepEval menggunakan Claude-3.5 Sonnet v2. Empat korpus digunakan: Wikipedia, CORD-19, GovExternal, dan GovInternal. Kualitas dinilai melalui fluency, clarity, conciseness, relevance, consistency, dan answerability dengan 200 pertanyaan untuk setiap pasangan metode-korpus. Keberagaman dinilai melalui N-Gram Diversity, Self-Repetition, word compression ratio, part-of-speech compression ratio, dan embedding Homogenization Score pada benchmark berukuran 1.000 hingga 3.000 pertanyaan. Analisis kualitatif juga dilakukan melalui contoh COVID-QA.",
+      "gap": "Kesenjangan penelitian yang diatasi adalah belum tersedianya cara yang sederhana, fleksibel, dan terkontrol untuk menghasilkan benchmark Q&A sintetis yang merepresentasikan keragaman lalu lintas pengguna dalam evaluasi RAG. Pendekatan sebelumnya cenderung menyerahkan tipe pertanyaan kepada LLM atau menggunakan mekanisme kontrol yang lebih terbatas, sementara pendekatan Vanilla menghasilkan pertanyaan yang monoton. Penelitian ini juga memiliki beberapa batasan: fokus utama hanya pada generasi pertanyaan, bukan evaluasi jawaban; korpus proprietary yang digunakan relatif kecil, dengan tidak lebih dari beberapa ratus dokumen; dan kualitas pertanyaan dinilai melalui metrik berbasis LLM serta korpus eksperimen yang terbatas. Selain itu, cakupan topik pada dokumen panjang belum dianalisis secara menyeluruh.",
+      "objective": "Tujuan penelitian adalah memperkenalkan dan mengevaluasi DataMorgana sebagai alat pembangkit benchmark Q&A sintetis untuk evaluasi sistem RAG, terutama dalam lingkungan perusahaan. Penelitian secara khusus bertujuan menyediakan mekanisme konfigurasi yang ringan dan fleksibel, menghasilkan pertanyaan dengan keberagaman leksikal, sintaktis, dan semantis yang tinggi, serta membandingkan kualitas dan keberagaman hasilnya dengan Vanilla, Know Your RAG, dan DeepEval pada korpus publik maupun korpus proprietary dunia nyata.",
+      "futurework": "Penulis menyatakan bahwa analisis jawaban yang dihasilkan belum dilakukan karena memerlukan metrik, baseline, dan ablation yang berbeda. Penelitian lanjutan juga diarahkan pada penambahan kemampuan untuk menghasilkan jenis benchmark lain, seperti percakapan. Selain itu, studi keberagaman akan diperluas, khususnya untuk memastikan bahwa dokumen panjang dengan banyak topik menghasilkan pertanyaan yang mencakup seluruh topik yang terkandung di dalamnya. Arah lanjutan lainnya adalah memperluas penggunaan DataMorgana pada sistem tanya jawab di luar RAG."
+    }
+  },
+  "metrics": {
+    "pages": 16,
+    "time_retrieval": 0.0,
+    "time_llm": 12.55,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 12.55,
+    "token_in": 27236,
+    "token_out": 5256,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

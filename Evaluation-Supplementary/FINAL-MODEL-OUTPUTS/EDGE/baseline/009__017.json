@@ -1,0 +1,114 @@
+{
+  "run_id": "a981e61b328d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "017.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.254,
+  "edge_token_in": 8168,
+  "edge_token_out": 4176,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an education study on using Google Classroom to develop university students' physics problem-solving skills in parabolic motion, whereas the target is an agricultural machine-learning study forecasting potato-crop soil water potential for smart irrigation. They do not share a substantive research domain, problem, or application.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills. The introduction states that conventional face-to-face learning did not sufficiently engage students and that a learning medium was needed to support active knowledge construction without spatial or temporal limits. The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently. Soil Water Potential (SWP) indicates the effort required by plants to extract water and supports assessment of hydric stress. Because SWP changes dynamically, short-term forecasting from sensor observations could help growers plan irrigation quantities and schedules more effectively.",
+      "reasoning": "The source addresses virtual physics education and student problem-solving, while the target addresses agricultural irrigation and soil-moisture forecasting. Their contexts and motivating problems are unrelated; any shared notion of improving outcomes is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Conducted from January to August 2019 at STMIK STIKOM Indonesia, the study used a quasi-experimental design with an intact class rather than randomly selected participants. Data comprised students' work on parabolic-motion problems and closed questionnaires delivered online. Analysis was primarily qualitative and descriptive, supported by quantitative data, and examined problem-solving development and Google Classroom's effectiveness through pre-research, treatment, written-test evaluation, and questionnaire stages.",
+      "target": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors. Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age. Historical campaigns from 2016, 2018, and 2019 provide approximately 750 observations. Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "reasoning": "The source uses a quasi-experimental classroom intervention with student work and questionnaires, whereas the target uses sensor data and supervised machine-learning models for forecasting. Both involve data collection and evaluation, but that is a generic methodological similarity and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks, and they reported little interest in material they considered difficult. The introduction also frames the need for learning that is accessible anytime and anywhere, while the research question asks whether students' problem-solving skills develop through the kinematics topic. Thus, the study responds to a documented instructional and skills-related shortfall in the target program.",
+      "target": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge. Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "reasoning": "The source identifies an instructional and physics problem-solving shortfall, while the target identifies a technical and generalisation gap in agricultural SWP forecasting. The gaps are distinct and neither provides substantive support for the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom. It also aimed to test the effectiveness of Google Classroom in teaching parabolic-motion material. The stated purpose was consequently both developmental—improving students' use of problem-solving processes—and evaluative—determining whether the platform effectively supported physics learning.",
+      "target": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning. It also seeks to automatically identify relevant features, compare models with and without feature selection, and assess different algorithms under varying climatic conditions. The study deliberately limits its scope to sandy clay loam soil.",
+      "reasoning": "The source aims to improve physics problem-solving through Google Classroom and evaluate that educational platform; the target aims to forecast soil water potential and compare machine-learning and feature-selection approaches. The objectives are unrelated, so there is no convergent or comparative edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

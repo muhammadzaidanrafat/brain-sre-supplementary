@@ -1,0 +1,33 @@
+{
+  "run_id": "6609860c16d5",
+  "system": "old_mysre",
+  "doc_id": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Modeling Structural Similarities between Documents for Coherence Assessment with Graph Convolutional Networks",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Koherensi menggambarkan keterhubungan logis antarkalimat dan merupakan komponen penting kualitas teks. Berbagai metode sebelumnya, termasuk entity grid, entity graph, fitur struktural, dan model neural, telah digunakan untuk memodelkan koherensi. Namun, sebagian besar model neural hanya berfokus pada fitur internal satu dokumen dan mengabaikan hubungan antara dokumen. Padahal, dokumen dengan struktur hubungan antarkalimat yang serupa secara teoritis cenderung memiliki tingkat koherensi yang serupa. Informasi tersebut dapat membantu model menilai dokumen baru dengan merujuk pada dokumen yang telah diketahui labelnya. Kesenjangan inilah yang memotivasi penggunaan graf untuk menghubungkan dokumen berdasarkan struktur yang sama.",
+      "methodology": "Penelitian menggunakan pendekatan pembelajaran mendalam berbasis graf. Setiap dokumen diubah menjadi graf kalimat berarah, dengan kalimat sebagai simpul dan sisi yang ditentukan oleh kemiripan semantik kata benda berdasarkan embedding GloVe serta ambang kosinus 0,65. Graf tersebut direpresentasikan sebagai himpunan subgraf berukuran empat simpul untuk GCDC dan lima simpul untuk TOEFL, dengan batas jarak antarkalimat delapan serta pengelompokan subgraf isomorfik menggunakan pynauty. Selanjutnya dibangun graf heterogen tingkat korpus yang memuat simpul dokumen dan subgraf. Sisi dokumen-subgraf diberi bobot berbasis frekuensi ternormalisasi dan inverse document frequency, sedangkan sisi antarsubgraf diberi bobot PMI. Representasi XLNet digunakan sebagai fitur dokumen dan GCN dua lapis dengan aktivasi ReLU digunakan untuk menghasilkan representasi node. Model dilatih dengan cross-entropy dan softmax. Evaluasi menggunakan validasi silang 10-fold pada GCDC dan 5-fold per prompt pada TOEFL, dengan akurasi rata-rata serta F1-Macro sebagai metrik.",
+      "gap": "Keterbatasan utama penelitian adalah definisi hubungan antarkalimat yang hanya didasarkan pada kemiripan kata benda, sehingga belum mencakup hubungan wacana atau retoris. Metode juga masih menggunakan GCN standar dan belum mengeksplorasi agregasi lanjutan atau mekanisme perhatian. Selain itu, struktur graf dan pola subgraf dapat berbeda menurut domain, gaya penulisan, serta preferensi anotator, sebagaimana terlihat dari perbedaan hasil analisis antara GCDC dan TOEFL. Dengan demikian, cakupan representasi koherensi masih terbatas pada aspek struktural tertentu dan belum sepenuhnya memodelkan seluruh sumber keterhubungan wacana.",
+      "objective": "Tujuan penelitian adalah mengembangkan dan mengevaluasi model berbasis GCN yang mampu menangkap kemiripan struktural serta korelasi antardokumen untuk meningkatkan penilaian koherensi wacana dan penilaian esai otomatis. Penelitian ini secara khusus bertujuan menghubungkan dokumen yang memiliki subgraf serupa, mempelajari hubungan konektivitas tersebut melalui graf heterogen, serta menguji apakah informasi struktural antardokumen meningkatkan akurasi, keseimbangan prediksi, dan ketahanan model terhadap variasi panjang dokumen.",
+      "futurework": "Penelitian lanjutan yang disarankan adalah memasukkan hubungan wacana atau retoris ke dalam konstruksi graf kalimat, karena koherensi tidak hanya terbentuk dari kemunculan kata benda atau entitas yang serupa. Peneliti juga menyarankan eksplorasi arsitektur graph neural network yang lebih kuat daripada GCN dasar, termasuk fungsi agregasi yang lebih maju dan mekanisme attention. Pengembangan tersebut diharapkan dapat meningkatkan kemampuan model dalam menangkap hubungan struktural dan semantik yang lebih kompleks."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "time_retrieval": 0.0,
+    "time_llm": 25.54,
+    "time_db": 0.0,
+    "node_parse_latency": 0.06,
+    "node_extract_latency": 25.54,
+    "token_in": 34286,
+    "token_out": 5394,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

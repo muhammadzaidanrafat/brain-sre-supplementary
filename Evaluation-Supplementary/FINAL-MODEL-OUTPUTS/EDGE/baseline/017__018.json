@@ -1,0 +1,114 @@
+{
+  "run_id": "08d1204806f5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "018.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.2245,
+  "edge_token_in": 8108,
+  "edge_token_out": 3207,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address agricultural crop production and apply machine-learning methods to support crop management, although they target different problems: soil-moisture forecasting versus plant-disease diagnosis.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently.",
+      "target": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies.",
+      "reasoning": "Both backgrounds concern agricultural crop production and protecting yields, but one addresses water management and the other addresses disease recognition. The shared crop-productivity context is a generic bridge rather than a substantive convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors.",
+      "target": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets.",
+      "reasoning": "Both use machine learning, but the source forecasts soil-water potential from sensor and environmental observations while the target classifies plant diseases from images with a CNN. The shared use of machine learning is a generic methodological bridge, not a meaningful method convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge.",
+      "target": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability.",
+      "reasoning": "The identified gaps concern different agricultural tasks and failure modes: soil-water forecasting versus visual disease recognition. Neither gap directly supports, compares with, or develops the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning.",
+      "target": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system.",
+      "reasoning": "The objectives are distinct: forecasting soil moisture conditions for irrigation planning versus diagnosing plant diseases from leaf images. They do not share a specific objective beyond the broad goal of supporting agriculture.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

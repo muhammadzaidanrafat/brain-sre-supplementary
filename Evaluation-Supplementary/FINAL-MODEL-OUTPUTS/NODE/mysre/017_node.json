@@ -1,0 +1,60 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2754584",
+  "doc_id": "017",
+  "file_name": "017.pdf",
+  "file_hash": "228bd7fd80078921513ae76a3da714d924905ad589057b6d6ff4dcf6c582fe29",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496405185,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "a Short term soil moisture forecasts for potato crop farming: machine learning approach",
+      "keywords": [
+        "smart irrigation",
+        "feature selection",
+        "machine learning"
+      ]
+    },
+    "pillars": {
+      "background": "In potato cultivation, irrigation plays a crucial role because water stress can cause yield collapse. Although machine learning has supported leaf water potential, root development, tuber growth, and daily evapotranspiration prediction, practical irrigation management requires soil water potential information across multiple soil layers. Affordable tensiometers installed at different depths offer a feasible means of observing soil water dynamics and exchanges while extending sensor-based techniques to more farmers.",
+      "methodology": "Using field data acquired over three years, the study formulated soil water potential prediction as a supervised learning problem with inputs aggregated from tensiometers, rain gauges, and temperature sensors. Historical campaigns were separated into learning and validation databases without dividing individual campaigns. Neural Network, Random Forest, and Support Vector Regression models were evaluated through MAE, RMSE, and R², while Recursive Feature Elimination and Filter Method procedures selected output-specific features for predictions across several depths and up to seven days.",
+      "gap": "Existing potato-crop research documents evapotranspiration prediction, but no methodology had been proposed for weekly soil water potential prediction using machine learning powered by connected sensors. Most sensor-based studies considered only one depth, while many models were developed on small experimental plots tied to particular climatic, geographic, and soil conditions and could not be transferred directly to commercial fields. Expensive quality sensors further limited adoption, creating need for simple models using affordable sensors over large production areas.",
+      "objective": "Within commercial potato farming on sandy clay loam soil, the study aimed to model soil water potential prediction as a supervised learning problem using low-cost sensors. It targeted forecasts at several soil depths over a seven-day horizon, rather than the one-day horizon common in related studies, and incorporated feature selection to identify relevant inputs automatically. This approach sought lighter, robust models resistant to non-essential features while testing whether inexpensive, potentially inaccurate sensors remain useful under production uncertainties.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 41,
+    "node_parse_latency": 5.76,
+    "time_retrieval": 45.8,
+    "time_llm": 15.3,
+    "time_db": 0.16,
+    "node_extract_latency": 61.1,
+    "total_latency": 69.63,
+    "latency_unit": "seconds",
+    "token_llm_in": 6536,
+    "token_llm_out": 602,
+    "token_embed_in": 363,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 363,
+    "token_in": 6899,
+    "token_out": 602,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "046",
+  "source_file": "046.pdf",
+  "generated_at": "2026-10-18T20:54:35.656906+00:00",
+  "node": {
+    "title": "Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking",
+    "abstract": "Scientific paper retrieval is essential for supporting literature discovery and research. While dense retrieval methods demonstrate effectiveness in general-purpose tasks, they often fail to capture fine-grained scientific concepts that are essential for accurate understanding of scientific queries. Recent studies also use large language models (LLMs) for query understanding however, these methods often lack grounding in corpus-specific knowledge and may generate unreliable or unfaithful content. To overcome these limitations, we propose SemRank, an effective and efficient paper retrieval framework that combines LLM-guided query understanding with a concept-based semantic index. Each paper is indexed offline using multigranular scientific concepts, including general research topics and detailed key phrases. At query time, an LLM identifies core concepts derived from the corpus to explicitly capture the querys information need. These identified concepts enable precise semantic matching, significantly enhancing retrieval accuracy. Experiments show that SemRank consistently improves the performance of various base retrievers, surpasses strong LLM-based baselines, and remains highly efficient.",
+    "keywords": [
+      "scientific paper retrieval",
+      "large language models",
+      "LLM-guided query understanding",
+      "concept-based semantic index",
+      "SemRank"
+    ],
+    "pillars": {
+      "background": "Scientific paper retrieval supports literature discovery and scientific progress, but scientific queries contain theme-specific intent and specialized terminology that general-purpose retrieval methods may miss. Continuous supervised adaptation is also impractical because labeled query-passage pairs require costly domain expertise. Dense retrievers encode holistic semantics and often fail to capture fine-grained concepts, while zero-shot LLMs may lack corpus knowledge and generate hallucinated domain terminology. These limitations create a need for corpus-grounded, concept-sensitive retrieval.",
+      "methodology": "SemRank builds an offline semantic index containing broad research topics and paper-specific key phrases. A multi-label classifier, initialized with a scientific language model, predicts candidate topics; an LLM then selects suitable topics and extracts key phrases, reducing hallucination and prompting cost. During retrieval, a base retriever constructs candidate concepts, after which an LLM selects salient query concepts for concept-level semantic matching and ranking refinement.",
+      "gap": "Existing dense retrievers often encode documents and queries only at holistic semantic levels, limiting their ability to represent fine-grained scientific concepts. LLM-based query-understanding methods likewise depend on document- or sentence-level dense representations and lack explicit corpus grounding; zero-shot LLMs may fail to identify domain-specific terminology or generate hallucinated content. The unresolved need is effective augmentation of LLMs with corpus-based knowledge while preserving specific query information.",
+      "objective": "SemRank aims to improve scientific paper retrieval by combining LLM text understanding with a scientific concept-based semantic index. The framework explicitly represents query information needs through core concepts, using corpus-derived candidate concepts to ground LLM selection and applying concept-level semantic matching to improve existing retrievers.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Scientific paper retrieval is a crucial task to facilitate literature discovery and accelerate scientific progress . Unlike generalpurpose information retrieval, scientific paper retrieval is more challenging because queries often involve theme-specific intent and specialized terminology.",
+        "acquiring labeled querypassage pairs for supervised fine-tuning is costly and requires domain expertise, making it impractical to continuously annotate more data to adapt the fast-evolving scientific domains.",
+        "general-purpose semantic representations learned by dense retrievers often fail to capture fine-grained scientific concepts that are crucial for accurately understanding and satisfying a scientific query"
+      ],
+      "methodology": [
+        "To capture the core research concepts at various granularities for scientific papers, we propose to build a semantic index of the corpus that contains general research topics and specific key phrases.",
+        "We first fine-tune a multi-label text classifier to estimate the likelihood of a paper belonging to a research topic.",
+        "Then, we prompt an LLM to perform two tasks: (1) select a set of topics from the candidate list that are not too broad or irrelevant, and (2) extract a set of key phrases from the paper."
+      ],
+      "gap": [
+        "general-purpose semantic representations learned by dense retrievers often fail to capture fine-grained scientific concepts that are crucial for accurately understanding and satisfying a scientific query",
+        "these methods still rely on a pre-trained dense retriever to encode overall semantics on the document or sentence levels, lacking the ability to explicitly capture what the query is asking for.",
+        "Therefore, when used in a zero-shot manner, LLMs cannot identify domain-specific terminology and may generate hallucinated content."
+      ],
+      "objective": [
+        "To overcome these limitations, we propose to utilize LLMs’ text understanding ability in the scientific retrieval task with the help of a scientific concept-based semantic index.",
+        "We propose the SemRank, LLM-Guided Sem antic-Based Rank ing, a plug-and-play framework for scientific paper retrieval.",
+        "These concepts, serving as an explicit guidance on what the query is asking for, will be used for conceptlevel semantic matching to improve the retrieval results."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.91,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

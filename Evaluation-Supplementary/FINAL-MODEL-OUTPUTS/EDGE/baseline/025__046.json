@@ -1,0 +1,114 @@
+{
+  "run_id": "07affb920b67",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.7018,
+  "edge_token_in": 8423,
+  "edge_token_out": 4941,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers are both AI-centered systems studies, but they address different application domains: autonomous greenhouse production versus scientific-paper retrieval. Their shared computational framing permits a broad cross-domain comparison, while direct domain-specific correspondence is limited.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both backgrounds motivate AI for a specialized, difficult setting, but the source concerns greenhouse climate, irrigation, and crop production whereas the target concerns corpus-grounded scientific-paper retrieval. The overlap is only the generic use of AI in a domain-specific system, not a substantive thematic relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses remotely submitted greenhouse control setpoints, sensors, actuators, process-computer control, and several AI models for cucumber production. The target builds a semantic paper index with topic classification, LLM extraction and selection, and cosine-based retrieval scoring. These are distinct pipelines with no direct methodological correspondence beyond generic AI-based processing.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies missing long-duration autonomous greenhouse control and scarce varied training data as its gap. The target identifies inadequate concept-level representations, corpus-un grounded or hallucinating LLM behavior, and costly annotation as retrieval gaps. Both critique limitations of existing AI methods, but the problems and proposed research contexts are different; this is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source evaluates AI strategies for greenhouse yield, net profit, and resource use. The target seeks more accurate, efficient, corpus-grounded scientific-paper ranking without annotated query data. The shared aim of improving an AI-enabled system is generic and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

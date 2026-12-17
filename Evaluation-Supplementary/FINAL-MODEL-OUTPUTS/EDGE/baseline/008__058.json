@@ -1,0 +1,114 @@
+{
+  "run_id": "56a7d5a5e13c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.9408,
+  "edge_token_in": 8843,
+  "edge_token_out": 4839,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The source concerns elementary programming education and an Indonesian-language learning module, while the target concerns macro-level digital-economy measurement across OECD economies. They share a broad digital-technology theme but do not address the same substantive research domain.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "Both narratives discuss the importance of digital technology, but the source addresses elementary coding education and the target addresses economy-wide digital transformation, finance, and AI/ML. This is only a broad thematic overlap and does not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The source uses educational software development and a small pre-test/post-test trial, whereas the target uses cross-country panel construction, composite indicators, and fixed-effects estimation. The methods are not complementary or comparable in a way that creates an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "Both studies identify gaps involving digital technology, but the source's gap is educational access and instructional design, while the target's gap is integrated macroeconomic measurement and reproducibility. The overlap is generic and does not support a cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source aims to teach programming to elementary pupils and assess learning effects; the target aims to measure macroeconomic digital transformation and associations with productivity and entrepreneurship. They have no shared research objective beyond the generic topic of digital technology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that the e-learning module is highly promising for further development and could eventually be used in regular learning. They do not report a detailed future research program, but the experimental findings indicate that subsequent development should address the limited strength of interest gains and shortcomings in tutoring support. Further refinement and testing would therefore be needed before routine classroom adoption.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators. The paper also calls for better-identified studies of the joint configuration, given sensitivity to dynamics, survey-year estimation, outcome definitions, error structures, and the future-dated placebo. Longer panels with direct AI-adoption and FinTech observations would strengthen measurement.",
+      "reasoning": "The source proposes refining and testing an elementary programming-learning module, while the target proposes macroeconomic measurement improvements and stronger identification of digital-economy relationships. The future-work agendas are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

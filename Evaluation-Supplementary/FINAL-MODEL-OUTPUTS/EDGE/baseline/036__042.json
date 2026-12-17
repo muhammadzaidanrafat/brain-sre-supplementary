@@ -1,0 +1,114 @@
+{
+  "run_id": "78aa3300989c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.2385,
+  "edge_token_in": 8363,
+  "edge_token_out": 4617,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address the organization, interpretation, and discovery of scientific literature in natural language processing, although the source focuses on semantic citation-path analysis and the target on exploratory search.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "reasoning": "There is a broad shared concern with helping users understand scientific knowledge and its relationships, but the source addresses citation-network path extraction while the target addresses user-oriented literature exploration. The overlap is only a generic bridge and does not establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants.",
+      "target": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations. It combines semi-automated hierarchy construction, SciBERT-based PL-Marker extraction, expert validation, and rule-based classification with Semantic Scholar metadata.",
+      "reasoning": "Both methods use SciBERT and semantic representations to structure scientific-literature information. The source's citation-context encoding and semantic relation networks are methodologically relevant to the target's semantic knowledge-graph construction and relation extraction, yielding a substantive convergent relation rather than only a generic shared technology.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations.",
+      "target": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration.",
+      "reasoning": "The gaps concern different limitations: semantic incoherence in citation-path analysis versus insufficient exploratory functionality in literature-search systems. They do not identify the same unresolved problem or directly complement one another at the gap level.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "Both objectives seek a more useful representation or understanding of scientific knowledge, but the source optimizes semantic citation paths and the target supports exploratory user search. Their shared high-level aim is too broad to establish a non-generic objective relation; the source is not presented as a direct objective of the target.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "040b9e3abaea",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "054.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 94.2102,
+  "edge_token_in": 8630,
+  "edge_token_out": 4944,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies are empirical development-economics research on developing-country economies and use cross-country macroeconomic evidence, although their substantive topics differ: bank stability and digital financial inclusion versus technological innovation and economic growth.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries.",
+      "reasoning": "The pillars share only a broad developing-country development context; the source concerns digital finance and bank stability, while the target concerns technological innovation and economic growth. This is a generic contextual bridge rather than substantive convergence or a useful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM).",
+      "reasoning": "Both are cross-country empirical studies using longitudinal macroeconomic data, but the source uses balanced-panel system GMM and the target uses ECM and Granger causality tests. The shared panel-country design supports a methodological comparison, while the different estimators and research questions prevent convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.83,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies.",
+      "reasoning": "Each article identifies an underexamined relationship in a developing-country setting, but the source gap concerns digital finance, competition, and bank stability in Sub-Saharan Africa, whereas the target gap concerns technological innovation and growth. The overlap is too general to establish a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018.",
+      "reasoning": "The objectives have an analogous causal-impact structure, but they investigate different explanatory factors and outcomes: digital finance and competition affecting bank stability versus technological innovation affecting economic growth. The structural similarity is generic and does not support a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

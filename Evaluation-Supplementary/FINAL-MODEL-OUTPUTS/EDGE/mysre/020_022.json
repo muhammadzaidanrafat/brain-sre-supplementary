@@ -1,0 +1,128 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "020_022",
+  "edge_ref_id": "020__022",
+  "pair_doc": "020.pdf -> 022.pdf",
+  "source_doc": "020.pdf",
+  "target_doc": "022.pdf",
+  "resolved_source_doc_id": "020",
+  "resolved_target_doc_id": "022",
+  "source_node_id": "#14:2766855",
+  "target_node_id": "#14:2766859",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 25.66479,
+  "latency_unit": "seconds",
+  "token_in": 3466,
+  "token_out": 1207,
+  "edge_token_in": 3466,
+  "edge_token_out": 1207,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "High-resolution, low-cost aerial imagery enables field-scale crop management where broader or conventional approaches impose operational costs. Source presents UAV imagery as efficient, convenient alternative for field-scale sensing; Target presents UAS imagery as basis for weed mapping and localized treatment. Source concerns nitrogen assessment and soil-background effects, while Target concerns weed competition and herbicide targeting.",
+      "relation_type": "convergent",
+      "confidence": 0.93,
+      "score": 0.5533229,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38946",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.93
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Both designs convert aerial optical imagery into evaluated agricultural predictions by comparing analytical alternatives. Source fuses synchronous RGB and multispectral measurements into adjusted indices; Target compares deep segmentation architectures using accuracy and kappa. Source uses sensor fusion and partial least squares for nitrogen, while Target uses labelled datasets and neural networks for three-class segmentation.",
+      "relation_type": "comparison",
+      "confidence": 0.86,
+      "score": 0.5809813699999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36929",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.86
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "UAS agricultural analysis remains constrained when available image information cannot be fully exploited. Source identifies underuse of complementary spatial and spectral data through multi-sensor fusion; Target identifies high-resolution processing difficulty and scarce labels that constrain training. Source deficiency concerns corn nitrogen indices and sensor integration, while Target deficiency concerns crop-weed segmentation, computation, and training data.",
+      "relation_type": "comparison",
+      "confidence": 0.84,
+      "score": 0.5873546599999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30776",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.84
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Comparative evaluation selects imagery-analysis approaches that improve agricultural inference under data-specific constraints. Source evaluates vegetation indices and CASIs for reducing soil noise in nitrogen monitoring; Target evaluates segmentation networks for separating crops from weeds with small optical datasets. Source measures leaf nitrogen through multi-sensor indices, while Target measures class separation through deep models.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.57108068,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38940",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader sampling tests whether imagery models generalize beyond restricted development data. Source calls for validation across multiple years or geographical areas after three stages in one year; Target calls for more training and testing samples after small-sample segmentation. Source expansion varies corn growth, time, and geography, while Target expansion addresses crop-weed image volume and model evaluation.",
+      "relation_type": "convergent",
+      "confidence": 0.96,
+      "score": 0.57882547,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10266",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.96
+    }
+  }
+}

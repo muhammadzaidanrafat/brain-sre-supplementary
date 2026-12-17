@@ -1,0 +1,114 @@
+{
+  "run_id": "d60cc067103e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "010.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 39.5638,
+  "edge_token_in": 7967,
+  "edge_token_out": 3906,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Discord-based online learning and student outcomes/motivation in a Computer course, whereas the target studies multilingual sentence-embedding methods for mining parallel corpora and improving machine translation. They address different application domains, research problems, and evidence contexts.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The shift to online learning during the pandemic created challenges for lecturers, including limited familiarity with digital learning tools, reduced interaction when explaining course material, inefficient use of time, and student boredom. The study presents Discord as an alternative online-learning platform because it supports real-time text, voice, and video communication and provides features that can facilitate interaction and collaboration.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "Both backgrounds motivate technology-assisted solutions to practical problems, but this is only a generic bridge. The source concerns online teaching interaction and learning, while the target concerns machine-translation data acquisition and sentence alignment; there is no domain-specific convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a non-randomized pre-test–post-test control-group design. The study involved 40 students divided into an experimental group taught using Discord and a control group taught using WhatsApp. Data were collected through tests and questionnaires and analyzed with instrument testing, Kolmogorov–Smirnov normality testing, homogeneity testing, Wilcoxon testing, Mann–Whitney U testing, and Spearman correlation analysis using SPSS 23.0.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "Both use empirical evaluation and compare alternatives, but the source uses a quasi-experiment with student groups and statistical tests, whereas the target develops and evaluates neural representation and retrieval methods. The shared empirical character is a generic bridge and does not establish a substantive methodological relation across these incompatible domains.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    },
+    "objective": {
+      "source": "The study aims to explain the influence of the Discord application on students' learning outcomes and learning motivation in online learning for a Computer course. It also examines differences in learning outcomes between students taught through Discord and those taught through WhatsApp, including comparisons among students with high and low learning motivation and the relationship between motivation and learning outcomes.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "The objectives concern different interventions, outcomes, datasets, and application domains: Discord-supported student learning versus margin-based multilingual corpus mining for machine translation. They are neither convergent nor comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

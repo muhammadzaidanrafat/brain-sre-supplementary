@@ -1,0 +1,114 @@
+{
+  "run_id": "a6fc1f3f0d62",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.6248,
+  "edge_token_in": 8240,
+  "edge_token_out": 3369,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers are in scientific machine learning and natural-language processing: the source concerns scientific-literature retrieval, while the target concerns NLP coherence modeling. Their specific research problems differ, but they share a sufficiently related technical domain.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation.",
+      "reasoning": "The source mentions finding research on evaluating consistency in generated summaries, and the target discusses coherence and summarization. However, this is only a broad topical overlap and does not establish a substantive shared background claim between the two papers.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "target": "A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "The source evaluates literature-retrieval methods, whereas the target constructs sentence and document-subgraph graphs and applies a GCN for coherence classification. The methods serve different tasks and do not converge substantively.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "target": "The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length.",
+      "reasoning": "The source identifies a benchmark-quality gap in realistic scientific-literature search questions, while the target identifies a modeling gap involving cross-document structural relationships. These are distinct limitations with no direct support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling.",
+      "reasoning": "The source objective is to build and evaluate a scientific-literature retrieval benchmark, while the target objective is to improve coherence modeling using document-level structural similarity. They address different objectives and neither directly supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

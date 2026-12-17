@@ -1,0 +1,114 @@
+{
+  "run_id": "06d0365bbf3e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "030.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.9008,
+  "edge_token_in": 8837,
+  "edge_token_out": 3855,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address problems in agricultural and food systems, so their domains are broadly compatible. However, the source focuses on image-based plant disease classification, whereas the target focuses on blockchain-enabled organic food traceability; the overlap is contextual rather than a direct methodological or problem-specific match.",
+    "confidence": 0.91
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies.",
+      "target": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties.",
+      "reasoning": "The backgrounds both identify vulnerabilities affecting agricultural or food systems, but the source concerns biological threats and crop loss while the target concerns information integrity, certification, and supply-chain transparency. Their shared food-system context is a generic bridge, not a substantive convergence in the research problem. Therefore, no baseline edge is supported.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets.",
+      "target": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain.",
+      "reasoning": "The source uses computational image classification with benchmark datasets, augmentation, transfer learning, and neural-network components. The target uses qualitative multiple-case research based on interviews, documents, triangulation, and interpretive analysis. These methods are distinct, and the fact that both are empirical studies is only a generic bridge. No methodological relation is established.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability.",
+      "target": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation.",
+      "reasoning": "Both gaps describe limitations in applied agricultural technologies, but they concern different unresolved issues: diagnostic model robustness and data constraints in the source, versus implementation evidence and business deployment in the target. The shared concern with scalability or practical adoption is too general to constitute a convergent or comparative edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system.",
+      "target": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations.",
+      "reasoning": "The objectives pursue different interventions and outcomes: the source seeks robust, efficient disease classification from leaf images, while the target evaluates blockchain for traceability and adoption in organic or fair-trade supply chains. Both aim to improve agriculture-related systems, but that broad purpose is a generic bridge and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

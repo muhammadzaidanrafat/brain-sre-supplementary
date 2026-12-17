@@ -1,0 +1,128 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "019_020",
+  "edge_ref_id": "019__020",
+  "pair_doc": "019.pdf -> 020.pdf",
+  "source_doc": "019.pdf",
+  "target_doc": "020.pdf",
+  "resolved_source_doc_id": "019",
+  "resolved_target_doc_id": "020",
+  "source_node_id": "#14:2760717",
+  "target_node_id": "#14:2766855",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 22.62187,
+  "latency_unit": "seconds",
+  "token_in": 3474,
+  "token_out": 1227,
+  "edge_token_in": 3474,
+  "edge_token_out": 1227,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Remote sensing supports timely crop assessment because conventional approaches impose labor or delay. Source motivates deep learning for yield where statistical methods lack timeliness; Target motivates UAV imagery for nitrogen where sampling and testing are laborious and delayed. Boundary differs: regional yield prediction versus field-scale leaf-nitrogen assessment.",
+      "relation_type": "comparison",
+      "confidence": 0.93,
+      "score": 0.59529495,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38943",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.93
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Both pipelines transform multisource image information into constrained features before predictive modeling, reducing nuisance variation and improving crop-trait estimation. Source stacks temporal histograms, standardizes dimensions, and jointly learns yield features; Target integrates multispectral indices with RGB coverage, removes soil and shadow, and selects nitrogen-sensitive features. Procedures differ: 3D neural multitask learning versus index fusion and partial least squares.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.5783956,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36927",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Existing methods underuse available image structure, preventing features from fully exploiting informative distinctions. Source identifies lost spatiotemporal information and insufficiently discriminative regression features; Target identifies reliance on single-sensor indices and missed complementary spatial-spectral information. Boundary differs: county-level yield representation and loss design versus UAV multi-sensor nitrogen-index fusion.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.51286912,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30774",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Both objectives evaluate whether combined remote-sensing image information can estimate an agronomic outcome. Source seeks mapping from preharvest multispectral sequences to regional average yield; Target tests indices built from synchronous RGB and multispectral UAV imagery for leaf-nitrogen assessment. Boundary differs in subject, scale, instrument, and measured outcome: regional crop yield versus corn-canopy nitrogen.",
+      "relation_type": "comparison",
+      "confidence": 0.95,
+      "score": 0.55735052,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38938",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.95
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader crop-imagery models require adaptation or validation beyond narrow training conditions before wider use. Source proposes crop- and region-specific modification plus richer imagery and better networks; Target proposes multi-year or cross-area validation and extension to other crop parameters. Boundary differs: yield-model architecture and regional adaptation versus index validation and parameter expansion.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.62652516,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10264",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    }
+  }
+}

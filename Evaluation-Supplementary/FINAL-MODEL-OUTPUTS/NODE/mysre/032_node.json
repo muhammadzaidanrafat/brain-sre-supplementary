@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2799623",
+  "doc_id": "032",
+  "file_name": "032.pdf",
+  "file_hash": "bd9ed630637694a7fe61c733737d46bc005fa658d101e731bd525e5529ccdcbc",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497748384,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Correcting inconsistencies in knowledge graphs with correlated knowledge",
+      "keywords": [
+        "knowledge graphs",
+        "inconsistent triples",
+        "candidate generation",
+        "link prediction",
+        "constraint validation"
+      ]
+    },
+    "pillars": {
+      "background": "Knowledge graphs support search engines, question answering, intelligent information retrieval, recommender systems, and decision making, yet large-scale resources such as DBpedia and Wikidata contain errors introduced by source data, extraction, and fusion. These errors include constraint violations and erroneous assertions that reduce credibility and usability. Improving downstream utility therefore requires quality assurance extending from inconsistency detection and assessment to correction of inconsistent triples.",
+      "methodology": "For inconsistent triples categorized as entity-related, relation-related, or type-related, the proposed substitution framework performs candidate generation, link prediction, and constraint validation. Candidate substitutes are obtained through entity semantic subnets or relation similarity measurement, then extended with correlated entities and relations in local sub-graphs. Semantic embeddings and graph features estimate candidate likelihood, while cardinality and range constraints filter invalid candidates. Evaluation uses three synthetic FB15k datasets and MRR, Hits@1, and Hits@5.",
+      "gap": "Existing correction approaches frequently eliminate detected inconsistent triples or address only specific error types. Subject replacement based on simple graph metrics and keyword matching does not capture assertion context, while object replacement dependent on Wikipedia disambiguation pages may lack accessible resources and contextual semantics. Other methods repair integration constraints without correcting knowledge itself or handling erroneous assertions outside those constraints, leaving diverse entity-related, relation-related, and type-related inconsistencies insufficiently addressed.",
+      "objective": "To improve quality of knowledge graphs containing inconsistent assertions, this study proposes a general correction framework covering entity-related, relation-related, and type-related inconsistencies simultaneously. It seeks replacement entities, relations, or types through graph metrics and relation similarity measurements, then verifies candidate knowledge using local contextual information represented by semantic embeddings and observed features. Framework effectiveness is evaluated on three synthetic datasets derived from FB15k and containing labeled inconsistent triples.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "node_parse_latency": 11.3,
+    "time_retrieval": 32.19,
+    "time_llm": 17.31,
+    "time_db": 0.08,
+    "node_extract_latency": 49.5,
+    "total_latency": 70.61,
+    "latency_unit": "seconds",
+    "token_llm_in": 6215,
+    "token_llm_out": 578,
+    "token_embed_in": 340,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 340,
+    "token_in": 6555,
+    "token_out": 578,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

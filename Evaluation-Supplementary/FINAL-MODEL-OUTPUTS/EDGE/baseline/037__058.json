@@ -1,0 +1,114 @@
+{
+  "run_id": "b9a962592156",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 79.3795,
+  "edge_token_in": 8912,
+  "edge_token_out": 2817,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns synthetic question generation and benchmark evaluation for enterprise RAG systems, whereas the target concerns macroeconomic measurement of digital infrastructure, FinTech, and AI/ML across OECD economies. They do not share a substantive research domain or directly comparable research problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "The source frames an information-retrieval evaluation problem, while the target frames a macroeconomic and financial-technology transformation. The broad mention of AI does not establish a substantive connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data.",
+      "reasoning": "The source uses configurable LLM prompting to generate benchmark questions; the target constructs composite economic indices and estimates fixed-effects panel models. Both describe structured methodologies, but this is only a generic methodological resemblance without domain-specific convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks.",
+      "reasoning": "The identified gaps concern different literatures and problems: controllability and diversity in RAG benchmark question generation versus integrated measurement of digital-economy pillars. They are not comparable evidence of a shared gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "The objectives address unrelated outcomes and units of analysis: RAG benchmark generation in the source and cross-country economic transformation in the target. No convergent or meaningful comparative relation is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators.",
+      "reasoning": "The source calls for answer-level evaluation of RAG benchmarks, while the target calls for direct measurement of distribution and consumption and stronger identification in macroeconomic panels. The future-work directions do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

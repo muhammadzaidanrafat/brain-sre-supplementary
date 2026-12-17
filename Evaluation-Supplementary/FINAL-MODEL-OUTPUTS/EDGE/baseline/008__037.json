@@ -1,0 +1,114 @@
+{
+  "run_id": "fbf659686eee",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.4893,
+  "edge_token_in": 8714,
+  "edge_token_out": 5508,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns introducing programming to Indonesian elementary pupils through an interactive e-learning module, whereas the target concerns generating synthetic Q&A benchmarks for evaluating enterprise RAG systems. They address different application domains, users, and research problems, with no substantive cross-document alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The source addresses elementary programming education and institutional barriers in Indonesia; the target addresses benchmark generation for enterprise retrieval-augmented generation systems. The topics, populations, and problems do not substantively converge or invite a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "Both describe software-related procedures, but the source develops and empirically tests an instructional module with elementary pupils, while the target configures and runs an LLM-based synthetic question-generation pipeline. Shared software development and evaluation are generic methodological features and do not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The source identifies gaps in elementary programming instruction and child-oriented learning tools; the target identifies gaps in controllable, diverse synthetic Q&A generation for RAG evaluation. The deficiencies and proposed responses are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "Both studies develop a software tool and evaluate its usefulness, but their objectives concern different users, tasks, outputs, and evaluation outcomes: elementary programming instruction versus enterprise RAG benchmark generation. The shared aim of developing and evaluating a tool is only a generic bridge, not a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that the e-learning module is highly promising for further development and could eventually be used in regular learning. They do not report a detailed future research program, but the experimental findings indicate that subsequent development should address the limited strength of interest gains and shortcomings in tutoring support. Further refinement and testing would therefore be needed before routine classroom adoption.",
+      "target": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations. The paper focuses on question generation and evaluates question quality and diversity, while answer-generation behavior is not analyzed. Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "reasoning": "Both future-work statements call for additional development or evaluation, but the source concerns improving an elementary programming-learning module and the target concerns evaluating generated answers in RAG benchmarks. The shared future-research framing is generic and does not create a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

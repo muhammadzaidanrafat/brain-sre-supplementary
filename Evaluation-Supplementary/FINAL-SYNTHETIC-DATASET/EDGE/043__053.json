@@ -1,0 +1,64 @@
+{
+  "edge_ref_id": "043__053",
+  "pair_doc": "043.pdf -> 053.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "043",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source highlights dense retrieval's real-world deployment limits due to reliance on supervised datasets like MS-MARCO, while target shows RAG evaluation metrics fail to meet real-world extraction needs in technical domains. Both frame current retrieval systems as inadequate for practical, domain-specific deployment, though source focuses on training data and target on evaluation metrics."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses hypothetical document generation and dense vector similarity; target uses token-level chunking and overlap-based metrics. No shared methodological logic or transferable procedure."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies lack of effective dense retrieval without relevance labels or large supervised datasets; target identifies that document-level metrics fail to measure sub-document precision and domain-specific needs. Both highlight that current approaches do not support fine-grained, real-world retrieval requirements, though source focuses on supervision and target on evaluation granularity."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims for zero-shot dense retrieval without supervision; target aims for domain-specific RAG optimization with synthetic data and token-level metrics. Objectives differ in system type and optimization target, with no explicit shared research aim."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source proposes future extensions; target has no futurework evidence. No bilateral future direction possible."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Dense retrieval succeeds across web search, question answering, and fact verification, yet fully zero-shot retrieval remains difficult because common transfer-learning systems depend on large judged datasets such as MS-MARCO.",
+        "Such data cannot always be assumed, and MS-MARCO restricts commercial use, limiting deployment across real-world search scenarios."
+      ],
+      "target_snippets": [
+        "RAG architectures support knowledge-intensive tasks across finance, healthcare, and cybersecurity, yet domain-specific evaluation remains poorly aligned with real-world requirements.",
+        "Document-level metrics such as MRR@k and nDCG cannot adequately assess precise extraction of financial risk factors, biomedical entities, or attack patterns at sub-document resolution."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Zero-shot dense retrieval requires query and document encoders mapped into one embedding space where inner product captures relevance, but learning these functions becomes intractable without relevance judgments or scores.",
+        "Existing transfer-learning practice commonly relies on richly supervised MS-MARCO, although such large collections cannot always be assumed and may restrict real-world use."
+      ],
+      "target_snippets": [
+        "Existing RAG evaluation uses document-level retrieval metrics that fail to measure sub-document extraction precision in specialized technical texts.",
+        "Current approaches also leave semantic chunk-boundary mismatch, precision–information-density tradeoffs, and long-tail domain-specific QA coverage unresolved."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

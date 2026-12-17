@@ -1,0 +1,114 @@
+{
+  "run_id": "36295d8c12f5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "014.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.754,
+  "edge_token_in": 8585,
+  "edge_token_out": 4947,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns e-learning designs and programming education outcomes among vocational-school students, whereas the target concerns synthetic question-answer benchmark generation for enterprise RAG evaluation. They address different research domains, problems, and evidence objectives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates programming education within 21st-century demands for communication, collaboration, critical thinking, and creativity. It emphasizes creativity and innovation because programming requires students to construct problem-solving algorithms. In vocational instruction using C++ and Code::Blocks, accuracy, focus, and understanding data types are important, yet assessment has often focused on final products rather than learning processes, potentially encouraging trial-and-error work and weak learning interest.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The source addresses programming education, student creativity, and e-learning, while the target addresses enterprise RAG benchmark construction and synthetic question generation. The broad mention of assessment does not establish a substantive shared background.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study used a pretest–posttest control-group design with 99 tenth-grade students from three RPL classes at SMK TI Bali Global Denpasar. Classes learned through social-network-based, gamification-based, or content-based e-learning. Learning achievement and creative-thinking skills were measured with validated tests, administered before and after four meetings. Data were analyzed using MANCOVA at the 0.05 significance level.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "The source uses a quasi-experiment with student groups and outcome testing; the target uses configurable category sampling and LLM prompting for benchmark generation. These are methodologically distinct and do not provide a meaningful comparison or convergence beyond the generic fact that both describe research or evaluation procedures.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction identifies a practical and pedagogical gap in basic programming instruction: evaluation centered on final products does not adequately assess the process and may lead students to solve practical tasks through trial and error without attending to program flow. The study therefore addresses the need for learning media and e-learning designs that can support unrestricted access to material while improving programming achievement and creative thinking.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The source identifies shortcomings in programming-instruction assessment and e-learning access; the target identifies shortcomings in synthetic RAG question generation and benchmark diversity. The gaps are domain-specific and neither document addresses the other's problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe differences in programming learning achievement and students' creative-thinking skills among learners using social-network-based e-learning, gamification-based e-learning, and content-based e-learning. More specifically, it examined whether the three e-learning designs produced different outcomes on the two dependent variables, using a quasi-experimental comparison of three instructional groups in a vocational-school setting.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "The source compares instructional designs for programming learning and creative-thinking outcomes, whereas the target presents and evaluates a tool for enterprise RAG benchmark generation. Their objectives are unrelated, so there is no convergent or comparative edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "cd3200c975f3",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "009.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.6737,
+  "edge_token_in": 8339,
+  "edge_token_out": 2820,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Google Classroom as a virtual learning environment for teaching parabolic-motion kinematics and developing students' problem-solving skills, whereas the target concerns an LLM-based framework for extracting and canonicalizing knowledge-graph triplets. They address unrelated research domains and problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study therefore situates Google Classroom as a virtual, student-centred learning environment for physics instruction.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "reasoning": "The source addresses online physics education and student learning; the target addresses automated knowledge-graph construction. Their backgrounds have no substantive topical or conceptual correspondence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "reasoning": "The source uses an educational intervention and classroom assessment, while the target presents an NLP/KGC processing pipeline. Any shared methodological notion of evaluation or staged procedures is generic and does not establish a meaningful relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks,",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "reasoning": "The source identifies a student skill and instructional-access gap; the target identifies scalability, schema-dependence, and canonicalization gaps in knowledge-graph construction. The problems are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one.",
+      "reasoning": "The source aims to improve students' physics problem-solving through Google Classroom; the target aims to improve automated knowledge-graph extraction and schema handling. The objectives do not converge or meaningfully compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

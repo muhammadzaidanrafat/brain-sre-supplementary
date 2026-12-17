@@ -1,0 +1,114 @@
+{
+  "run_id": "3e28e6fc0cf2",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.9741,
+  "edge_token_in": 8753,
+  "edge_token_out": 4446,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses UAV multisensor imagery for estimating corn leaf nitrogen content, whereas the target addresses synthetic question generation for enterprise RAG evaluation. They concern unrelated research problems, methods, and evaluation objectives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed. Satellite observations can be constrained by cloud cover and cost at field scale. The study therefore addresses UAV-based monitoring, exploiting centimeter-scale imagery and complementary RGB and multispectral information to reduce soil-background effects in corn nitrogen assessment.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The source concerns agricultural nitrogen monitoring with UAV imagery; the target concerns enterprise RAG benchmark generation. There is no substantive shared background problem or domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017. Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages. RGB images were transformed through HSV segmentation to estimate fractional vegetation cover, while multispectral data supplied reflectance bands and vegetation indices. Random forest classification, the random frog algorithm, and partial least squares regression supported image processing, variable selection, and LNC estimation.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "The source uses UAV sensing, image segmentation, feature selection, and regression for crop nitrogen estimation; the target uses configurable categories and LLM prompting for synthetic Q&A generation. The methodologies are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery. Although the coverage adjusted spectral index had previously improved wheat LNC estimation, its adaptation to corn using UAV-derived multisensor data had received little study. The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The source gap is about multisensor UAV estimation of crop nitrogen and soil-noise mitigation; the target gap is about controllable, diverse synthetic questions for RAG benchmarks. The identified research gaps do not overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen. CASI was defined as VI/(1 + FVcover), combining multispectral vegetation-index information with fractional vegetation cover derived from higher-resolution RGB imagery.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "The source objective evaluates a crop-nitrogen spectral index, while the target objective presents and evaluates an enterprise RAG question-generation tool. Neither objective supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that CASIs based on synchronously acquired multispectral and RGB imagery have potential for UAV crop-nitrogen monitoring and may be useful for assessing other physical and chemical crop parameters in further applications. No more specific future experiments, operational deployment plans, or validation extensions are provided in the supplied text.",
+      "target": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations. The paper focuses on question generation and evaluates question quality and diversity, while answer-generation behavior is not analyzed. Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "reasoning": "The source suggests extending a UAV crop-monitoring approach to other crop parameters, while the target suggests evaluating generated answers in RAG benchmarks. These future-work directions are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

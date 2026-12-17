@@ -1,0 +1,114 @@
+{
+  "run_id": "c4e22dbfa3af",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "050.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.7672,
+  "edge_token_in": 8654,
+  "edge_token_out": 3822,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern computational analysis of scientific documents and evaluate or organize methods, data, and limitations for document-centered AI research, although their specific tasks differ: advanced RAG retrieval versus scientific-article layout analysis.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "The source concerns retrieval-augmented language generation, while the target concerns visual and structural analysis of article regions. Their shared focus on scientific-document processing is only a broad contextual bridge and does not establish a substantive background relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "reasoning": "The source evaluates retrieval configurations and metrics, whereas the target surveys layout datasets, annotation procedures, and collection complexity. Both process scientific-document resources, but this is a generic document-level overlap rather than methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "reasoning": "The source identifies a gap in comparative evaluation of RAG techniques; the target identifies a gap in obtaining robust annotated layout datasets. The problems are distinct and do not support a cross-document relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "The source objective evaluates retrieval techniques for RAG, while the target objective inventories and assesses datasets for layout analysis. They address different research outputs and objectives, with no substantive convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "broader datasets and question sets could improve generalizability",
+      "target": "increasing dataset variability",
+      "reasoning": "Both future-work discussions call for broader or more varied datasets to improve the usefulness and generalizability of document-centered research. The application domains differ, but this is a substantive shared future direction rather than merely the fact that both papers mention documents.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    }
+  }
+}

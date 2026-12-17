@@ -1,0 +1,57 @@
+{
+  "doc_id": "018",
+  "source_file": "018.pdf",
+  "generated_at": "2026-10-18T20:53:22.023657+00:00",
+  "node": {
+    "title": "PDD-Net: Plant Disease Diagnoses Using Multilevel and Multiscale Convolutional Neural Network Features",
+    "abstract": "Overlooked diseases in agriculture severely impact crop growth, which results in signiﬁcant losses for farmers. Unfortunately, manual ﬁeld visits for plant disease diagnosis (PDD) are costly and time consuming. Although various methods of PDD have been proposed, many challenges have yet to be investigated, such as early stage leaf disease diagnosis, class variations in diseases, cluttered backgrounds, and computational complexity of the diagnosis system. In this paper, we propose a Convolutional Neural Network (CNN)-based PDD framework (i.e., PDD-Net), which employs data augmentation techniques and incorporates multilevel and multiscale features to create a class and scale-invariant architecture. The Flatten-T Swish (FTS) activation function is utilized to prevent gradient vanishing and exploding problems, while the focal loss function is used to mitigate the impact of class imbalance during PDD-Net training. The PDD-Net method outperforms baseline models, achieving an average precision of 92.06, average recall of 92.71, average F1 score of 92.36, and accuracy of 93.79 on the PlantVillage dataset. It also achieves an average precision of 86.41, average recall of 85.77, average F1 score of 86.02, and accuracy of 86.98 on the cassava leaf disease dataset. These results demonstrate the efﬁciency and robustness of PDD-Net in plant disease diagnosis.",
+    "keywords": [
+      "plant disease diagnosis",
+      "computer vision",
+      "multilevel features",
+      "multiscale features",
+      "leaf diseases diagnosis"
+    ],
+    "pillars": {
+      "background": "Agriculture supports food supply chains and economies, yet plant disease outbreaks damage crops, reduce yields, and create economic consequences. Remote expert inspection remains expensive, less accurate, and time consuming, while early recognition can limit widespread crop damage. Because disease symptoms generally appear on leaves, digital leaf images provide a beneficial basis for faster, cost-effective automatic plant disease recognition.",
+      "methodology": "PDD-Net uses a deep-learning CNN framework trained for plant disease classification from leaf images. Training used 224 × 224 inputs, batch size 32, SGD optimization with 0.0005 weight decay, 0.001 learning rate, and 0.9 momentum. Fivefold cross-validation assigned 20% of samples to testing and 80% to training in each run; combined confusion matrices supported precision, recall, accuracy, and F1-score calculation.",
+      "gap": "Deep-learning plant disease recognition still faces explicit challenges involving early stage detection, disease class variation, limited benchmark samples, dataset class imbalance, model computational complexity, scalability, and generalizability. Existing CNN frameworks failed to detect infections at an early stage, while other pipelines remained untested across economically significant crops and required broader validation with limited or imbalanced training data.",
+      "objective": "The study proposes PDD-Net, a CNN-based plant disease diagnosis framework combining data augmentation, transfer learning, multilevel features, multiscale features, stable FTS activation, and Global Average Pooling. The architecture targets limited data, classification variation, overfitting, gradient vanishing, and model complexity, while fivefold cross-validation evaluates generalization and stability against baseline CNN methods.",
+      "futurework": "The conclusion identifies two follow-up directions for CNN-based plant disease diagnosis: use boosting techniques to improve prediction performance, and adapt the existing framework for prediction and feature extraction before evaluating those features when coupled with machine-learning methods for biology and medicine problems."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Outbreaks of plant diseases impact the condition of crops and reduce their yield, resulting in significant losses .",
+        "The automatic identification of crop disease symptoms is a very beneficial, fast, and cost-effective solution ."
+      ],
+      "methodology": [
+        "The model training and testing were performed using an Intel Xenon processor, 64 GB of RAM, and an NVIDIA-TITAN-RTX- GPU.",
+        "We utilized fivefold cross-validation, where the test set consisted of 20% of the total samples while the leftovers (i.e., 80% data samples) were used for training."
+      ],
+      "gap": [
+        "Although their suggested CNN frameworks [ 22 , 25 ] are resilient to class diversity in plant diseases, these models failed to detect plant infections at an early stage.",
+        "The literature highlights several research gaps in plant disease recognition using deep learning frameworks, including early stage detection, handling class variation, addressing dataset class imbalances, overcoming limited training data, managing model complexity, and improving scalability and generalizability."
+      ],
+      "objective": [
+        "A novel CNN-based framework, PDD-Net, is proposed; it incorporates data augmentation techniques and transfer learning to efficiently handle limited data samples and enhance the model-training process.",
+        "The PDD-Net architecture was designed to include multilevel and multiscale features, a stable FTS activation function, and a Global Average Pooling (GAP) layer, which together improve the classification accuracy and prevent overfitting in the model."
+      ],
+      "futurework": [
+        "Some challenges must be addressed in future work developing CNN models for plant disease diagnosis, such as (1) utilizing boosting techniques as mentioned in [ 54 ] to improve the prediction performance, and (2) adapting the existing framework to perform predictions and feature extraction, followed by assessing the performance when these features are coupled with machine learning methods for problems in biology and medicine,"
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.4
+    },
+    "needs_evolution": false
+  }
+}

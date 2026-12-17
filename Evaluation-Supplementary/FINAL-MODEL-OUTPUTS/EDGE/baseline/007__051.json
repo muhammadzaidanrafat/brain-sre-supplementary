@@ -1,0 +1,114 @@
+{
+  "run_id": "a8a9d8c10f5c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "007.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.5354,
+  "edge_token_in": 8558,
+  "edge_token_out": 4116,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies the effectiveness of the Kahoot game-based learning application for improving Informatics learning outcomes among vocational-school Accounting students, while the target surveys datasets, annotations, and challenges for scientific-article document layout analysis. They address unrelated research domains, problems, methods, and objectives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Student learning outcomes in Informatics remain low among Grade XI Accounting students at SMKN 1 Singingi Hilir, Riau. The introduction attributes this condition to monotonous learning and conventional PowerPoint-based instruction, which reduce students' interest and engagement. It also presents digital technology and game-based platforms as opportunities to increase access, interactivity, enjoyment, participation, and the quality of learning and assessment.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The source concerns student engagement and learning outcomes through game-based instruction; the target concerns scientific-document regions and dataset creation. There is no shared substantive background problem or research context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quasi-experimental pretest–posttest control-group design. Participants were Accounting students at SMKN 1 Singingi Hilir, with XI AKT 1 serving as the experimental class and XI AKT 2 as the control class; each class had 25 students. A 30-item multiple-choice Informatics test was administered before and after instruction. Validity, reliability, normality, homogeneity, hypothesis testing, N-Gain, and effect size analyses were conducted.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "The source uses a controlled educational intervention and statistical outcome testing, whereas the target performs a comparative survey and taxonomy of document-layout datasets and annotation workflows. The methodologies do not converge or meaningfully compare.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical instructional problem rather than a formal literature gap: Informatics teaching for the target students remained monotonous, relied mainly on conventional PowerPoint media, and was associated with low learning outcomes and declining interest. Although prior studies had examined Kahoot in thematic, physics, mathematics, and evaluation contexts, the authors address its effectiveness specifically for Informatics learning among Accounting students at this vocational school.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "The source gap concerns a local instructional intervention and subject-specific evidence for Kahoot; the target gap concerns scale, quality, diversity, and reliability of document-layout datasets. The identified gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether Kahoot effectively improves learning outcomes in Informatics for Grade XI Accounting students at SMK Negeri 1 Singingi Hilir, Riau. It compared students receiving Kahoot-supported instruction with a control class using conventional media, assessing differences in posttest performance, learning gains, and the magnitude of Kahoot's effect through inferential statistical procedures, N-Gain scores, and effect-size analysis.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The source evaluates an educational technology intervention and its effects on student achievement; the target inventories and assesses datasets for document-layout algorithms. Their objectives have no substantive overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

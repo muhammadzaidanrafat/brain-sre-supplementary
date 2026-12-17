@@ -1,0 +1,114 @@
+{
+  "run_id": "ae8ae8affd8e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.6113,
+  "edge_token_in": 8654,
+  "edge_token_out": 4806,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns junior-secondary Informatics education using PowerPoint and Scratch to teach computer-system concepts, whereas the target concerns deep-learning image segmentation of crops and weeds from UAS imagery for precision agriculture. Their research domains, entities, outcomes, and applications are unrelated, so no meaningful cross-document pillar edge is supported.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning. Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration. Computer-system content covers basic concepts, components, operation, and applications in daily life. Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "The source provides an educational rationale for interactive media in computer-system instruction; the target provides an agricultural and remote-sensing rationale for precise weed mapping. Although both mention technology and challenges, this is only generic topical overlap and does not establish a substantive relationship between the studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing. The population comprised all seventh-grade classes, while 14 students were sampled and divided into two treatment groups: PowerPoint and Scratch. After treatment, students completed a ten-item multiple-choice test on computer-system material, scored from 0 to 100. Normality was assessed with Shapiro–Wilk, followed by an independent-samples t test because the data were normally distributed.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Both studies use quantitative comparisons and performance assessment, but the source experimentally compares instructional media with student test outcomes, while the target benchmarks segmentation models on imagery. The generic use of experiments, statistical processing, and evaluation metrics is insufficient for a cross-domain methodological edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak. Consequently, evidence was lacking on whether these media would benefit junior-secondary or madrasah students in the city. The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "The source identifies a local evidence gap in Informatics pedagogy, while the target identifies technical and data limitations in crop–weed image segmentation. These gaps concern different populations, tasks, and applications and do not support a shared gap relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material. It also sought to determine whether learning outcomes differed between students receiving PowerPoint-based instruction and those receiving Scratch-based instruction. The comparison was conducted among seventh-grade students at MTs Islamiyah Pontianak using an experimental approach and statistical analysis.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "The source compares PowerPoint and Scratch for student learning outcomes, whereas the target compares neural-network segmentation architectures for agricultural imagery. Both have comparative objectives, but the objects, outcomes, and applications are unrelated; the overlap is only the generic act of comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The discussion indicates a need for further investigation into the factors that make both media effective and into ways of improving instructional-media use in Informatics education. Future work should also consider the quality of instructional design, teacher explanation and guidance, student–teacher interaction, and the relevance of assessment to comprehensive understanding of computer-system concepts, as these elements may shape observed learning outcomes.",
+      "target": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text.",
+      "reasoning": "The source proposes improving instructional design and educational assessment, while the target proposes multispectral imagery for agricultural image segmentation. The future-work directions are domain-specific and unrelated, so no edge exists.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

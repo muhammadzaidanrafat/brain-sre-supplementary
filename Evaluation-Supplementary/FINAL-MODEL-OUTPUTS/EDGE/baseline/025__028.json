@@ -1,0 +1,114 @@
+{
+  "run_id": "9213e18e740f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "028.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.2491,
+  "edge_token_in": 8426,
+  "edge_token_out": 5280,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address technology-enabled agricultural and agri-food systems, but they study different application problems: autonomous greenhouse production in the source and blockchain traceability coordination in the target.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers. It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit through integration of sensors, actuators, process computers, and horticultural expertise.",
+      "target": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing. It emphasizes that effective implementation requires participation by producers, processors, and government agencies.",
+      "reasoning": "The papers share a broad agricultural and food-production context, but the source addresses autonomous greenhouse climate, irrigation, and crop control whereas the target addresses post-production supply-chain traceability, information sharing, and stakeholder participation. The overlap is only a generic domain connection, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop. Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation. Standard and optional sensors supplied feedback at five-minute intervals. AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs, while KASPRO and INTKAM generated artificial training data and supported yield analysis.",
+      "target": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation. The model specifies benefits, adoption costs, subsidies, penalties, free-riding benefits, regulatory costs, and government utilities. Replicator-dynamic equations describe strategy evolution, and stability analysis identifies evolutionary stable strategies under varying decision conditions.",
+      "reasoning": "The source uses a controlled greenhouse experiment and AI control systems; the target uses an evolutionary game model and simulation of adoption and regulation. These are distinct methodologies with no substantive methodological convergence or direct comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before this challenge, the authors reported that, although many machine-learning methods had been studied for greenhouse climate control, machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice. The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "target": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members. The study therefore addresses the unresolved problem of promoting coordinated adoption while limiting opportunistic non-participation.",
+      "reasoning": "The source gap concerns autonomous greenhouse control and scarce varied training data, while the target gap concerns strategic coordination, regulation, and free-riding in blockchain traceability adoption. The unresolved problems are different and do not support an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources. Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit. The competition therefore benchmarks state-of-the-art AI in remote greenhouse control using commercial equipment and standard sensing.",
+      "target": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios. It also seeks to examine the necessity of incentives and penalties and to guide stakeholders and policymakers in advancing transparent, efficient, and sustainable agricultural supply chains.",
+      "reasoning": "The source evaluates AI-driven greenhouse production for yield, profit, and resource efficiency; the target analyzes blockchain-traceability adoption, stakeholder strategies, incentives, and regulation. Although both concern agricultural improvement, their objectives are not substantively convergent and neither compares with the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

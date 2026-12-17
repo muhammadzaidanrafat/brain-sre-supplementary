@@ -1,0 +1,114 @@
+{
+  "run_id": "3d1c20a362a5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "053.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 21.3836,
+  "edge_token_in": 8855,
+  "edge_token_out": 3186,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns domain-specific retrieval-augmented generation, token-level retrieval evaluation, chunking, and synthetic QA generation, whereas the target concerns technological innovation, economic growth, and causal econometric analysis in developing countries. They do not share a substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-Augmented Generation systems perform knowledge-intensive tasks in finance, healthcare, and cybersecurity, but domain-specific applications require precise extraction from complex technical documents.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries.",
+      "reasoning": "Both passages describe broad research contexts, but they address unrelated substantive problems: information retrieval for technical documents versus innovation and macroeconomic development. Any connection would be only a generic research-context bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The framework evaluates chunking and retrieval at token level using Recall, Precision, PrecisionΩ, and Intersection-over-Union, with highlighted text serving as ground truth.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM).",
+      "reasoning": "The methodologies are unrelated: the source evaluates retrieval and chunking with token-level metrics, while the target uses panel time-series econometrics. Neither method supports, compares with, or informs the other within the supplied evidence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The unresolved gap is an adaptive, linguistically grounded framework that jointly measures token-level retrieval quality and supplies domain-specific QA coverage for long-tail concepts.",
+      "target": "The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The gaps concern different fields and unresolved questions: retrieval evaluation and QA coverage versus causal links between innovation and growth. They do not converge on a shared gap or constitute a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018.",
+      "reasoning": "The objectives target unrelated outcomes and domains: optimizing retrieval-augmented generation versus measuring the economic impact and causality of technological innovation. There is no substantive support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future work will extend DeepSeek-R1 evaluation to larger or more specialized corpora, improve the efficiency of index construction for very large-scale collections, and investigate ensemble or hybrid approaches.",
+      "target": "The introduction explicitly encourages further research on technological innovation, particularly its relationship with sustainable development and competitiveness.",
+      "reasoning": "Both passages mention future research, but their proposed directions remain unrelated: scaling and combining retrieval models versus studying innovation, sustainability, and competitiveness. The shared future-work framing is a generic bridge and does not establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

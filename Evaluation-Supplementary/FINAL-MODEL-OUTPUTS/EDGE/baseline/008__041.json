@@ -1,0 +1,114 @@
+{
+  "run_id": "adf173fa1135",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.1658,
+  "edge_token_in": 8456,
+  "edge_token_out": 5034,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Both studies concern computational technology, but they address substantially different domains: elementary programming education and text-coherence modeling with graph neural networks. Their broad computing context permits limited comparison, but the narratives provide no direct substantive domain overlap.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children. Unlike countries that introduce coding early, Indonesian elementary schools generally lack programming instruction because it is outside the curriculum, teachers often lack programming knowledge, and schools lack facilities. Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation. Earlier approaches used entity transitions, graphs, or neural representations within individual documents. The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "reasoning": "The source discusses children's programming education and the target discusses linguistic coherence between document sentences. They share only a broad computing context, which is too generic to establish a substantive background relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "Each document is segmented into sentences with Stanza, and nouns are identified. For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph. The graph is converted into frequency-weighted, isomorphism-aware k-node subgraphs, filtered by sentence distance. A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI. A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "The source uses an educational software development and pupil pre/post experiment, whereas the target constructs NLP graphs and trains a GCN for classification. There is no shared procedure or methodological comparison beyond the generic fact that both are computational studies.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited. Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming. The authors therefore address the lack of a beginner-friendly, Indonesian-language, text-based e-learning module integrated with elementary mathematics and tested empirically.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents. The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length. The paper addresses this underused cross-document structural relationship rather than treating each document as an isolated sample.",
+      "reasoning": "The source identifies missing programming instruction and a missing child-oriented Indonesian text-coding module; the target identifies missing cross-document structural modeling for coherence. The problems and proposed remedies are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils. Its instructional objectives were to simplify programming commands in Indonesian, connect basic programming logic with flat shapes, Cartesian coordinates, perimeter, and area, and enable guided or independent learning. The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling. It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships. The approach is evaluated on discourse-coherence assessment using GCDC and automated essay scoring using TOEFL, with the stated aim of exploiting shared structure to improve predictive performance and robustness across documents.",
+      "reasoning": "The source aims to teach elementary programming through an Indonesian interactive module, while the target aims to improve automated text-coherence and essay-scoring predictions using document structural similarity. The objectives do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

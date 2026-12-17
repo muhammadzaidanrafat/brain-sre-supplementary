@@ -1,0 +1,114 @@
+{
+  "run_id": "d5161afe00ae",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.0491,
+  "edge_token_in": 8399,
+  "edge_token_out": 4323,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses semantic main-path network analysis and citation-function classification in scientific knowledge diffusion, while the target examines SME loans and economic growth in Kazakhstan using macroeconomic time-series methods. They concern different research domains, questions, entities, and evidence, with no substantive conceptual or empirical bridge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic. Consequently, they may select semantically incoherent paths, favor long local routes containing incidental citations, and overlook important studies. The article situates semantic main path network analysis as a response, arguing that citation functions reveal more precise knowledge flows, including ideational basis, methodological extension, tool usage, and similarity.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms. SMEs are important for employment, innovation, diversification, and resilience, yet restricted access to finance limits investment and expansion. Kazakhstan offers a relevant transition-economy setting because its resource dependence, external orientation, and institutional conditions may shape how SME credit contributes to economic growth.",
+      "reasoning": "The source concerns citation-network knowledge diffusion and semantic relationships among scientific publications; the target concerns financial development, SME credit, and macroeconomic growth in Kazakhstan. The shared words about importance or relationships are generic and do not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors merged and reannotated six computational-linguistics citation-function datasets, using an 11-class scheme also mapped to six- and seven-class schemes. SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants. They built networks by adding extension, motivation, usage, or similarity citations, or removing neutral/background and future-work edges. They extracted top-10 key-route paths across time slices and merged them into semantic main path networks.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics. GDP proxies economic growth; SME loans are the primary explanatory variable, while exports, the real effective exchange rate, and foreign direct investment serve as controls. Logarithmic transformations, unit-root tests, ARDL bounds testing, Bai–Perron break tests, an error-correction model, and FMOLS are combined to estimate short- and long-run relationships and assess robustness.",
+      "reasoning": "The source uses citation-function datasets, SciBERT, semantic citation networks, and main-path extraction. The target uses macroeconomic quarterly data, ARDL, structural-break tests, ECM, and FMOLS. These methods are applied to unrelated objects and research questions, so no methodological convergence or comparison is supported.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations. Similarity-based weighting offers only indirectly inferred semantics, while citation-importance classification merely screens edges as important or incidental. Before this study, citation-function classification had not been applied to main path analysis, and quantitative evaluation of main-path results was lacking.",
+      "target": "Existing research generally supports a positive relationship between SME financing and growth, but evidence is uneven regarding magnitude, direction, persistence, and causality. Studies often examine aggregate credit, SME output, or broader indicators rather than SME-specific loans. For Kazakhstan, country studies emphasize SME output and macroeconomic factors, leaving limited evidence on the credit channel, dynamic short- and long-run effects, and sensitivity to structural breaks.",
+      "reasoning": "The source identifies gaps in semantic citation-network and main-path analysis, whereas the target identifies gaps in evidence on SME credit and Kazakhstan's growth dynamics. The gaps do not address the same problem or provide support for one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution. It seeks to compare networks emphasizing extension and motivation, networks additionally incorporating usage and similarity, and networks excluding background and future-work citations. It also proposes a three-way quantitative evaluation framework assessing topical coverage, topical coherence, and ranking pertinence.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons. It focuses specifically on bank-based SME credit, incorporates exports, REER, and FDI as controls, and accounts for structural changes. The stated contribution is country-specific evidence and policy-relevant insight for a resource-dependent transition economy.",
+      "reasoning": "The source seeks to improve and evaluate a scientific-literature network-analysis approach, while the target seeks to estimate the economic effects of SME loans in Kazakhstan. Their objectives are unrelated and do not form a comparison or convergent contribution.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

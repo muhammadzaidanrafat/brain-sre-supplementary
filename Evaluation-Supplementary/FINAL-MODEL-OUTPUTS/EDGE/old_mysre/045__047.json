@@ -1,0 +1,50 @@
+{
+  "run_id": "5d3d2c6505f9",
+  "system": "old_mysre",
+  "source_doc": "045.pdf",
+  "target_doc": "047.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.31,
+  "edge_token_in": 9734,
+  "edge_token_out": 3060,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama berangkat dari pertumbuhan publikasi ilmiah yang menyulitkan peneliti menemukan, mengikuti, dan menyintesis literatur yang relevan secara komprehensif.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific document processing: challenges for modern learning methods' bertujuan mendorong sistem otomatis untuk pencarian dan sintesis dokumen ilmiah, sedangkan 'Synthesizing scientific literature with retrieval-augmented language models' mewujudkannya melalui OpenScholar untuk mencari, menggabungkan, dan menghasilkan sintesis literatur yang akurat serta berbasis sitasi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Synthesizing scientific literature with retrieval-augmented language models' mengikuti arahan masa depan dari 'Scientific document processing: challenges for modern learning methods' dengan menggabungkan informasi lintas banyak dokumen melalui retrieval berskala besar, pemanfaatan hubungan sitasi, serta verifikasi atribusi sitasi dalam proses sintesis.",
+      "gate": [
+        "follows_future_work"
+      ],
+      "failed_at": null
+    }
+  }
+}

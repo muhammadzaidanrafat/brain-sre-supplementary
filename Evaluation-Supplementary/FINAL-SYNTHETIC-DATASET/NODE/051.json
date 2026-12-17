@@ -1,0 +1,62 @@
+{
+  "doc_id": "051",
+  "source_file": "051.pdf",
+  "generated_at": "2026-10-18T20:54:51.145916+00:00",
+  "node": {
+    "title": "Datasets and annotations for layout analysis of scientific articles",
+    "abstract": "For a long time now, datasets containing scientiﬁc articles have been crucial to the analysis and recognition of document images. These document collections have frequently served as a testing ground for cutting-edge methods for optical character recognition, layout analysis, and document understanding in general. We thoroughly analyze and compare many datasets proposed for layout analysis of scientiﬁc documents, ranging from small collections of scanned papers to modern large-scale datasets containing digital-born papers, which have been proposed to train deep learning-based methods. Furthermore, we outline a detailed taxonomy of the annotation procedures used considering manual, automatic, and generative approaches, and we analyze their beneﬁts and drawbacks. This survey is meant to provide the reader with a review of the most used benchmarks together with detailed information on data, annotations, and complexity, helping scholars to identify the most suitable dataset for their tasks of interest. We also discuss possible open problems to further enhance datasets to support research in the layout analysis of scientiﬁc articles.",
+    "keywords": [
+      "scientific document datasets",
+      "document layout analysis",
+      "document image analysis and recognition",
+      "dataset annotation",
+      "synthetic data"
+    ],
+    "pillars": {
+      "background": "Document Layout Analysis and Recognition requires annotated datasets to develop and evaluate intelligent systems, and scientific articles form a major benchmark source because many document types are unavailable or lack structured information. Existing collections range from scanned, manually annotated pages to large digital-born datasets with automatic labels, shaping progress in supervised layout analysis while exposing constraints on robustness, generalization, heterogeneity, and annotation scale.",
+      "methodology": "The survey focuses on scientific document collections used to test and compare approaches for Document Layout Analysis. It organizes datasets by annotation procedure and annotation coverage, distinguishing small-scale fully annotated, partially annotated, and large-scale fully annotated collections, then compares their chronology, data characteristics, annotations, complexity, and associated layout-analysis methods.",
+      "gap": "Scientific-document layout analysis remains constrained by limited document availability, absent structured information, expensive manual annotation, and automatic labels that may lack reliability or heterogeneity. Synthetic generation offers scalable annotated data, but generated documents can diverge from real documents and remain restricted to patterns observed during training, so existing collection and annotation limitations remain unresolved.",
+      "objective": "This survey analyzes and compares widely used datasets for layout analysis of scientific publications, develops a taxonomy of manual, automatic, and generative annotation procedures, and summarizes dataset characteristics, complexity, tools, and tested methods. It aims to help scholars select suitable data for experiments while clarifying benefits and drawbacks of dataset-construction approaches.",
+      "futurework": "The survey identifies open problems for improving scientific-document datasets and argues for deeper analysis of data-utilization techniques in a dedicated study. It also proposes exploring novel directions inspired by computer vision and natural language processing, while combining generated datasets with other collections to reduce divergence from real documents and improve content and layout variability."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Several research and application fields require annotated datasets to advance the development of intelligent systems.",
+        "DIAR is not limited to isolated character recognition, but"
+      ],
+      "methodology": [
+        "In this survey, we focus on scientiﬁc document collections, since they have been widely used by the research community to test and compare different approaches for DLA.",
+        "Moreover, considering what has been annotated in addition to how , we divide the datasets into three categories:",
+        "These three main approaches for building datasets roughly follow also the timeline of research of the last 30 years."
+      ],
+      "gap": [
+        "There are two main problems related to annotated collections of documents: (i) not all types of documents are publicly available due to, for example, policy issues; therefore, many benchmarks are composed by scientific articles; (ii) not all available data come with structured information for automaticannotation,forcingtochooseeithertomanuallyinspect a small amount of data or exclude a vast amount of unlabeled documents.",
+        "Theuseofautomaticannotationtechniquesallowsresearchers to label large datasets, which, however, are often scarcely heterogeneous.",
+        "On the other hand, the generation is restricted to the space of documents that the generator observed during training and there is still the risk of greatly diverting from reality."
+      ],
+      "objective": [
+        "In this survey, we analyzed and compared the most used datasets for layout analysis, with a focus on those related to scientiﬁc publications.",
+        "We provided detailed information on the datasets proposed over the years, with reference to the most widely used tools for PDF analysis and labeling.",
+        "Our aim was to summarize the annotation procedures proposed and to provide a general overview of available datasets, helping scholars to choose the most suitable data for experimenting their techniques."
+      ],
+      "futurework": [
+        "A solution to fill the gap between expensive annotation procedures and large automatically labeled collections is the generation of synthetic data that, by construction, come with annotations (e.g. ).",
+        "Among others, we believe that addressing the following points could help to overcome the aforementioned limitations:",
+        "Finally, we discussed advantages and drawbacks of various approaches used for labeling datasets, proposing new perspectives, and interesting open problems to be investigated in the future."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.825,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.8,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

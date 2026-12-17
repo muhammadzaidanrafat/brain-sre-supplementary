@@ -1,0 +1,114 @@
+{
+  "run_id": "9b0fcaed8ac8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "043.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.4342,
+  "edge_token_in": 8771,
+  "edge_token_out": 3105,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses zero-shot dense information retrieval using language models and unsupervised document embeddings, while the target studies motivations for sustainable entrepreneurship among Pakistani university graduates. Their research domains, problems, and substantive constructs do not overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context.",
+      "reasoning": "The backgrounds concern unrelated subject areas: information retrieval and machine learning versus sustainable entrepreneurship and graduate career engagement.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "methodology": {
+      "source": "An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated.",
+      "reasoning": "Both texts describe research procedures, but the source presents a computational retrieval pipeline and the target presents qualitative interviews and thematic research with human participants. This is only a generic methodological resemblance and does not establish a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan.",
+      "reasoning": "The identified gaps are specific to different fields and do not address a shared problem, limitation, or research need.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "objective": {
+      "source": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees.",
+      "reasoning": "The objectives pursue different outcomes: a zero-shot retrieval system in the source and an explanation of graduates' sustainable-entrepreneurship motivation in the target.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "target": "However, the provided text does not specify particular future research questions, populations, methods, or interventions; no more detailed future-work agenda can therefore be extracted from the available chunks.",
+      "reasoning": "Both future-work pillars concern research extension or the absence of a detailed agenda, but they propose or describe directions in unrelated domains. The overlap is a generic future-research framing rather than a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

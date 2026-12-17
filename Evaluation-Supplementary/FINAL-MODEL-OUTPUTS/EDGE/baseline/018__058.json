@@ -1,0 +1,114 @@
+{
+  "run_id": "d782a0365592",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "018.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.8036,
+  "edge_token_in": 8627,
+  "edge_token_out": 4353,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns plant disease diagnosis from leaf images using a CNN, whereas the target concerns the digital economy, FinTech, AI/ML capability, and OECD macroeconomic panel measurement. Their research domains, problems, and evidence are distinct; shared terms such as AI/ML or machine learning are generic and do not establish a substantive connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "The source frames agricultural disease detection and crop protection, while the target frames economy-wide digital infrastructure, finance, and AI/ML-enabled reorganisation. These backgrounds do not address the same substantive phenomenon. The generic presence of AI/ML-related technology is insufficient for convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The source uses image preprocessing and a CNN architecture for plant-disease classification. The target uses open macroeconomic panel data, composite-index construction, and fixed-effects regression to study digital-economy associations. The methods are not substantively comparable in the required research context, and the shared use of machine-learning terminology is not a methodological bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "The source identifies computer-vision and plant-disease-recognition limitations, whereas the target identifies a cross-country measurement and integration gap in digital-economy research. The gaps concern different objects, data, and scholarly literatures, so neither supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source seeks improved automated plant-disease image classification, while the target seeks descriptive macroeconomic measurement and associations involving digital-economy pillars. They have no shared objective beyond broad technological language, which is too generic to create an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

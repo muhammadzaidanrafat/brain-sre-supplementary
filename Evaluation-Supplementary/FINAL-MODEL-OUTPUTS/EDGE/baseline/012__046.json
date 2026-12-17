@@ -1,0 +1,114 @@
+{
+  "run_id": "e9dae9600d56",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.2939,
+  "edge_token_in": 8408,
+  "edge_token_out": 4185,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Informatics instruction and educational media for junior-secondary computer-system learning, whereas the target concerns scientific-paper information retrieval and semantic ranking. They do not share a substantive research domain or problem context.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning. Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration. Computer-system content covers basic concepts, components, operation, and applications in daily life. Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "reasoning": "Both narratives mention technology and difficulty, but they address unrelated contexts: classroom learning media versus scientific-paper retrieval. The overlap is only generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing. The population comprised all seventh-grade classes, while 14 students were sampled and divided into two treatment groups: PowerPoint and Scratch. After treatment, students completed a ten-item multiple-choice test on computer-system material, scored from 0 to 100. Normality was assessed with Shapiro–Wilk, followed by an independent-samples t test because the data were normally distributed.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "The source uses a small educational experiment and statistical testing, while the target uses semantic indexing, topic classification, LLM extraction, and retrieval-score matching. There is no methodological complementarity beyond the generic fact that both describe research procedures.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak. Consequently, evidence was lacking on whether these media would benefit junior-secondary or madrasah students in the city. The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "reasoning": "The gaps concern different deficiencies in different fields: local evidence about classroom media versus concept representation and annotation costs in scientific retrieval. Neither gap supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material. It also sought to determine whether learning outcomes differed between students receiving PowerPoint-based instruction and those receiving Scratch-based instruction. The comparison was conducted among seventh-grade students at MTs Islamiyah Pontianak using an experimental approach and statistical analysis.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "reasoning": "The source evaluates instructional media effects on student outcomes; the target improves ranking of scientific papers. Although both pursue improvement through evaluation or a framework, this is only a generic bridge and not a domain-relevant relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

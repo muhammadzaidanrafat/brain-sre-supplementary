@@ -1,0 +1,114 @@
+{
+  "run_id": "5d7d4cffe9f8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.3155,
+  "edge_token_in": 8591,
+  "edge_token_out": 4458,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The documents both concern technology and sustainable development, but the source is an agricultural greenhouse temperature-forecasting study while the target is a macroeconomic study of technological innovation and economic growth in developing countries. The shared framing is broad and does not establish a specific domain relationship.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development, while identifying education, research and development, skilled human resources, patents, high-technology exports, and scientific publications as relevant dimensions.",
+      "reasoning": "Both backgrounds frame technology as supporting sustainable or improved outcomes, but the source concerns sensor- and AI-enabled greenhouse management and the target concerns national technological innovation and macroeconomic growth. The overlap is only a broad technological-development theme, not a substantive shared research context.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test. Technological innovation is represented through education spending, resident and non-resident patents, R&D expenditure, R&D researchers, high-tech exports, and scientific and technical papers.",
+      "reasoning": "The methods use different units of analysis, data types, variables, models, and research purposes. Supervised temperature prediction from greenhouse sensor data is not methodologically comparable in a meaningful way to panel ECM and Granger-causality analysis of country-level innovation and growth.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies. They also note that developing countries contribute less to the frontier of global knowledge and face weak technology content, poor education, inappropriate business activity, and governance barriers. The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The identified gaps concern distinct literatures and unresolved problems: greenhouse forecasting and preventive control versus systematic country-level innovation measurement and causal links to economic growth. They do not directly support, compare, or refine one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation. The stated hypothesis proposes a long-term, bidirectional causal relationship. The authors further seek to clarify how innovation can support sustainable growth and help transform traditional developing-country economies.",
+      "reasoning": "Both objectives seek beneficial outcomes through technology, including sustainability-related benefits, but the source develops a predictive control model for greenhouse microclimates and the target estimates macroeconomic causal relationships. This is a generic thematic similarity rather than a substantive objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

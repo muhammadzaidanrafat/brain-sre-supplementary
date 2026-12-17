@@ -1,0 +1,114 @@
+{
+  "run_id": "e2cd8d334f00",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.118,
+  "edge_token_in": 8660,
+  "edge_token_out": 3246,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian-language, elementary-school programming e-learning module, while the target concerns threshold calibration for cold-start knowledge graph completion. They address different problems, populations, technologies, and application domains, with no substantive shared research focus.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The source addresses limited programming interest and the lack of programming instruction, teacher expertise, and facilities in Indonesian elementary schools.",
+      "target": "The target addresses decision-threshold calibration for knowledge graph completion in cold-start settings with limited labeled examples.",
+      "reasoning": "The backgrounds concern unrelated educational-access and knowledge-graph calibration problems. Shared references to technical or practical challenges are too generic to establish a research relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "The researchers used a development-and-experiment design. They built an interactive module with JavaScript, HTML, CSS, CourseLab, and p5.js, delivered as a SCORM 1.2 package through Moodle. Indonesian-language commands supported text-based coding connected to mathematics. Forty elementary pupils participated in a two-hour guided trial. Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "reasoning": "The source develops and tests an educational software module with elementary pupils, whereas the target selects and labels graph tuples and estimates relation-specific thresholds. Their procedures, data, participants, and analytical aims do not substantively converge or form a comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a practical and instructional gap in Indonesian elementary education: schools commonly do not teach programming, teachers may not know programming, and facilities are limited.",
+      "target": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "reasoning": "The identified gaps are domain-specific and unrelated: one concerns elementary programming education and instructional resources, and the other concerns labeled-data scarcity and threshold calibration in knowledge graphs. Neither gap addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "reasoning": "The objectives target different outcomes and settings: improving elementary programming instruction versus estimating knowledge-graph decision thresholds under limited annotation. There is no meaningful objective-level relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Further refinement and testing would therefore be needed before routine classroom adoption.",
+      "target": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation.",
+      "reasoning": "The source points toward refinement and classroom adoption of an educational module, while the target discusses annotation realism, broader knowledge-graph construction concerns, and prediction risks. These future-work directions are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

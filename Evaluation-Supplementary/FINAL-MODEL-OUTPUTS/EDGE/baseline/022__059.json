@@ -1,0 +1,114 @@
+{
+  "run_id": "fef46e4c9f82",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 33.5722,
+  "edge_token_in": 8519,
+  "edge_token_out": 4641,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns deep-learning image segmentation for crop–weed discrimination from UAS imagery in precision agriculture, whereas the target concerns SME loans and economic growth in Kazakhstan using macroeconomic time-series analysis. They share no substantive research domain, object of study, or evidence that would support a cross-document relation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms. SMEs are important for employment, innovation, diversification, and resilience, yet restricted access to finance limits investment and expansion. Kazakhstan offers a relevant transition-economy setting because its resource dependence, external orientation, and institutional conditions may shape how SME credit contributes to economic growth.",
+      "reasoning": "The backgrounds address different problems, sectors, and causal mechanisms: agricultural weed mapping versus financial development and macroeconomic growth. Their broad references to practical challenges do not create a substantive link.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics. GDP proxies economic growth; SME loans are the primary explanatory variable, while exports, the real effective exchange rate, and foreign direct investment serve as controls. Logarithmic transformations, unit-root tests, ARDL bounds testing, Bai–Perron break tests, an error-correction model, and FMOLS are combined to estimate short- and long-run relationships and assess robustness.",
+      "reasoning": "The methodologies use unrelated data types, methods, variables, and evaluation goals. The fact that both are empirical comparative studies is only a generic methodological resemblance and does not establish a document-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "target": "Existing research generally supports a positive relationship between SME financing and growth, but evidence is uneven regarding magnitude, direction, persistence, and causality. Studies often examine aggregate credit, SME output, or broader indicators rather than SME-specific loans. For Kazakhstan, country studies emphasize SME output and macroeconomic factors, leaving limited evidence on the credit channel, dynamic short- and long-run effects, and sensitivity to structural breaks.",
+      "reasoning": "The stated research gaps concern different unresolved questions: computer-vision performance and remote-sensing data limitations versus the economic effects and structural-break sensitivity of SME credit. Neither gap addresses or supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons. It focuses specifically on bank-based SME credit, incorporates exports, REER, and FDI as controls, and accounts for structural changes. The stated contribution is country-specific evidence and policy-relevant insight for a resource-dependent transition economy.",
+      "reasoning": "The objectives target distinct research objects and applications: image-based weed extraction for precision agriculture versus estimating the SME-credit growth relationship in Kazakhstan. No convergent or comparative objective is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

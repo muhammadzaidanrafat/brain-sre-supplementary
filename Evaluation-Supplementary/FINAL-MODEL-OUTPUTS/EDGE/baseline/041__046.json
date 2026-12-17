@@ -1,0 +1,114 @@
+{
+  "run_id": "b32ab7829625",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "041.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 40.7834,
+  "edge_token_in": 8225,
+  "edge_token_out": 6555,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study document-level natural-language processing with learned representations and corpus/document structure, although one targets coherence assessment and the other targets scientific paper retrieval.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "documents with similar connection structures may exhibit similar coherence",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent.",
+      "reasoning": "The papers address different motivating problems—coherence of a text versus retrieval of scientific papers. Their shared focus on document understanding is too broad to establish a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI.",
+      "target": "SemRank first builds an offline semantic index for each paper.",
+      "reasoning": "Both methods add corpus-aware, structured representations beyond a basic document representation, but they operate on different units and use different mechanisms: source-side sentence-graph substructures and a GCN versus target-side topics, key phrases, and concept-based reranking. This supports a methodological comparison rather than convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "target": "general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query.",
+      "reasoning": "Both gaps identify inadequacy in representations learned within or over whole documents without sufficiently exposing useful cross-document or fine-grained structure. The papers respond with structured information—document/subgraph relations in the source and corpus-grounded concepts in the target.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The approach is evaluated on discourse-coherence assessment using GCDC and automated essay scoring using TOEFL, with the stated aim of exploiting shared structure to improve predictive performance and robustness across documents.",
+      "target": "SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations.",
+      "reasoning": "Both objectives augment an existing document-oriented model with structured information shared or grounded at the corpus level, but they pursue different downstream tasks and forms of structure: coherence prediction from sentence-graph similarity versus retrieval ranking from concepts. The relation is therefore comparative, not identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "d5588cbb0c75",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "042.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.3449,
+  "edge_token_in": 8237,
+  "edge_token_out": 3969,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address scientific literature retrieval and discovery, with overlapping emphasis on semantic retrieval and improving access to research papers; the source is NLP-focused and exploratory, while the target is broader scientific retrieval and ranking.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding. Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields. NLP-KG addresses this need by focusing on exploratory search of natural language processing literature.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "reasoning": "Both papers motivate improved scientific-literature discovery beyond straightforward keyword or generic dense retrieval. The source emphasizes exploratory understanding of NLP fields, while the target emphasizes specialized query intent, fine-grained concepts, and corpus grounding. These are distinct but substantively convergent retrieval problems.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "target": "At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "Both methodologies combine a conventional or base retrieval signal with semantic processing and an LLM component. However, the source uses hybrid document retrieval plus RAG for exploratory and paper-specific interaction, whereas the target uses corpus-grounded concept extraction and cosine-based reranking. The shared retrieval architecture is meaningful but narrower than the overlap in objectives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate.",
+      "reasoning": "Both identify shortcomings in prevailing literature-retrieval systems and motivate richer semantic or concept-aware support. The source focuses on exploration and relationships among NLP fields, while the target focuses on fine-grained concepts, corpus grounding, and hallucination. The gaps converge at the need to overcome inadequate generic retrieval representations, despite different diagnoses.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "NLP-KG provides a Fields of Study hierarchy graph, semantic search, survey-paper filtering, conversational search with cited answers, and an Ask This Paper feature using publication full texts. Together, these functions are intended to help users investigate field relationships, understand unfamiliar concepts, and find relevant research literature.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "reasoning": "Both objectives seek to improve scientific-literature discovery through semantic, corpus-informed retrieval rather than relying only on basic keyword matching. The source prioritizes exploratory navigation, explanations, and multiple search interfaces, while the target prioritizes accurate and efficient ranking without annotations. They are complementary implementations of improved literature retrieval.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

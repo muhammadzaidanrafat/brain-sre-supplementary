@@ -1,0 +1,114 @@
+{
+  "run_id": "c0e5cae56821",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "014.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.3502,
+  "edge_token_in": 8288,
+  "edge_token_out": 2928,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies e-learning designs for programming education and student learning outcomes in a vocational-school setting, whereas the target develops a document-level relation-extraction method for NLP. Their domains, problems, and empirical objects do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study situates programming education within 21st-century demands for communication, collaboration, critical thinking, and creativity.",
+      "target": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences.",
+      "reasoning": "The source concerns educational skills and programming instruction; the target concerns NLP information extraction and document reasoning. Shared high-level references to skills or complexity would be only generic language, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study used a pretest–posttest control-group design with 99 tenth-grade students from three RPL classes at SMK TI Bali Global Denpasar.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules.",
+      "reasoning": "The source uses an educational quasi-experiment to compare instructional designs, while the target presents a neural architecture for document-level relation extraction. The methods do not provide a meaningful methodological comparison or mutual support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction identifies a practical and pedagogical gap in basic programming instruction: evaluation centered on final products does not adequately assess the process",
+      "target": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction.",
+      "reasoning": "The source gap is about assessment and learning media in programming education; the target gap is about irrelevant evidence, memory cost, and global interdependencies in DocRE. These are distinct domain-specific limitations and do not establish an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe differences in programming learning achievement and students' creative-thinking skills among learners using social-network-based e-learning, gamification-based e-learning, and content-based e-learning.",
+      "target": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "reasoning": "The source compares e-learning designs for student outcomes, whereas the target develops and evaluates an NLP relation-extraction framework. Their objectives are unrelated beyond the generic fact that both are research aims.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

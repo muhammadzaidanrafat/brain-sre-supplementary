@@ -1,0 +1,114 @@
+{
+  "run_id": "a0a54048d8f4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "051.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.4828,
+  "edge_token_in": 8504,
+  "edge_token_out": 5442,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns datasets, annotation workflows, and document layout analysis for scientific articles, while the target concerns enterprise AI adoption, country clustering, barriers, and EU policy. They do not share a substantive research problem, domain, or objective.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven. The study identifies expertise shortages, high costs, infrastructure needs, regulatory uncertainty, data-protection risks, and workforce effects as central challenges. It also notes a persistent gap between leading and lagging EU countries and growing dependence on externally developed AI solutions.",
+      "reasoning": "The source addresses scientific-article document regions and benchmark dataset creation; the target addresses enterprise AI adoption disparities and policy barriers. Any connection through the broad idea of technology or data is generic and does not establish substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "target": "The analysis uses Eurostat's annual EU survey on ICT usage and e-commerce in enterprises, examining AI adoption across EU countries during 2021–2024. From 611 collected variables, 136 directly related to AI adoption were selected and processed by year, with missing variables and incomplete country records removed. Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source is a survey and taxonomy of document-layout datasets and annotation workflows, whereas the target is a longitudinal country-level statistical analysis using PCA and K-means. The methods are distinct and are not presented as alternatives or mutually informative approaches.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI. Such approaches did not adequately measure adoption progress, latent country-level structures, barriers, bias-checking practices, or differences between EU members. This article addresses these limitations through a quantitative, enterprise-level, multi-country analysis using updated Eurostat data for 2021–2024.",
+      "reasoning": "Both passages identify limitations in prior evidence, but the source concerns annotation quality and layout diversity while the target concerns the scope, recency, and quantitative coverage of AI-adoption studies. The shared notion of research or data limitations is a generic bridge, not a substantive link.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024. Its stated objectives are to characterize adoption models and regional disparities; identify country clusters with similar patterns; track changes in technology use, purposes, and adoption rates; determine the main barriers and their dynamics; and formulate differentiated policies that can make adoption more efficient and equitable across the EU.",
+      "reasoning": "The source seeks to catalog and improve benchmarks for scientific-article layout analysis, while the target seeks to measure and explain enterprise AI adoption across EU countries and inform differentiated policy. Their objectives do not converge or form a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

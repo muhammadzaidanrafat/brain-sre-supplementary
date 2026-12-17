@@ -1,0 +1,114 @@
+{
+  "run_id": "4b93721dec1d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "042.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.3234,
+  "edge_token_in": 8411,
+  "edge_token_out": 9423,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents address natural language processing and scholarly/scientific literature: the source develops exploratory search for NLP research, while the target surveys scientific document processing and scholarly search-related tasks.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "target": "The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.",
+      "reasoning": "Both establish a substantive motivation around helping people understand and navigate a growing scientific literature. The source focuses on exploratory NLP search, while the target frames the broader scholarly document-processing need.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations.",
+      "target": "As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data.",
+      "reasoning": "The documents present materially different but comparable approaches to scholarly information processing: the source builds an operational knowledge-graph and search system, whereas the target organizes and surveys methods by document-processing challenges. This supports a methodological comparison rather than convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields.",
+      "target": "Models often handle only short sequences or isolated sentences, whereas papers are long, hierarchically organized, linked through citations, and composed of text, figures, tables, equations, data, and code.",
+      "reasoning": "Both identify shortcomings in existing scholarly information processing, although the source emphasizes exploratory search and field relationships while the target emphasizes models' inability to handle full, structured, linked, multimodal papers. The concrete limitations are related and convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 0,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "reasoning": "Both aim to improve understanding and use of scholarly literature, with the source providing exploratory access to NLP research and the target synthesizing methods for processing scientific documents. Their immediate deliverables differ, but the objectives are substantively convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.79,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

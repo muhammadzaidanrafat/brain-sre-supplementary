@@ -1,0 +1,48 @@
+{
+  "run_id": "cef67b73052a",
+  "system": "old_mysre",
+  "source_doc": "033.pdf",
+  "target_doc": "052.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.73,
+  "edge_token_in": 10193,
+  "edge_token_out": 1884,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Dense X Retrieval: What Retrieval Granularity Should We Use?' sama-sama dilatarbelakangi masalah konteks retrieval yang tidak cukup informatif, redundan, atau mengandung informasi pengganggu sehingga dapat menurunkan kualitas pemanfaatan pengetahuan eksternal oleh model bahasa.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Dense X Retrieval: What Retrieval Granularity Should We Use?' sama-sama bertujuan meningkatkan kualitas konteks yang diberikan kepada model melalui perbaikan proses retrieval: artikel pertama memperkaya memory pool secara dinamis dengan cue memory nonredundan, sedangkan artikel kedua menguji proposition sebagai unit retrieval yang lebih ringkas dan mandiri.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

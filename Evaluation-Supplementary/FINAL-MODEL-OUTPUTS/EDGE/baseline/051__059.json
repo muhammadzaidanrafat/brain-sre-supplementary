@@ -1,0 +1,114 @@
+{
+  "run_id": "6a3a7a0c8020",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "051.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.5317,
+  "edge_token_in": 8465,
+  "edge_token_out": 2715,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns datasets, annotation, and document layout analysis of scientific articles, while the target concerns SME loans and economic growth in Kazakhstan using econometric analysis. They address unrelated research domains with no substantive topical overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms. SMEs are important for employment, innovation, diversification, and resilience, yet restricted access to finance limits investment and expansion.",
+      "reasoning": "The source addresses document image analysis and scientific-article regions, whereas the target addresses financial development, SME finance, and economic growth. There is no substantive conceptual convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics.",
+      "reasoning": "The source surveys document-layout datasets and annotation procedures, while the target uses macroeconomic time-series data and econometric tests. The methods are unrelated and do not provide methodological support or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "target": "Existing research generally supports a positive relationship between SME financing and growth, but evidence is uneven regarding magnitude, direction, persistence, and causality.",
+      "reasoning": "The source gap concerns annotated datasets and document variability, whereas the target gap concerns the credit-growth relationship and econometric evidence for Kazakhstan. The unresolved issues are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons.",
+      "reasoning": "The source objective is to inventory and assess document-layout datasets, while the target objective is to estimate the economic effects of SME loans in Kazakhstan. They have no shared research objective beyond being studies, which is too generic to establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

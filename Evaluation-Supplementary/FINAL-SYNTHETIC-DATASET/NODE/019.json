@@ -1,0 +1,59 @@
+{
+  "doc_id": "019",
+  "source_file": "019.pdf",
+  "generated_at": "2026-10-18T20:53:19.868870+00:00",
+  "node": {
+    "title": "D Convolutional Neural Network with Dimension Reduction and Metric Learning for Crop Yield Prediction Based on Remote Sensing Data",
+    "abstract": "Crop yield prediction is essential for tasks like determining the optimal profile of crops to be planted, allocating government resources, effectively planning and preparing for aid distribution, making decisions about imports, and so on. Crop yield prediction using remote sensing data during the growing season is helpful to farm planning and management, which has received increasing attention. Information mining from multichannel geo-spatiotemporal data brings many benefits to crop yield prediction. However, most of the existing methods have not fully utilized the dimension reduction technology and the spatiotemporal feature of the data. In this paper, a new approach is proposed to predict the yield from multispatial images by using the dimension reduction method and a 3D convolutional neural network. In addition, regions with similar crop yields should have similar features learned by the network. Thus, metric learning and multitask learning are used to learn more discriminative features. We evaluated the proposed method on county-level soybean yield prediction in the United States, and the experimental results show the effectiveness of the proposed method. The proposed method provides new ideas for crop yield estimation and effectively improves the accuracy of crop yield estimation.",
+    "keywords": [
+      "crop yield prediction",
+      "metric learning",
+      "feature constraint",
+      "multitask learning"
+    ],
+    "pillars": {
+      "background": "Crop yield prediction supports crop planning, government resource allocation, aid distribution, and import or export decisions, while food-security concerns increase its importance. Remote sensing offers globally and temporally available data that capture weather, environmental, and crop-growth changes more rapidly than labor-intensive statistical estimation. Yet unavailable yield-related factors, variable input dimensions, complex growth dynamics, and scarce labeled data make remote-sensing-based prediction challenging and require stronger methods.",
+      "methodology": "The study uses multitemporal, multichannel remote-sensing images as input for crop-yield prediction. At each time step, global feature extraction maps multispectral images into histogram-matrix representations, which are stacked into a 3D histogram and processed by a 3D convolutional neural network. Dimension reduction aligns different images to a common feature dimension, while triplet-based metric learning and multitask learning jointly support regression and deep feature embedding.",
+      "gap": "Existing remote-sensing crop-yield methods do not fully address inconsistent input dimensions, temporal crop-growth dynamics, and limited labeled data. Prior approaches often avoid full spatiotemporal data through dimensionality reduction, while simple time-series neural networks may not capture complex growth dynamics. The study therefore identifies need for feature embedding that fixes dimensionality and learning constraints that produce more discriminative yield-related representations.",
+      "objective": "This paper proposes crop-yield prediction method using time-series multispatial images, dimension reduction, and 3D convolutional neural network. It further applies triplet constraint so regions with similar yields learn similar features, and introduces multitask learning to simultaneously perform yield regression and deep feature embedding. Evaluation targets county-level soybean yield prediction in United States.",
+      "futurework": "The proposed method has been validated on soybean yields in major United States producing states, but direct application to other crops and regions may be limited by differing characteristics. Future work should modify model for target crop and regional properties, use more image information, and seek better-performing networks to further improve crop-prediction accuracy."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Crop yield prediction is essential for tasks like determining the optimal profile of crops to plant, allocating government resources, effective planning and preparation of aid distribution, and decision making about imports and exports in more commercialized systems and is becoming more important because of the growing concern about food security under the impact of the Russian-Ukrainian War.",
+        "Therefore, crop yield estimation based on remote sensing data is fast, timely, and has strong application prospects."
+      ],
+      "methodology": [
+        "In this section, we use the multitemporal and multichannel remote sensing data as the input of the network for crop yield prediction.",
+        "Then, we stack the extracted histogram matrix representations into the 3D histogram as the input of the 3D convolutional neural network to learn deep features.",
+        "Thus, in this paper, we not only utilize the 3D convolutional neural network to extract the temporal information of crops but also incorporate the triplet constraint to predict the crop yield, which is more effective."
+      ],
+      "gap": [
+        "The inconsistency of the input data’s dimensions.",
+        "Methods with time series processing capabilities are required.",
+        "Lack of labeled data."
+      ],
+      "objective": [
+        "In this paper, we propose a crop yield prediction method that uses a 3D convolutional neural network with dimension reduction and metric learning.",
+        "We propose a multitask learning method to simultaneously learn regression and deep feature embedding for crop yield prediction."
+      ],
+      "futurework": [
+        "Due to the differences in the characteristics of different crops and regions, it is possibly not entirely applicable and has limitations if directly applying the proposed method to estimate yields of other crops and regions.",
+        "For additional future work, using more information from the images and looking for a network with better performance to further improve the accuracy of the crop prediction are considered."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.885,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

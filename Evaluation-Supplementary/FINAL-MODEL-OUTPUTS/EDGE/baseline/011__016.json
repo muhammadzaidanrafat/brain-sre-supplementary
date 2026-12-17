@@ -1,0 +1,114 @@
+{
+  "run_id": "a769ef2f1d8d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "016.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 40.074,
+  "edge_token_in": 8681,
+  "edge_token_out": 5643,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns instructional media for graphic-design education at a vocational school, whereas the target concerns IoT-based irrigation management for grain maize in agriculture. Their only overlap is the generic use of technology and empirical evaluation, which does not establish substantive domain compatibility.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "target": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran.",
+      "reasoning": "The source addresses technology-supported graphic-design instruction, while the target addresses agricultural water scarcity and irrigation management. The broad mention of digital technology is only a generic bridge and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design.",
+      "target": "Two 3000 m² plots compared intelligent and conventional drip irrigation.",
+      "reasoning": "Both studies compare an intervention with a control or conventional condition, but this is a generic experimental design pattern applied to unrelated educational and agricultural settings. The methodological similarity is insufficient for a baseline edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "target": "The literature review indicated that intelligent scheduling tools can reduce water use and facilitate monitoring and control, but further research was needed across different crops and regions.",
+      "reasoning": "Each paper identifies a context-specific evidence gap, but the gaps concern different subjects, populations, settings, and outcomes. Their shared gap structure is generic rather than a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "target": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency.",
+      "reasoning": "Both objectives evaluate and compare alternatives, but the alternatives, application domains, participants or subjects, and outcomes are unrelated. The shared comparative-evaluation wording is a generic bridge and does not warrant an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors recommend that future studies improve data accuracy and quality by collecting data from a larger population and/or sample.",
+      "target": "Future studies should adjust the timing of drought-stress application to more drought-tolerant stages of maize growth.",
+      "reasoning": "Both are future-study recommendations, but the source proposes larger sampling and the target proposes changing drought-stress timing. They do not address the same limitation or provide complementary guidance beyond the generic fact that both identify future work.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

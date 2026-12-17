@@ -1,0 +1,114 @@
+{
+  "run_id": "2d1b5f0462dc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "030.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.295,
+  "edge_token_in": 8453,
+  "edge_token_out": 4845,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Both papers concern computational information and data systems, but the source focuses on blockchain-enabled organic food traceability and the target focuses on LLM-based knowledge graph construction. Their broad information-management context overlaps, while their application domains and technical problems are substantially different.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties. European organic production emphasizes a no-chemical approach, whereas fair-trade certification concerns working conditions, pricing, and payment. Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "reasoning": "Both backgrounds address organizing and accessing information in computational systems, but they address different problems: blockchain-supported supply-chain traceability versus text-based knowledge graph construction. The overlap is only a broad information-management bridge and does not establish a substantive shared research relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain. Evidence came from interviews, public project documentation, desk research, and case documents. One semistructured interview was conducted per case with business or information-technology participants. The analysis used data triangulation, pattern matching, explanation building, literature-based logic models, and Atlas.ti.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization. An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema. An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "reasoning": "The source uses qualitative case-study research and triangulated evidence to study deployed blockchain projects. The target presents an automated LLM, embedding, schema, and retrieval pipeline for knowledge graph construction. These methodologies are not substantively convergent or comparative; they merely both concern information technology.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation. The literature also offered little detail on technical deployment, while organic traceability faced unresolved problems involving certification fraud, transparency, missing origin-data requirements, confidentiality, and interoperability. The study addresses this empirical and sector-specific gap.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "reasoning": "The source identifies an empirical and sector-specific implementation gap in blockchain food traceability, whereas the target identifies scalability, schema availability, and canonicalization gaps in LLM-based knowledge graph construction. The gaps do not address the same literature, system limitation, or application problem.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations. Specifically, it analyzes four blockchain projects to clarify the challenges in organic supply chains, the drivers for adoption, and the difficulties encountered in current implementations. It also examines how chain discovery and data capture should align with the organic value chain.",
+      "target": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "reasoning": "The source evaluates blockchain adoption and data capture for regulated organic and fair-trade supply chains. The target develops and evaluates an LLM-based framework for schema-independent knowledge graph construction. The objectives are distinct and neither directly supports, compares with, nor extends the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

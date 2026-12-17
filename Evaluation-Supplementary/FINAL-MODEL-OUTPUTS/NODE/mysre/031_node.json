@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2799619",
+  "doc_id": "031",
+  "file_name": "031.pdf",
+  "file_hash": "77a3c42c7be02996ae1dded25e53ab2ce1bc1283bd844a1be08eed861f948724",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497707118,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion",
+      "keywords": [
+        "knowledge graph completion",
+        "cold-start calibration",
+        "active threshold calibration",
+        "manual annotation",
+        "unlabeled tuples"
+      ]
+    },
+    "pillars": {
+      "background": "Knowledge graph completion assigns plausibility scores to candidate entity–relation–entity triples, typically through knowledge graph embedding models. Most completion approaches produce rankings rather than binary classifications and therefore cannot directly determine which triples should populate a knowledge graph. Decision thresholds convert scores into positive and negative predictions, but threshold calibration requires annotated examples, while manual annotation remains costly across knowledge bases containing many relation types.",
+      "methodology": "ACTC comprises three stages: selecting candidate tuples for manual annotation, automatically labeling additional tuples, and estimating per-relation thresholds from manual and automatic labels. Automatic labels are produced by Logistic Regression or Gaussian Process classifiers trained on knowledge graph embedding scores and available annotations. Experiments examine density-based and random selection strategies, several datasets, different knowledge graph embedding models, multiple annotation budgets, and oracle positive and negative triple annotations.",
+      "gap": "Existing knowledge graph completion methods have primarily been evaluated through ranking metrics rather than triple classification, although actual graph population requires calibrated binary decisions. Earlier threshold-estimation methods use annotated triples and assume larger validation sets, while initial knowledge graphs contain only positive samples and cannot support calibration directly. Limited annotation budgets and numerous relation types therefore leave cold-start, per-relation threshold calibration unresolved under realistic constraints.",
+      "objective": "ACTC targets efficient cold-start calibration of knowledge graph completion scoring models when no annotated calibration examples exist initially and only limited tuples can be selected for annotation. The method aims to identify effective per-relation thresholds by actively selecting manual annotation candidates and supplementing scarce annotations with automatically labeled, previously unlabeled tuples. This approach seeks to improve triple classification without increasing the available annotation budget.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "node_parse_latency": 6.68,
+    "time_retrieval": 13.48,
+    "time_llm": 16.12,
+    "time_db": 0.15,
+    "node_extract_latency": 29.6,
+    "total_latency": 40.33,
+    "latency_unit": "seconds",
+    "token_llm_in": 3799,
+    "token_llm_out": 550,
+    "token_embed_in": 309,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 309,
+    "token_in": 4108,
+    "token_out": 550,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_NO_EDGES",
+  "edges_generated": true
+}

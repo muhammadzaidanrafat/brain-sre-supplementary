@@ -1,0 +1,41 @@
+{
+  "run_id": "2e4ad8fbe38b",
+  "system": "baseline",
+  "doc_id": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Correcting inconsistencies in knowledge graphs with correlated knowledge",
+      "keywords": [
+        "Knowledge graph quality",
+        "Inconsistency correction",
+        "Candidate generation",
+        "Link prediction"
+      ]
+    },
+    "pillars": {
+      "background": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "methodology": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "gap": "Earlier approaches often address only particular error types, rely on lexical matching, simple graph metrics, inaccessible disambiguation resources, logical constraints, or statistical distributions, and therefore may miss contextual semantics or fail when such evidence is weak or unavailable. The authors identify the absence of a general correction method that can handle entity-, relation-, and type-related inconsistencies simultaneously.",
+      "objective": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 1377,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1291,
+    "node_chunk_latency": 0.01,
+    "node_extract_latency": 15.8607,
+    "ocr_latency": 0.0,
+    "total_latency": 15.9997,
+    "token_in": 28961,
+    "token_out": 6183,
+    "error": null
+  },
+  "error": null
+}

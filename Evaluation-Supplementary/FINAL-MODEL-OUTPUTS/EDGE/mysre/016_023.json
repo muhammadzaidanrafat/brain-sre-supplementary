@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "016_023",
+  "edge_ref_id": "016__023",
+  "pair_doc": "016.pdf -> 023.pdf",
+  "source_doc": "016.pdf",
+  "target_doc": "023.pdf",
+  "resolved_source_doc_id": "016",
+  "resolved_target_doc_id": "023",
+  "source_node_id": "#14:2754585",
+  "target_node_id": "#14:2766867",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.7372,
+  "latency_unit": "seconds",
+  "token_in": 3076,
+  "token_out": 739,
+  "edge_token_in": 3076,
+  "edge_token_out": 739,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Environmental sensing and responsive scheduling address water waste while protecting crops. Source links real-time data to crop-water estimates and automated scheduling; Target links schedule failures to overlooked moisture, climate, growth, and noise. Boundary: Source concerns broad IoT precision irrigation, Target greenhouse adaptive control.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.6691419000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38947",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Context-specific empirical testing resolves weak evidence for irrigation-system performance. Source identifies missing performance evidence across crops and regions; Target identifies scarce realistic, full-cycle greenhouse experiments. Boundary: Source deficiency spans crop and geographic transfer, Target deficiency concerns closed-loop greenhouse validation.",
+      "relation_type": "comparison",
+      "confidence": 0.93,
+      "score": 0.57450354,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30779",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.93
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Water-saving control succeeds only when crop performance remains protected. Source seeks lower maize irrigation with stable or increased yield; Target minimizes water while maintaining plant health through soil-moisture regulation. Boundary: Source measures field-corn yield, Target regulates greenhouse moisture and plant health.",
+      "relation_type": "comparison",
+      "confidence": 0.95,
+      "score": 0.5318914699999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38942",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.95
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

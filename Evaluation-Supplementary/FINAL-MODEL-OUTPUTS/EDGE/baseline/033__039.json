@@ -1,0 +1,114 @@
+{
+  "run_id": "2b39f773aa0d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.1201,
+  "edge_token_in": 8069,
+  "edge_token_out": 5322,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works concern information retrieval with language-model-based systems, including relevance selection and ranking, although the source develops a RAG memory method and the target presents a scientific-literature retrieval benchmark.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs.",
+      "target": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed. The task is difficult because questions may require domain expertise, semantic interpretation, and reasoning across lengthy articles.",
+      "reasoning": "The narratives share only a broad retrieval-and-relevance context. The source discusses general RAG limitations, while the target discusses the specific demands of scientific literature search; the overlap is a generic bridge rather than a substantive cross-paper relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "target": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "reasoning": "Both works explicitly involve retrieval ranking, including reranking. The source proposes a dynamic filtering, truncation, and multi-output memory mechanism, whereas the target evaluates retrieval baselines and LLM-based reranking in a benchmark. This is a substantive methodological comparison, not merely a shared topic label.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output.",
+      "target": "Earlier citation-recommendation benchmarks commonly use the text surrounding an inline citation as the query and the cited paper as the target. Such mentions can be noisy, overly broad, or highly context-dependent, and therefore do not necessarily represent realistic literature-search needs.",
+      "reasoning": "Both identify weaknesses in existing retrieval-related approaches, but the source concerns memory-pool construction, selector cost, and output multiplicity, while the target concerns the realism and quality of benchmark queries. The shared critique of prior work is too general to establish a direct pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "target": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "reasoning": "The works have different primary objectives: the source introduces a RAG memory and generation framework, while the target introduces a literature-search benchmark. Both concern retrieval, but that high-level commonality does not create a direct objective relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

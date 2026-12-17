@@ -1,0 +1,114 @@
+{
+  "run_id": "2e3b5664aca6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.516,
+  "edge_token_in": 8504,
+  "edge_token_out": 4377,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns gamification-based e-learning and university students' learning interest, whereas the target concerns deep-learning image segmentation for crop–weed discrimination in precision agriculture. They do not share a substantive research domain, problem, dataset, or application.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0. It presents gamification as an information-and-communication-technology-based learning approach intended to increase student engagement, motivation, participation, problem-solving, and critical-thinking skills, with Quizizz identified as a commonly used online platform.",
+      "target": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "reasoning": "The source addresses higher-education learning and gamification, while the target addresses agricultural weed mapping and UAS imagery. The shared presence of technology is only generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students. Data were collected through Google Forms containing open questions. Fifteen questionnaire statements were assessed using a four-point Likert scale, and responses were summarized through arithmetic means and interval-based categories.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "reasoning": "Both are empirical studies and report evaluation procedures, but the source uses student questionnaires to study learning interest and the target compares computer-vision segmentation models on agricultural imagery. This generic methodological similarity is insufficient for a cross-document edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although the article reports positive effects of gamification-based e-learning on students' learning interest, it identifies a limitation in the limited number of respondents from the Department of Informatics and Computer Engineering. This restricted respondent coverage represents a gap in the breadth of evidence and limits how broadly the findings can be interpreted beyond the participating student group.",
+      "target": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "reasoning": "The source's gap concerns respondent coverage and generalizability of an educational survey, whereas the target's gaps concern crop–weed separation, image-processing efficiency, and labeled remote-sensing data. The gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest. The researchers specifically investigated the application's effectiveness, implementation, ability to make learning less monotonous, effects on student focus and enthusiasm, and usefulness in learning among students in the Department of Informatics and Computer Engineering.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "reasoning": "The objectives concern different entities, tasks, evidence, and applications: Quizizz and student interest in higher education versus deep-learning segmentation for precision agriculture. No convergence or meaningful comparison is present.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article indicates that continued assistance and guidance in using gamification for education should be provided in the future. Such support is intended to prepare future generations for learning processes that can adapt to advances in information and communication technology. The stated direction also implies the need to align gamification implementation with learners' educational needs and changing technological conditions.",
+      "target": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text.",
+      "reasoning": "The source proposes educational support and adaptation of gamification, while the target proposes multispectral imagery to improve agricultural image segmentation. Their future-work directions are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

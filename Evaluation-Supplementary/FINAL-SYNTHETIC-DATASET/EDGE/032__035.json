@@ -1,0 +1,65 @@
+{
+  "edge_ref_id": "032__035",
+  "pair_doc": "032.pdf -> 035.pdf",
+  "source_doc": "032.pdf",
+  "target_doc": "035.pdf",
+  "source_doc_id": "032",
+  "target_doc_id": "035",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "The connection is a shared problem or need motivating the research, expressed as a comparable research pattern. Source (032.pdf) states that Because inconsistent knowledge reduces graph credibility and usability, quality improvement requires progression from inconsistency detection and assessment toward; Target (035.pdf) states that Yet prompted models struggle with general real-world text because valid triplet generation requires including the knowledge-graph schema in the prompt, while larger. The shared background pattern is supported by both excerpts, while the papers retain different applications, settings, or specific outcomes."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "The connection is a comparable research or evaluation design, expressed as a comparable research pattern. Source (032.pdf) states that Candidate entities, relations, or types are obtained through semantic subnetworks or relation-similarity measurements, expanded with correlated graph context, ranked; Target (035.pdf) states that We then finetune the embedding model to distinguish between the correct relation associated with a given text and other non-relevant relations using the InfoNCE loss.. The shared methodology pattern is supported by both excerpts, while the papers retain different applications, settings, or specific outcomes."
+    },
+    "gap": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "Source states: Earlier correction methods address only specific error types, such as subject or object replacement, relation correction, or entity substitution, and may fail to capture contextual semantics or handle assertions that violate no explicit constraints. Target states: Prior large-language-model methods require the knowledge-graph schema in their prompts, making larger and more complex schemas difficult to scale because they can exceed context-window limits. These statements do not establish a concrete bilateral gap relationship under the supplied pillar definition."
+    },
+    "objective": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "Source states: The study proposes a general framework for correcting major inconsistent-triple types, covering entity-related, relation-related, and type-related inconsistency. Target states: The study aims to construct knowledge graphs from input text by extracting relational triplets in canonical form, thereby minimizing ambiguity and redundancy. These statements do not establish a concrete bilateral objective relationship under the supplied pillar definition."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "The supplied futurework content is empty or unusable on at least one side, so bilateral support cannot be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Because inconsistent knowledge reduces graph credibility and usability, quality improvement requires progression from inconsistency detection and assessment toward correction rather than direct elimination of detected triples."
+      ],
+      "target_snippets": [
+        "Yet prompted models struggle with general real-world text because valid triplet generation requires including the knowledge-graph schema in the prompt, while larger schemas can exceed the model context window."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "Candidate entities, relations, or types are obtained through semantic subnetworks or relation-similarity measurements, expanded with correlated graph context, ranked through semantic-embedding-based prediction, and filtered against cardinality and range constraints."
+      ],
+      "target_snippets": [
+        "We then finetune the embedding model to distinguish between the correct relation associated with a given text and other non-relevant relations using the InfoNCE loss."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "1fdc7dd3b157",
+  "system": "old_mysre",
+  "doc_id": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Retrieval-augmented generation in multilingual settings",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "RAG berkembang sebagai pendekatan untuk menggabungkan pengetahuan eksternal yang mutakhir atau spesifik domain ke dalam LLM dan meningkatkan faktualitas jawaban. Namun, sebagian besar penelitian sebelumnya menggunakan bahasa Inggris baik untuk kueri maupun datastore. Kondisi ini membatasi akses penutur bahasa non-Inggris terhadap kemajuan RAG dan berpotensi mengabaikan informasi lokal atau budaya yang hanya tersedia dalam bahasa tertentu. mRAG memerlukan retriever yang mampu memetakan kueri ke dokumen dalam bahasa yang sama maupun berbeda, generator yang mampu memahami dokumen multibahasa dan menghasilkan jawaban fasih dalam bahasa pengguna, serta metrik evaluasi yang mampu menangani variasi lintas bahasa, termasuk transliterasi nama entitas. Walaupun komponen multibahasa telah tersedia, kinerja keseluruhan pipeline mRAG belum dievaluasi secara sistematis.",
+      "methodology": "Penelitian menggunakan pendekatan eksperimental dan studi ablasi dalam skenario zero-shot tanpa pelatihan khusus tugas. Pipeline terdiri atas tahap retrieval, reranking, dan generation. BGE-m3 digunakan sebagai retriever dan reranker multibahasa, dengan NLLB-600M sebagai pembanding untuk penerjemahan kueri. Dokumen diambil dari Wikipedia berbahasa Inggris, bahasa pengguna, gabungan beberapa Wikipedia, atau seluruh datastore multibahasa. Dokumen Wikipedia dipotong menjadi passage berukuran 100 kata atau 100 karakter untuk bahasa tanpa pemisah spasi; 50 passage diambil dan lima terbaik dipilih oleh reranker untuk dimasukkan ke konteks LLM. Generator yang dibandingkan adalah LLaMA-2-7B-chat, SOLAR-10.7B, Mixtral-8x7B, dan Command-R-35B, dengan greedy decoding, maksimum 128 token baru, dan kuantisasi int4. Evaluasi dilakukan pada MKQA, XOR-TyDi QA, dan TyDi QA menggunakan character 3-gram recall untuk mengakomodasi variasi transliterasi serta correct language rate untuk mengukur kesesuaian bahasa jawaban. Penulis juga membandingkan berbagai prompt, melakukan analisis retrieval dan generator, serta memeriksa secara manual 50 prediksi dalam bahasa Rusia, Mandarin, dan Prancis.",
+      "gap": "Gap utama penelitian adalah dominannya studi RAG berbahasa Inggris dan belum tersedianya evaluasi menyeluruh terhadap pipeline mRAG zero-shot. Penelitian ini masih terbatas pada open-domain question answering, Wikipedia, satu keluarga retriever dan reranker utama, serta sejumlah bahasa dan model tertentu. Kinerja generasi merupakan bagian terlemah, khususnya ketika konteks dan prompt menggunakan bahasa berbeda. Sistem masih dapat menghasilkan code-switching, jawaban kurang fasih, salah membaca dokumen, atau jawaban yang tidak relevan. Retrieval lintas bahasa juga masih memiliki kesenjangan dibandingkan retrieval dalam bahasa Inggris. Evaluasi berbasis pencocokan leksikal dapat dipengaruhi perbedaan transliterasi, sedangkan data evaluasi mengandung pertanyaan ambigu, label tidak lengkap atau salah, kesalahan ketik, dan label berbahasa Inggris. Komponen reformulasi kueri serta penyaringan konteks juga belum termasuk dalam cakupan penelitian.",
+      "objective": "Penelitian ini bertujuan membangun pipeline baseline mRAG yang tersedia secara publik dan dapat digunakan dalam penelitian zero-shot di masa depan, serta melakukan studi awal mengenai RAG multibahasa untuk open-domain question answering. Secara khusus, penelitian ini mengevaluasi apakah RAG memberikan peningkatan kinerja yang serupa pada bahasa non-Inggris, mengidentifikasi komponen dan penyesuaian yang diperlukan untuk mRAG yang efektif, serta menemukan keterbatasan utama komponen yang dapat ditangani dalam penelitian berikutnya.",
+      "futurework": "Penelitian lanjutan perlu mengembangkan LLM multibahasa yang lebih kuat dan strategi decoding yang mampu mengurangi ketergantungan pada bahasa prompt, code-switching, serta kesalahan pada nama entitas. Contoh multibahasa atau campuran bahasa dapat ditambahkan dalam instruction tuning. Evaluasi berbasis LLM juga perlu dikaji karena berpotensi menangkap kesamaan semantik lebih baik daripada pencocokan leksikal. Selain itu, diperlukan penelitian retrieval multibahasa lintas domain karena retriever saat ini banyak dilatih pada data berbasis Wikipedia. Studi berikutnya sebaiknya mencakup tugas dan domain selain open question answering dan Wikipedia, serta memasukkan komponen reformulasi kueri dan pemrosesan pascaretrieval, seperti penyaringan passage yang tidak relevan."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "time_retrieval": 0.0,
+    "time_llm": 34.4,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 34.4,
+    "token_in": 35981,
+    "token_out": 5391,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

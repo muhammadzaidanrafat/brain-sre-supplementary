@@ -1,0 +1,114 @@
+{
+  "run_id": "431e526c6795",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.7091,
+  "edge_token_in": 8216,
+  "edge_token_out": 2997,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern NLP retrieval and representation-based ranking, although the source addresses mining parallel sentences for machine translation and the target addresses exploratory scientific-literature search.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "reasoning": "The backgrounds address different application problems and user needs: parallel-data quality for machine translation versus exploratory access to scientific literature. Their shared NLP context is too broad to establish a substantive relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions.",
+      "target": "Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results.",
+      "reasoning": "Both methods involve retrieval and ranking, but they solve different tasks with different evidence and scoring mechanisms: neighborhood-relative sentence-pair scoring for bitext mining versus hybrid document retrieval and reranking for literature search. This is only a generic methodological bridge, not a substantive source-to-target relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores.",
+      "target": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration.",
+      "reasoning": "The identified gaps concern distinct failures: unreliable absolute similarity for parallel alignment versus insufficient exploratory, NLP-specific literature-search functionality. Neither gap directly addresses or supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "The objectives target different outputs and settings: mining parallel corpora for machine translation versus enabling exploratory search and understanding of NLP research. A shared use of semantic retrieval does not create a substantive objective relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

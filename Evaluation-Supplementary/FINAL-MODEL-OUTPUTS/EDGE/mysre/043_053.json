@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "043_053",
+  "edge_ref_id": "043__053",
+  "pair_doc": "043.pdf -> 053.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "053.pdf",
+  "resolved_source_doc_id": "043",
+  "resolved_target_doc_id": "053",
+  "source_node_id": "#14:2830339",
+  "target_node_id": "#14:2852866",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.17841,
+  "latency_unit": "seconds",
+  "token_in": 3148,
+  "token_out": 806,
+  "edge_token_in": 3148,
+  "edge_token_out": 806,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Retrieval becomes difficult when standard evidence granularity or supervision does not fit deployment needs. Source identifies unavailable judged datasets as obstacle to zero-shot dense retrieval; Target requires granular accuracy and technical alignment for sub-document concepts. Boundary differs: supervision availability versus resolution-sensitive evaluation in specialized domains.",
+      "relation_type": "comparison",
+      "confidence": 0.84,
+      "score": 0.52524865,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38976",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.84
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Conventional retrieval machinery fails when its required signal or evaluation unit misses relevant evidence. Source says shared-space embedding learning becomes intractable without relevance judgments; Target says document-level metrics inadequately represent sub-document retrieval. Boundary differs: model learning without labels versus metric adequacy for specialized granular retrieval.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.5576002600000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32793",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Model-generated intermediates support retrieval improvement without relying solely on conventional relevance pipelines. Source delegates relevance-pattern generation to instruction-following model and similarity estimation to unsupervised encoder; Target combines reasoning-model-driven synthesis with token-level measurement to optimize retrieval and chunking. Boundary differs: zero-shot corpus retrieval versus domain-specific RAG chunking and evaluation.",
+      "relation_type": "convergent",
+      "confidence": 0.91,
+      "score": 0.5528995999999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38964",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.91
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

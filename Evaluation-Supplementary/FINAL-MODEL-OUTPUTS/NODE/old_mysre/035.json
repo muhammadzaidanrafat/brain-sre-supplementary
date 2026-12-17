@@ -1,0 +1,33 @@
+{
+  "run_id": "a8517a4ac9e0",
+  "system": "old_mysre",
+  "doc_id": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Konstruksi knowledge graph merupakan tugas penting untuk merepresentasikan pengetahuan secara terstruktur dan mendukung penjawaban pertanyaan, pengambilan keputusan, serta rekomendasi. Namun, konstruksi KG sulit karena memerlukan pemahaman sintaksis dan semantik untuk menghasilkan triplet yang konsisten dan bermakna, sehingga sering bergantung pada tenaga manusia. Metode berbasis LLM telah meningkatkan otomatisasi, tetapi metode sebelumnya biasanya memasukkan seluruh skema KG ke dalam prompt agar triplet yang dihasilkan valid. Skema besar seperti yang diperlukan oleh teks umum atau Wikipedia dapat melampaui jendela konteks LLM atau diabaikan oleh model. Dalam banyak kasus, skema target juga belum tersedia. Kondisi tersebut memotivasi pengembangan EDC yang dapat bekerja dengan skema besar maupun membangun skemanya sendiri.",
+      "methodology": "Metodologi penelitian menggunakan kerangka tiga fase Extract-Define-Canonicalize (EDC). Pertama, LLM melakukan Open Information Extraction untuk menghasilkan triplet [Subjek, Relasi, Objek] tanpa skema tetap. Kedua, LLM menghasilkan definisi bahasa alami untuk setiap relasi yang terinduksi. Ketiga, definisi tersebut diubah menjadi embedding menggunakan sentence transformer dan dibandingkan dengan komponen skema melalui pencarian kesamaan vektor. LLM kemudian memvalidasi apakah transformasi relasi layak dilakukan. Pada skenario Target Alignment, triplet diselaraskan dengan skema yang tersedia; pada Self Canonicalization, skema kanonis dibangun secara bertahap. Penelitian juga menguji EDC+R, yaitu iterasi penyempurnaan dengan Schema Retriever. Evaluasi dilakukan pada WebNLG, REBEL, dan Wiki-NRE menggunakan metrik F1, Precision, Recall, serta evaluasi manual terhadap presisi, jumlah tipe relasi, dan redundansi. Model yang diuji meliputi GPT-4, GPT-3.5-turbo, dan Mistral-7b.",
+      "gap": "Penelitian memiliki beberapa keterbatasan. EDC berfokus pada kanonisasi skema dan belum menyediakan mekanisme deduplikasi entitas secara menyeluruh. Schema Retriever masih dapat ditingkatkan melalui data pelatihan yang lebih beragam dan berkualitas. Eksperimen model hanya membandingkan beberapa LLM pada tahap Open Information Extraction, sedangkan komponen lain terutama menggunakan GPT-3.5-turbo, sehingga kemampuan model kecil dan sumber terbuka belum dievaluasi secara memadai. Kerangka kerja ini juga mahal karena memerlukan banyak panggilan LLM; biaya yang dilaporkan sekitar 0,009 dolar AS per contoh ketika GPT-3.5-turbo digunakan untuk seluruh komponen. Selain itu, evaluasi pada REBEL dan Wiki-NRE dapat menjadi terlalu pesimistis karena anotasi rujukannya tidak selalu lengkap atau memuat informasi yang tidak tersurat dalam teks. Penggunaan LLM juga tetap menghadapi risiko halusinasi dan masalah privasi.",
+      "objective": "Tujuan penelitian adalah mengembangkan kerangka kerja otomatis dan fleksibel untuk konstruksi knowledge graph dari teks menggunakan LLM, khususnya dengan mengatasi ketergantungan pada skema yang telah ditentukan dan keterbatasan ukuran konteks. Penelitian ini juga bertujuan menghasilkan triplet yang berkualitas, konsisten, ringkas, dan minim redundansi melalui ekstraksi informasi terbuka, definisi skema, serta kanonisasi pascaproses. Selain itu, penelitian mengevaluasi apakah Schema Retriever dapat meningkatkan relevansi dan kinerja ekstraksi.",
+      "futurework": "Penelitian lanjutan diarahkan pada pengembangan mekanisme deduplikasi entitas, misalnya melalui resolusi koreferensi, agar redundansi KG tidak hanya dikurangi pada tingkat relasi tetapi juga pada tingkat entitas. Schema Retriever perlu dilatih menggunakan data yang lebih beragam dan berkualitas tinggi. Penelitian berikutnya juga disarankan menguji model sumber terbuka yang lebih kecil pada seluruh komponen EDC, bukan hanya pada tahap ekstraksi, serta mengganti sebagian panggilan LLM dengan model kecil yang telah disesuaikan untuk menurunkan biaya. Penulis juga berencana menerapkan EDC pada embodied AI dan robotika, dengan KG sebagai sumber memori bagi model vision-language untuk merepresentasikan manusia, tujuan, tugas, dan lingkungan."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "time_retrieval": 0.0,
+    "time_llm": 11.69,
+    "time_db": 0.0,
+    "node_parse_latency": 0.06,
+    "node_extract_latency": 11.69,
+    "token_in": 44624,
+    "token_out": 5076,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

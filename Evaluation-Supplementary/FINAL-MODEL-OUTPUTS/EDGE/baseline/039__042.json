@@ -1,0 +1,114 @@
+{
+  "run_id": "1da11dd499cc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "039.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.8608,
+  "edge_token_in": 8252,
+  "edge_token_out": 3672,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address scientific-literature search and retrieval in NLP/ML research contexts. The source contributes a benchmark for realistic research-question retrieval, while the target contributes an exploratory NLP literature-search system; the domains and central information-retrieval problem are directly compatible.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search requires systems to identify papers relevant to questions such as locating research on evaluating consistency in generated summaries, collecting related work, or checking whether a method has been proposed.",
+      "target": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding.",
+      "reasoning": "Both backgrounds motivate systems that help users find and understand relevant scientific literature beyond simple keyword lookup. The source emphasizes realistic, semantically demanding research questions, while the target emphasizes exploratory search for users learning an unfamiliar field. These are substantively related views of scientific-literature search, not merely a generic shared topic.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "target": "Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "reasoning": "Both methodologies use conventional lexical retrieval, dense representations, reranking, and LLM-based retrieval-related components, but they apply them to different artifacts and purposes: a benchmark evaluation versus an operational knowledge-graph search system. The relationship is best characterized as a methodological comparison rather than convergence on the same method.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "target": "The authors identify a need for an integrated system that helps unfamiliar users understand hierarchical relations, discover survey papers, search semantically, and ask grounded questions about concepts and individual publications.",
+      "reasoning": "Both gaps identify shortcomings in existing literature-search approaches and call for more capable, semantically grounded support. The source focuses on realistic evaluation data for research-question retrieval, whereas the target focuses on exploratory, integrated user support; the needs are complementary and substantively convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions about recent machine-learning and natural-language-processing papers, each paired with one or more target papers.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "Both objectives directly target improved retrieval or exploration of scientific research literature in overlapping ML/NLP settings. They differ in output—a benchmark and an end-user system—but are convergent in advancing literature-search capabilities and evaluation for NLP-related research.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

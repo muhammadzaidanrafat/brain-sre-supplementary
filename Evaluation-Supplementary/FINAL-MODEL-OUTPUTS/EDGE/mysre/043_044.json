@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "043_044",
+  "edge_ref_id": "043__044",
+  "pair_doc": "043.pdf -> 044.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "044.pdf",
+  "resolved_source_doc_id": "043",
+  "resolved_target_doc_id": "044",
+  "source_node_id": "#14:2830339",
+  "target_node_id": "#14:2867212",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.01292,
+  "latency_unit": "seconds",
+  "token_in": 3167,
+  "token_out": 840,
+  "edge_token_in": 3167,
+  "edge_token_out": 840,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Retrieval supplies evidence for factual knowledge-intensive responses. Source places dense retrieval in question answering and fact verification; Target uses retrieval-augmented generation for open-domain question answering and fact-checking. Source concerns dense retrieval without relevance supervision, whereas Target concerns multilingual RAG with language-specific retrieval, generation, and evaluation needs.",
+      "relation_type": "convergent",
+      "confidence": 0.9,
+      "score": 0.5919630499999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38990",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.9
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Dependence on supervised task data obstructs understanding or construction of zero-shot retrieval systems. Source identifies scarce judged collections and intractable embedding learning without relevance judgments; Target identifies task-specific training and insufficient understanding of zero-shot mRAG from off-the-shelf components. Source addresses embedding-space training, whereas Target addresses complete multilingual RAG pipeline evidence.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.59782696,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32810",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader retrieval settings test whether findings persist beyond narrow initial conditions. Source proposes multi-hop retrieval, multi-hop question answering, and conversational search; Target proposes retrieval beyond Wikipedia-based training plus other tasks and domains. Source names interaction and reasoning settings, whereas Target sets corpus, task, and domain boundaries in multilingual RAG.",
+      "relation_type": "comparison",
+      "confidence": 0.86,
+      "score": 0.5352521,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10286",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.86
+    }
+  }
+}

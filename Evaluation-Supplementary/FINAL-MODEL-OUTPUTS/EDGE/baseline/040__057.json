@@ -1,0 +1,114 @@
+{
+  "run_id": "bb7b597391a6",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "040.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.7636,
+  "edge_token_in": 8291,
+  "edge_token_out": 3876,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns margin-based multilingual sentence-embedding methods for mining parallel corpora to support machine translation, whereas the target concerns enterprise AI adoption patterns, barriers, and policy in EU countries using statistical clustering. They do not address a shared research problem or substantive domain.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity, yet adoption across EU enterprises remains uneven. The study identifies expertise shortages, high costs, infrastructure needs, regulatory uncertainty, data-protection risks, and workforce effects as central challenges. It also notes a persistent gap between leading and lagging EU countries and growing dependence on externally developed AI solutions.",
+      "reasoning": "The source background is about machine-translation data and parallel-corpus mining, while the target background is about enterprise AI adoption and EU-level disparities and barriers. The shared appearance of artificial-intelligence-related technology is too generic to establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "target": "The analysis uses Eurostat's annual EU survey on ICT usage and e-commerce in enterprises, examining AI adoption across EU countries during 2021–2024. From 611 collected variables, 136 directly related to AI adoption were selected and processed by year, with missing variables and incomplete country records removed. Principal component analysis was combined with K-means clustering, while the paper's four stated validation metrics supported the robust choice of cluster number.",
+      "reasoning": "The source uses neural multilingual embedding training and neighborhood-relative similarity scoring for sentence-pair retrieval. The target uses Eurostat survey data, variable selection, PCA, and K-means clustering for country-level adoption analysis. The methods are distinct and provide no meaningful methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "target": "Prior research often relied on single-country cases, qualitative policy reviews, cross-sectional regressions, or data ending before the post-2022 expansion of generative AI. Such approaches did not adequately measure adoption progress, latent country-level structures, barriers, bias-checking practices, or differences between EU members. This article addresses these limitations through a quantitative, enterprise-level, multi-country analysis using updated Eurostat data for 2021–2024.",
+      "reasoning": "The source identifies failures in sentence-pair similarity thresholds and retrieval ranking; the target identifies limitations in prior measurement and policy research on EU enterprise AI adoption. These are unrelated gaps, not complementary or comparative treatments of the same issue.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024. Its stated objectives are to characterize adoption models and regional disparities; identify country clusters with similar patterns; track changes in technology use, purposes, and adoption rates; determine the main barriers and their dynamics; and formulate differentiated policies that can make adoption more efficient and equitable across the EU.",
+      "reasoning": "The source objective is an embedding-based algorithm and evaluation for parallel-corpus mining and machine translation. The target objective is descriptive and policy-oriented analysis of AI adoption across EU countries. They have no shared objective or evidence of convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

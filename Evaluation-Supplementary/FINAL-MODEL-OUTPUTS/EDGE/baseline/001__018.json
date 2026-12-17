@@ -1,0 +1,114 @@
+{
+  "run_id": "0387e490751c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "018.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.4801,
+  "edge_token_in": 8573,
+  "edge_token_out": 4284,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies flipped-classroom gamification and self-regulated learning in visual-programming education, whereas the target develops a convolutional-neural-network system for plant-disease diagnosis. Their research domains, problems, interventions, outcomes, and application contexts do not meaningfully overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience. It presents traditional gamification—using game elements such as points, badges, challenges, and rules—as a possible way to increase engagement and motivation. Flipped classroom preparation is linked to students' self-regulated learning skills and academic success.",
+      "target": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "reasoning": "The source addresses learner engagement and self-regulated learning in visual-programming education; the target addresses agricultural disease detection from leaf images. These are unrelated substantive backgrounds, and any shared emphasis on difficulty or improvement is only generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming. The experimental class (46 students) used a flipped classroom with traditional gamification, whereas the control class (46 students) used a flipped classroom without gamification. Self-regulated learning was measured through a questionnaire; 57 items were valid, reliability was 0.902. Data were checked for normality and homogeneity and analyzed with an independent t-test in SPSS 25.",
+      "target": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "reasoning": "The source uses a quasi-experiment, questionnaire, and t-test to compare classroom groups; the target uses image preprocessing, CNN architecture, transfer learning, loss design, and cross-validation for image classification. The methodologies have no substantive methodological convergence beyond generic empirical evaluation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited. Existing findings on student performance were also mixed, and flipped learning did not consistently outperform conventional instruction. The study therefore addressed the underexamined use of traditional, in-class gamification within a flipped visual-programming course, focusing specifically on self-regulated learning.",
+      "target": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "reasoning": "The source gap concerns missing evidence about gamification in flipped higher-education instruction and self-regulated learning. The target gap concerns computer-vision disease-recognition limitations. The unresolved problems are distinct and do not support a shared research gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification. The researchers also examined students' responses to the gamified flipped-classroom experience. The intervention was intended to support motivation and engagement during visual-programming learning, while testing the reported need for self-regulated learning in successful flipped-classroom participation.",
+      "target": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "reasoning": "The source objective evaluates a pedagogical intervention and its effect on self-regulated learning; the target objective designs a plant-disease image-classification model. Their objectives are unrelated, with no meaningful convergent or comparative relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

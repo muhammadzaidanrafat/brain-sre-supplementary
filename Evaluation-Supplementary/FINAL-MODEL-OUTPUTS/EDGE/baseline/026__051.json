@@ -1,0 +1,114 @@
+{
+  "run_id": "4dd8ab417ee8",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.2312,
+  "edge_token_in": 8444,
+  "edge_token_out": 4470,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain-based traceability and food safety in agricultural supply chains, whereas the target concerns datasets, annotations, and layout analysis of scientific articles. They do not share a substantive research domain or problem setting.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability. The paper frames blockchain as a means to improve farm-to-fork safety, quality certification, transparency, and real-time product visibility. It focuses on agricultural products in India, where food-safety failures and fragmented, non-transparent networks create risks for consumers, producers, retailers, and other supply-chain stakeholders.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables. Scientific papers are widely used as benchmarks because they are comparatively accessible and possess rich semantic structure. However, copyright, privacy, annotation cost, and limited variability complicate the creation of public, robust datasets.",
+      "reasoning": "The backgrounds address different domains, objects, and risks: agricultural food-supply traceability versus scientific-article document layout analysis. Any shared notions of visibility or information are generic and do not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants. Clients hash and encrypt event data, upload records to IPFS, and develop and sign transactions. The design defines roles for producers, suppliers, retailers, shippers, and customers; employs Istanbul Byzantine Fault Tolerance for consensus; and evaluates performance through hardware, block timing, network latency, bandwidth, throughput, and convergence time.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated. It also reviews representative state-of-the-art methods.",
+      "reasoning": "The source methodology is a blockchain transaction and supply-chain system design, while the target methodology is a survey and taxonomy of document-layout datasets and annotation workflows. Their methodological overlap is only the generic use of data and evaluation, which is insufficient.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data. Prior literature largely addresses theoretical blockchain applications or more complicated implementations, leaving a need for a less complex, practical framework that supports real-time monitoring, accessible verification, and coordinated traceability across agricultural supply-chain participants.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections. Manual annotation is expensive and time-consuming, whereas automatic annotation depends on accompanying structured sources and can introduce errors requiring human checks. Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "Both pillars identify limitations involving data or process quality, but the source concerns operational traceability in food supply chains and the target concerns annotated document-layout datasets. The similarity is a generic problem statement rather than convergent domain-specific evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry. Specifically, the study designs and implements a blockchain-centered traceability system, introduces Ethereum-based smart contracts for agricultural supply chains, identifies the roles of major contributors, and analyzes system performance under variations in hardware, block timing, network latency, and bandwidth.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity. It specifically seeks to investigate annotation procedures and the challenges of producing large, qualitative datasets; help researchers identify suitable benchmarks for developing and testing algorithms; and trace how document collections have changed while framing questions for continued DIAR research.",
+      "reasoning": "The objectives pursue unrelated outcomes: transparent monitoring of agricultural products versus guidance and benchmark selection for scientific-article layout analysis. General goals such as improving research or system quality do not create a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

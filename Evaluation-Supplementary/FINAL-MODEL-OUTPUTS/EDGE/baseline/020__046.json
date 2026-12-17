@@ -1,0 +1,114 @@
+{
+  "run_id": "27fa8c956758",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.0505,
+  "edge_token_in": 8453,
+  "edge_token_out": 4020,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor estimation of corn leaf nitrogen, whereas the target concerns LLM-guided scientific-paper retrieval and semantic ranking. Both are computational research studies, but their application domains, research questions, and technical objects are unrelated; the broad use of machine learning is only generic overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses crop nitrogen monitoring and agricultural sensing, while the target addresses scientific literature retrieval. Any overlap is limited to the generic fact that both motivate computational methods for improving a scientific task, which is not a substantive background relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses UAV RGB and multispectral imagery, vegetation coverage, vegetation indices, random forest, random frog, and partial least squares regression. The target uses topic classification, LLM topic and key-phrase extraction, a semantic index, cosine matching, and base-retriever scores. These are distinct methods and objects; machine-learning-based processing is only generic overlap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies insufficient study of multisensor UAV fusion for corn leaf-nitrogen estimation and soil-noise reduction. The target identifies limitations of holistic dense representations, ungrounded LLM methods, hallucination, and costly annotation in scientific retrieval. The gaps are domain-specific and do not establish comparison or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to evaluate coverage-adjusted spectral indices for corn leaf-nitrogen estimation using multisensor UAV data. The target aims to improve scientific-paper ranking with corpus-grounded topic and key-phrase representations. Both seek improved computational performance, but this is a generic research objective rather than a substantive shared objective or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

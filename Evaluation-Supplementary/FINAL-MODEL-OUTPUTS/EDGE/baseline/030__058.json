@@ -1,0 +1,114 @@
+{
+  "run_id": "b1578e4b0b90",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "030.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 42.8241,
+  "edge_token_in": 8801,
+  "edge_token_out": 6741,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Both papers concern digital technologies and their effects, but the source focuses on blockchain-enabled organic food traceability and the target focuses on FinTech, AI/ML, and macro-level digital-economy measurement. The broad technology overlap is insufficient to establish direct domain compatibility.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties. European organic production emphasizes a no-chemical approach, whereas fair-trade certification concerns working conditions, pricing, and payment. Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability. It links three literatures: digital infrastructure and productivity; financial intermediation and inclusion; and AI/ML, automation, prediction, and innovation. Distribution and consumption are treated as downstream expressions of these channels rather than separate pillars.",
+      "reasoning": "The source addresses blockchain for food-supply-chain traceability, while the target addresses digital infrastructure, FinTech, and AI/ML in the economy. Their shared reference to digital technologies and downstream economic or supply-chain effects is broad and generic, not a substantive convergence of background problems or mechanisms.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain. Evidence came from interviews, public project documentation, desk research, and case documents. One semistructured interview was conducted per case with business or information-technology participants. The analysis used data triangulation, pattern matching, explanation building, literature-based logic models, and Atlas.ti.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "The studies use materially different designs—qualitative multiple-case evidence about food projects versus a quantitative reproducible OECD panel. The methodological contrast is not itself a substantive comparison made by either paper and does not connect their research objects.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation. The literature also offered little detail on technical deployment, while organic traceability faced unresolved problems involving certification fraud, transparency, missing origin-data requirements, confidentiality, and interoperability. The study addresses this empirical and sector-specific gap.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes. The study addresses this measurement and descriptive gap.",
+      "reasoning": "The source identifies an implementation and sector-specific evidence gap in blockchain food traceability, whereas the target identifies a cross-country measurement and integration gap across digital-economy indicators. The gaps are distinct in subject, evidence, and intended contribution.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations. Specifically, it analyzes four blockchain projects to clarify the challenges in organic supply chains, the drivers for adoption, and the difficulties encountered in current implementations. It also examines how chain discovery and data capture should align with the organic value chain.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability. Its measurement objective is to compare digital and traditional blocks and identify which layer is associated with productivity and entrepreneurship outcomes. It also descriptively tests whether the three digital pillars have a joint configuration association beyond their separate contributions.",
+      "reasoning": "The source evaluates blockchain for organic and fair-trade traceability at the supply-chain level. The target evaluates a macroeconomic digital-economy framework using digital infrastructure, digital finance, and algorithmic capability. Their objectives do not converge beyond a generic interest in technology-enabled improvement.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article notes that evidence remains limited because few organic blockchain projects seek to minimize pesticide inputs and commercial-project information is scarce. It also reports a prior recommendation for future research to examine use cases centered on food integrity and inclusive development. These limitations indicate the need for broader empirical investigation beyond the small-scale implementations examined in the four cases.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators. The paper also calls for better-identified studies of the joint configuration, given sensitivity to dynamics, survey-year estimation, outcome definitions, error structures, and the future-dated placebo. Longer panels with direct AI-adoption and FinTech observations would strengthen measurement.",
+      "reasoning": "The source calls for broader empirical work on organic blockchain projects, food integrity, and inclusive development. The target calls for improved macro-level measurement, identification, and longer panels for digital-economy indicators. These future-work directions are not substantively linked.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

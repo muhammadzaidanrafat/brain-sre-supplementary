@@ -1,0 +1,114 @@
+{
+  "run_id": "7152c1243c03",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.7084,
+  "edge_token_in": 8486,
+  "edge_token_out": 2976,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies a classroom instructional intervention using Case Based Learning and Cisco Packet Tracer to improve students' creative thinking, whereas the target studies graph-based citation-intent classification using knowledge graphs and link prediction. They do not share a substantive research domain, problem, or directly transferable contribution.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes.",
+      "target": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "reasoning": "The source concerns student competencies and informatics instruction; the target concerns the semantic roles of scientific citations. The shared mention of technology or background is incidental and does not establish a substantive relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design.",
+      "target": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "reasoning": "Both narratives describe empirical evaluation, but the source uses a classroom quasi-experiment while the target develops and benchmarks a graph machine-learning model. This is only a generic methodological resemblance and does not support a meaningful citation relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "This study therefore addresses a local instructional and research gap.",
+      "target": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "reasoning": "The gaps concern unrelated problems: improving creative thinking in a particular school setting versus text-free citation-intent classification and inductive prediction. Neither gap informs or substantiates the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian.",
+      "target": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "reasoning": "The objectives address different research questions, populations, artifacts, and outcomes. The source evaluates an educational treatment; the target introduces a graph-based classification method. There is no substantive convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

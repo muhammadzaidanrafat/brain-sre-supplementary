@@ -1,0 +1,114 @@
+{
+  "run_id": "4968f19e39c7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.2129,
+  "edge_token_in": 8519,
+  "edge_token_out": 3207,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address agricultural applications of remote sensing and deep learning, although they target different tasks: county-level crop-yield prediction versus crop–weed segmentation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes",
+      "target": "It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery",
+      "reasoning": "The studies converge on remote sensing as a practical source of agricultural and crop-related observations. The overlap is substantive at the application-domain level, though the source concerns yield determinants and the target concerns weed mapping.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "target": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "reasoning": "Both use deep neural networks on remote-sensing imagery, but the source uses 3D CNN regression with metric and multitask learning, whereas the target compares 2D semantic-segmentation architectures. The shared use of deep learning is too general to establish a pillar-level methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "limited labeled yield data remains a persistent challenge for deep models",
+      "target": "limited labeled remote-sensing data as practical challenges",
+      "reasoning": "Both identify limited labeled data as a challenge for deep learning with remote-sensing data. The source specifies yield labels, while the target states the broader remote-sensing labeling problem, so this is a convergent gap despite differing application labels.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "target": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "reasoning": "The objectives are related through agricultural remote sensing and deep learning but are not the same: one predicts soybean yield and the other segments crops and weeds. This broad topical overlap does not provide a specific objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

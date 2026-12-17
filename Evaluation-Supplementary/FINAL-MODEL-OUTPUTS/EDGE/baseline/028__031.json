@@ -1,0 +1,114 @@
+{
+  "run_id": "839c6d5bf858",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "028.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.7738,
+  "edge_token_in": 8432,
+  "edge_token_out": 4518,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses blockchain traceability adoption and regulatory coordination in agricultural supply chains, whereas the target addresses threshold calibration for cold-start knowledge graph completion. They do not share a substantive application domain, research problem, or directly transferable method beyond generic computational terminology.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing. It emphasizes that effective implementation requires participation by producers, processors, and government agencies.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "reasoning": "The source concerns agricultural food safety and blockchain traceability, while the target concerns knowledge-graph completion and score calibration. The backgrounds have no substantive topical overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation. The model specifies benefits, adoption costs, subsidies, penalties, free-riding benefits, regulatory costs, and government utilities. Replicator-dynamic equations describe strategy evolution, and stability analysis identifies evolutionary stable strategies under varying decision conditions.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "reasoning": "Both studies use quantitative computational methods, but the source uses evolutionary-game modeling for stakeholder adoption and regulation, whereas the target uses active sample selection, classifiers, and threshold optimization for knowledge-graph calibration. This is only a generic methodological resemblance and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members. The study therefore addresses the unresolved problem of promoting coordinated adoption while limiting opportunistic non-participation.",
+      "target": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "reasoning": "Both gap statements identify limitations in prior work, but the unresolved problems are in unrelated domains: agricultural blockchain adoption and knowledge-graph threshold calibration. The shared gap structure is generic and provides no cross-document support or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios. It also seeks to examine the necessity of incentives and penalties and to guide stakeholders and policymakers in advancing transparent, efficient, and sustainable agricultural supply chains.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "reasoning": "The objectives address different entities, problems, and outcomes. The source studies adoption incentives, penalties, and evolutionary strategies in agricultural traceability; the target estimates KGC decision thresholds under limited annotation. There is no substantive objective alignment.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

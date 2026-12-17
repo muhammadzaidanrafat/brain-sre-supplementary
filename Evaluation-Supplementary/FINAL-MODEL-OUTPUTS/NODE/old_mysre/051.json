@@ -1,0 +1,33 @@
+{
+  "run_id": "3c5410ad96e0",
+  "system": "old_mysre",
+  "doc_id": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Datasets and annotations for layout analysis of scientific articles",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penelitian ini dilatarbelakangi oleh kebutuhan terhadap dataset beranotasi untuk mengembangkan sistem analisis citra dokumen dan pemahaman dokumen. Artikel ilmiah banyak digunakan sebagai benchmark karena tersedia secara luas, memiliki struktur semantik yang kaya, dan dapat mendukung berbagai tugas seperti deteksi tabel, pengenalan struktur tabel, ekstraksi gambar, OCR, serta analisis tata letak fisik dan logis. Namun, pembuatan dataset menghadapi kendala hak cipta dan privasi, tingginya biaya anotasi, keterbatasan data terstruktur, serta kebutuhan akan keragaman tata letak. Perkembangan pembelajaran mendalam semakin meningkatkan kebutuhan terhadap dataset berukuran besar dan berkualitas tinggi.",
+      "methodology": "Metodologi yang digunakan adalah survei dan analisis komparatif terhadap dataset serta metode anotasi yang telah dipublikasikan selama sekitar 30 tahun. Penulis mengelompokkan dataset berdasarkan skala, kelengkapan anotasi, jenis sumber dokumen, objek yang dianotasi, tugas analisis, format data, dan prosedur pelabelan. Prosedur anotasi dianalisis dalam tiga kategori: manual menggunakan operator dan perangkat anotasi; otomatis menggunakan informasi terstruktur dari LaTeX, XML, HTML, PDFMiner, pencocokan teks, pewarnaan ulang sumber, serta teknik seperti Levenshtein distance dan bag-of-words; dan generatif menggunakan model pembelajaran mendalam untuk membuat dokumen sintetis beserta labelnya. Penulis juga meninjau teknik analisis tata letak berbasis heuristik, pembelajaran mesin, CNN, GNN, dan transformer serta merangkum penggunaannya pada berbagai dataset.",
+      "gap": "Kesenjangan penelitian utama terletak pada ketidakseimbangan antara kualitas dan skala anotasi. Anotasi manual menghasilkan label yang lebih andal tetapi mahal, memakan waktu, dan sulit diterapkan pada koleksi besar. Anotasi otomatis dapat diskalakan, tetapi bergantung pada ketersediaan LaTeX, XML, atau HTML, rentan terhadap kesalahan pencocokan dan perubahan tata letak, serta tetap memerlukan pemeriksaan manusia. Dataset yang tersedia juga belum sepenuhnya mencakup keragaman dokumen, terutama dokumen hasil pemindaian, artikel dengan format nonkonvensional, tabel dan gambar yang kompleks, serta variasi lintas domain. Dokumen sintetis menjanjikan skalabilitas, tetapi masih sulit dibuat menyerupai data nyata sehingga model yang dilatih dengannya dapat mengalami penurunan kinerja ketika diterapkan pada kondisi dunia nyata. Keterbatasan lain adalah kurangnya variasi pada benchmark, masalah generalisasi, kualitas anotasi yang tidak seragam, dan belum tersedianya koleksi generatif yang mapan untuk analisis tata letak artikel ilmiah.",
+      "objective": "Tujuan penelitian adalah menyediakan tinjauan komprehensif mengenai dataset yang digunakan untuk analisis tata letak artikel ilmiah, membandingkan karakteristik, kekuatan, keterbatasan, ukuran, tugas, format, dan kompleksitasnya, serta mengkaji prosedur anotasi manual, otomatis, dan generatif. Artikel juga bertujuan membantu peneliti memilih benchmark yang sesuai untuk pengembangan dan evaluasi algoritme baru, sekaligus mengidentifikasi pertanyaan dan masalah terbuka yang dapat mendorong kemajuan penelitian analisis tata letak dokumen ilmiah.",
+      "futurework": "Penelitian lanjutan perlu mengembangkan dataset yang lebih besar, beragam, berkualitas, dan representatif terhadap dokumen nyata, termasuk dokumen hasil pemindaian serta artikel dengan gaya dan tata letak yang tidak umum. Arah penting lainnya adalah peningkatan metode anotasi otomatis dan semiotomatis dengan pengendalian kualitas yang lebih baik, pengembangan metode generatif yang mampu menghasilkan dokumen sintetis secara lebih realistis, serta penggabungan informasi visual, teks, struktur, dan geometri. Dataset mendatang juga perlu memperluas jenis objek dan label, memperbaiki anotasi tabel serta gambar, mendukung evaluasi generalisasi lintas domain, dan menyediakan standar anotasi serta metrik evaluasi yang lebih konsisten."
+    }
+  },
+  "metrics": {
+    "pages": 23,
+    "time_retrieval": 0.0,
+    "time_llm": 32.13,
+    "time_db": 0.0,
+    "node_parse_latency": 0.08,
+    "node_extract_latency": 32.13,
+    "token_in": 40685,
+    "token_out": 4908,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "915eb3adf614",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "029.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.7718,
+  "edge_token_in": 8186,
+  "edge_token_out": 3432,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address blockchain in agricultural supply chains, including traceability, transparency, and supply-chain management, although they study different problems.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper frames blockchain as a means to improve farm-to-fork safety, quality certification, transparency, and real-time product visibility.",
+      "target": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture.",
+      "reasoning": "Both backgrounds position blockchain as a means of improving transparency and traceability-related outcomes in agricultural supply chains. The overlap is substantive rather than merely the generic mention of blockchain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "target": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector.",
+      "reasoning": "The studies use materially different methods: the source proposes and evaluates a blockchain implementation, whereas the target empirically surveys adoption factors. They are comparable as different approaches to agricultural blockchain research, but do not provide methodological support or convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data.",
+      "target": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce.",
+      "reasoning": "Both identify shortcomings in agricultural supply-chain research or practice, but the source addresses operational traceability and process visibility while the target addresses empirical adoption determinants and an Australian-context gap. The shared problem framing is too broad to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry.",
+      "target": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector.",
+      "reasoning": "The objectives concern different outputs: the source builds a traceability and monitoring system, while the target estimates an adoption model. Their common agricultural-blockchain setting is a generic bridge rather than convergent objectives.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

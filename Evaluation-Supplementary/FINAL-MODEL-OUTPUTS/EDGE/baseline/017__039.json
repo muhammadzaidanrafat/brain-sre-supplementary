@@ -1,0 +1,114 @@
+{
+  "run_id": "63c1bfe5bd79",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "039.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.7705,
+  "edge_token_in": 8108,
+  "edge_token_out": 2670,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses short-term soil-moisture forecasting for potato irrigation, while the target addresses a benchmark for scientific literature retrieval. Although both use machine-learning methods, they do not share a substantive research domain or research objective.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming",
+      "target": "Scientific literature search requires systems to identify papers relevant to questions",
+      "reasoning": "The backgrounds concern distinct application areas: agricultural irrigation forecasting versus scientific literature search. Shared general reliance on computational methods is too generic to establish a relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Neural Networks, Random Forest, and Support Vector Regression are evaluated",
+      "target": "Retrieval is evaluated with BM25, dense retrievers, and GPT-4o reranking.",
+      "reasoning": "Both studies evaluate computational models, but the source performs supervised forecasting from agricultural sensor data whereas the target evaluates information-retrieval systems. This is only a broad methodological resemblance and does not provide a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge",
+      "target": "The authors identify a need for a manually examined benchmark of specific research questions requiring understanding and reasoning over entire scientific articles.",
+      "reasoning": "The stated gaps address unrelated needs: soil-water-potential forecasting methodology versus a benchmark for realistic scientific literature-search questions.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths",
+      "target": "This work introduces LitSearch, a retrieval benchmark containing 597 realistic literature-search questions",
+      "reasoning": "The objectives are unrelated. The source targets agricultural time-series forecasting and feature selection; the target targets literature retrieval benchmarking and reranking evaluation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

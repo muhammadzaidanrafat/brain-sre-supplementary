@@ -1,0 +1,76 @@
+{
+  "edge_ref_id": "047__050",
+  "pair_doc": "047.pdf -> 050.pdf",
+  "source_doc": "047.pdf",
+  "target_doc": "050.pdf",
+  "source_doc_id": "047",
+  "target_doc_id": "050",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source identifies hallucination, outdated information, and weak attribution as reliability problems in language-model literature synthesis; Target identifies dynamic external-information integration as a challenge and positions retrieval as support for contextually relevant generation. Source focuses scientific synthesis, while Target frames broader question-answering applications."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source builds an inference-time retrieval-augmented pipeline and evaluates organization, factual precision, and citation accuracy; Target constructs retrieval configurations, repeats each technique, and measures retrieval precision and answer similarity. Both use retrieval-plus-generation evaluation, but Source develops one literature-synthesis pipeline whereas Target compares multiple configurations."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source reports that reliable long-form evaluation remains difficult for multi-paper literature synthesis; Target reports unresolved evaluation comparability caused by chunking differences, metric disagreement, and incomplete technique coverage. Both expose weaknesses in dependable RAG evaluation, with Source emphasizing output assessment and Target emphasizing experimental comparability."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source aims to improve retrieval-augmented scientific output and standardize its evaluation; Target aims to evaluate multiple RAG techniques through retrieval and answer-quality measures. Both pursue evidence about RAG effectiveness, while Source emphasizes an open synthesis system and benchmark and Target emphasizes comparative testing across configurations."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes feedback-driven retrieval and citation improvement alongside benchmark updates and scaling; Target proposes broader datasets, stronger RAG evaluation, and examination of emerging retrieval techniques. Both extend and refine retrieval-augmented systems through expanded evidence and evaluation, but Source prioritizes user feedback and citation quality while Target prioritizes coverage and method breadth."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Effective synthesis requires precise retrieval, accurate attribution, and current literature access, while language models face hallucinations, outdated pre-training information, and limited attribution."
+      ],
+      "target_snippets": [
+        "Large Language Models support applications including text generation and question answering, but integrating dynamic external information remains challenging.",
+        "Retrieval-Augmented Generation addresses this problem by incorporating external knowledge into generation, supporting more contextually relevant responses."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The study develops and evaluates an inference-time retrieval-augmented pipeline for scientific literature synthesis.",
+        "Pairwise and rubric filtering assess organization, factual precision, and citation accuracy; OpenScholar uses trained 110-million-parameter bi-encoder and 340-million-parameter cross-encoder models, with Llama 3.1 8B trained on 130,000 instances."
+      ],
+      "target_snippets": [
+        "It constructs vector databases with TokenTextSplitter and SentenceWindowNodeParser configurations, evaluates 107 human-reviewed GPT-4-generated question-answer pairs, conducts 10 runs per RAG technique, and measures Retrieval Precision and Answer Similarity through Tonic Validate."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "ScholarQABench addresses this unresolved limitation through multidisciplinary, expert-annotated, multi-paper tasks with automatic evaluation, while recognizing that reliable long-form evaluation remains challenging."
+      ],
+      "target_snippets": [
+        "The study also identifies unresolved evaluation limitations: differing chunking requirements hinder definitive comparison, chosen metrics lack consensus, and evaluated technique selection is not exhaustive."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "OpenScholar is presented as a fully open retrieval-augmented system using open-weight language models and trained retrieval models to iteratively refine scientific output, while ScholarQABench provides standardized evaluation across scientific domains."
+      ],
+      "target_snippets": [
+        "This study seeks to bridge the limited experimental-comparison evidence by extensively evaluating multiple RAG techniques and combinations.",
+        "It assesses their efficacy through Retrieval Precision and Answer Similarity, thereby examining retrieval effectiveness and generated-answer alignment across advanced retrieval configurations."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "The source specifically recommends using this feedback to enhance retrieval quality, improve citation accuracy, and optimize overall usability.",
+        "The authors also plan regular benchmark updates and continued monitoring of benchmark use, while open-source releases are intended to facilitate scaling and further research."
+      ],
+      "target_snippets": [
+        "Future research should expand datasets and question sets, strengthen the evaluation framework for RAG systems, and examine excluded and emerging techniques such as Step back prompting, Auto-merging retrieval, and Hybrid search."
+      ]
+    }
+  }
+}

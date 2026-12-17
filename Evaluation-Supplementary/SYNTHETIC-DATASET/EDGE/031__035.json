@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "031__035",
+  "pair_doc": "031.pdf -> 035.pdf",
+  "source_doc": "031.pdf",
+  "target_doc": "035.pdf",
+  "source_doc_id": "031",
+  "target_doc_id": "035",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The shared background mechanism is knowledge graph construction and completion depend on reliable entity and relation structures. Source examines ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion, whereas Target examines Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction; each contributes evidence to this same mechanism while applying it in a different setting or implementation. The relation is limited to that supported intersection and does not imply that the studies, populations, or outcomes are identical."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The shared methodology mechanism is both develop computational methods that improve knowledge-graph construction or completion. Source examines ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion, whereas Target examines Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction; each contributes evidence to this same mechanism while applying it in a different setting or implementation. The relation is limited to that supported intersection and does not imply that the studies, populations, or outcomes are identical."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The shared gap mechanism is both address limitations in the quality and completeness of constructed knowledge graphs. Source examines ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion, whereas Target examines Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction; each contributes evidence to this same mechanism while applying it in a different setting or implementation. The relation is limited to that supported intersection and does not imply that the studies, populations, or outcomes are identical."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The shared objective mechanism is both propose methods to improve knowledge-graph generation or completion. Source examines ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion, whereas Target examines Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction; each contributes evidence to this same mechanism while applying it in a different setting or implementation. The relation is limited to that supported intersection and does not imply that the studies, populations, or outcomes are identical."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "The supplied futurework content is empty or unusable on at least one side, so no bilateral relation can be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Knowledge graphs organize world knowledge as entity-relation graphs, while knowledge-graph completion assigns plausibility scores to candidate triples."
+      ],
+      "target_snippets": [
+        "Knowledge graph construction has progressed from pipelines for entity discovery, entity typing, and relation classification toward end-to-end and prompted large-language-model approaches."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "ACTC combines three procedures for cold-start threshold calibration: selecting unlabeled tuples for manual annotation, automatically labeling additional tuples, and estimating relation-specific thresholds from combined labels."
+      ],
+      "target_snippets": [
+        "EDC decomposes knowledge-graph construction into open information extraction, schema definition, and post-hoc canonicalization."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing KGC methods mainly evaluate ranking rather than triple classification, while prior threshold approaches rely on annotated triples and large validation sets."
+      ],
+      "target_snippets": [
+        "Prior large-language-model methods require the knowledge-graph schema in their prompts, making larger and more complex schemas difficult to scale because they can exceed context-window limits."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The study aims to solve cold-start threshold calibration for KGC with minimal human input."
+      ],
+      "target_snippets": [
+        "The study aims to construct knowledge graphs from input text by extracting relational triplets in canonical form, thereby minimizing ambiguity and redundancy."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

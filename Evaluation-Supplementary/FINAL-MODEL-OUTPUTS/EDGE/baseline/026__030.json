@@ -1,0 +1,114 @@
+{
+  "run_id": "6ff644a8bb8b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "030.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 47.5407,
+  "edge_token_in": 8441,
+  "edge_token_out": 6192,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address blockchain-enabled traceability and transparency in agricultural or food supply chains, with overlapping concerns about visibility, verification, and implementation. Their geographic and product scopes differ, with the source focused on Indian agricultural products and the target on European organic and fair-trade food.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability. The paper frames blockchain as a means to improve farm-to-fork safety, quality certification, transparency, and real-time product visibility.",
+      "target": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties. European organic production emphasizes a no-chemical approach, whereas fair-trade certification concerns working conditions, pricing, and payment. Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "reasoning": "Both backgrounds identify food-supply-chain traceability and transparency problems and present blockchain as a means to improve visibility and verification across the chain. The target adds organic and fair-trade certification concerns, while the source emphasizes Indian agricultural safety and fragmented networks, but the central problem framing converges.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "target": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain.",
+      "reasoning": "The studies use materially different methods: the source proposes and performance-evaluates an Ethereum, smart-contract, IPFS, and consensus framework, whereas the target empirically examines existing projects through case studies, interviews, and documentary evidence. This supports a methodological comparison within the same blockchain food-traceability domain rather than methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data. Prior literature largely addresses theoretical blockchain applications or more complicated implementations, leaving a need for a less complex, practical framework that supports real-time monitoring, accessible verification, and coordinated traceability across agricultural supply-chain participants.",
+      "target": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation. The literature also offered little detail on technical deployment, while organic traceability faced unresolved problems involving certification fraud, transparency, missing origin-data requirements, confidentiality, and interoperability. The study addresses this empirical and sector-specific gap.",
+      "reasoning": "Both papers identify a gap between proposed or conventional traceability approaches and practical, effective implementation in food supply chains. The source emphasizes inefficient conventional processes and the need for a simpler operational framework, while the target emphasizes limited business evidence, technical deployment detail, and unresolved organic-sector requirements.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry. Specifically, the study designs and implements a blockchain-centered traceability system, introduces Ethereum-based smart contracts for agricultural supply chains, identifies the roles of major contributors, and analyzes system performance under variations in hardware, block timing, network latency, and bandwidth.",
+      "target": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations. Specifically, it analyzes four blockchain projects to clarify the challenges in organic supply chains, the drivers for adoption, and the difficulties encountered in current implementations. It also examines how chain discovery and data capture should align with the organic value chain.",
+      "reasoning": "Both objectives apply blockchain to improve farm-to-fork food traceability and transparency. They differ in execution: the source designs and evaluates a technical system, while the target evaluates existing organic and fair-trade projects and their adoption challenges. The shared traceability and transparency aim supports convergence despite the different scopes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

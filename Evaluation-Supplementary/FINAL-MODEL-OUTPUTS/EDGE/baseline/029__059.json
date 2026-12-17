@@ -1,0 +1,114 @@
+{
+  "run_id": "6e1697be9aca",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "029.pdf",
+  "target_doc": "059.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 49.6852,
+  "edge_token_in": 8657,
+  "edge_token_out": 7461,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The papers both use applied empirical research to address sectoral economic development and policy questions, but their substantive domains differ substantially: blockchain adoption in Australian agriculture versus SME credit and growth in Kazakhstan. This creates only a broad thematic relationship, not enough evidence for a direct baseline edge.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture. Despite these advantages, adoption remains limited because of unclear policies, inadequate regulatory and technical frameworks, high implementation costs, perceived risks, and insufficient knowledge. The study frames adoption through TAM, TPB, and TRI, including usefulness, ease of use, attitude, discomfort, and insecurity.",
+      "target": "Financial development and economic growth may be linked through supply-leading, demand-following, or bidirectional mechanisms. SMEs are important for employment, innovation, diversification, and resilience, yet restricted access to finance limits investment and expansion. Kazakhstan offers a relevant transition-economy setting because its resource dependence, external orientation, and institutional conditions may shape how SME credit contributes to economic growth.",
+      "reasoning": "Both backgrounds concern applied development problems and institutional constraints, but one addresses blockchain adoption and agricultural supply chains while the other addresses SME credit and macroeconomic growth. Their shared emphasis on sectoral performance and constraints is a generic bridge, not a substantive conceptual or empirical convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector. Participants had to have experience with blockchain deployed in their supply chains, and purposive sampling recruited stakeholders with relevant expertise. Constructs were measured with existing instruments on five-point Likert scales, covering discomfort, insecurity, perceived usefulness, perceived ease of use, attitude, perceived behavioural control, and intention to use.",
+      "target": "The study uses 63 quarterly observations from 2010Q1 to 2025Q3, compiled from the National Bank of Kazakhstan and the Bureau of National Statistics. GDP proxies economic growth; SME loans are the primary explanatory variable, while exports, the real effective exchange rate, and foreign direct investment serve as controls. Logarithmic transformations, unit-root tests, ARDL bounds testing, Bai–Perron break tests, an error-correction model, and FMOLS are combined to estimate short- and long-run relationships and assess robustness.",
+      "reasoning": "Both studies are quantitative and use established measurement or estimation procedures, but the source is a purposive cross-sectional survey of blockchain users whereas the target is a macroeconomic quarterly time series using ARDL, structural-break tests, and FMOLS. This is only a generic empirical-method similarity and does not establish a methodological edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although blockchain adoption in agricultural supply chains has been discussed, few studies had examined its influencing factors, and research in the Australian context was described as scarce. The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption. It therefore addresses both a contextual gap and an underexamined technology-readiness inhibitor.",
+      "target": "Existing research generally supports a positive relationship between SME financing and growth, but evidence is uneven regarding magnitude, direction, persistence, and causality. Studies often examine aggregate credit, SME output, or broader indicators rather than SME-specific loans. For Kazakhstan, country studies emphasize SME output and macroeconomic factors, leaving limited evidence on the credit channel, dynamic short- and long-run effects, and sensitivity to structural breaks.",
+      "reasoning": "Each paper claims limited evidence in a particular context, but the source gap concerns insecurity and blockchain-adoption behavior in Australian agriculture, while the target gap concerns SME-specific credit dynamics and structural breaks in Kazakhstan. The generic pattern of addressing an empirical gap is insufficient for convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector. It sought to clarify drivers and inhibitors of adoption, support improved supply-chain management, and extend theoretical knowledge by integrating the Technology Acceptance Model, Theory of Planned Behaviour, and Technology Readiness Index in a quantitative framework.",
+      "target": "This study investigates whether SME loans contribute to economic growth in Kazakhstan and clarifies how that relationship unfolds over short and long horizons. It focuses specifically on bank-based SME credit, incorporates exports, REER, and FDI as controls, and accounts for structural changes. The stated contribution is country-specific evidence and policy-relevant insight for a resource-dependent transition economy.",
+      "reasoning": "Both objectives seek policy-relevant evidence about economic improvement in a sector or national setting, but they examine different mechanisms: technology adoption and supply-chain management versus SME credit and economic growth. The shared policy orientation is a generic bridge rather than a direct objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

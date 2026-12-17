@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "017_023",
+  "edge_ref_id": "017__023",
+  "pair_doc": "017.pdf -> 023.pdf",
+  "source_doc": "017.pdf",
+  "target_doc": "023.pdf",
+  "resolved_source_doc_id": "017",
+  "resolved_target_doc_id": "023",
+  "source_node_id": "#14:2754584",
+  "target_node_id": "#14:2766867",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.34339,
+  "latency_unit": "seconds",
+  "token_in": 3097,
+  "token_out": 830,
+  "edge_token_in": 3097,
+  "edge_token_out": 830,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Effective irrigation depends on actionable root-zone water-state information because unmanaged moisture variation risks poor water control. Source requires soil water potential across multiple layers; Target requires adaptive control to maintain root-zone moisture under stochastic conditions. Source concerns commercial potato cultivation, while Target concerns greenhouse irrigation.",
+      "relation_type": "convergent",
+      "confidence": 0.91,
+      "score": 0.6092002400000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38948",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.91
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Practical irrigation research remains constrained when limited evaluations and costly or complex systems impede deployment in realistic settings. Source identifies single-depth, small-plot, condition-bound models and expensive sensors; Target identifies scarce full-cycle greenhouse experiments and computational barriers on low-cost hardware. Source gap concerns transfer to commercial fields, while Target gap concerns greenhouse closed-loop control.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.5044093000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30780",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Data-driven soil-moisture management can support irrigation decisions by estimating or regulating water state. Source models seven-day soil water potential forecasts at several depths with supervised learning and low-cost sensors; Target uses advantage actor–critic reinforcement learning to regulate soil moisture while minimizing water consumption. Source measures prediction in potato soil, while Target measures automated control in greenhouse conditions.",
+      "relation_type": "comparison",
+      "confidence": 0.92,
+      "score": 0.5250697,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38943",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.92
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

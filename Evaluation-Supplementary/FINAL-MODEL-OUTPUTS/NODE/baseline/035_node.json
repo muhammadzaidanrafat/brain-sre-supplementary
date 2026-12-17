@@ -1,0 +1,42 @@
+{
+  "run_id": "cf19ba5682ef",
+  "system": "baseline",
+  "doc_id": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",
+      "keywords": [
+        "knowledge graph construction",
+        "open information extraction",
+        "schema definition",
+        "schema canonicalization",
+        "large language models"
+      ]
+    },
+    "pillars": {
+      "background": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction. Knowledge graphs organize entities and relations as interconnected structures, supporting decision-making, question answering, and recommendation. Existing construction methods have evolved from modular pipelines to sequence-to-sequence generation and prompted large language models. However, generated triplets can be ambiguous, redundant, and difficult to align with large or unavailable schemas.",
+      "methodology": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization. An LLM first extracts schema-independent [Subject, Relation, Object] triplets, then writes natural-language definitions for schema components. Sentence-transformer embeddings retrieve similar candidates, while an LLM verifies target-schema transformations or consolidates equivalent relations into a self-generated schema. An optional refinement stage adds candidate entities and retrieved relations through a trained Schema Retriever, improving extraction in a retrieval-augmented manner.",
+      "gap": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets. This limits scalability when complex schemas exceed context windows or are ignored, and leaves unclear how systems should operate when no predefined schema exists. Existing canonicalization methods also suffer from redundancy, ambiguity, or clustering over-generalization, while static external resources provide less contextual information than the proposed LLM-generated definitions.",
+      "objective": "The objective is to provide a flexible, high-quality KGC framework that works with large predefined schemas or without one. EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information. The study evaluates EDC and its refinement variant on WebNLG, REBEL, and Wiki-NRE under Target Alignment and Self Canonicalization, and investigates whether the Schema Retriever consistently improves extraction performance.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 295,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1679,
+    "node_chunk_latency": 0.0125,
+    "node_extract_latency": 13.846,
+    "ocr_latency": 0.0,
+    "total_latency": 14.0265,
+    "token_in": 29591,
+    "token_out": 6324,
+    "error": null
+  },
+  "error": null
+}

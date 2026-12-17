@@ -1,0 +1,114 @@
+{
+  "run_id": "e90f341c245b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 35.227,
+  "edge_token_in": 8414,
+  "edge_token_out": 5433,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study NLP systems that select or use relevant textual evidence: the source performs document-level relation extraction with evidence-guided attention, while the target studies dense retrieval units for open-domain question answering. Their tasks differ, but the evidence-selection and context-relevance concerns are directly comparable.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset.",
+      "target": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks, but systems must decide whether to index documents, passages, sentences, or another unit.",
+      "reasoning": "Both backgrounds motivate selecting a smaller or more appropriate subset of textual context instead of treating all available text uniformly. The connection is a substantive shared framing around relevant evidence/context, though the source concerns DocRE and the target concerns dense retrieval for QA.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence.",
+      "target": "The study processes a 2021-10-13 English Wikipedia dump into 100-word passages, sentences, and propositions.",
+      "reasoning": "The methods operationalize evidence selection at different levels: the source estimates sentence-level evidence within a document using supervised attention, while the target constructs and evaluates alternative retrieval units, including propositions. This is a meaningful methodological comparison of how textual granularity and relevance are determined, despite using different models and tasks.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction.",
+      "target": "Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references.",
+      "reasoning": "Both gaps identify the tension between retrieving or processing irrelevant material and preserving enough context for reliable reasoning. The source frames it as an evidence-prediction and document-processing problem in DocRE; the target frames it as a retrieval-unit tradeoff in dense QA. The shared limitation is direct and specific.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "target": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "reasoning": "Both objectives seek to improve downstream NLP reasoning by concentrating computation on more precise, task-relevant textual evidence while retaining needed context. The source additionally models entity-pair interactions, whereas the target varies retrieval granularity and works under a computation budget, so the convergence is at the evidence-efficiency objective rather than the exact task.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

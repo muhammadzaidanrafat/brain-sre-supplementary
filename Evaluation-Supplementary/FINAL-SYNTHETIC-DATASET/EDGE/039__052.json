@@ -1,0 +1,65 @@
+{
+  "edge_ref_id": "039__052",
+  "pair_doc": "039.pdf -> 052.pdf",
+  "source_doc": "039.pdf",
+  "target_doc": "052.pdf",
+  "source_doc_id": "039",
+  "target_doc_id": "052",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "Source frames this pillar around Researchers use literature search to collect related work, check whether methods have been proposed, and recall previously seen papers, making citation-relevant recommendation systems potentially useful for sci Target frames it around Open-domain NLP systems use dense retrieval to obtain relevant context or world knowledge, but corpus indexing can operate at document, passage, sentence, or finer granularity. The excerpts do not establish the same substantive mechanism or a directly comparable research pattern."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "Both investigate methods for retrieving relevant scientific literature. Source constructs and evaluates a benchmark of realistic search questions and target papers; Target compares passage, sentence, and proposition indexing, so benchmark construction and retrieval-unit testing differ."
+    },
+    "gap": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "Source frames this pillar around Before LitSearch, citation recommendation commonly treated inline citation mentions and cited papers as query-target pairs, but this formulation produced noisy, overly broad, or context-dependent queries. Target frames it around Prior dense retrievers are trained on passage-level documents, while the study examines whether finer-grained indexing can improve retrieval and downstream QA. The excerpts do not establish the same substantive mechanism or a directly comparable research pattern."
+    },
+    "objective": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "Both seek to improve or assess retrieval of relevant scientific papers. Source measures systems on realistic literature-search questions; Target studies how retrieval-unit granularity affects retrieval and downstream question answering, giving them a shared retrieval-performance axis."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "The supplied futurework content is empty or unusable on at least one side, so no bilateral relation can be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [
+        "We use two different strategies to collect such questions: (1) we construct questions using the surrounding context from inline citations in published papers (Section 2.1), and (2) we invited the authors of recent conference publications to manually write questions about their own papers (Section 2.2)."
+      ],
+      "target_snippets": [
+        "We use Passage Recall@ k as our evaluation metric, which is defined as the percentage of questions for which the correct answer is found within the top- k retrieved passages."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "This work introduces LitSearch as a literature retrieval benchmark for realistic research questions and evaluates retrieval-system performance on it."
+      ],
+      "target_snippets": [
+        "This paper studies how the choice of granularity for indexing a corpus, as well as the granularity used in the prompts, influences retrieval and downstream QA performance."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

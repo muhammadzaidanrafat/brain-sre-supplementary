@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "039_046",
+  "edge_ref_id": "039__046",
+  "pair_doc": "039.pdf -> 046.pdf",
+  "source_doc": "039.pdf",
+  "target_doc": "046.pdf",
+  "resolved_source_doc_id": "039",
+  "resolved_target_doc_id": "046",
+  "source_node_id": "#14:2807827",
+  "target_node_id": "#14:2830353",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 16.56045,
+  "latency_unit": "seconds",
+  "token_in": 3119,
+  "token_out": 860,
+  "edge_token_in": 3119,
+  "edge_token_out": 860,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Scientific retrieval needs query-sensitive understanding because broad representations can miss criteria or concepts. Source identifies deep expertise, lengthy articles, and varied natural-language needs; Target identifies theme-specific intent, terminology, and missed fine-grained concepts. Boundary differs: Source frames citation recommendation under document length, while Target frames dense retrieval under specialized, evolving domains.",
+      "relation_type": "convergent",
+      "confidence": 0.95,
+      "score": 0.65933514,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38971",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.95
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Both assess scientific retrieval through comparative evaluation across multiple retrieval approaches. Source evaluates retrievers, search tools, and LLM-based reranking pipelines; Target evaluates named sparse, dense, and hybrid models using Recall@K. Boundary differs: Source includes commercial tools and reranking procedures, while Target specifies model families and Recall@K.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.5743693000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36935",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Both pursue query-relevant scientific-paper retrieval by requiring understanding beyond shallow text signals. Source builds realistic evaluation around researcher questions and context beyond titles; Target builds LLM-guided, multi-granular concept matching for relevance ranking. Boundary differs: Source measures retrieval and citation systems through benchmark quality, while Target improves ranking through semantic index design.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.63891244,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38961",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

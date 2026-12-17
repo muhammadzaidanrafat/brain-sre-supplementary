@@ -1,0 +1,114 @@
+{
+  "run_id": "d0437b429fad",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "036.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.4646,
+  "edge_token_in": 8483,
+  "edge_token_out": 7701,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern scientific knowledge or document processing and natural-language methods, with a substantive overlap around citation networks, scholarly text structure, and computational analysis of scientific literature.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Main path analysis extracts major knowledge-diffusion pathways from citation networks, but conventional methods are citation-semantics-agnostic.",
+      "target": "These characteristics create distinctive challenges for neural methods used in scholarly search, summarization, recommendation, extraction, and classification.",
+      "reasoning": "The source identifies the need for semantically informed analysis of citation-linked scientific knowledge, while the target identifies citation interconnection as a distinctive challenge for scientific-document methods. The overlap is substantive at the level of citation-aware scientific text processing, although the target is broader.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "SciBERT encoded citation contexts, with citation, citance, and context representations combined in selected model variants.",
+      "target": "It first defines scientific-document terminology and representative SDP tasks, then reviews neural architectures including recurrent, convolutional, graph, and pretrained language models.",
+      "reasoning": "The source applies a pretrained language model to citation-context representations and constructs a citation-semantic analysis pipeline. The target surveys pretrained and graph-based neural approaches in scientific document processing, so the source is a concrete instance of methods within the target's reviewed methodological landscape.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing main path approaches generally ignore semantic relationships between citing and cited publications, relying on topological traversal counts that can produce incoherent paths and overvalue long chains of unimportant citations.",
+      "target": "The field therefore still needs methods that jointly exploit discourse structure, information across related documents, and multimodal scientific packages for reliable SDP.",
+      "reasoning": "Both gaps criticize inadequate treatment of relationships and structure in scientific publications. The source narrows this issue to semantic relationships in citation-path extraction, whereas the target states a broader need spanning discourse, related documents, and multimodality; the shared citation/structure limitation is nevertheless meaningful.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to develop a semantic main path network analysis approach based on citation function classification and to obtain a more coherent, comprehensive representation of scientific knowledge evolution.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "reasoning": "The objectives converge only at a high level on improving computational analysis of scientific knowledge or documents. The source develops a specific citation-function-based network method, while the target synthesizes neural approaches across SDP tasks, so the connection is too broad to constitute a substantive pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

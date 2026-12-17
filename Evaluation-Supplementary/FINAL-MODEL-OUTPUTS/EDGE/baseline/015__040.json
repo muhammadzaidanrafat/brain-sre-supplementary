@@ -1,0 +1,114 @@
+{
+  "run_id": "268c5f69365e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "015.pdf",
+  "target_doc": "040.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.0577,
+  "edge_token_in": 8201,
+  "edge_token_out": 3957,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns YouTube as a learning resource and its effects on student motivation and academic outcomes in a Database Design course, whereas the target concerns multilingual sentence embeddings and margin-based mining of parallel corpora for machine translation.",
+    "confidence": 1.0
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the use of information and communication technology in higher education, focusing on YouTube as a learning resource for Database Design. Conventional lectures, textbooks, and PowerPoint materials at the Politeknik Negeri Madiun reportedly contributed to student boredom, low learning motivation, and less-than-optimal achievement. Because students already used YouTube independently and campus ICT infrastructure was adequate, the platform was considered educationally promising.",
+      "target": "Neural machine translation is highly sensitive to the size and quality of its training data, making effective mining and filtering of parallel corpora important for practical systems. Earlier approaches used web-crawl metadata, bag-of-words classifiers, lexical alignments, cross-lingual retrieval, or machine translation. More recent systems use multilingual sentence embeddings, but typically retrieve nearest neighbors with a hard cosine-similarity threshold.",
+      "reasoning": "The source addresses educational technology and student learning, while the target addresses machine translation data mining. Their problem contexts and research domains are unrelated; any shared reference to technology or improving outcomes would be only generic.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative experimental study involved 60 fourth-semester Accounting Computerization students at Politeknik Negeri Madiun: 30 in a control class and 30 in an experimental class. The control class did not use YouTube, whereas the experimental class used it as a utilization-based learning resource for SQL. Data came from questionnaires and posttests, with motivation assessed descriptively and outcomes analyzed through independent-samples testing and linear regression.",
+      "target": "The authors train multilingual sentence embeddings with a shared bidirectional LSTM encoder and LSTM decoder on parallel data. Max pooling produces fixed-length vectors, and a shared 40k BPE vocabulary supports all languages. Candidate pairs are scored by a margin comparing their cosine similarity with average similarities to k nearest neighbors in both directions. Absolute, distance, and ratio margins, together with forward, backward, intersection, or maximum-score retrieval, are evaluated.",
+      "reasoning": "The source uses a classroom experiment with questionnaires, posttests, and regression, whereas the target trains neural sentence representations and evaluates margin-based retrieval and downstream machine translation. The methods do not provide a meaningful methodological relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although YouTube was popular among students and suitable infrastructure was available, its use had not been integrated into the Database Design course as a utilization-based learning resource. The study therefore responds to a local instructional gap: conventional teaching relied mainly on lectures, reference books, and PowerPoint, while the potential relationship among YouTube use, learning motivation, and learning outcomes had not yet been examined systematically in this course.",
+      "target": "Cosine similarity is not globally consistent across sentence pairs: incorrect candidates can receive high scores and outrank correct translations, while genuine pairs in other contexts may have lower scores. Consequently, a fixed threshold cannot reliably distinguish alignments. The paper also identifies a related ranking problem caused by different candidate scales and notes that conventional retrieval may favor sentences with broadly high similarity.",
+      "reasoning": "The source identifies an instructional integration and learning-outcomes gap; the target identifies flaws in cosine-similarity thresholding and candidate ranking for parallel-corpus mining. These are distinct gaps with no substantive connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe the learning motivation of students using YouTube as a utilization-based learning resource, determine whether YouTube use affected their learning outcomes, and determine whether motivation among students using YouTube significantly influenced those outcomes. The intervention was conducted in Database Design instruction, specifically SQL material, among fourth-semester Accounting Computerization students at Politeknik Negeri Madiun.",
+      "target": "This paper proposes margin-based parallel-corpus mining with multilingual sentence embeddings. Its objective is to make alignment confidence relative to each sentence's neighborhood rather than dependent on raw cosine similarity alone. The study evaluates whether this scoring improves bitext mining on BUCC and UN reconstruction and whether filtering ParaCrawl with the method yields stronger downstream English–German neural machine translation.",
+      "reasoning": "The source seeks to measure educational effects of YouTube on student motivation and learning outcomes, while the target seeks to improve parallel-corpus alignment and machine translation. The objectives are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

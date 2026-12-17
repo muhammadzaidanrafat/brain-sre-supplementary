@@ -1,0 +1,114 @@
+{
+  "run_id": "56bab3af5255",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "056.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.0229,
+  "edge_token_in": 8750,
+  "edge_token_out": 5202,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns threshold calibration for cold-start knowledge-graph completion, while the target concerns the causal relationship between technological innovation and economic growth in developing countries. They do not share a substantive research domain or a method/objective that would support a meaningful document edge.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "target": "The article examines the relationship between technological innovation and economic growth in developing countries. It presents innovation as a driver of productivity, modernization, competitiveness, and sustainable development, while identifying education, research and development, skilled human resources, patents, high-technology exports, and scientific publications as relevant dimensions. The introduction also emphasizes that weak knowledge, inadequate education, governance problems, and inappropriate business activity constrain development.",
+      "reasoning": "The source addresses knowledge-graph completion and score-threshold calibration; the target addresses technological innovation, development, and economic growth. The shared generic notion of knowledge or development is insufficient evidence of a substantive relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test. Technological innovation is represented through education spending, resident and non-resident patents, R&D expenditure, R&D researchers, high-tech exports, and scientific and technical papers.",
+      "reasoning": "The source uses active sample selection, automatic labeling, classifiers, and per-relation threshold estimation for KGE scores. The target uses panel economic analysis, stationarity and cointegration tests, ECM, and Granger causality. The methods are distinct and do not establish a cross-document relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies. They also note that developing countries contribute less to the frontier of global knowledge and face weak technology content, poor education, inappropriate business activity, and governance barriers. The study therefore addresses the unresolved causal relationship between technological innovation and economic growth for the country group examined.",
+      "reasoning": "The identified gaps concern different problems: constrained calibration data for knowledge-graph completion versus systematic causal analysis of technological innovation and economic growth in developing countries. Neither gap supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "target": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018. Its central research question asks whether a causal relationship exists between economic growth and technological innovation. The stated hypothesis proposes a long-term, bidirectional causal relationship. The authors further seek to clarify how innovation can support sustainable growth and help transform traditional developing-country economies.",
+      "reasoning": "The source objective is model calibration for knowledge-graph completion under annotation scarcity; the target objective is economic-impact and causal analysis of technological innovation in developing countries. They are unrelated objectives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management. The datasets and predictions are biased toward North American cultural backgrounds. The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications.",
+      "target": "The introduction explicitly encourages further research on technological innovation, particularly its relationship with sustainable development and competitiveness. It also calls for intensified research and development to change traditional structures in developing countries and generate new goods. Beyond these stated directions, the supplied chunks provide no detailed future-work program, proposed extensions, or additional empirical agenda; accordingly, this pillar is limited to the authors' explicit research motivation.",
+      "reasoning": "The source future work concerns human annotation realism, knowledge-graph construction, dataset bias, and safe use of predictions. The target future directions concern technological innovation, sustainable development, competitiveness, and R&D in developing countries. There is no substantive overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "c426925bfa57",
+  "system": "old_mysre",
+  "source_doc": "018.pdf",
+  "target_doc": "021.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.3,
+  "edge_token_in": 10376,
+  "edge_token_out": 1854,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'PDD-Net: Plant Disease Diagnoses Using Multilevel and Multiscale Convolutional Neural Network Features' dan 'Combining generative adversarial networks and agricultural transfer learning for weeds identification' sama-sama mengatasi keterbatasan dataset pertanian yang kecil dan kurang beragam, termasuk kebutuhan meningkatkan generalisasi model dari dataset benchmark menuju kondisi lapangan yang lebih kompleks.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'PDD-Net: Plant Disease Diagnoses Using Multilevel and Multiscale Convolutional Neural Network Features' dan 'Combining generative adversarial networks and agricultural transfer learning for weeds identification' sama-sama bertujuan meningkatkan ketahanan dan akurasi klasifikasi citra tanaman pada kondisi data terbatas dan lingkungan yang bervariasi, dengan memanfaatkan transfer learning serta strategi augmentasi data.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

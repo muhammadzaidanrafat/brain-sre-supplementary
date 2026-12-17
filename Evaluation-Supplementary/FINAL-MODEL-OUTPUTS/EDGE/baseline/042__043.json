@@ -1,0 +1,114 @@
+{
+  "run_id": "0c328d519a96",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "042.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.7054,
+  "edge_token_in": 8540,
+  "edge_token_out": 5076,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address information retrieval and semantic search with language-model-based representations, although the source focuses on exploratory NLP literature search and the target focuses on fully zero-shot dense retrieval.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding. Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification. Existing transfer-learning approaches commonly rely on richly supervised MS-MARCO data, whose availability and licensing cannot always be assumed.",
+      "reasoning": "Both backgrounds identify limitations in existing retrieval systems and motivate alternatives that better support search beyond conventional lookup or supervised transfer. Their problem settings differ, but the retrieval focus is substantively shared.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity. An instruction-following language model receives a query and an instruction, such as \"write a paragraph that answers the question,\" and samples hypothetical documents. An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "reasoning": "The systems use different retrieval architectures, but both combine language-model-derived semantic representations with retrieval over a document corpus. This supports a direct methodological comparison rather than mere topical overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "Each paper identifies a limitation in existing retrieval practice, but the source concerns exploratory functionality and NLP-specific organization whereas the target concerns supervision and transferability. The overlap is only a generic retrieval problem bridge and does not establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields. NLP-KG provides a Fields of Study hierarchy graph, semantic search, survey-paper filtering, conversational search with cited answers, and an Ask This Paper feature using publication full texts.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "reasoning": "Both objectives seek improved semantic retrieval, but they optimize for different outcomes: the source supports exploratory understanding of NLP literature, while the target builds a supervision-free general retrieval method. Their relationship is best characterized as a comparison between complementary search objectives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "4ba0360a0e97",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 12.3063,
+  "edge_token_in": 8396,
+  "edge_token_out": 3396,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns county-level soybean-yield prediction from multitemporal remote-sensing imagery using a 3D CNN and metric learning, whereas the target concerns the causal effect of China's Belt and Road Initiative on regional total factor productivity using panel econometrics. They share only broad empirical-research framing, not a substantive domain, research object, or actionable methodological connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "Both backgrounds motivate research by reference to broad societal or economic benefits and limitations of existing approaches, but one addresses agricultural remote sensing and the other international economic openness and productivity. This is only a generic bridge, not substantive convergence or a useful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses histogram-based 3D CNN representation learning with triplet loss and joint regression, while the target uses DEA–Malmquist TFP measurement, difference-in-differences, propensity-score matching, and mechanism tests. Both are quantitative empirical methods, but that similarity is generic and does not establish methodological convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "Each paper identifies limitations in prior literature, but the source focuses on remote-sensing representations, yield-similarity assumptions, label imbalance, and scarce labels, whereas the target focuses on regional causal evidence for BRI effects on TFP. The shared pattern of identifying an underexplored issue is generic only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to improve soybean-yield prediction and feature discrimination; the target aims to estimate BRI effects on TFP and test mechanisms and heterogeneity. These objectives concern unrelated outcomes, interventions, data, and inference tasks, with only a generic similarity in seeking improved empirical evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

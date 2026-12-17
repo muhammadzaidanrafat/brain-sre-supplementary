@@ -1,0 +1,114 @@
+{
+  "run_id": "7702ba5b9808",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "024.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.4523,
+  "edge_token_in": 8180,
+  "edge_token_out": 5148,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address smart or data-driven agriculture and use sensor data with supervised machine learning to forecast environmental conditions for improved agricultural management.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming, where irrigation management is essential for protecting yields and using water efficiently. Soil Water Potential (SWP) indicates the effort required by plants to extract water and supports assessment of hydric stress. Because SWP changes dynamically, short-term forecasting from sensor observations could help growers plan irrigation quantities and schedules more effectively.",
+      "target": "Agricultural greenhouses must predict environmental factors accurately to support crop growth and energy management. The paper situates this need within sustainable and smart agriculture, where data-driven technologies, sensors, wireless networks, IoT, cloud computing, and artificial intelligence support monitoring and control. Greenhouses provide protected, independently managed climates, but temperature variation can damage crop morphology, physiology, quality, and productivity, making microclimate management important.",
+      "reasoning": "Both establish an agricultural management need for forecasting changing environmental conditions from data and sensors, linking prediction to crop outcomes and resource management. The source focuses on soil water potential and irrigation, while the target focuses on greenhouse temperature and microclimate control.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The authors formulate SWP forecasting as a supervised learning problem using low-cost sensors. Data include tensiometer measurements at 20, 30, and 40 centimetres, together with rainfall, irrigation, temperature, and plant age. Historical campaigns from 2016, 2018, and 2019 provide approximately 750 observations. Neural Networks, Random Forest, and Support Vector Regression are evaluated, with feature-selection methods used to construct lighter models.",
+      "target": "The researchers collected five-minute weather data from a naturally ventilated, non-climate-controlled greenhouse in Juchipila, Zacatecas, Mexico, using a Davis Vantage Pro 2 system. Measurements included internal temperature, humidity, and dew point, plus external temperature, humidity, and solar radiation. Data from approximately one year were separated by season. Four supervised-learning experiments centered on linear regression and support-vector regression were assessed with R², RMSE, MAE, and MAPE against a ±2 °C acceptability interval.",
+      "reasoning": "Both use sensor-derived environmental observations in supervised regression or machine-learning experiments to forecast an agricultural variable and evaluate predictive performance. They differ in sensing context, variables, algorithms, sampling, and evaluation details, but the methodological overlap is substantive.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors state that, although evapotranspiration prediction is well documented, a methodology for weekly prediction of SWP using connected sensors and machine learning had not been proposed to their knowledge. Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types, limiting direct application to commercial agricultural fields.",
+      "target": "Prior greenhouse studies used diverse sensors, variables, datasets, and learning algorithms, but many approaches focused on monitoring rather than forecasting. The paper identifies limitations in existing predictors when handling dynamic, nonlinear, and massive temporal data. Without reliable forecasts, greenhouse automation remains corrective rather than preventive, restricting timely adjustments to heating, cooling, ventilation, and other actuators needed to maintain crop-specific microclimates.",
+      "reasoning": "Both identify a shortfall in prior agricultural environmental work and motivate forecasting as an improvement over limited or primarily observational approaches. The source emphasizes the absence and limited transferability of weekly SWP prediction, whereas the target emphasizes inadequate handling of dynamic temporal greenhouse data and the consequences for preventive control.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning. It also seeks to automatically identify relevant features, compare models with and without feature selection, and assess different algorithms under varying climatic conditions. The study deliberately limits its scope to sandy clay loam soil.",
+      "target": "The study aims to develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment. It applies supervised learning, particularly linear regression and support-vector methods, to identify trends and relationships among environmental variables. The intended application is preventive greenhouse control, enabling actuators to maintain suitable crop microclimates while reducing energy consumption and mitigating disease, poor fruit quality, and other temperature-related problems.",
+      "reasoning": "Both objectives develop supervised-learning forecasts of changing agricultural environmental conditions from sensor or weather data, with the practical purpose of improving farm or greenhouse management. The predicted variables and operational interventions differ, and the source additionally emphasizes feature selection and depth-specific prediction.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

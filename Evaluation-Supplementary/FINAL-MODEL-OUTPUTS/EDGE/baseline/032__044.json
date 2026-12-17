@@ -1,0 +1,114 @@
+{
+  "run_id": "a16a578d2aaf",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "032.pdf",
+  "target_doc": "044.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.0083,
+  "edge_token_in": 8402,
+  "edge_token_out": 5403,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern NLP and knowledge-intensive information access: the source improves knowledge-graph quality, while the target improves retrieval-augmented access to multilingual knowledge. They are adjacent rather than identical domains.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making",
+      "target": "Retrieval-augmented generation (RAG) combines retrieved context with large language models to incorporate up-to-date or domain-specific knowledge and improve factuality",
+      "reasoning": "Both backgrounds address systems that represent or retrieve knowledge for downstream information-access and question-answering uses, with quality or factuality affected by the quality of the underlying knowledge. The overlap is broad and thematic rather than a direct application link.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The framework performs three stages: candidate generation, link prediction, and constraint validation.",
+      "target": "Wikipedia passages are chunked, retrieved with BGE-m3, reranked, and supplied to instruction-tuned generators.",
+      "reasoning": "Both use staged pipelines that retrieve or generate candidate knowledge and rank or assess it before producing a downstream result. The source validates corrected graph assertions with constraints, whereas the target evaluates retrieved context and generated answers, so the methodological relation is analogous but not identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.7,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies the lack of a general method for correcting entity-, relation-, and type-related knowledge-graph inconsistencies, while the target identifies multilingual RAG, component, and evaluation weaknesses. These are distinct gaps with no direct substantive overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to detect and correct inconsistent knowledge-graph triples; the target aims to assess and establish a multilingual RAG baseline and determine effective multilingual components and evaluation methods. The objectives do not materially converge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

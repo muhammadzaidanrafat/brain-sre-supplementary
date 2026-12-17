@@ -1,0 +1,114 @@
+{
+  "run_id": "b76ab4a4329d",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "056.pdf",
+  "target_doc": "058.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.1266,
+  "edge_token_in": 8933,
+  "edge_token_out": 5856,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study how technology-related innovation or digital capabilities reorganize or influence economic development, productivity, and growth, although the source focuses on developing countries and causal testing while the target focuses on OECD digital-economy measurement.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines the relationship between technological innovation and economic growth in developing countries.",
+      "target": "The paper positions the digital economy as an architecture through which traditional production, finance, and decision-making are reorganised by digital infrastructure, FinTech, and AI/ML capability.",
+      "reasoning": "Both backgrounds connect technology-driven innovation or digital capability with the organization and performance of the economy. The target specifies digital infrastructure, FinTech, and AI/ML as the mechanisms, while the source addresses technological innovation more broadly, so the relationship is thematic convergence rather than identity.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.89,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The study analyzes developing countries over 1990–2018 using an error correction model (ECM). It first assesses stationarity, finding that the variables are unstable in levels but stable after first differencing. The analysis then tests cointegration through the ECM and examines causal direction with Granger's causality test.",
+      "target": "The study builds a fully reproducible annual panel of 38 OECD economies for 2010–2024, using public World Bank sources, including WDI, Global Findex, and Global Financial Development data. It constructs standardized composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean new economy. Components are winsorized, z-scored, averaged, and standardized. Two-way fixed-effects panels provide descriptive estimates, with robustness checks for outcomes, dynamics, error structures, survey years, and a future-dated placebo.",
+      "reasoning": "Both studies use cross-country panel evidence to relate technology-oriented measures to economic outcomes, but their empirical designs differ materially: the source uses ECM, cointegration, and Granger causality for developing countries, whereas the target constructs reproducible composite indices and uses two-way fixed effects with robustness checks for OECD economies. This supports a methodological comparison, not convergence of methods.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The authors identify a gap in research that often treats innovation generally rather than examining technological innovation systematically in developing-country economies.",
+      "target": "Existing literatures generally examine digital infrastructure, FinTech, and AI/ML in separate blocks. Although recent cross-country work increasingly studies related indicators jointly, the paper identifies a narrower gap: few studies combine all three digital pillars in one framework using fully open, reproducible data and then ask which pillar carries the association with new-economy outcomes.",
+      "reasoning": "Both papers identify an integration or systematization gap in research on technology and economic development. The source calls for systematic treatment of technological innovation in developing economies, while the target calls for jointly measuring digital infrastructure, FinTech, and AI/ML with open reproducible data. Their specific gaps differ, but they are convergent in motivating a more integrated empirical treatment.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to measure the impact of technological innovation on economic growth in developing countries during 1990–2018.",
+      "target": "This paper asks whether the digital economy is becoming the new economy, understood as a reorganisation of traditional economic functions through digital infrastructure, digital finance, and algorithmic capability.",
+      "reasoning": "Both objectives investigate whether technology-related innovation transforms or improves economic performance. The source seeks to measure innovation's impact and causal relationship with growth in developing countries, whereas the target evaluates the broader transition to a digital economy and its component associations. The objectives therefore converge at the technology-driven economic transformation level.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "The introduction explicitly encourages further research on technological innovation, particularly its relationship with sustainable development and competitiveness.",
+      "target": "Future work should measure distribution and consumption directly, because the present framework treats them as downstream expressions of infrastructure, FinTech, and algorithmic capability and lacks comparable open cross-country indicators.",
+      "reasoning": "The future-work directions are not substantively aligned: the source emphasizes technological innovation's relationship with sustainable development and competitiveness, while the target prioritizes direct measurement of distribution and consumption and improved digital-economy identification. Both call for additional research, but that generic feature does not establish a meaningful pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

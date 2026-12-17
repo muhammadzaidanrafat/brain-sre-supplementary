@@ -1,0 +1,114 @@
+{
+  "run_id": "1f5b6eb078ef",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.5467,
+  "edge_token_in": 8513,
+  "edge_token_out": 3729,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address agricultural crop production and yield-related decision making with data-driven or AI methods, although one focuses on remote-sensing yield prediction and the other on autonomous greenhouse control.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "target": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers.",
+      "reasoning": "Both backgrounds motivate data-driven agricultural production by linking crop outcomes to food supply or resource constraints. The overlap is substantive but broad, so it is convergent rather than a direct methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking.",
+      "target": "Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation.",
+      "reasoning": "Both use computational systems for agricultural decision support or control, but the source predicts county-level yield from remote sensing while the target controls greenhouse operations. The shared AI/data-processing theme is too general to establish a pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "limited labeled yield data remains a persistent challenge for deep models.",
+      "target": "The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "reasoning": "Both gaps identify insufficient training or labeled data as a constraint on agricultural machine-learning systems. The applications differ, but the limitation is a concrete convergent research gap rather than a generic topical overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "target": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources.",
+      "reasoning": "Both objectives seek improved agricultural production through AI, but one optimizes remote-sensing yield prediction and representation learning while the other evaluates greenhouse resource use, profit, and crop-management strategies. This is a broad convergent objective, not a direct comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

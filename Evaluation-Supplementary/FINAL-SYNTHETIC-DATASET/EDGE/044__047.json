@@ -1,0 +1,64 @@
+{
+  "edge_ref_id": "044__047",
+  "pair_doc": "044.pdf -> 047.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "047.pdf",
+  "source_doc_id": "044",
+  "target_doc_id": "047",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames retrieval augmentation as access to current or domain-specific knowledge and multilingual information, while Target frames retrieval as a way to supply current literature and reduce hallucinated attribution. Source centers non-English and local knowledge access; Target centers scientific citation reliability across fields."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source retrieves and reranks passages before prompt-based generation, then evaluates answer matching and language correctness; Target builds an inference-time retrieval pipeline with trained retrievers and filters outputs for factual and citation quality. Both use retrieval-conditioned generation with explicit pipeline evaluation, but differ in language coverage, training, and scientific synthesis setting."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source identifies an unevaluated zero-shot integrated multilingual pipeline, while Target identifies single-paper datasets, proprietary systems, and difficult long-form evaluation. These are different deficiencies, not one shared pillar-specific gap."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims to baseline and diagnose zero-shot multilingual RAG across languages; Target aims to advance scientific literature review through an open system and benchmark. Shared retrieval augmentation does not establish one research aim or success criterion."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source proposes multilingual breadth, new domains and tasks, and broader evaluation; Target proposes user-feedback refinement, citation improvement, and benchmark maintenance. Both mention future system improvement, but directions lack one concrete shared extension."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Retrieval-augmented generation addresses incorporation of up-to-date or domain-specific knowledge into large language models, but existing experiments focus on English as the language of user queries and knowledge datastores.",
+        "Multilingual RAG matters for access by non-English speakers and for retrieval of local or culture-specific information available only in non-English."
+      ],
+      "target_snippets": [
+        "Effective synthesis requires precise retrieval, accurate attribution, and current literature access, while language models face hallucinations, outdated pre-training information, and limited attribution.",
+        "GPT-4o fabricated citations in 78–90% of recent-literature citation cases across computer science and biomedicine, establishing a need for more reliable synthesis systems."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The study evaluates zero-shot multilingual RAG for open-domain question answering with user queries and datastores spanning 13 languages.",
+        "It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts."
+      ],
+      "target_snippets": [
+        "The study develops and evaluates an inference-time retrieval-augmented pipeline for scientific literature synthesis.",
+        "Pairwise and rubric filtering assess organization, factual precision, and citation accuracy; OpenScholar uses trained 110-million-parameter bi-encoder and 340-million-parameter cross-encoder models, with Llama 3.1 8B trained on 130,000 instances."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

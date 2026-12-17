@@ -1,0 +1,114 @@
+{
+  "run_id": "2bae21a9319b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.5292,
+  "edge_token_in": 8645,
+  "edge_token_out": 2754,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor estimation of corn leaf nitrogen content and soil-noise mitigation, while the target concerns datasets, annotation procedures, and robustness for scientific-article document layout analysis. They address different objects, data modalities, tasks, and research problems, with no substantive cross-domain connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge. The source background addresses crop nitrogen assessment using UAV imagery and fertilizer management; the target background addresses scientific-article document layout analysis and public dataset constraints. The topics do not converge, compare methods or problems, or provide a meaningful direct bridge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge. The source uses field experiments, UAV RGB and multispectral imagery, vegetation cover, vegetation indices, random forest, random frog, and partial least squares regression for corn LNC estimation. The target surveys article-layout datasets, annotation workflows, document formats, collection scales, and representative methods. These methodologies are unrelated rather than convergent or comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge. The source gap concerns combining multispectral vegetation indices with RGB-derived vegetation coverage to reduce soil noise in corn nitrogen assessment. The target gap concerns the cost, quality, diversity, realism, and generalization limitations of annotated scientific-document layout datasets. The unresolved issues are domain-specific and do not substantively support or compare one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge. The source objective evaluates coverage-adjusted spectral indices for UAV-based corn LNC estimation and soil-noise reduction. The target objective inventories and assesses datasets and annotation procedures for scientific-article layout analysis. Their aims, objects of study, and evaluation contexts are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge. The source future work only suggests applying multisensor UAV crop-nitrogen monitoring to other physical and chemical crop parameters, whereas the target future work concerns realistic document generation, annotation quality, dataset variability, difficult document regions, and uncommon article layouts. A shared general notion of future improvement would be only a generic bridge and is insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

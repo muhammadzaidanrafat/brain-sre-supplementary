@@ -1,0 +1,114 @@
+{
+  "run_id": "08771a4db405",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 34.9063,
+  "edge_token_in": 8471,
+  "edge_token_out": 4908,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study machine-learning methods over structured representations and use graph-based modeling, but they address different application domains: knowledge-graph threshold calibration versus document coherence assessment.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected",
+      "reasoning": "The papers share only a broad structured-ML/graph-learning context. One concerns plausibility and threshold decisions for knowledge-graph triples, while the other concerns logical connections among sentences, so there is no substantive background convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores.",
+      "target": "For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph.",
+      "reasoning": "Both construct or analyze graph-related representations with learned scores, but the source selects and labels knowledge-graph tuples to calibrate relation thresholds, whereas the target builds sentence and document-subgraph graphs for GCN classification. The overlap is methodological at a generic level only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents.",
+      "reasoning": "Each paper identifies a limitation in prior work, but the limitations concern different problems: scarce labels and threshold calibration for KGC versus missing cross-document structural information for coherence modeling. Their shared critique-of-prior-work form is generic and does not establish a pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data",
+      "target": "It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships.",
+      "reasoning": "Both propose a new machine-learning approach and evaluate it empirically, but their objectives are not convergent: the source estimates KGC decision thresholds under cold-start constraints, while the target improves document coherence modeling through cross-document structure.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

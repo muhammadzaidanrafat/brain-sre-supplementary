@@ -1,0 +1,114 @@
+{
+  "run_id": "d80ff6cec491",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "054.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.8803,
+  "edge_token_in": 8609,
+  "edge_token_out": 4737,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns generating synthetic question–answer benchmarks for enterprise RAG evaluation, whereas the target concerns digital financial inclusion, bank competition, and bank stability in Sub-Saharan Africa. They address different research domains, entities, outcomes, and applications, with no substantive cross-document connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "target": "Digital financial inclusion has expanded in Sub-Saharan Africa as mobile money, internet access, and other digital services reduce barriers to formal finance. Yet inclusion remains uneven, and bank stability is challenged by rising non-performing loans and differing levels of competition. The study situates these developments within debates over whether competition promotes stability or increases fragility, while emphasizing the region's large unbanked population.",
+      "reasoning": "The source frames enterprise RAG benchmark generation and synthetic user questions, while the target frames digital finance, bank stability, and competition in Sub-Saharan Africa. The contexts and research problems are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "target": "The study analyzes 22 African countries over 2014–2020 using balanced panel data drawn from the IMF, Global Findex, and World Development Indicators. It constructs a digital financial inclusion index through three-stage principal component analysis of access and usage indicators. Bank stability is measured by non-performing loans and the logarithm of the bank Z-score, while competition is proxied by the Herfindahl–Hirschman Index. Two-step system GMM addresses dynamics and possible endogeneity, with Hansen and serial-correlation tests and static-model robustness checks.",
+      "reasoning": "The source uses configurable LLM-based question generation from sampled documents, while the target uses regional panel data, principal component analysis, financial indicators, and dynamic GMM. The methods serve unrelated objectives and do not substantively inform one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "target": "Prior research generally reports positive effects of financial inclusion on bank stability, but much of it examines traditional rather than digital inclusion, or focuses on Europe, Asia, ASEAN, Islamic regions, and other contexts. Evidence on bank competition and stability is also conflicting, supporting both competition-stability and competition-fragility views. The authors identify a literature gap concerning the combined relationship among digital financial inclusion, bank competition, and bank stability specifically in Sub-Saharan Africa.",
+      "reasoning": "The source identifies gaps in synthetic RAG question control and diversity, while the target identifies gaps in evidence about digital financial inclusion, competition, and bank stability in Sub-Saharan Africa. The claimed gaps are domain-specific and unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "target": "The study examines how digital financial inclusion and bank competition affect bank stability in Sub-Saharan Africa during 2014–2020. It develops a regional digital financial inclusion index and estimates the combined relationships using dynamic panel methods. Bank stability is evaluated through both non-performing loans and the bank Z-score, enabling the analysis to assess whether digital inclusion reduces default-related risk and whether competition is associated with greater stability or fragility.",
+      "reasoning": "The source objective is to build and evaluate a synthetic Q&A benchmark-generation tool for RAG, whereas the target objective is to estimate relationships among digital inclusion, competition, and bank stability. There is no shared substantive objective or outcome.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

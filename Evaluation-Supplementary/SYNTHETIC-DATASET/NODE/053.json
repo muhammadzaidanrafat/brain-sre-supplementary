@@ -1,0 +1,54 @@
+{
+  "doc_id": "053",
+  "source_file": "053.pdf",
+  "generated_at": "2026-10-18T20:55:01.449118+00:00",
+  "node": {
+    "title": "Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models",
+    "abstract": "Retrieval-Augmented Generation (RAG) systems face signiﬁcant performance gaps when applied to technical domains requiring precise information extraction from com plex documents. Current evaluation methodologies relying on document-level metrics inadequately capture token-resolution retrieval accuracy that is critical for domain-related documents. We propose a framework combining granular evaluation metrics with synthetic data generation to optimize domain-speciﬁc RAG performance. First, we introduce token-aware metrics Precision Ω and Intersection-of-Union (IoU) that quantify context preservation versus information density trade offs inherent in technical texts. Second, we develop a reasoning model driven pipeline using instruction-tuned LLMs (DeepSeek-R1, DeepSeek-R1 distilled variants and Phi-4) to generate context-anchored QA pairs with discontinuous reference spans across three specialized corpora SEC 10-K ﬁlings (ﬁnance), biomedical abstracts (PubMed), and APT threat reports (cybersecurity). Our empirical analysis reveals critical insights: smaller chunks (less than 10 tokens) improve precision by 3142 (IoU0.071 vs. baseline 0.053) at recall costs (18), while domain-speciﬁc embedding strategies yield 22 variance in optimal chunk sizing (520 tokens). The DeepSeek-R1-Distill-Qwen-32B model demonstrates superior concept alignment (14 mean IoU over alternatives), though no conﬁguration universally dominates ﬁnancial texts favor larger chunks for risk factor coverage (Recall0.81size20), whereas cybersecurity content beneﬁts from atomic segmentation (Precision Ω 0.28size5). We open-source this toolkit enabling reproducible optimization of chunking strategies through automated synthetic dataset generation and multi-metric analysis pipelines. This work bridges critical gaps between generic RAG architectures and enterprise requirements for precision-sensitive domains. Our code is avail able on GitHub.",
+    "keywords": [
+      "Chunk Optimization",
+      "Domain-Speciﬁc NLP",
+      "Evaluation Metrics",
+      "Reasoning Models",
+      "Retrieval-Augmented Generation"
+    ],
+    "pillars": {
+      "background": "RAG architectures support knowledge-intensive tasks across finance, healthcare, and cybersecurity, yet domain-specific evaluation remains poorly aligned with real-world requirements. Document-level metrics such as MRR@k and nDCG cannot adequately assess precise extraction of financial risk factors, biomedical entities, or attack patterns at sub-document resolution. Chunk-boundary mismatch, unmeasured precision–information-density tradeoffs, and sparse long-tail QA coverage constrain optimization for technical deployments.",
+      "methodology": "The study evaluates RAG chunking and retrieval at token level, treating relevant excerpt tokens as ground truth and retrieved-chunk tokens as system output. It defines recall, precision, Precision Ω, and Intersection-over-Union from overlaps among highlight and retrieved-token sets. Precision Ω assesses ideal chunking independent of retrieval, while IoU balances missing and extraneous content, enabling direct measurement of boundary alignment and retrieval efficiency.",
+      "gap": "Existing RAG evaluation uses document-level retrieval metrics that fail to measure sub-document extraction precision in specialized technical texts. Current approaches also leave semantic chunk-boundary mismatch, precision–information-density tradeoffs, and long-tail domain-specific QA coverage unresolved. Heuristic fragmentation and supervised metric learning provide only partial solutions and do not address these issues through an adaptive framework grounded in linguistic structure.",
+      "objective": "The paper introduces a framework combining synthetic data generation with multigranular evaluation metrics to optimize domain-specific RAG deployments. It targets token-level performance measurement, reasoning-model-driven generation of context-anchored and multi-hop QA pairs, and domain-aware chunk optimization that balances information density, context preservation, and domain vocabulary characteristics.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Traditional RAG evaluations focus primarily on documentlevel retrieval accuracy using metrics such as MRR@k or nDCG . This methodology proves insufficient for specialized applications where precise extraction of technical concepts like financial risk factors in 10-K filings, biomedical entities in research abstracts, or attack patterns in threat reports which require granular analysis at sub-document resolution."
+      ],
+      "methodology": [
+        "Specifically, for any given query related to a specific corpus, only a subset of tokens within that corpus will be relevant.",
+        "The IoU is the ratio of the overlap of highlight tokens and retrieved tokens to the union of both sets."
+      ],
+      "gap": [
+        "Three fundamental challenges constrain current RAG optimization:",
+        "Previous work attempted partial solutions through heuristic fragmentation strategies or supervised metric learning, but none addressed these issues through adaptive evaluation frameworks grounded in linguistic structure analysis ."
+      ],
+      "objective": [
+        "This paper introduces a novel paradigm combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployments.",
+        "Reasoning Model-Driven Synthesis: Leveraging instruction-tuned LLMs (DeepSeek-R1 family and Phi-4) to generate:"
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.89,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.3
+    },
+    "needs_evolution": false
+  }
+}

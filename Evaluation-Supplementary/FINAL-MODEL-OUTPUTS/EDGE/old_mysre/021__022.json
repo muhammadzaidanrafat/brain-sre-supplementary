@@ -1,0 +1,50 @@
+{
+  "run_id": "db16f9553f1e",
+  "system": "old_mysre",
+  "source_doc": "021.pdf",
+  "target_doc": "022.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.16,
+  "edge_token_in": 10295,
+  "edge_token_out": 2304,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Combining generative adversarial networks and agricultural transfer learning for weeds identification' dan 'Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery' sama-sama dilatarbelakangi kebutuhan mengurangi penggunaan herbisida melalui identifikasi atau pemetaan gulma otomatis berbasis deep learning dalam kondisi lapangan yang kompleks.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Combining generative adversarial networks and agricultural transfer learning for weeds identification' dan 'Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery' sama-sama mengatasi keterbatasan data pertanian berlabel dan beragam untuk pelatihan model deep learning melalui transfer learning serta augmentasi data, meskipun artikel pertama menggunakan citra sintetis GAN dan artikel kedua menggunakan augmentasi citra UAS.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Combining generative adversarial networks and agricultural transfer learning for weeds identification' bertujuan meningkatkan identifikasi gulma, sedangkan 'Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery' bertujuan membedakan dan mensegmentasi gulma dari tanaman; keduanya mendukung pengendalian gulma secara selektif dalam pertanian presisi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

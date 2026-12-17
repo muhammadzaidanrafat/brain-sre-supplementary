@@ -1,0 +1,33 @@
+{
+  "run_id": "a739234de986",
+  "system": "old_mysre",
+  "doc_id": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Sistem RAG semakin banyak digunakan untuk pencarian dan pembangkitan jawaban pada domain teknis seperti keuangan, kesehatan, dan keamanan siber. Namun, evaluasi tradisional yang berfokus pada tingkat dokumen tidak mampu menangkap ketepatan pengambilan konsep atau token penting di dalam dokumen panjang dan kompleks. Terdapat tiga persoalan utama: batas chunk sering tidak selaras dengan rentang konsep semantik, metrik yang tersedia belum mengukur pertukaran antara kepadatan informasi dan presisi, serta dataset QA khusus domain belum mencakup konsep-konsep long-tail yang penting bagi kebutuhan perusahaan. Kondisi tersebut memotivasi pengembangan evaluasi tingkat token dan strategi chunking yang sadar terhadap karakteristik domain.",
+      "methodology": "Penelitian menggunakan pendekatan eksperimental komparatif. Teks dari tiga korpus domain khusus dibagi menjadi chunk berukuran 5, 10, 15, dan 20 token. Pertanyaan evaluasi diproses menggunakan model embedding BGE-M3, Nomic-Embed-Text, dan All-MiniLM, kemudian sistem mengambil k chunk paling relevan melalui pencarian kesamaan vektor. Kinerja dihitung menggunakan Recall, Precision, Precision Omega, dan Intersection-over-Union (IoU) pada tingkat token berdasarkan segmen highlight sebagai ground truth. Pembangkitan data sintetis dilakukan dengan DeepSeek-R1, DeepSeek-R1-Distill-Qwen-32B, DeepSeek-R1-Distill-Llama-70B, dan Microsoft Phi-4 untuk menghasilkan pasangan QA yang mempertahankan dependensi struktur dokumen serta dapat merujuk pada segmen teks yang terpisah. Hasil dibandingkan berdasarkan rerata dan simpangan baku untuk setiap domain, model, embedding, dan ukuran chunk.",
+      "gap": "Penelitian sebelumnya masih memiliki kesenjangan berupa ketergantungan pada metrik tingkat dokumen, ketidakselarasan antara batas chunk dan rentang konsep, serta keterbatasan dataset QA domain khusus dalam mencakup informasi long-tail. Penelitian ini juga menunjukkan keterbatasan internal: tidak ada satu model atau konfigurasi yang unggul pada seluruh domain dan metrik, ukuran chunk kecil meningkatkan presisi tetapi dapat menurunkan recall, sedangkan chunk besar memperluas cakupan dengan memasukkan lebih banyak teks tidak relevan. Ruang lingkup eksperimen terbatas pada tiga domain, beberapa model embedding, empat ukuran chunk, dan korpus yang relatif terbatas sehingga generalisasi ke koleksi dan skenario lain masih perlu diuji.",
+      "objective": "Tujuan penelitian adalah mengembangkan kerangka kerja untuk mengoptimalkan kinerja RAG pada domain khusus yang membutuhkan ekstraksi informasi presisi tinggi. Secara khusus, penelitian bertujuan memperkenalkan metrik evaluasi tingkat token, menghasilkan pasangan tanya-jawab sintetis yang berjangkar pada konteks menggunakan model penalaran, mengevaluasi pengaruh model embedding dan ukuran chunk, serta menentukan konfigurasi chunking dan model yang sesuai untuk domain keuangan, biomedis, dan keamanan siber.",
+      "futurework": "Penelitian lanjutan yang disarankan meliputi perluasan evaluasi DeepSeek-R1 ke korpus yang lebih besar dan lebih terspesialisasi, peningkatan efisiensi pembangunan indeks untuk koleksi berskala sangat besar, serta pengembangan pendekatan ensemble atau hibrida yang menggabungkan keunggulan berbagai model embedding dan model penalaran. Arah lanjutan lainnya adalah menguji kerangka kerja pada evolusi korpus dan kebutuhan deployment yang lebih beragam."
+    }
+  },
+  "metrics": {
+    "pages": 8,
+    "time_retrieval": 0.0,
+    "time_llm": 30.3,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 30.3,
+    "token_in": 29324,
+    "token_out": 4737,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

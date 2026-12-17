@@ -1,0 +1,114 @@
+{
+  "run_id": "db464ebb55cd",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.3402,
+  "edge_token_in": 8708,
+  "edge_token_out": 4770,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an AI-controlled greenhouse production and resource-management study, whereas the target is a qualitative study of motivations for sustainable entrepreneurship among Pakistani university graduates. Their shared references to sustainability, resources, and improvement are broad thematic overlap rather than a compatible research domain or actionable source-to-target relationship.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "This article situates autonomous greenhouse production within rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers. It presents artificial intelligence as a means of remotely controlling greenhouse climate, irrigation, and crop production, while seeking higher resource efficiency and net profit through integration of sensors, actuators, process computers, and horticultural expertise.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context. Sustainable entrepreneurship is presented as the discovery and use of economic opportunities to advance prosperity, social cohesion, and environmental protection, integrating people, profit, and planet. Prior literature identifies entrepreneurial intention, academic entrepreneurship, and sustainable entrepreneurship as interconnected dimensions shaped by personal, social, educational, and contextual influences.",
+      "reasoning": "Both narratives mention sustainability-related benefits and economic value, but the source concerns technical greenhouse automation and the target concerns individual entrepreneurial engagement and its social context. The overlap is a generic sustainability bridge and does not establish substantive convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The experiment assigned five teams and a Dutch grower reference to identical 96-square-meter greenhouse compartments for a four-month cucumber crop. Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation. Standard and optional sensors supplied feedback at five-minute intervals. AI approaches included dynamic regression, deep reinforcement learning, DDPG, GANs, CNNs, and RNNs, while KASPRO and INTKAM generated artificial training data and supported yield analysis.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated. Respondents were recruited through snowball sampling, and interviews were conducted online via Skype, Zoom, or WhatsApp. Transcripts underwent thematic analysis involving coding, categorization, and theme generation.",
+      "reasoning": "The source uses a controlled greenhouse experiment and AI/process-control methods, while the target uses interviews and thematic analysis of entrepreneurial motivations. There is no shared method, population, intervention, or methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Before this challenge, the authors reported that, although many machine-learning methods had been studied for greenhouse climate control, machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice. The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan. It notes that academic entrepreneurship is better established in developed countries than developing ones and that entrepreneurial motivations vary across living contexts, experiences, learning, and geography. The study therefore focuses on graduates' motivating factors in Hyderabad, where employment opportunities are marginal.",
+      "reasoning": "The gaps concern different unresolved problems: autonomous greenhouse control and training data in the source, versus motivations for sustainable entrepreneurship in a Pakistani developing-country setting in the target. They do not converge or form a useful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The challenge aimed to combine horticultural expertise with artificial intelligence to advance fresh-food production using fewer resources. Specifically, the paper evaluates teams' net profit and resource use, compares their climate, irrigation, and crop-growing strategies, and identifies lessons for optimizing cucumber yield and profit. The competition therefore benchmarks state-of-the-art AI in remote greenhouse control using commercial equipment and standard sensing.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees. More specifically, the study sought to determine how family, society, academic experiences, entrepreneurship education, incubation, unemployment, career considerations, financial aspirations, and self-drive influence this choice, generating guidance for developing and sustaining sustainable entrepreneurship in developing and underdeveloped regions.",
+      "reasoning": "The source optimizes and benchmarks AI-based greenhouse production, while the target explains personal and contextual motivations for entrepreneurship. Shared aims involving profit, sustainability, or improvement are too general to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "For future greenhouse production, the paper points toward learning from the competing strategies to optimize crop yields and net profit while reducing resource use. Its stated forward-looking concern is to determine how AI-controlled climate, irrigation, and crop management can be improved, scaled, and made robust under commercial greenhouse constraints at scale.",
+      "target": "The supplied article states that its findings provide guidelines for developing, engaging in, and sustaining sustainable entrepreneurship in developing and underdeveloped regions. It also indicates that the paper concludes with implications and directions for future studies. However, the provided text does not specify particular future research questions, populations, methods, or interventions; no more detailed future-work agenda can therefore be extracted from the available chunks.",
+      "reasoning": "Both future-oriented statements seek broader sustainability-related improvement, but the source addresses scaling AI greenhouse systems and the target addresses entrepreneurship guidance without specified research directions. The shared goal is generic and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

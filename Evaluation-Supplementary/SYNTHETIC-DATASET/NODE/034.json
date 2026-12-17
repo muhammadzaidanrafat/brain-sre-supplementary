@@ -1,0 +1,57 @@
+{
+  "doc_id": "034",
+  "source_file": "034.pdf",
+  "generated_at": "2026-10-18T20:54:08.658093+00:00",
+  "node": {
+    "title": "Evidence and Axial Attention Guided Document-level Relation Extraction",
+    "abstract": "",
+    "keywords": [
+      "Information extraction"
+    ],
+    "pillars": {
+      "background": "Document-level relation extraction addresses relations inferred across multiple sentences, where documents contain many entities, repeated mentions, and long-distance dependencies. Although most DocRED instances require no more than three supporting sentences, encoding whole documents can introduce irrelevant sentences and noise. Existing evidence-retrieval models also consume substantial memory when estimating sentence importance for many entity pairs, while token-level methods overlook global interdependency among relations within one document.",
+      "methodology": "EAAGRE combines an encoder module, axial attention module, and classification module. A pre-trained language model produces entity embeddings and attention, while top-k token attention forms entity-pair-specific sentence context for evidence prediction. An entity-level relation matrix captures entity relevance, axial attention encodes global interdependency among entity pairs, and a bilinear classifier predicts relations. Balance loss handles relation imbalance, and Kullback–Leibler divergence loss supervises evidence prediction.",
+      "gap": "Previous evidence-enhanced document-level relation extraction models introduce additional neural networks for evidence prediction, causing memory consumption, especially when documents contain many entities and sentences. Existing approaches also focus mainly on token-level syntactic or contextual information and ignore global interactions and interdependency among relation triples within the same document. These limitations motivate a lower-cost evidence mechanism and explicit modeling of entity-pair relationships.",
+      "objective": "This work proposes Evidence and Axial Attention Guided Relation Extraction, or EAAGRE, for jointly using evidence information and global relation-triple interaction in document-level relation extraction. The method directly guides attention from the last layer of a pre-trained language-model encoder toward evidence sentences without extra trainable parameters, then applies axial attention to an entity-level relation matrix to extract relations requiring multiple entity pairs.",
+      "futurework": "EAAGRE is presented for document-level relation extraction and evidence prediction on DocRED, with experiments evaluating memory efficiency, axial attention, relation extraction, and evidence prediction. The authors state a future plan to transfer evidence knowledge learned from EAAGRE on DocRED to other document-level relation extraction datasets and apply the method there."
+    },
+    "evidence_snippets": {
+      "background": [
+        "However, in real-world scenarios, a significant number of relations are predicted across multiple sentences in a document.",
+        "Huang et al. (2021b) find that more than 95% instances of DocRED require no more than 3 sentences as supporting evidence.",
+        "Incorporating such not pertinent sentences into input might sometimes bring in noise to the model and be more harmful than beneficial."
+      ],
+      "methodology": [
+        "From Fig. 2, we can see that our framework mainly contains three parts: (1) encoder module; (2) axial attention module; (3) classification module.",
+        "We use a balance loss to alleviate the imbalance of relation distribution for relation classification and use Kullback–Leibler (KL) Divergence loss for evidence prediction.",
+        "We use the Kullback–Leibler (KL) Divergence loss to make the distribution of 𝒑 ( ℎ,𝑡 ) closer to the human evidence 𝒗 ( ℎ,𝑡 ) :"
+      ],
+      "gap": [
+        "Previous evidence-enhanced DocRE models introduce additional neural network to learn evidence prediction. This practice inevitably results in memory consumption.",
+        "To obtain entity representation, previous methods mainly center on token-level syntactic or contextual information instead of global interactions among entity pairs, ignoring the interdependency between relations within the same document."
+      ],
+      "objective": [
+        "To alleviate these issues, in this work, we propose Evidence and Axial Attention Guided Relation Extraction (EAAGRE).",
+        "For evidence prediction, we propose directly guiding the attention of the top-k tokens for each sentence from the last layer of pre-trained language model encoder, without introducing extra trainable parameters.",
+        "This module enables us to further extract the relationships that require multiple entity pairs for inferring."
+      ],
+      "futurework": [
+        "In the future, we intend to transfer the evidence knowledge gained from training EAAGRE on DocRED to other DocRE datasets",
+        "and apply our method on them."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.84,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.8,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.5
+    },
+    "needs_evolution": false
+  }
+}

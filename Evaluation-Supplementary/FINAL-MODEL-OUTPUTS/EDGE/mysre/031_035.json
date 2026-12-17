@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "031_035",
+  "edge_ref_id": "031__035",
+  "pair_doc": "031.pdf -> 035.pdf",
+  "source_doc": "031.pdf",
+  "target_doc": "035.pdf",
+  "resolved_source_doc_id": "031",
+  "resolved_target_doc_id": "035",
+  "source_node_id": "#14:2799619",
+  "target_node_id": "#14:2807814",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 18.85616,
+  "latency_unit": "seconds",
+  "token_in": 3084,
+  "token_out": 824,
+  "edge_token_in": 3084,
+  "edge_token_out": 824,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Postprocessing makes model outputs operational by resolving forms unsuitable for direct graph use. Source converts ranked scores into binary decisions despite costly calibration; Target standardizes semantically equivalent relations to reduce ambiguity. Boundary differs: completion thresholding across relation types versus text-extraction canonicalization with optional schemas.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.6226506199999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38965",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Operational knowledge graph processing remains unresolved when required supervision or structure is unavailable at scale. Source identifies scarce annotations and many relation types as barriers to cold-start threshold calibration; Target identifies predefined-schema assumptions as barriers to scalable construction. Boundary differs: per-relation binary calibration versus schema-aligned or schema-generating construction.",
+      "relation_type": "comparison",
+      "confidence": 0.82,
+      "score": 0.5449587,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32777",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.82
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Controlled transformation makes candidate triplets fit graph-use criteria under constrained supporting information. Source seeks effective per-relation thresholds through selected and automatic labels without more annotation budget; Target seeks schema conformity or dynamic schema construction followed by canonicalization. Boundary differs: classification accuracy under annotation limits versus canonical form under variable schema availability.",
+      "relation_type": "comparison",
+      "confidence": 0.84,
+      "score": 0.53415084,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38958",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.84
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

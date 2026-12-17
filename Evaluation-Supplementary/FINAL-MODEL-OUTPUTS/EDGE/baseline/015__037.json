@@ -1,0 +1,114 @@
+{
+  "run_id": "b9286369b7d5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "015.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.9295,
+  "edge_token_in": 8522,
+  "edge_token_out": 4737,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies YouTube as a learning resource and its effects on student motivation and learning outcomes in Database Design education, whereas the target presents DataMorgana for generating synthetic Q&A benchmarks to evaluate enterprise RAG systems. Their research domains, problems, methods, and objectives do not substantively overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the use of information and communication technology in higher education, focusing on YouTube as a learning resource for Database Design. Conventional lectures, textbooks, and PowerPoint materials at the Politeknik Negeri Madiun reportedly contributed to student boredom, low learning motivation, and less-than-optimal achievement. Because students already used YouTube independently and campus ICT infrastructure was adequate, the platform was considered educationally promising.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "reasoning": "The source concerns YouTube-supported higher-education instruction and student learning, while the target concerns synthetic benchmark generation for enterprise RAG evaluation. Shared references to information technology are generic and do not establish a substantive research connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative experimental study involved 60 fourth-semester Accounting Computerization students at Politeknik Negeri Madiun: 30 in a control class and 30 in an experimental class. The control class did not use YouTube, whereas the experimental class used it as a utilization-based learning resource for SQL. Data came from questionnaires and posttests, with motivation assessed descriptively and outcomes analyzed through independent-samples testing and linear regression.",
+      "target": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "reasoning": "The source uses a controlled educational experiment with questionnaires, posttests, and statistical analysis; the target uses configurable category sampling and LLM prompting for question generation. These methodologies address different tasks and are not convergent or comparative.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Although YouTube was popular among students and suitable infrastructure was available, its use had not been integrated into the Database Design course as a utilization-based learning resource. The study therefore responds to a local instructional gap: conventional teaching relied mainly on lectures, reference books, and PowerPoint, while the potential relationship among YouTube use, learning motivation, and learning outcomes had not yet been examined systematically in this course.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The source identifies a gap in integrating YouTube into a specific Database Design course and examining educational effects. The target identifies gaps in controllability, realism, and diversity of synthetic RAG benchmark questions. The gaps are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe the learning motivation of students using YouTube as a utilization-based learning resource, determine whether YouTube use affected their learning outcomes, and determine whether motivation among students using YouTube significantly influenced those outcomes. The intervention was conducted in Database Design instruction, specifically SQL material, among fourth-semester Accounting Computerization students at Politeknik Negeri Madiun.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "reasoning": "The source evaluates YouTube's effects on student motivation and learning outcomes, whereas the target develops and evaluates a synthetic Q&A benchmark-generation tool for RAG systems. The objectives do not overlap substantively.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

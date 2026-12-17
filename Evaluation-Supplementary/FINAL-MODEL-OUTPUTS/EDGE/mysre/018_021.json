@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "018_021",
+  "edge_ref_id": "018__021",
+  "pair_doc": "018.pdf -> 021.pdf",
+  "source_doc": "018.pdf",
+  "target_doc": "021.pdf",
+  "resolved_source_doc_id": "018",
+  "resolved_target_doc_id": "021",
+  "source_node_id": "#14:2754586",
+  "target_node_id": "#14:2766854",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 16.63516,
+  "latency_unit": "seconds",
+  "token_in": 3121,
+  "token_out": 794,
+  "edge_token_in": 3121,
+  "edge_token_out": 794,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Image-based automation can reduce dependence on costly manual agricultural assessment. Source presents digital leaf-image diagnosis as fast, cost-effective disease recognition; Target presents automatic weed control as support for selective herbicide use while requiring varied field images. Boundary: Source concerns leaf disease diagnosis, while Target concerns weed control under field conditions.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.57212186,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38941",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Reliable agricultural vision requires evidence that models remain effective beyond constrained training data. Source identifies limited samples, imbalance, complexity, and weak scalability and generalizability; Target identifies missing experimental evidence for real-world field images. Boundary: Source deficiencies concern plant-disease model training and architecture, while Target deficiency concerns field validation of weed-image methods.",
+      "relation_type": "comparison",
+      "confidence": 0.83,
+      "score": 0.5343716000000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30772",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.83
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Reusable learned features can support downstream agricultural machine learning beyond end-to-end prediction alone. Source proposes adapting its framework for feature extraction and coupling extracted features with machine-learning methods; Target proposes studying pre-trained agricultural networks as feature extractors instead of only weight initialisation. Boundary: Source extends disease features toward biology and medicine, while Target focuses agricultural pretraining for weeds.",
+      "relation_type": "convergent",
+      "confidence": 0.92,
+      "score": 0.53793907,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10263",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.92
+    }
+  }
+}

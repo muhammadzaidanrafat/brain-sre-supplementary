@@ -1,0 +1,33 @@
+{
+  "run_id": "127a83eb5d8f",
+  "system": "old_mysre",
+  "doc_id": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Synthesizing scientific literature with retrieval-augmented language models",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pertumbuhan pesat publikasi ilmiah membuat peneliti semakin sulit mengikuti perkembangan pengetahuan dan menyusun tinjauan literatur yang komprehensif. Sintesis ilmiah memerlukan pencarian yang tepat, atribusi sumber yang benar, dan akses terhadap literatur mutakhir. Model bahasa besar dapat membantu, tetapi pengetahuan parametrisnya dapat usang dan menghasilkan halusinasi, sitasi palsu, cakupan rendah, atau klaim yang tidak didukung sumber. Penelitian sebelumnya tentang retrieval-augmented generation untuk literatur ilmiah masih terbatas karena sering menggunakan API tertutup, model umum, penyimpanan data yang tidak terbuka, atau benchmark yang hanya mencakup satu disiplin dan tugas sederhana.",
+      "methodology": "Penelitian mengembangkan OpenScholar dengan OSDS, yang berisi sekitar 45 juta artikel terbuka dan 236 juta embedding bagian teks. Sistem menggunakan beberapa strategi retrieval, termasuk dense retrieval, Semantic Scholar API, pencarian web, bi-encoder, cross-encoder, dan reranker. Model menghasilkan jawaban bersitasi melalui proses self-feedback iteratif: membuat draf, mengambil umpan balik, memperbaiki jawaban, dan melakukan verifikasi atribusi. Pipeline tersebut digunakan untuk menghasilkan data sintetis dan melatih OpenScholar-8B berbasis Llama 3.1 8B. Evaluasi dilakukan menggunakan ScholarQABench pada tugas satu artikel dan banyak artikel di bidang ilmu komputer, fisika, biomedis, dan neurosains. Metrik mencakup akurasi, ROUGE-L, skor rubrik, F1 sitasi, organisasi, relevansi, cakupan, dan kegunaan. Peneliti juga melakukan studi ablasi, analisis jumlah passage, perbandingan biaya, serta evaluasi manusia oleh 16 pakar terhadap 108 pertanyaan.",
+      "gap": "Keterbatasan penelitian mencakup ukuran dataset evaluasi manusia yang relatif kecil dan potensi bias keahlian anotator. ScholarQABench bersifat statis sehingga berisiko mengalami kontaminasi data, sementara cakupan domainnya belum mewakili ilmu sosial dan banyak disiplin lain. Metrik otomatis dapat dipengaruhi panjang jawaban, kutipan teks, serta bobot heuristik; evaluasi presisi dan recall sitasi pada tingkat kalimat juga dapat terlalu ketat. OpenScholar belum selalu mengambil artikel yang paling relevan atau representatif, dan versi 8B masih dapat menghasilkan informasi yang tidak akurat atau tidak didukung. OpenScholar-GPT-4o bergantung pada API proprietari yang dapat berubah sehingga replikasi persis sulit dilakukan. Sistem juga tidak menggunakan artikel yang dilindungi lisensi pada saat inferensi. Evaluasi pakar lebih banyak menilai kualitas umum, sehingga faktualitas dan ketepatan sitasi belum dianalisis secara mendalam.",
+      "objective": "Tujuan penelitian adalah mengembangkan sistem terbuka dan khusus domain untuk membantu peneliti mencari, menggabungkan, dan menyintesis literatur ilmiah secara akurat, komprehensif, transparan, dan berbasis sitasi. Penelitian ini juga bertujuan membangun benchmark multidisiplin yang realistis untuk mengevaluasi sintesis literatur jangka panjang, membandingkan OpenScholar dengan model bahasa dan sistem retrieval lain, serta mengidentifikasi kontribusi komponen seperti penyimpanan data, retrieval, reranking, self-feedback, pelatihan domain khusus, dan verifikasi sitasi.",
+      "futurework": "Penelitian lanjutan diarahkan pada peningkatan kualitas retrieval dengan memanfaatkan jejaring sitasi, metadata seperti kebaruan publikasi, dan umpan balik pengguna dari demo publik. Penulis juga menyarankan pelatihan lebih lanjut untuk meningkatkan kemampuan mengikuti instruksi dan pengetahuan ilmiah OpenScholar-8B, penyempurnaan akurasi serta relevansi sitasi, dan pengembangan benchmark yang diperbarui secara berkala. Selain itu, diperlukan penelitian mengenai cara memasukkan artikel berlisensi atau berhak cipta secara adil dan sah, peningkatan evaluasi faktualitas serta validitas sitasi, dan perluasan cakupan ke ilmu sosial, bidang teknik, serta disiplin lain."
+    }
+  },
+  "metrics": {
+    "pages": 20,
+    "time_retrieval": 0.0,
+    "time_llm": 14.54,
+    "time_db": 0.0,
+    "node_parse_latency": 0.08,
+    "node_extract_latency": 14.54,
+    "token_in": 44204,
+    "token_out": 5619,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

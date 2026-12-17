@@ -1,0 +1,114 @@
+{
+  "run_id": "aec8cc7d3a86",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "038.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 23.6676,
+  "edge_token_in": 8999,
+  "edge_token_out": 3657,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers are both machine-learning studies that design and evaluate predictive models, but they address different application domains, data modalities, and prediction tasks. Their broad methodological setting permits comparison, while the domain-specific evidence does not establish a substantive topical connection sufficient for a positive pillar-level edge.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "No candidate evidence.",
+      "target": "No candidate evidence.",
+      "reasoning": "The source discusses agricultural yield estimation from remote sensing, whereas the target discusses citation meanings and scientific-document analysis. Their shared concern with prediction and data limitations is generic machine-learning framing, not a substantive convergence of research background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "No candidate evidence.",
+      "target": "No candidate evidence.",
+      "reasoning": "The source uses multitemporal MODIS histograms, a three-dimensional convolutional network, triplet loss, and regression. The target uses a citation knowledge graph, neighborhood message passing, and link classification. These are distinct methods without a shared technical mechanism or direct methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "No candidate evidence.",
+      "target": "No candidate evidence.",
+      "reasoning": "The source identifies missing spatiotemporal representation, yield-similarity assumptions, label imbalance, and scarce yield labels. The target identifies text dependence, inaccessible full text, limited relational representation, and unseen-publication prediction. These limitations are task-specific and do not substantively converge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "No candidate evidence.",
+      "target": "No candidate evidence.",
+      "reasoning": "The source aims at pre-harvest soybean-yield prediction using remote-sensing representations and metric learning. The target aims at text-free citation-intent classification through graph link prediction. Both seek improved predictive modeling, but that broad objective is generic and does not support a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

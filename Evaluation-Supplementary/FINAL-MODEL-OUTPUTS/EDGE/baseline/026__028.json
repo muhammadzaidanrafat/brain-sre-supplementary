@@ -1,0 +1,114 @@
+{
+  "run_id": "682253488e8f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "026.pdf",
+  "target_doc": "028.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 44.2188,
+  "edge_token_in": 8255,
+  "edge_token_out": 6519,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address blockchain-based traceability in agricultural or agri-food supply chains, with overlapping concerns about food safety, transparency, and coordination among supply-chain stakeholders.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability. The paper frames blockchain as a means to improve farm-to-fork safety, quality certification, transparency, and real-time product visibility.",
+      "target": "Food safety and traceability are major challenges in agricultural supply chains because agri-food products are susceptible to spoilage, contamination, fraud, and temperature or humidity variations during transport. The paper presents blockchain-based traceability as a means to provide transparent, tamper-evident, real-time information sharing from production through transportation and processing.",
+      "reasoning": "Both backgrounds identify food-safety and traceability problems in agricultural supply chains and present blockchain as a mechanism for transparent, real-time visibility and information sharing.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants. Clients hash and encrypt event data, upload records to IPFS, and develop and sign transactions.",
+      "target": "This study uses mathematical modeling and simulation within a three-party evolutionary game framework. Producers and processors each choose traceability or non-traceability, while local governments choose strict or passive regulation.",
+      "reasoning": "The papers use materially different methods for the same agricultural blockchain-traceability domain: the source implements and evaluates a technical Ethereum/IPFS framework, whereas the target models strategic adoption and regulation through evolutionary game simulation. This supports a methodological comparison rather than convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing conventional processes do not provide efficient end-to-end traceability, while food-supply networks are characterized by non-transparency, inefficiency, and poor communication among processes, products, and data. Prior literature largely addresses theoretical blockchain applications or more complicated implementations, leaving a need for a less complex, practical framework that supports real-time monitoring, accessible verification, and coordinated traceability across agricultural supply-chain participants.",
+      "target": "The literature review identifies limited attention to strategic interactions among agricultural supply-chain actors in blockchain traceability. Existing studies emphasize blockchain characteristics, supply-chain applications, and implementation advantages or challenges, but often overlook government policy regulation and supervision. They also rarely model free-rider behavior among participating members.",
+      "reasoning": "The gaps are distinct but comparable: the source targets practical, less complex technical implementation and operational visibility, while the target targets under-modeled strategic interaction, regulation, and free-riding in adoption. Both diagnose limitations in agricultural blockchain-traceability research, but they do not make the same gap claim.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The main objective is to enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry. Specifically, the study designs and implements a blockchain-centered traceability system, introduces Ethereum-based smart contracts for agricultural supply chains, identifies the roles of major contributors, and analyzes system performance under variations in hardware, block timing, network latency, and bandwidth.",
+      "target": "The study aims to analyze the long-term decision-making behavior of producers, processors, and governments in blockchain traceability for agricultural products; identify the major factors influencing a blockchain-based traceability system; and obtain evolutionary stable strategies under different decision-making scenarios.",
+      "reasoning": "Both objectives seek to improve agricultural blockchain traceability, but their direct aims differ: the source builds and performance-tests a technical monitoring system, while the target analyzes stakeholder behavior and stable adoption strategies. The relationship is therefore a substantive comparison of complementary objectives, not a shared objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

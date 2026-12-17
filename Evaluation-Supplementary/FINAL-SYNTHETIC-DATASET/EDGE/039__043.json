@@ -1,0 +1,52 @@
+{
+  "edge_ref_id": "039__043",
+  "pair_doc": "039.pdf -> 043.pdf",
+  "source_doc": "039.pdf",
+  "target_doc": "043.pdf",
+  "source_doc_id": "039",
+  "target_doc_id": "043",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "Source motivates realistic scientific-literature queries because inline-citation formulations are noisy and context dependent. Target motivates fully zero-shot dense retrieval because relevance supervision is unavailable or restricted. Both concern retrieval, but query realism and absent supervision are different root problems."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source constructs and manually filters a literature-search benchmark, then evaluates retrievers and rerankers. Target generates hypothetical answer documents and performs unsupervised dense similarity search. Benchmark curation and a retrieval algorithm do not share the same research design or transferable procedure."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source identifies noisy citation-derived queries and unrealistic short-document retrieval evaluation. Target identifies intractable query-document embedding alignment without relevance judgments. Although both expose retrieval shortcomings, the missing evidence and technical mechanisms are not the same."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims to introduce a benchmark and compare systems on realistic scientific literature questions. Target aims to build an out-of-box zero-shot dense retriever without relevance supervision. Evaluation infrastructure and retrieval-model construction have different research questions and outputs."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source futurework content is empty, so Target's proposed extensions to multi-hop retrieval, question answering, and conversational search cannot form bilateral futurework."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

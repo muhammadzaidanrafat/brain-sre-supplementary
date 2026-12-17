@@ -1,0 +1,33 @@
+{
+  "run_id": "f70782ece453",
+  "system": "old_mysre",
+  "doc_id": "036.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Main path analysis banyak digunakan untuk mengidentifikasi jalur difusi pengetahuan dan tulang punggung ilmiah suatu bidang melalui jaringan sitasi. Namun, sebagian besar pendekatan sebelumnya bersifat citation-semantics-agnostic: bobot dan jalur sitasi ditentukan terutama dari jumlah lintasan dalam jaringan, tanpa mempertimbangkan alasan penulis mengutip publikasi tertentu. Kondisi ini dapat membuat sitasi latar belakang atau insidental lebih dominan daripada sitasi yang benar-benar menunjukkan ekstensi, motivasi, penggunaan, atau kemiripan ide. Akibatnya, jalur utama dapat mengandung hubungan yang tidak koheren, menjadi terlalu panjang, dan mengabaikan studi penting. Penulis memandang fungsi sitasi yang dinyatakan langsung dalam konteks sitasi sebagai dasar yang lebih tepat daripada kemiripan teks atau struktur yang hanya diinferensikan secara tidak langsung.",
+      "methodology": "Penelitian menggunakan dataset fungsi sitasi dalam bidang linguistik komputasional yang dibentuk dengan menggabungkan dan memberi anotasi ulang enam dataset dari ACL Anthology. Klasifikasi fungsi sitasi dilakukan menggunakan 34 varian model berbasis SciBERT yang memanfaatkan representasi segmen sitasi, kalimat sitasi, dan konteks sekitarnya; 11 varian terbaik kemudian dianalisis dan model khusus dipilih untuk setiap fungsi sitasi. Jaringan sitasi semantik dibangun melalui empat konfigurasi: add_Ext_Mot, plus_add_Use, plus_add_Sim, dan del_Bkg_Fut. Ekstraksi main path menggunakan Simple Search Path Count, paket JMPA, pembagian jaringan berdasarkan irisan waktu, serta pengambilan dan penggabungan 10 key-route main paths teratas dari setiap irisan. Analisis dilakukan secara kualitatif pada jaringan parsing bahasa alami dan peringkasan dokumen otomatis, serta secara kuantitatif pada tiga bidang linguistik komputasional, termasuk penerjemahan mesin.",
+      "gap": "Gap utama penelitian sebelumnya adalah pengabaian hubungan semantik dalam main path analysis. Dalam penelitian ini masih terdapat keterbatasan berupa ketidakseimbangan kelas, terutama karena kelas ekstensi berukuran kecil; tidak ada satu model SciBERT yang unggul pada seluruh fungsi sitasi; dan sejumlah konteks sitasi bersifat ambigu sehingga klasifikasi biner dapat menyederhanakan fungsi yang sebenarnya tumpang tindih. Studi empiris juga berfokus pada tiga bidang linguistik komputasional dan data ACL Anthology versi 2015, sehingga generalisasi ke bidang dan periode lain belum sepenuhnya terbukti. Selain itu, penghapusan sitasi netral dan karya masa depan dapat mengurangi koherensi semantik, sedangkan penambahan sitasi yang dianggap penting tetap bergantung pada akurasi model klasifikasi.",
+      "objective": "Tujuan penelitian adalah mengembangkan pendekatan analisis semantic main path network yang mengintegrasikan klasifikasi fungsi sitasi dengan main path analysis. Pendekatan ini ditujukan untuk mengatasi ketidakkoherenan semantik, jalur pengetahuan yang terlalu panjang, dan rendahnya cakupan studi penting pada metode main path yang hanya berbasis struktur jaringan. Penelitian ini juga bertujuan membangun beberapa jaringan main path semantik yang merepresentasikan jenis aliran pengetahuan berbeda serta mengembangkan kerangka evaluasi kuantitatif berdasarkan cakupan topikal, koherensi topikal, dan pertinensi peringkat.",
+      "futurework": "Penelitian lanjutan yang paling jelas adalah pengembangan klasifikasi fungsi sitasi multilabel, karena beberapa sitasi dapat sekaligus menunjukkan ekstensi, kemiripan, perbandingan, atau fungsi lainnya dan kasus-kasus ambigu masih ditemukan dalam analisis. Pendekatan ini juga dapat diperluas ke bidang ilmiah di luar linguistik komputasional, dataset yang lebih mutakhir, serta skema fungsi sitasi yang lebih kaya. Kerangka evaluasi kuantitatif dapat diuji dan disempurnakan pada domain yang berbeda untuk menilai apakah peningkatan cakupan, koherensi, dan pertinensi tetap konsisten."
+    }
+  },
+  "metrics": {
+    "pages": 24,
+    "time_retrieval": 0.0,
+    "time_llm": 34.72,
+    "time_db": 0.0,
+    "node_parse_latency": 0.08,
+    "node_extract_latency": 34.72,
+    "token_in": 44096,
+    "token_out": 5475,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

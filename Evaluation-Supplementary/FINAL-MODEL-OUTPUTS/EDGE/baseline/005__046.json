@@ -1,0 +1,114 @@
+{
+  "run_id": "8a7c83c1d22c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.6539,
+  "edge_token_in": 8210,
+  "edge_token_out": 4083,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns Case Based Learning with Cisco Packet Tracer to develop students' creative thinking in secondary-school Informatics education, whereas the target concerns LLM-guided semantic ranking for scientific paper retrieval. They do not share a substantive research domain or task.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes. It focuses on Informatics education and Internet-network material at SMAK Untung Suropati Krian, where conventional, teacher-centred instruction had left students passive, bored, insufficiently creative, and weak in understanding the subject matter. Case Based Learning and Cisco Packet Tracer are presented as active, practical alternatives.",
+      "target": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "reasoning": "The source addresses classroom pedagogy and creative-thinking development, while the target addresses information retrieval and semantic ranking. Any similarity is limited to broad statements about technology and limitations of conventional approaches, which is a generic bridge and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design. Sixty-four Grade XI students were divided into an experimental group using Case Based Learning with Cisco Packet Tracer and a control group using conventional instruction and discussion, with 32 students in each group. Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "reasoning": "The source uses a quasi-experimental educational comparison with pretests, posttests, and statistical significance testing. The target describes an information-retrieval pipeline involving semantic indexing, topic classification, LLM selection, and cosine-based score fusion. These methods are not substantively comparable beyond being empirical technical procedures.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods. Within the reported setting, students' creative thinking in Internet-network lessons also required development because conventional teaching encouraged passivity and limited independent problem solving. This study therefore addresses a local instructional and research gap.",
+      "target": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "reasoning": "The source identifies gaps in educational evidence about Case Based Learning and creative thinking, whereas the target identifies gaps in scientific retrieval representations, corpus grounding, and annotation cost. Both critique prior approaches, but that shared research-gap structure is generic and does not connect their substantive problems.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian. The study specifically compared post-intervention performance between students receiving the case-based treatment and those receiving conventional instruction, using a creative-thinking test and an independent-samples t test.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "reasoning": "The source evaluates an instructional intervention's effect on secondary-school students' creative thinking. The target improves scientific-paper search ranking using corpus-grounded semantic representations. Their goals, outputs, populations, and evaluation settings are unrelated; the shared aim of improvement is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

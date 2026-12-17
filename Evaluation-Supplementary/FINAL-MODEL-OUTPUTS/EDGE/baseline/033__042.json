@@ -1,0 +1,114 @@
+{
+  "run_id": "4db7abda8436",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "033.pdf",
+  "target_doc": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 54.2763,
+  "edge_token_in": 8108,
+  "edge_token_out": 6396,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address information retrieval and generation in the NLP domain: the source improves retrieval-augmented generation through dynamic cue memory, while the target builds an exploratory scientific-literature retrieval system with retrieval-augmented generation.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs.",
+      "target": "Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields.",
+      "reasoning": "Both narratives identify shortcomings in existing retrieval systems, including constrained retrieval behavior and poor-quality or insufficiently useful results. The connection is thematic rather than a shared concrete problem: the source focuses on memory-pool quality and fixed cutoffs, whereas the target focuses on targeted lookup and exploratory understanding.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.8,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked.",
+      "target": "Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results.",
+      "reasoning": "Both systems use multi-stage retrieval with filtering or fusion followed by reranking, and the broader narratives also use retrieval-augmented generation. However, the source's dynamic cue-memory feedback architecture and the target's knowledge-graph and hybrid-retrieval architecture are substantially different, so the overlap is a generic methodological convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself.",
+      "target": "common search tools emphasize lookup rather than exploration.",
+      "reasoning": "Both gaps criticize existing retrieval tools for improving or supporting only a limited aspect of information access. The specific unmet needs differ: the source emphasizes memory-pool improvement, while the target emphasizes exploratory literature understanding and field relationships. This supports only a broad, generic convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.75,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation.",
+      "target": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields.",
+      "reasoning": "Both objectives seek to improve retrieval-supported access to useful information, but they operate at different levels: the source proposes a memory and generation framework, while the target provides an exploratory literature-search system. The shared retrieval objective is therefore broad and generic rather than a specific shared aim.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.78,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

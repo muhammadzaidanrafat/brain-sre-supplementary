@@ -1,0 +1,114 @@
+{
+  "run_id": "a60e938ba335",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "020.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.9286,
+  "edge_token_in": 8678,
+  "edge_token_out": 2775,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns junior-secondary Informatics instruction using PowerPoint and Scratch to teach computer systems, whereas the target concerns UAV multisensor imagery for estimating corn leaf nitrogen content. They address unrelated domains, populations, outcomes, and methods.",
+    "confidence": 1.0
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning.",
+      "target": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management, while conventional sampling and laboratory testing are destructive, laborious, and delayed.",
+      "reasoning": "The source frames an educational-media problem and the target frames agricultural nitrogen monitoring; there is no substantive shared background problem or domain-specific connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing.",
+      "target": "Field experiments were conducted in 48 corn plots with differing cultivars and nitrogen rates at a Beijing research base in 2017.",
+      "reasoning": "Both narratives mention experiments, but this generic methodological resemblance does not connect the source's classroom treatments and statistical test with the target's UAV imagery and crop-nitrogen estimation pipeline.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak.",
+      "target": "Existing crop-nitrogen studies commonly calculate vegetation indices from a single UAV sensor, despite the complementary spatial and spectral strengths of multisensor imagery.",
+      "reasoning": "The source identifies a local gap in Informatics education, while the target identifies a crop remote-sensing gap. The gaps are unrelated and do not form a comparative or convergent research relationship.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material.",
+      "target": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen.",
+      "reasoning": "The objectives concern different interventions, subjects, outcomes, and application domains: classroom learning outcomes versus remote-sensing estimation of crop nitrogen.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    },
+    "futurework": {
+      "source": "Future work should also consider the quality of instructional design, teacher explanation and guidance, student–teacher interaction, and the relevance of assessment to comprehensive understanding of computer-system concepts, as these elements may shape observed learning outcomes.",
+      "target": "The authors state that CASIs based on synchronously acquired multispectral and RGB imagery have potential for UAV crop-nitrogen monitoring and may be useful for assessing other physical and chemical crop parameters in further applications.",
+      "reasoning": "The proposed future directions remain domain-specific and unrelated: improving Informatics instruction versus extending UAV crop-parameter monitoring.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "reasoning"
+    }
+  }
+}

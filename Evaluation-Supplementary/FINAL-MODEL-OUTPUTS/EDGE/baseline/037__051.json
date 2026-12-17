@@ -1,0 +1,114 @@
+{
+  "run_id": "688abe00bfad",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.5395,
+  "edge_token_in": 8675,
+  "edge_token_out": 7017,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "The papers are adjacent in document-centric benchmark and dataset construction: the source generates synthetic Q&A benchmarks from enterprise corpora, while the target surveys datasets and annotations for scientific-document layout analysis. Their application tasks differ, but both address the design, diversity, realism, and evaluation of document-based resources.",
+    "confidence": 0.86
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "Both establish a document-related benchmark context, but the source concerns enterprise RAG question-answer evaluation and the target concerns visual/layout region analysis. The shared benchmark setting is too general to establish a substantive pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity. It classifies annotation procedures as manual, automatic, or generative; describes tools and workflows using images, PDFs, LaTeX, XML, and structured outputs; and categorizes collections as small-scale fully annotated, partially annotated, or large-scale fully annotated.",
+      "reasoning": "The source presents a controlled generative pipeline for creating document-derived Q&A benchmarks, while the target compares document-derived layout datasets and explicitly includes generative annotation procedures and structured workflows. The methods are not the same, so this is a methodological comparison rather than direct methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.79,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "target": "Synthetic generation may improve scale and variation but remains difficult to make faithful to real documents. Limited document variability consequently affects model robustness and generalization, especially for challenging tables, figures, and uncommon layouts.",
+      "reasoning": "Both identify shortcomings in generated or collected benchmark resources: insufficient realism or faithfulness, limited diversity or variation, and resulting quality or generalization concerns. The concrete objects differ—questions versus document layouts—but the gap is substantively convergent around reliable, diverse synthetic or annotated evaluation data.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "Both objectives improve resources used to develop or evaluate document-oriented systems, but one delivers a synthetic Q&A benchmark generator and the other inventories and assesses layout-analysis datasets. The relationship is a useful cross-domain comparison, not a shared technical objective.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.68,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "target": "The supplied text points toward improving annotation approaches, increasing dataset variability, and developing document-generation methods that produce realistic layouts and content with reliable labels.",
+      "reasoning": "The source's future work extends Q&A evaluation from questions to answers, whereas the target's future work improves layout annotation, document variability, and label reliability. These are distinct extensions with no specific shared direction beyond the generic idea of improving benchmark resources.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.87,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

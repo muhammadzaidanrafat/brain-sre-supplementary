@@ -1,0 +1,114 @@
+{
+  "run_id": "781445ec8d5c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 38.7629,
+  "edge_token_in": 8252,
+  "edge_token_out": 4131,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The Source studies a classroom instructional intervention (Case Based Learning with Cisco Packet Tracer) and students' creative thinking in secondary informatics education, whereas the Target studies NLP-based document coherence modeling using sentence-graph structural similarity and GCNs. They do not share a substantive research domain, task, population, or technical problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes. It focuses on Informatics education and Internet-network material at SMAK Untung Suropati Krian, where conventional, teacher-centred instruction had left students passive, bored, insufficiently creative, and weak in understanding the subject matter. Case Based Learning and Cisco Packet Tracer are presented as active, practical alternatives.",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation. Earlier approaches used entity transitions, graphs, or neural representations within individual documents. The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "reasoning": "The Source concerns classroom pedagogy and creative-thinking development, while the Target concerns computational text coherence and document structure. Their broad references to improvement and technology are too general to establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design. Sixty-four Grade XI students were divided into an experimental group using Case Based Learning with Cisco Packet Tracer and a control group using conventional instruction and discussion, with 32 students in each group. Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "Each document is segmented into sentences with Stanza, and nouns are identified. For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph. The graph is converted into frequency-weighted, isomorphism-aware k-node subgraphs, filtered by sentence distance. A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI. A two-layer GCN with XLNet document features then performs classification.",
+      "reasoning": "The Source uses a classroom quasi-experiment and statistical group comparison; the Target constructs NLP graphs and applies a GCN for document classification. These methods are not methodologically comparable in a way that supports a cross-document edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods. Within the reported setting, students' creative thinking in Internet-network lessons also required development because conventional teaching encouraged passivity and limited independent problem solving. This study therefore addresses a local instructional and research gap.",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents. The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length. The paper addresses this underused cross-document structural relationship rather than treating each document as an isolated sample.",
+      "reasoning": "Both texts identify limitations in prior work, but the Source's gap is about instructional methods and student creative thinking, while the Target's gap is about cross-document information in neural NLP models. This is only a generic research-gap pattern, not substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian. The study specifically compared post-intervention performance between students receiving the case-based treatment and those receiving conventional instruction, using a creative-thinking test and an independent-samples t test.",
+      "target": "This study investigates whether document-level structural similarity can improve coherence modeling. It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships. The approach is evaluated on discourse-coherence assessment using GCDC and automated essay scoring using TOEFL, with the stated aim of exploiting shared structure to improve predictive performance and robustness across documents.",
+      "reasoning": "Both objectives test whether a proposed approach improves an outcome, but they address unrelated outcomes, interventions, datasets, and fields. The shared evaluative form is generic and does not create a meaningful edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

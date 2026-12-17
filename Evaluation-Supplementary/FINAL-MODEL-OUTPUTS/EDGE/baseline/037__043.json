@@ -1,0 +1,114 @@
+{
+  "run_id": "25e9ad5a8066",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 41.4291,
+  "edge_token_in": 8786,
+  "edge_token_out": 6420,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern language-model-based techniques for retrieval-augmented or dense retrieval systems, but they address different stages: benchmark question generation versus zero-shot document retrieval.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable, although dense retrieval has succeeded in web search, question answering, and fact verification.",
+      "reasoning": "The papers share a broad retrieval/RAG context, but the source motivates synthetic evaluation benchmark generation while the target motivates label-free retrieval. This is only a generic domain overlap, not a substantive convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "reasoning": "Both methodologies use language models and generation in retrieval-related settings, but DataMorgana generates benchmark questions whereas HyDE generates hypothetical documents for retrieval. The shared use of generation is a generic bridge and the narratives do not establish a direct method comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "target": "The paper identifies a further limitation in multilingual settings: contrastive encoders can saturate as languages scale, whereas instruction-following language models may be under-trained for lower-resource languages.",
+      "reasoning": "The source identifies gaps in synthetic benchmark realism, controllability, and question diversity; the target identifies gaps in unsupervised retrieval learning and multilingual coverage. These are distinct limitations with no direct support or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision, operating out of the box, and generalizing across tasks and languages.",
+      "reasoning": "The objectives concern different artifacts and tasks: generating evaluation benchmarks versus building a zero-shot retrieval system. Their common RAG/retrieval context is too broad to establish convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "target": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "reasoning": "Both future-work statements mention extending RAG-related evaluation or applications, and the target mentions question answering, but they propose different extensions: answer evaluation for synthetic benchmarks versus applying HyDE to advanced retrieval settings. The shared QA terminology is a generic bridge rather than a direct relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

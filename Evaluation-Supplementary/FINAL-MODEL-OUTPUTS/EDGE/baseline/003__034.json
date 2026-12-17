@@ -1,0 +1,114 @@
+{
+  "run_id": "9de0e0666d6e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.5037,
+  "edge_token_in": 8126,
+  "edge_token_out": 4224,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns educational media and cognitive styles affecting student learning outcomes in electronics instruction, whereas the target concerns document-level relation extraction in natural language processing. Their research domains, objects of study, and substantive aims do not overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes. In electronics instruction at SMK Swa Bina Karya, learning relied mainly on PowerPoint and textbooks, with limited use of attractive and varied media. Because students differ in how they receive and organize information, teachers need strategies aligned with these cognitive characteristics.",
+      "target": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document, where entities may have multiple mentions and relations often depend on multiple sentences. Existing systems commonly encode entire documents, although human annotators can infer most DocRED relations from a small evidence subset. Global interdependencies among relation triples also matter, because one relation can support inference of another.",
+      "reasoning": "The source addresses instructional media and student cognitive style in classroom learning, while the target addresses evidence and relation inference in NLP documents. There is no substantive thematic convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure. From three classes of eleventh-grade students, two classes were selected through random sampling: a control class using visual media and an experimental class using audiovisual media. Cognitive style was measured with the GEFT, while learning outcomes were assessed using a valid and reliable 15-item test. Data were analyzed using two-way ANOVA.",
+      "target": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules. Entity mentions are marked and encoded with a pretrained language model; mention embeddings are pooled into entity representations. For each entity pair, top-k token attention weights are summed within sentences to estimate evidence importance and are supervised by human evidence distributions through KL divergence. An entity-level relevance matrix is then processed with axial attention, followed by bilinear relation classification and balanced relation loss.",
+      "reasoning": "Both narratives describe empirical research methods, but their designs, data, measurements, models, and analyses are unrelated: classroom quasi-experiment and ANOVA versus a neural NLP architecture and relation-classification training. This is only a generic methodological resemblance and does not establish a substantive edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education. Although prior research had examined learning media and learning or cognitive styles, the authors identified a need to compare visual and audiovisual instruction while examining field-dependent and field-independent students within the same factorial investigation.",
+      "target": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction. They also tend to model entity pairs independently, overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning. Graph-based alternatives may introduce complex operations that impede textual-structure modeling. The paper addresses these limitations by combining evidence-guided attention with axial attention without an extra evidence-prediction network.",
+      "reasoning": "The source gap concerns educational media and cognitive-style research, whereas the target gap concerns evidence selection, entity-pair interactions, and neural architectures for DocRE. The limitations and proposed responses are domain-specific and not meaningfully comparable.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style. Specifically, it compared visual with audiovisual instruction and field-dependent with field-independent students in electronics learning.",
+      "target": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs. It seeks to improve both relation extraction and evidence prediction on DocRED, using direct guidance of top-k final-layer attention for evidence retrieval and axial attention over an entity-level relation matrix to support relations requiring multiple entity pairs.",
+      "reasoning": "The source objective is to test instructional media and cognitive-style effects on student outcomes, while the target objective is to build and evaluate an NLP relation-extraction framework. They do not share a research objective or substantive comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

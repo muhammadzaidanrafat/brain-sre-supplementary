@@ -1,0 +1,114 @@
+{
+  "run_id": "a0c85d3020bf",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.2769,
+  "edge_token_in": 8576,
+  "edge_token_out": 4578,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses county-level soybean-yield prediction from multitemporal remote-sensing imagery, whereas the target addresses fully zero-shot dense information retrieval using language models and document embeddings. Their application domains, data modalities, tasks, and evaluation problems do not provide a substantive cross-paper relation; shared references to machine learning and limited supervision are generic.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data",
+      "target": "fully zero-shot retrieval that works out of the box, generalizes across tasks and languages, and does not require relevance supervision or test-corpus training",
+      "reasoning": "Both narratives mention limitations related to supervision, but one concerns labeled crop-yield data and remote-sensing prediction while the other concerns relevance-free information retrieval. The overlap is a generic machine-learning/data-supervision bridge rather than a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "target": "An unsupervised contrastive encoder maps each generated document to a dense vector; averaged vectors, optionally including the query encoding, are compared by inner product with corpus-document embeddings.",
+      "reasoning": "Both methods learn representations and use similarity-related objectives, but the source performs spatiotemporal crop-yield regression with triplet loss and the target performs zero-shot text retrieval with generated-document embeddings and contrastive encoding. This is only a generic representation-learning overlap, not a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "limited labeled yield data remains a persistent challenge for deep models",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "The papers identify different supervision gaps in unrelated tasks: crop-yield labels for remote sensing versus relevance judgments for text retrieval. The shared lack-of-labels theme is generic and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding.",
+      "target": "It introduces Hypothetical Document Embeddings (HyDE), which delegates relevance-pattern generation and instruction understanding to an instruction-following language model, then grounds the resulting representation in the real corpus through an unsupervised contrastive document encoder.",
+      "reasoning": "The objectives concern different outputs and modalities: county-level soybean-yield prediction from remote sensing versus zero-shot dense retrieval of text documents. Both seek improved learned representations, which is a generic bridge and not an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

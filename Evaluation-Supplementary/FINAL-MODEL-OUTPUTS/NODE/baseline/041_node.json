@@ -1,0 +1,42 @@
+{
+  "run_id": "c4a8a6850207",
+  "system": "baseline",
+  "doc_id": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Modeling Structural Similarities between Documents for Coherence Assessment with Graph Convolutional Networks",
+      "keywords": [
+        "text coherence modeling",
+        "structural similarity",
+        "graph convolutional networks",
+        "sentence graphs",
+        "subgraphs"
+      ]
+    },
+    "pillars": {
+      "background": "Text coherence concerns the relationships among sentences that make a text logically connected, and it supports downstream tasks including summarization, dialogue generation, machine translation, and document-level generation. Earlier approaches used entity transitions, graphs, or neural representations within individual documents. The paper argues that documents with similar connection structures may exhibit similar coherence, making cross-document structural information useful for coherence modeling.",
+      "methodology": "Each document is segmented into sentences with Stanza, and nouns are identified. For sentence pairs, the maximum cosine similarity between noun embeddings determines whether a directed semantic edge is added, producing a sentence graph. The graph is converted into frequency-weighted, isomorphism-aware k-node subgraphs, filtered by sentence distance. A corpus-level undirected doc-subgraph graph links documents and subgraphs using TF-IDF-like weights and connects co-occurring subgraphs with clipped PMI. A two-layer GCN with XLNet document features then performs classification.",
+      "gap": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents. The authors identify this as a limitation because structurally similar documents could provide useful prior information for assessing a new document, particularly when labels are unevenly distributed or documents differ in length. The paper addresses this underused cross-document structural relationship rather than treating each document as an isolated sample.",
+      "objective": "This study investigates whether document-level structural similarity can improve coherence modeling. It proposes connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships. The approach is evaluated on discourse-coherence assessment using GCDC and automated essay scoring using TOEFL, with the stated aim of exploiting shared structure to improve predictive performance and robustness across documents.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 377,
+    "ocr_pages": 1,
+    "node_parse_latency": 29.9368,
+    "node_chunk_latency": 0.0237,
+    "node_extract_latency": 17.1006,
+    "ocr_latency": 29.7803,
+    "total_latency": 76.8415,
+    "token_in": 31574,
+    "token_out": 7413,
+    "error": null
+  },
+  "error": null
+}

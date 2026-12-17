@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2875395",
+  "doc_id": "047",
+  "file_name": "047.pdf",
+  "file_hash": "7d3d5b5cf460ebb73d1a8f8ba76dd14567a50812c84d53ece86c7b0441469b18",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792500169076,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Synthesizing scientific literature with retrieval-augmented language models",
+      "keywords": [
+        "OpenScholar",
+        "ScholarQABench",
+        "scientific literature synthesis",
+        "retrieval-augmented language models",
+        "citation accuracy"
+      ]
+    },
+    "pillars": {
+      "background": "Scientific literature synthesis requires researchers to retrieve current information, integrate evidence across papers, and provide accurate attribution, but rapid publication growth makes this work increasingly difficult. Existing language models can support scientific tasks, yet reliance on information memorized in model parameters produces frequent hallucinations. Literature-review systems must therefore combine precise retrieval, multi-paper reasoning, and reliable citations across scientific disciplines.",
+      "methodology": "OpenScholar uses trained bi-encoder and cross-encoder retrieval models with generator language models to retrieve passages and iteratively refine scientific responses. Synthetic training data were produced by selecting highly cited papers, generating information-seeking questions from abstracts, and creating responses through the OpenScholar pipeline. Outputs underwent pairwise and rubric filtering before being mixed equally with scientific-domain and general-domain instruction-tuning data to train Llama-3.1-8B-Instruct.",
+      "gap": "Existing scientific literature benchmarks commonly rely on small-scale, single-domain human evaluation, simplified multiple-choice tasks, or information contained within one preselected paper. These settings do not represent real-world questions requiring retrieval and synthesis across several unspecified papers. Long-form responses are also difficult to evaluate reliably in expert domains, while proprietary black-box systems, limited expert annotations, and synthetic-data defects constrain transparent and rigorous assessment.",
+      "objective": "Research addresses literature-review automation by introducing OpenScholar and ScholarQABench. OpenScholar aims to provide a fully open retrieval-augmented system that uses open-weight language models and trained retrieval models to refine scientific outputs while addressing hallucinations and citation accuracy. ScholarQABench provides standardized evaluation across multiple scientific disciplines and task formats, supporting assessment of retrieval, multi-paper reasoning, classification, multiple-choice answering, and long-form generation.",
+      "futurework": "Future development should integrate feedback from OpenScholar’s public platform to improve retrieval quality, citation accuracy, and overall usability. ScholarQABench should be scaled through released annotation pipelines, updated regularly, and monitored for contamination caused by public availability. Evaluation scoring and aggregation also require refinement, while broader disciplinary coverage is needed because current tasks exclude social sciences and several engineering and scientific domains."
+    }
+  },
+  "metrics": {
+    "pages": 20,
+    "node_parse_latency": 57.87,
+    "time_retrieval": 53.6,
+    "time_llm": 13.52,
+    "time_db": 0.11,
+    "node_extract_latency": 67.12,
+    "total_latency": 130.33,
+    "latency_unit": "seconds",
+    "token_llm_in": 6155,
+    "token_llm_out": 578,
+    "token_embed_in": 406,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 406,
+    "token_in": 6561,
+    "token_out": 578,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

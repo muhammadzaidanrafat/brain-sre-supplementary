@@ -1,0 +1,55 @@
+{
+  "doc_id": "031",
+  "source_file": "031.pdf",
+  "generated_at": "2026-10-18T20:54:02.225284+00:00",
+  "node": {
+    "title": "ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion",
+    "abstract": "Self-supervised knowledge-graph completion (KGC) relies on estimating a scoring model over (entity, relation, entity)-tuples, for exam ple, by embedding an initial knowledge graph. Prediction quality can be improved by calibrat ing the scoring model, typically by adjusting the prediction thresholds using manually anno tated examples. In this paper, we attempt for the first time cold-start calibration for KGC, where no annotated examples exist initially for calibration, and only a limited number of tuples can be selected for annotation. Our new method ACTC finds good per-relation thresholds efficiently based on a limited set of annotated tuples. Additionally to a few anno tated tuples, ACTC also leverages unlabeled tuples by estimating their correctness with Lo gistic Regression or Gaussian Process classi fiers. We also experiment with different meth ods for selecting candidate tuples for annota tion: density-based and random selection. Ex periments with five scoring models and an or acle annotator show an improvement of 7 points when using ACTC in the challenging setting with an annotation budget of only 10 tu ples, and an average improvement of 4 points over different budgets.",
+    "keywords": [
+      "knowledge graphs",
+      "knowledge-graph completion",
+      "threshold calibration",
+      "active learning",
+      "cold-start calibration"
+    ],
+    "pillars": {
+      "background": "Knowledge graphs organize world knowledge as entity-relation graphs, while knowledge-graph completion assigns plausibility scores to candidate triples. Because most KGC systems produce rankings rather than binary classifications, thresholds are needed to decide which triples enter the graph. Manual calibration remains costly and difficult across many relation types, creating a need for effective threshold estimation with minimal human input.",
+      "methodology": "ACTC combines three procedures for cold-start threshold calibration: selecting unlabeled tuples for manual annotation, automatically labeling additional tuples, and estimating relation-specific thresholds from combined labels. It tests random and density-based candidate selection, then applies Logistic Regression or Gaussian Process classifiers when manual annotations fall below a minimum decision-set size. Thresholds maximize local accuracy over each relation’s decision set.",
+      "gap": "Existing KGC methods mainly evaluate ranking rather than triple classification, while prior threshold approaches rely on annotated triples and large validation sets. The source identifies limited manual annotation, costly labeling, and insufficient relation-specific samples as unresolved challenges. ACTC addresses this budget-constrained setting, including cases with no annotated samples for some relations.",
+      "objective": "The study aims to solve cold-start threshold calibration for KGC with minimal human input. ACTC estimates relation-specific thresholds by combining human-annotated and automatically labeled tuples, actively selects annotation candidates, and leverages unlabeled data without increasing the annotation budget. The work targets effective calibration under constrained annotation budgets.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "Knowledge graphs (KG) organize knowledge about the world as a graph where entities (nodes) are connected by different relations (edges).",
+        "Since the initial KG includes only positive samples and thus cannot be used for threshold calibration, the calibration is usually performed on a manually annotated set of positive and negative tuples ( decision set )."
+      ],
+      "methodology": [
+        "ACTC consists of three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimating the per-relation thresholds based on all available labels (manual and automatic ones).",
+        "We experiment with two classifiers: Logistic Regression ( ACTC-LR ) and Gaussian Processes ( ACTC-GP )."
+      ],
+      "gap": [
+        "More recent works have acknowledged this problem by creating data sets for evaluating KGC (instead of ranking) and proposed simple algorithms for finding prediction thresholds from annotated triples (Speranskaya et al., 2020; Safavi and Koutra, 2020).",
+        "In contrast to already existing methods (Safavi and Koutra, 2020; Speranskaya et al., 2020) that use only the annotated samples, ACTC labels additional samples automatically with a trained predictor (Logistic Regression or Gaussian Process model) estimated on the KGE model scores and available annotations."
+      ],
+      "objective": [
+        "How to efficiently solve the cold-start thresholds calibration problem with minimal human input ?",
+        "We propose a new method for Ac tive T hreshold C alibration ACTC , which estimates the relation thresholds by leveraging unlabeled data additionally to human-annotated data."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

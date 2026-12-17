@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "042_046",
+  "edge_ref_id": "042__046",
+  "pair_doc": "042.pdf -> 046.pdf",
+  "source_doc": "042.pdf",
+  "target_doc": "046.pdf",
+  "resolved_source_doc_id": "042",
+  "resolved_target_doc_id": "046",
+  "source_node_id": "#14:2813963",
+  "target_node_id": "#14:2830353",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 11.91947,
+  "latency_unit": "seconds",
+  "token_in": 2953,
+  "token_out": 598,
+  "edge_token_in": 2953,
+  "edge_token_out": 598,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Broad retrieval obscures specialized query needs because general representations admit irrelevant material or miss precise concepts. Source identifies irrelevant papers for NLP-specific queries; Target identifies missed fine-grained scientific concepts. Boundary differs: Source concerns multidisciplinary scholarly systems and NLP-specific queries, while Target concerns dense retriever representations and concept-level satisfaction.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.5848,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38973",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Scientific retrieval remains deficient when system design cannot focus results on specific information needs. Source reports irrelevant results and dependence on keyword or citation exploration; Target reports weak control over fine-grained concepts. Boundary differs: Source evaluates broad and commonly used search tools, while Target evaluates general-purpose dense retrievers.",
+      "relation_type": "comparison",
+      "confidence": 0.93,
+      "score": 0.5281095499999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32788",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.93
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "f190417832bb",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "008.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.3021,
+  "edge_token_in": 8441,
+  "edge_token_out": 6132,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both are empirical studies in educational technology that use digital tools to improve student learning, although they differ substantially in age group, subject matter, intervention, and primary outcomes.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes.",
+      "target": "Early coding is presented as important for computational thinking, creativity, and problem-solving.",
+      "reasoning": "Both backgrounds motivate technology-supported education by connecting it with creativity and problem-solving competencies. The shared rationale is substantive rather than merely the generic claim that education is important.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "Pre-tests and post-tests assessed programming and mathematics knowledge, while interviews examined learning impressions and programming interest; quantitative data were analyzed with a t-test.",
+      "reasoning": "Both studies empirically evaluate an educational intervention with pre/post measurement and t-test-based quantitative analysis. The target additionally uses development work and interviews, while the source uses a quasi-experimental control-group design, so the relationship is methodological comparison rather than full methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods.",
+      "target": "Existing child-oriented tools often use visual or game-based interfaces, whereas text-based coding is closer to authentic programming.",
+      "reasoning": "The source identifies a research gap concerning comparative learning outcomes of Case Based Learning, whereas the target identifies a design and instructional gap concerning text-based programming tools for children. Their shared status as educational gaps is too general to establish a pillar-level connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian.",
+      "target": "The experiment further examined whether using the module could improve programming knowledge and stimulate pupils' interest in learning programming.",
+      "reasoning": "Both objectives evaluate whether a technology-mediated instructional intervention improves learner outcomes, but they concern different interventions, educational levels, and outcome constructs. They are meaningfully comparable as intervention-effect objectives, not directly convergent in content.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

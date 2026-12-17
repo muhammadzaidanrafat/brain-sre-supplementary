@@ -1,0 +1,114 @@
+{
+  "run_id": "56a47230180b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 32.6221,
+  "edge_token_in": 9116,
+  "edge_token_out": 3852,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works concern AI/ML methods for organizing and using information, including graph or retrieval-oriented representations, but they address different primary tasks: citation-intent link prediction versus Agentic RAG survey and architecture taxonomy.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Scientific citations do not all convey the same meaning: authors may cite work for background information, methodological use, or results.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses.",
+      "reasoning": "The source motivates citation-intent analysis and the target motivates retrieval augmentation for LLM reliability. Although both discuss information-use limitations, the problems and mechanisms are different, so the overlap is only a broad thematic connection and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The proposed Multi-Hop Link Prediction model applies neighborhood message passing and an MLP link classifier, evaluated in transductive and inductive settings against KGE, hybrid, and NLP baselines.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems.",
+      "reasoning": "The source proposes and evaluates a graph link-prediction model for citation intent, whereas the target conducts a survey and develops a taxonomy of Agentic RAG systems. The source method is not used to support the target method, and the target's mention of graph-based RAG does not create methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study therefore addresses the underexplored problem of classifying citation intent from structural and relational information alone, including prediction for unseen publications.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "reasoning": "The source gap concerns text-free citation-intent classification and inductive prediction for unseen publications. The target gap concerns fragmentation and missing taxonomy in Agentic RAG, plus adaptive retrieval control. These are separate research gaps without a direct comparison or support relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This work introduces a text-free, graph-based method for citation-intent classification by recasting the task as link prediction on a knowledge graph.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source objective is to develop a citation-intent classifier, while the target objective is to organize and explain the Agentic RAG field. They do not pursue the same objective, and neither objective materially supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors leave larger-scale experiments on the extracted two-hop graph for future work.",
+      "target": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance.",
+      "reasoning": "Both pillars list future research, including broad concerns such as scale or evaluation, but the source concerns citation graphs and multi-label citation intent whereas the target concerns autonomous RAG agents. The shared future-work framing is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

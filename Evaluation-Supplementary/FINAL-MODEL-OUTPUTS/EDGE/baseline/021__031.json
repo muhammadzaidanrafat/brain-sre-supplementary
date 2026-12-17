@@ -1,0 +1,114 @@
+{
+  "run_id": "0c156598a932",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "021.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.9373,
+  "edge_token_in": 8630,
+  "edge_token_out": 2259,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns agricultural weed identification from images using GAN-based augmentation and transfer learning, whereas the target concerns threshold calibration for knowledge graph completion. They address different tasks, data modalities, methods, and application domains, with no substantive cross-document connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge: the source addresses weed-control and image-based agricultural identification, while the target addresses plausibility scoring and thresholding for knowledge graph triples. The backgrounds do not provide a substantive shared problem or directly comparable setting.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge: the source uses CNN transfer learning and class-specific DCGAN image synthesis, while the target uses active sample selection, classifiers for automatic labeling, and per-relation threshold estimation for KGC. These methods are unrelated beyond being broadly machine-learning procedures; that generic similarity is insufficient.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge: the source identifies limited evidence for GAN and transfer-learning augmentation on complex agricultural field images, while the target identifies cold-start, budget-constrained calibration with sparse or absent labels in KGC. The unresolved problems are distinct and neither gap supports or compares with the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge: the source evaluates GAN-based augmentation and transfer-learning strategies for weed classification, whereas the target evaluates active threshold calibration for knowledge-graph scoring models under limited annotation budgets. There is no shared objective, direct comparison, or directional support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "No edge: the source proposes further study of transfer learning and GAN augmentation on complex datasets, while the target discusses annotation realism, broader knowledge-graph construction concerns, cultural bias, and decision-use limitations. The recommendations do not converge on a substantive research direction.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

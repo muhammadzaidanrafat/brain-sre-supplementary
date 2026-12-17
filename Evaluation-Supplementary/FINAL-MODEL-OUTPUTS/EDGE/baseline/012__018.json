@@ -1,0 +1,114 @@
+{
+  "run_id": "46866b93e1c7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "012.pdf",
+  "target_doc": "018.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.8114,
+  "edge_token_in": 8423,
+  "edge_token_out": 4335,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns instructional media for junior-secondary Informatics education and computer-system learning outcomes, whereas the target concerns CNN-based plant disease diagnosis from leaf images. They address different application domains, research problems, populations/data, and outcome types, with no substantive cross-domain pillar alignment.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology has expanded access to diverse educational media and enabled more attractive, interactive learning. Informatics education at junior-secondary level develops technological literacy, logical thinking, problem solving, creativity, and collaboration. Computer-system content covers basic concepts, components, operation, and applications in daily life. Because this material may be perceived as difficult or boring, engaging media can support students' understanding, participation, and learning interest.",
+      "target": "Plant diseases caused by bacteria, fungi, viruses, parasites, and environmental factors reduce crop yields and can affect food supply chains and national economies. Early recognition can limit widespread damage, yet expert inspections in remote developing regions are costly, time consuming, and less accurate. The paper therefore situates automatic leaf-image diagnosis as a fast, cost-effective alternative to manual consultation.",
+      "reasoning": "The source establishes a school-learning and instructional-media context, while the target establishes an agricultural disease-diagnosis and food-supply context. Although both mention technology broadly, that is only a generic bridge and does not create a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a true experimental design and SPSS for data processing. The population comprised all seventh-grade classes, while 14 students were sampled and divided into two treatment groups: PowerPoint and Scratch. After treatment, students completed a ten-item multiple-choice test on computer-system material, scored from 0 to 100. Normality was assessed with Shapiro–Wilk, followed by an independent-samples t test because the data were normally distributed.",
+      "target": "PDD-Net is a CNN-based framework evaluated on the PlantVillage and cassava leaf disease datasets. Images are resized, normalized, and augmented through rotation, flipping, and noise injection, while ImageNet transfer learning addresses limited data. The architecture combines dense connections for multilevel features, spatial pyramid pooling for multiscale features, FTS activation, global average pooling, focal loss, and fivefold cross-validation.",
+      "reasoning": "Both studies use empirical evaluation, but their methods differ fundamentally in design, data, interventions, models, and analyses: student treatment groups and hypothesis testing versus image preprocessing, deep architecture design, transfer learning, and cross-validation. The shared fact of evaluation is a generic bridge only.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The authors state that research on using PowerPoint and Scratch to teach computer topics had not previously been conducted in Pontianak. Consequently, evidence was lacking on whether these media would benefit junior-secondary or madrasah students in the city. The study addresses this local contextual gap by examining their use at MTs Islamiyah Pontianak, specifically for Informatics learning about computer systems.",
+      "target": "Existing plant disease recognition systems face persistent difficulties with early-stage lesion detection, disease class variation, limited training samples, dataset imbalance, computational complexity, scalability, and generalizability. Conventional methods depend on handcrafted features, while many CNN approaches overlook either multilevel or multiscale information. These limitations motivate a framework that can improve robustness while reducing model complexity.",
+      "reasoning": "The source identifies a local evidence gap in educational media use, whereas the target identifies technical and data-related gaps in plant disease recognition. The gaps are unrelated in subject, setting, and intended contribution.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This research aimed to evaluate whether PowerPoint and Scratch significantly influence students' learning outcomes in Informatics, particularly computer-system material. It also sought to determine whether learning outcomes differed between students receiving PowerPoint-based instruction and those receiving Scratch-based instruction. The comparison was conducted among seventh-grade students at MTs Islamiyah Pontianak using an experimental approach and statistical analysis.",
+      "target": "The study proposes PDD-Net to provide an efficient and robust plant disease diagnosis system. Its objective is to combine data augmentation, transfer learning, multilevel and multiscale feature extraction, stable activation, global average pooling, and focal loss so that the model can address early-stage disease recognition, class variation, limited samples, and imbalance while improving classification performance over baseline CNN architectures.",
+      "reasoning": "The source compares instructional media effects on student outcomes, while the target develops and evaluates a computer-vision architecture for disease classification. Their objectives, subjects, interventions, and outcomes do not substantively overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "5cb58e625e83",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "035.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 10.7996,
+  "edge_token_in": 8267,
+  "edge_token_out": 4698,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address automated information extraction of relational structure from text: the source focuses on document-level relation extraction, while the target focuses on extracting and canonicalizing knowledge-graph triplets. The task scope and techniques differ, but the domains substantially overlap.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Document-level relation extraction (DocRE) identifies semantic relations between entity pairs across a document",
+      "target": "This paper studies automated knowledge graph construction from text, focusing on relational triplet extraction.",
+      "reasoning": "Both backgrounds center on extracting relations from text to form structured relational information. The source emphasizes document-level entity-pair relations, whereas the target emphasizes triplets for knowledge-graph construction; this is a meaningful thematic convergence rather than a merely generic machine-learning overlap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "EAAGRE uses ATLOP as a Transformer-based backbone and comprises encoder, axial-attention, and classification modules.",
+      "target": "EDC decomposes construction into open information extraction, schema definition, and schema canonicalization.",
+      "reasoning": "The methods are both multi-stage relation-extraction systems, but their substantive mechanisms differ: EAAGRE uses evidence-guided attention and axial attention, while EDC uses LLM-based extraction, schema definition, and canonicalization. The shared modularity is too generic to establish a pillar-level methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Prior DocRE approaches either process irrelevant document sentences or require additional neural networks and substantial memory for evidence prediction.",
+      "target": "Prior LLM-based KGC methods generally require the target schema in the prompt to generate valid triplets.",
+      "reasoning": "Both identify limitations in prior relation-extraction or knowledge-graph-construction systems, but the specific problems are different: irrelevant-document processing and evidence-prediction cost versus schema dependence and scalability. There is no sufficiently specific shared gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to develop EAAGRE, a document-level relation extraction framework that focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs.",
+      "target": "EDC seeks to produce canonical triplets with minimal ambiguity and redundancy, while retaining semantically meaningful information.",
+      "reasoning": "Both objectives seek better-quality relational extraction from text, with the source improving document-level relation prediction through evidence and global interactions and the target improving triplet quality through canonicalization. The shared objective is meaningful, although the target additionally addresses schema flexibility and canonicalization.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

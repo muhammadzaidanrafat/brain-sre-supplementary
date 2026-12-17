@@ -1,0 +1,33 @@
+{
+  "run_id": "39137ec9a804",
+  "system": "old_mysre",
+  "doc_id": "021.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Combining generative adversarial networks and agricultural transfer learning for weeds identification",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penelitian dilatarbelakangi oleh kerugian hasil pertanian akibat gulma dan kebutuhan untuk mengurangi penggunaan herbisida melalui pengendalian gulma otomatis atau robotik. Deep learning berbasis CNN berpotensi mendukung identifikasi gulma secara cepat, non-invasif, dan selektif, tetapi membutuhkan dataset besar yang mencakup variasi pencahayaan, latar belakang, oklusi, pose, warna, dan kondisi lapangan. Dataset pertanian yang tersedia umumnya kecil, sementara pengumpulan serta pelabelan citra memerlukan waktu dan tenaga ahli. Transfer learning, augmentasi citra tradisional, dan GAN dipertimbangkan sebagai solusi atas kelangkaan data. Penelitian ini juga merespons kebutuhan akan evaluasi empiris yang lebih luas terhadap berbagai arsitektur dan konfigurasi GAN pada kondisi yang sebanding.",
+      "methodology": "Penelitian menggunakan metodologi dua tahap. Tahap pertama melatih DCGAN secara terpisah untuk menghasilkan citra sintetis tomat dan black nightshade berukuran 128 x 128 piksel. Konfigurasi yang diuji mencakup ukuran kernel 3 x 3 atau 4 x 4, Adam atau RMSprop, Upsampling2D atau Conv2DTranspose, label smoothing, dan penggunaan batch nyata serta sintetis secara terpisah. Model terbaik dipilih berdasarkan Frechet Inception Distance (FID) dan inspeksi visual. Tahap kedua menggunakan citra sintetis terpilih untuk augmentasi data dan melatih arsitektur Xception, Inception-v3, Inception-ResNet, serta DenseNet. Model diinisialisasi dengan bobot acak atau ImageNet, dengan atau tanpa fine-tuning pada Plant Seedlings Dataset. Early stopping diterapkan, dan evaluasi dilakukan menggunakan F1 score pada data uji asli serta data uji yang diberi Gaussian, Poisson, dan salt-and-pepper noise. Eksperimen diulang lima kali dengan random seed berbeda dan hasilnya dilaporkan sebagai nilai rata-rata.",
+      "gap": "Gap penelitian utama adalah kelangkaan dataset pertanian berukuran besar dan beragam untuk pelatihan deep learning dalam kondisi dunia nyata. Penelitian terdahulu telah memanfaatkan GAN dan transfer learning, tetapi masih terbatas dalam perbandingan sistematis berbagai arsitektur dan konfigurasi pada benchmark yang serupa, khususnya untuk identifikasi gulma. Keterbatasan metodologis yang ditemukan meliputi kualitas citra sintetis yang belum sempurna, hilangnya detail bentuk dan tekstur daun, waktu pelatihan DCGAN yang sangat lama, sensitivitas terhadap hiperparameter, serta potensi kegagalan mencapai konvergensi yang stabil. FID juga sulit dibandingkan secara langsung antar-dataset dan memiliki keterbatasan sehingga perlu dilengkapi inspeksi visual. Selain itu, evaluasi masih berfokus pada dua kelas, yaitu tomat dan black nightshade, sehingga kemampuan generalisasi pada dataset yang lebih kompleks, banyak kelas, dan kondisi lapangan yang lebih bervariasi belum sepenuhnya diketahui.",
+      "objective": "Tujuan penelitian adalah mengevaluasi apakah kombinasi agricultural transfer learning dan augmentasi data berbasis GAN dapat meningkatkan kinerja sistem identifikasi gulma dibandingkan pendekatan yang lebih tradisional. Secara khusus, penelitian ini bertujuan mengembangkan metodologi dua tahap untuk citra lingkungan nyata dengan latar belakang kompleks, menganalisis berbagai konfigurasi DCGAN, membandingkan strategi transfer learning dengan inisialisasi acak, ImageNet, dan dataset pertanian, serta membandingkan augmentasi berbasis GAN dengan transformasi geometris dan warna tradisional.",
+      "futurework": "Penelitian lanjutan diarahkan pada peningkatan kualitas dan stabilitas citra sintetis, termasuk pengujian ukuran kernel yang lebih kecil, seperti 2 x 2, untuk menangkap pola daun yang lebih halus. Penulis menyarankan penggunaan variasi GAN lain, seperti Wasserstein GAN, conditional GAN, dan StackGAN++, serta praktik baru pada DCGAN, termasuk noisy labels. Dataset yang lebih kompleks dan mencerminkan kondisi lapangan nyata, seperti DeepWeeds, perlu digunakan untuk menguji generalisasi metode. Studi berikutnya juga perlu mengeksplorasi penyetelan hiperparameter secara lebih mendalam, penggunaan jaringan pertanian pralatih yang tersedia secara terbuka, serta transfer learning sebagai feature extractor selain skema inisialisasi bobot. Penggunaan tanaman dengan kemiripan antarkelas yang lebih tinggi dan penambahan citra sintetis dalam jumlah atau kualitas yang lebih baik juga disarankan."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "time_retrieval": 0.0,
+    "time_llm": 12.49,
+    "time_db": 0.0,
+    "node_parse_latency": 0.05,
+    "node_extract_latency": 12.49,
+    "token_in": 45908,
+    "token_out": 5538,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "edge_ref_id": "033__043",
+  "pair_doc": "033.pdf -> 043.pdf",
+  "source_doc": "033.pdf",
+  "target_doc": "043.pdf",
+  "source_doc_id": "033",
+  "target_doc_id": "043",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source highlights LLM/RAG deployment limits from memory, redundancy, and hallucination; Target frames dense retrieval deployment limits from data requirements and lack of supervision. Both address practical barriers to effective retrieval in real-world or general settings, but Source focuses on memory/retrieval inefficiency while Target emphasizes zero-shot and data constraints."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source uses H framework with encoder, filter, and dynamic decoder to process and select relevant, non-overlapping memories; Target uses HyDE with LLM-generated hypothetical documents and contrastive encoder for dense retrieval. Both employ LLM-driven generation and filtering to improve retrieval, but Source targets memory pool for RAG, Target targets zero-shot dense retrieval."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source gap: retrieval methods optimize output or select from ranked lists but neglect memory pool quality and introduce redundancy. Target gap: zero-shot dense retrieval is hard without relevance labels and large supervised datasets, limiting real-world use. Both highlight inability of current methods to generalize or improve retrieval quality under constraints, but Source focuses on memory pool/process, Target on lack of supervision/data."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source aims to enhance retrieval-augmented generation via dynamic, non-overlapping memory feedback and expanding memory pool quality. Target aims to build zero-shot dense retrieval that generalizes and works without supervision using LLM and encoder. Both seek to make retrieval more robust and general, but Source targets RAG memory pool, Target zero-shot dense retrieval."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source has no futurework content or evidence; Target proposes future directions, but no bilateral anchor or substantive relation possible."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Large language models and retrieval-augmented generation systems support knowledge-intensive tasks, but practical deployment remains constrained by limited knowledge, hallucination, inaccessible information, fixed memory pools, and redundant low-level retrieved content.",
+        "These conditions can reduce retrieval efficiency and impair reasoning about general summary knowledge, motivating memory enhancement beyond direct retrieval."
+      ],
+      "target_snippets": [
+        "Dense retrieval succeeds across web search, question answering, and fact verification, yet fully zero-shot retrieval remains difficult because common transfer-learning systems depend on large judged datasets such as MS-MARCO.",
+        "Such data cannot always be assumed, and MS-MARCO restricts commercial use, limiting deployment across real-world search scenarios.",
+        "The source therefore frames need for effective systems that operate without relevance supervision and generalize across tasks."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The H framework processes retrieved text through a global dependency encoder, an overlapping-information filter, and a multilateral dynamic decoder.",
+        "The encoder preserves contextual meaning while sorting information, the filter removes duplicate content, and dynamic truncation produces cue memories satisfying relevance and non-overlap conditions."
+      ],
+      "target_snippets": [
+        "HyDE decomposes zero-shot dense retrieval into generation and document-document similarity.",
+        "An instruction-following language model receives each query and generates a hypothetical answer document, while an unsupervised contrastive encoder maps that document into a dense vector."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing retrieval-enhancement methods mainly optimize generated outputs or select memories from ranked lists without sufficiently improving the memory pool itself.",
+        "Web-search expansion can add redundant or irrelevant information, feedback selection can be computationally expensive, and fixed ranking cutoffs produce static candidate sizes that may overlook high-quality memories."
+      ],
+      "target_snippets": [
+        "Zero-shot dense retrieval requires query and document encoders mapped into one embedding space where inner product captures relevance, but learning these functions becomes intractable without relevance judgments or scores.",
+        "Existing transfer-learning practice commonly relies on richly supervised MS-MARCO, although such large collections cannot always be assumed and may restrict real-world use."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The paper introduces cue memory and proposes the H framework to improve retrieval-enhanced generation through dynamic, non-overlapping memory feedback.",
+        "The framework aims to feed novel, valuable memories into an expanding memory pool and continuously enhance its quality through feedback."
+      ],
+      "target_snippets": [
+        "The paper aims to build effective fully zero-shot dense retrieval systems that require no relevance supervision, work out of the box, and generalize across tasks.",
+        "It proposes Hypothetical Document Embeddings, which delegates relevance-pattern generation to an instruction-following language model and document similarity encoding to an unsupervised contrastive encoder, then retrieves real corpus documents by vector similarity."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "edge_ref_id": "021__025",
+  "pair_doc": "021.pdf -> 025.pdf",
+  "source_doc": "021.pdf",
+  "target_doc": "025.pdf",
+  "source_doc_id": "021",
+  "target_doc_id": "025",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source highlights weed control yield loss, dataset limits, and need for automation; target stresses resource/labor constraints in greenhouse production and need for automated crop management. Both address agricultural production under resource constraints and automation needs, but Source focuses on weed ID and data, Target on greenhouse crops and resource efficiency."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses GANs and transfer learning for weed identification; target uses AI algorithms for greenhouse climate/irrigation control. No shared methodological approach, procedure, or evaluation logic."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source notes lack of deep-learning evidence for real-world weed images; target notes ML not yet used for autonomous greenhouse crop management. Both identify insufficient real-world application of advanced ML/AI in agriculture, but differ in crop/task focus."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims to improve weed identification with GANs/transfer learning; target aims to optimize greenhouse crop production with AI. Objectives differ in task, outcome, and research aim."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes improving generative models and GAN architectures for weed ID; target seeks robustness, scalability, and generalization of AI algorithms for greenhouse crops. Both call for advancing AI/ML robustness and scalability in agriculture, but apply to different tasks."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Agricultural weed control faces substantial yield losses, pressure to reduce plant protection products, and limited image datasets for deep-learning systems.",
+        "Available precision-agriculture datasets often lack images covering variable conditions, while expert labeling is time-consuming and necessary to avoid misclassification."
+      ],
+      "target_snippets": [
+        "High-tech greenhouses can improve production per area and water-use efficiency through controlled climate and irrigation, but larger farms make detailed monitoring more demanding.",
+        "These conditions create an urgent need for resource-efficient, increasingly automated crop management."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Earlier studies evaluated GANs and transfer learning, but evidence remained limited for deep-learning techniques applied to different field images under real-world conditions."
+      ],
+      "target_snippets": [
+        "Prior machine-learning studies had applied diverse algorithms to selected greenhouse-control tasks, but the source states that machine learning had not yet controlled climate and irrigation while making crop-management decisions autonomously over a longer greenhouse-growing period with yield levels comparable to commercial practice."
+      ]
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [
+        "Future research will examine improved generative models, new GAN architectures, and practices such as noisy labels in DCGANs."
+      ],
+      "target_snippets": [
+        "The study identifies robustness, scalability, and algorithm generalization as essential development targets, requiring large and complete training datasets with broad variation."
+      ]
+    }
+  }
+}

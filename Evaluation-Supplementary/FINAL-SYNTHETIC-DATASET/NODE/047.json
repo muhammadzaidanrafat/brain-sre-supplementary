@@ -1,0 +1,63 @@
+{
+  "doc_id": "047",
+  "source_file": "047.pdf",
+  "generated_at": "2026-10-18T20:54:39.451322+00:00",
+  "node": {
+    "title": "Synthesizing scientific literature with retrieval-augmented language models",
+    "abstract": "Synthesizing knowledge from the scientific literature is essential for discovering new directions, refining methodologies and supporting evidence-based decisions, yet the rapid growth of publications makes it increasingly difficult for researchers to stay informed. Effective synthesis requires precise retrieval, accurate attribution and access to up-to-date literature. LLMs can assist but suffer from hallucinations , outdated pre-training data and limited attribution. In our experiments, GPT-4o fabricated citations in 7890 of cases when asked to cite recent literature across fields such as computer science and biomedicine.",
+    "keywords": [
+      "scientific literature synthesis",
+      "retrieval-augmented language models",
+      "OpenScholar",
+      "ScholarQABench",
+      "citation accuracy"
+    ],
+    "pillars": {
+      "background": "Scientific literature synthesis supports discovery, methodological refinement, and evidence-based decisions, but publication growth makes it difficult for researchers to remain informed. Effective synthesis requires precise retrieval, accurate attribution, and current literature access, while language models face hallucinations, outdated pre-training information, and limited attribution. GPT-4o fabricated citations in 78–90% of recent-literature citation cases across computer science and biomedicine, establishing a need for more reliable synthesis systems.",
+      "methodology": "The study develops and evaluates an inference-time retrieval-augmented pipeline for scientific literature synthesis. Training data come from one million peS2o abstracts, metadata, and 10,000 post-2017 papers used to generate information-seeking queries and pipeline responses. Pairwise and rubric filtering assess organization, factual precision, and citation accuracy; OpenScholar uses trained 110-million-parameter bi-encoder and 340-million-parameter cross-encoder models, with Llama 3.1 8B trained on 130,000 instances.",
+      "gap": "Existing literature-understanding datasets largely use single-paper settings, whereas real-world scientific questions often require synthesis across several papers. Prior retrieval-augmented literature-review systems also often rely on proprietary, black-box systems and external APIs. ScholarQABench addresses this unresolved limitation through multidisciplinary, expert-annotated, multi-paper tasks with automatic evaluation, while recognizing that reliable long-form evaluation remains challenging.",
+      "objective": "The study introduces OpenScholar and ScholarQABench to advance language-model systems for scientific literature review. OpenScholar is presented as a fully open retrieval-augmented system using open-weight language models and trained retrieval models to iteratively refine scientific output, while ScholarQABench provides standardized evaluation across scientific domains. The work releases code, data, model checkpoints, data stores, and a public demo to support research.",
+      "futurework": "Future development centers on extending OpenScholar through user feedback collected from its public platform. The source specifically recommends using this feedback to enhance retrieval quality, improve citation accuracy, and optimize overall usability. The authors also plan regular benchmark updates and continued monitoring of benchmark use, while open-source releases are intended to facilitate scaling and further research."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Synthesizing knowledge from the scientific literature is essential for discovering new directions, refining methodologies and supporting evidence-based decisions, yet the rapid growth of publications makes it increasingly difficult for researchers to stay informed.",
+        "Effective synthesis requires precise retrieval, accurate attribution and access to up-to-date literature. LLMs can assist but suffer from hallucinations , outdated pre-training data and limited attribution.",
+        "In our experiments, GPT-4o fabricated citations in 78–90% of cases when asked to cite recent literature across fields such as computer science and biomedicine."
+      ],
+      "methodology": [
+        "Our data generation process involves three steps: first, selecting the top-cited papers from D ; second, generating information-seeking queries based on their abstracts; and third, using the OpenScholar inference-time pipeline to produce high-quality responses.",
+        "We then randomly select 10,000 papers that were published after 2017 and prompt a LM to generate literature review questions or information-seeking queries based on each abstract that require several papers to answer.",
+        "For θ bi and θ cross in OpenScholar, we use our trained bi-encoder and cross-encoder models, which consist of 110 million and 340 million parameters, respectively."
+      ],
+      "gap": [
+        "Previous datasets, such as SciFact 42 , QASPER 76 and QASA 43 , largely focus on single-paper settings, in which the necessary information to answer queries is contained within a single preselected paper.",
+        "Although these studies and our research all explore the potential of retrieval-augmented LMs in automating literature synthesis, previous works often relied on proprietary, black-box systems and",
+        "However, in real-world scenarios, experts often need to synthesize information from several papers to answer questions."
+      ],
+      "objective": [
+        "To further research on LM-based systems that can help scientists navigate the complex, ever-growing task of scientific literature review, we introduce OpenScholar and ScholarQABench.",
+        "OpenScholar, the first fully open retrieval-augmented system, uses open-weight LLMs and trained retrieval models to iteratively refine scientific output, addressing challenges such as hallucinations and citation accuracy.",
+        "ScholarQABench, a new large-scale benchmark, provides a standardized way to evaluate literature review automation across several scientific domains."
+      ],
+      "futurework": [
+        "Future work can further improve OpenScholar by integrating user feedback from this platform to enhance retrieval quality, improve citation accuracy and optimize overall usability.",
+        "We open-source data and annotation pipelines to facilitate scaling.",
+        "We will continue updating the benchmark and monitoring its use."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.805,
+    "dimensions": {
+      "source_grounding": 0.8,
+      "evidence_snippet_fidelity": 0.9,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.7,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

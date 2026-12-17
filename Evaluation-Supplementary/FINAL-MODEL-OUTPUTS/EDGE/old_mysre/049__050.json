@@ -1,0 +1,48 @@
+{
+  "run_id": "a2f1bdfb1461",
+  "system": "old_mysre",
+  "source_doc": "049.pdf",
+  "target_doc": "050.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.69,
+  "edge_token_in": 9533,
+  "edge_token_out": 2301,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG' dan 'ARAGOG: Advanced RAG Output Grading' sama-sama berangkat dari keterbatasan LLM dan RAG dalam mengintegrasikan informasi eksternal yang dinamis serta mempertahankan konteks yang relevan; perbedaannya, artikel pertama menyoroti kebutuhan penalaran dan orkestrasi adaptif, sedangkan artikel kedua menyoroti optimasi presisi retrieval.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG' mengidentifikasi belum seragamnya evaluasi dan perbandingan sistem RAG sebagai gap, sedangkan 'ARAGOG: Advanced RAG Output Grading' secara khusus menangani aspek tersebut melalui perbandingan eksperimental berbagai teknik retrieval menggunakan metrik Retrieval Precision dan Answer Similarity.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

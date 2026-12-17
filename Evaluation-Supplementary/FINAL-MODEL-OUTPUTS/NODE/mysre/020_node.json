@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2766855",
+  "doc_id": "020",
+  "file_name": "020.pdf",
+  "file_hash": "fc784351104f541931d3e3003eb9651244a7e29981f82cc3eceee79133848b32",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496594526,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Estimating Leaf Nitrogen Content in Corn Based on Information Fusion of Multiple-Sensor Imagery from UAV",
+      "keywords": [
+        "RGB",
+        "multispectral",
+        "coverage adjusted spectral index",
+        "vegetation index",
+        "vegetation coverage"
+      ]
+    },
+    "pillars": {
+      "background": "Leaf nitrogen content indicates crop nitrogen status and supports rational fertilizer management, but conventional outdoor sampling and indoor testing are laborious, destructive, time-consuming, and delayed. Satellite remote sensing is hindered at field scale by cloud cover and high cost, whereas UAV imagery offers centimeter- or millimeter-scale spatial resolution, high efficiency, low cost, and operational convenience. Accurate UAV-based assessment must nevertheless address prominent soil-background effects on crop canopy spectra.",
+      "methodology": "Field experiments covered 48 corn plots, multiple cultivars, nitrogen rates, and V12, R1, and R3 growth stages at National Precision Agriculture Research Demonstration Base in 2017. UAV-mounted RGB and multispectral cameras acquired synchronous imagery. Multispectral vegetation indices and RGB-derived fractional vegetation cover were integrated into coverage adjusted spectral indices. HSV transformation removed soil and shadow, random frog algorithm selected sensitive features, and partial least squares models estimated leaf nitrogen content.",
+      "gap": "Existing crop nitrogen studies usually calculate vegetation indices from imagery produced by single UAV sensors, despite synchronous availability of multi-sensor data, and seldom exploit complementary spatial and spectral resolution through information fusion. Earlier coverage adjustment spectral index research used ground canopy spectral measurements and digital photographs rather than UAV imagery, leaving little evidence for corn applications. Moreover, shooting and solar-irradiance angles prevented complete removal of soil and shadow from low-altitude UAV images.",
+      "objective": "Using synchronous RGB and multispectral UAV imagery from corn canopies, study aimed to test coverage adjusted spectral indices for leaf nitrogen content assessment. Specific objectives were to evaluate CASI performance with UAV-based data, compare selected existing vegetation indices and corresponding CASIs in reducing soil-noise influence, and provide new conceptual and methodological guidance for monitoring crop nitrogen status through UAV multi-sensor imagery.",
+      "futurework": "Because training models used data from only three corn growth stages within one year, study calls for further validation using observations collected across multiple years or different geographical areas. Coverage adjusted spectral indices, which fuse lower-resolution multispectral information with higher-resolution RGB vegetation coverage, may also be extended beyond nitrogen monitoring to assess other physical and chemical crop parameters in future applications."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "node_parse_latency": 10.18,
+    "time_retrieval": 29.2,
+    "time_llm": 13.72,
+    "time_db": 0.21,
+    "node_extract_latency": 42.92,
+    "total_latency": 57.0,
+    "latency_unit": "seconds",
+    "token_llm_in": 6206,
+    "token_llm_out": 646,
+    "token_embed_in": 415,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 415,
+    "token_in": 6621,
+    "token_out": 646,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

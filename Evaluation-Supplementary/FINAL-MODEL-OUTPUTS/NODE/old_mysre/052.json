@@ -1,0 +1,33 @@
+{
+  "run_id": "4498195beb4d",
+  "system": "old_mysre",
+  "doc_id": "052.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Dense X Retrieval: What Retrieval Granularity Should We Use?",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Dense retrieval merupakan metode penting untuk memperoleh konteks atau pengetahuan eksternal dalam tugas NLP open-domain. Namun, selain pemilihan dan pelatihan model retriever, granularitas unit yang digunakan untuk mengindeks korpus juga merupakan keputusan penting yang sering diabaikan. Passage dapat mengandung informasi tambahan yang mengganggu, sedangkan kalimat dapat bersifat majemuk, tidak minimal, atau tidak mandiri karena mengandung referensi seperti pronomina. Kondisi tersebut dapat menurunkan relevansi retrieval dan menyulitkan model bahasa dalam menjawab pertanyaan ketika panjang konteks terbatas. Berangkat dari masalah ini, penulis memotivasi penggunaan proposition yang ringkas, atomik, kaya konteks, dan dapat dipahami secara mandiri.",
+      "methodology": "Penelitian menggunakan studi empiris komparatif pada korpus Wikipedia berbahasa Inggris yang diindeks sebagai passage 100 kata, kalimat, dan proposition. Proposition dihasilkan melalui proses distilasi dua tahap: GPT-4 digunakan untuk membangun data awal passage-ke-proposition, kemudian Flan-T5-large disempurnakan sebagai Propositionizer. Evaluasi dilakukan pada Natural Questions, TriviaQA, Web Questions, SQuAD, dan Entity Questions menggunakan SimCSE, Contriever, DPR, dan GTR. Passage retrieval dievaluasi dengan Recall@5 dan Recall@20, sedangkan QA berbasis passage diuji menggunakan Fusion-in-Decoder dan Exact Match. Untuk retrieval-augmented generation, LLaMA-2-7B diberi konteks dengan batas 100 atau 500 token dan dievaluasi menggunakan EM@100 serta EM@500. Analisis tambahan menguji pengaruh frekuensi entitas dan posisi jawaban dalam konteks yang diambil.",
+      "gap": "Keterbatasan utama penelitian adalah cakupan korpus yang hanya menggunakan Wikipedia, karena sebagian besar dataset open-domain QA yang dipilih menggunakan Wikipedia sebagai sumber retrieval. Evaluasi bahasa juga terbatas pada Wikipedia berbahasa Inggris sehingga efektivitas proposition pada bahasa lain belum diketahui. Selain itu, model dense retriever yang diuji terutama mengikuti arsitektur bi-encoder atau dual-encoder, sehingga generalisasi hasil terhadap jenis retriever lain masih belum dipastikan. Proposition yang dihasilkan juga tidak selalu sempurna: sebagian kecil tidak faithful terhadap teks sumber, tidak minimal, atau tidak sepenuhnya mandiri. Dengan demikian, kualitas Propositionizer, keberagaman domain, dan kinerja pada korpus yang lebih luas masih memerlukan pengujian lebih lanjut.",
+      "objective": "Penelitian ini bertujuan untuk menentukan tingkat granularitas retrieval yang paling efektif ketika korpus dipecah dan diindeks untuk dense retrieval. Secara khusus, penelitian menguji pengaruh granularitas terhadap kinerja passage retrieval, kemampuan generalisasi lintas tugas, akurasi open-domain QA, serta kualitas konteks dalam retrieval-augmented language models. Penulis juga bertujuan mengevaluasi proposition sebagai alternatif terhadap passage dan kalimat dengan anggaran komputasi atau panjang konteks yang sama.",
+      "futurework": "Penulis menyatakan bahwa penelitian mendatang perlu mengevaluasi rentang dense retriever yang lebih luas, termasuk arsitektur yang tidak terbatas pada model bi-encoder atau dual-encoder. Eksplorasi juga perlu diperluas ke korpus dan bahasa selain Wikipedia berbahasa Inggris, termasuk bahasa-bahasa lain. FACTOIDWIKI dan temuan tentang granularitas proposition dapat digunakan sebagai dasar penelitian lanjutan mengenai information retrieval, generalisasi retriever, kompresi konteks, dan retrieval-augmented generation."
+    }
+  },
+  "metrics": {
+    "pages": 19,
+    "time_retrieval": 0.0,
+    "time_llm": 33.39,
+    "time_db": 0.0,
+    "node_parse_latency": 0.09,
+    "node_extract_latency": 33.39,
+    "token_in": 35738,
+    "token_out": 5040,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

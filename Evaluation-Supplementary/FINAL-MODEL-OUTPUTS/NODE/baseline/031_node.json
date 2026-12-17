@@ -1,0 +1,42 @@
+{
+  "run_id": "7686450be0af",
+  "system": "baseline",
+  "doc_id": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion",
+      "keywords": [
+        "active threshold calibration",
+        "cold-start knowledge graph completion",
+        "knowledge graph completion",
+        "knowledge graph embedding",
+        "threshold calibration"
+      ]
+    },
+    "pillars": {
+      "background": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores. Because knowledge-graph embedding models typically rank rather than classify triples, decision thresholds are required before predictions can populate a knowledge graph. Calibration is difficult in cold-start settings: the initial graph supplies positive samples only, while many relation types require costly manually annotated positive and negative examples.",
+      "methodology": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels. Candidate tuples are selected either randomly or by density, where density is computed from squared differences among KGE-predicted scores. For relations with fewer than n manual labels, Logistic Regression or Gaussian Process classifiers label additional tuples. Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "gap": "Prior KGC thresholding methods generally rely only on manually annotated samples and often assume large validation sets. They do not adequately address calibration when annotation budgets are severely constrained, relation types are numerous, and some relations have few or no labeled examples. The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "objective": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled. It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data, and evaluates the approach across datasets, annotation budgets, and multiple knowledge graph embedding models.",
+      "futurework": "The study acknowledges that oracle validation labels do not fully represent real-world human annotation. It also notes that benchmark-based, isolated experiments omit broader knowledge-graph construction concerns, including data verification, requirements, and user management. The datasets and predictions are biased toward North American cultural backgrounds. The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 118,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1052,
+    "node_chunk_latency": 0.0052,
+    "node_extract_latency": 37.5459,
+    "ocr_latency": 0.0,
+    "total_latency": 37.6563,
+    "token_in": 30575,
+    "token_out": 5601,
+    "error": null
+  },
+  "error": null
+}

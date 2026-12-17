@@ -1,0 +1,114 @@
+{
+  "run_id": "4db18dfb6260",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "027.pdf",
+  "target_doc": "030.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.9396,
+  "edge_token_in": 8471,
+  "edge_token_out": 4401,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address blockchain-enabled traceability in food/agri-food supply chains, with overlapping concerns about transparency, information capture, and whole-chain coverage. The source focuses on Fontina PDO dairy, while the target focuses on organic and fair-trade food, but the domains are directly related.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Food traceability is essential for safety, identifying causes of problems, assigning responsibility, improving product quality, and supporting recalls.",
+      "target": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties.",
+      "reasoning": "Both backgrounds establish food traceability as important and connect it to supply-chain information, accountability, and transparency. The product and certification contexts differ, but the substantive traceability motivation converges.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group.",
+      "target": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain. Evidence came from interviews, public project documentation, desk research, and case documents.",
+      "reasoning": "Both studies use empirical qualitative inquiry that combines documentary evidence with interviews to investigate blockchain or traceability in food supply chains. Their designs differ—requirements analysis and focus group versus multiple-case study and desk research—but the evidence-gathering approach is substantively related.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Existing dairy traceability approaches described in the literature often rely on centralized databases, private blockchains, heterogeneous recording practices, or systems focused on limited stages or materials.",
+      "target": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation.",
+      "reasoning": "Both gaps criticize limitations in prior food-traceability blockchain work, including incomplete or immature coverage and insufficiently demonstrated practical implementations. The source emphasizes architecture, recording heterogeneity, and scope; the target emphasizes deployment and business evidence, so the convergence is related but not identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain.",
+      "target": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations.",
+      "reasoning": "The objectives address the same broad problem—using blockchain to improve food traceability—but pursue different immediate contributions. The source builds and implements a platform for a specific dairy chain, whereas the target evaluates existing projects and their adoption challenges across organic and fair-trade chains. This is a meaningful comparison rather than direct objective convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

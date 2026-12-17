@@ -1,0 +1,60 @@
+{
+  "doc_id": "052",
+  "source_file": "052.pdf",
+  "generated_at": "2026-10-18T20:54:52.895802+00:00",
+  "node": {
+    "title": "Dense X Retrieval: What Retrieval Granularity Should We Use",
+    "abstract": "Dense retrieval has become a prominent method to obtain relevant context or world knowledge in open-domain NLP tasks. When we use a learned dense retriever on a retrieval corpus at inference time, an often-overlooked design choice is the retrieval unit in which the corpus is indexed, e.g. document, passage, or sentence. We discover that the retrieval unit choice significantly impacts the performance of both retrieval and downstream tasks. Distinct from the typical approach of using passages or sentences, we introduce a novel retrieval unit, proposition , for dense retrieval. Propositions are defined as atomic expressions within text, each encapsulating a distinct factoid and presented in a concise, self-contained natural language format. We conduct an empirical comparison of different retrieval granularity. Our experiments reveal that indexing a corpus by fine-grained units such as propositions significantly outperforms passage-level units in retrieval tasks. Moreover, constructing prompts with fine-grained retrieved units for retrievalaugmented language models improves the performance of downstream QA tasks given a specific computation budget.",
+    "keywords": [
+      "dense retrieval",
+      "retrieval granularity",
+      "proposition",
+      "passage retrieval",
+      "retrieval-augmented generation"
+    ],
+    "pillars": {
+      "background": "Open-domain NLP systems use dense retrieval to obtain relevant context or world knowledge, but corpus indexing can operate at document, passage, sentence, or finer granularity. Retrieval-unit choice affects retrieval and downstream-task performance. The study highlights information density as a practical concern: finer units make query-relevant content more likely to appear within a fixed retrieved-word budget, motivating comparison of alternative retrieval granularities.",
+      "methodology": "The study evaluates passage-level retrieval while indexing corpora at passage, sentence, and proposition levels. For sentence and proposition indexing, passage scores use maximum query-to-unit similarity, followed by mapping retrieved units to source passages and returning top-k unique passages; Passage Recall@k measures answer-containing passages. Downstream QA uses T5-large Fusion-in-Decoder trained on NQ, while prompt-based evaluation caps retrieved tokens at 100 or 500 and uses LLaMA-2-7B with four-shot demonstrations.",
+      "gap": "Prior dense retrievers are trained on passage-level documents, while the study examines whether finer-grained indexing can improve retrieval and downstream QA. The paper also identifies unresolved scope limitations: experiments focus on Wikipedia, evaluate six mostly bi- or dual-encoder retrievers, and use English Wikipedia only, leaving broader retriever and multilingual evidence unexamined.",
+      "objective": "The paper studies how corpus-indexing granularity and prompt-unit granularity influence retrieval and downstream QA performance. It introduces propositions as atomic, concise, self-contained retrieval units and compares proposition-, sentence-, and passage-level retrieval across five open-domain QA datasets, targeting improved retrieval quality and question-related information density under fixed computation budgets.",
+      "futurework": "Future research should extend evaluation beyond the study’s current scope. The authors plan to include and discuss a broader range of dense retrievers, and they leave exploration of languages beyond English to future work. These extensions address the current restriction to six mostly bi- or dual-encoder retrievers and English Wikipedia."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Dense retrieval has become a prominent method to obtain relevant context or world knowledge in open-domain NLP tasks.",
+        "For a fixed word retrieval budget, proposition retrieval shows a higher success rate than sentence and passage retrieval methods."
+      ],
+      "methodology": [
+        "We evaluate the retrieval performance at the passage level when the corpus is indexed at the passage, sentence, or proposition level respectively.",
+        "We use Passage Recall@ k as our evaluation metric, which is defined as the percentage of questions for which the correct answer is found within the top- k retrieved passages.",
+        "We use LLaMA-2-7B ( Touvron et al. , 2023 ) in our evaluation."
+      ],
+      "gap": [
+        "The scope of our current study on the granularity of retrieval corpus has the following limitations.",
+        "In future versions, we will include and discuss results on a broader range of dense retrievers.",
+        "Our current study is limited to English Wikipedia only."
+      ],
+      "objective": [
+        "This paper studies how the choice of granularity for indexing a corpus, as well as the granularity used in the prompts, influences retrieval and downstream QA performance.",
+        "Distinct from the typical approach of using passages or sentences, we introduce a novel retrieval unit, proposition , for dense retrieval."
+      ],
+      "futurework": [
+        "In future versions, we will include and discuss results on a broader range of dense retrievers.",
+        "We leave the exploration on other languages to future work."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

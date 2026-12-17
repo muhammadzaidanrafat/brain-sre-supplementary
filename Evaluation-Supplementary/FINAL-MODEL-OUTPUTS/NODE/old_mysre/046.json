@@ -1,0 +1,33 @@
+{
+  "run_id": "35857751a9c1",
+  "system": "old_mysre",
+  "doc_id": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pencarian artikel ilmiah penting untuk mendukung penemuan literatur dan mempercepat kemajuan penelitian, tetapi lebih sulit daripada pencarian informasi umum karena kuerinya mengandung terminologi khusus dan maksud yang sangat bergantung pada tema. Dense retriever umum cenderung hanya menangkap makna keseluruhan dokumen dan kueri sehingga kurang mampu mengenali konsep ilmiah yang rinci. Pendekatan berbasis LLM dapat membantu memahami kueri, tetapi sering tidak berlandaskan pengetahuan korpus, tidak konsisten dalam memilih istilah, dan berpotensi menghasilkan konten yang tidak sesuai atau terhalusinasi. Kondisi ini memotivasi pengembangan metode yang menggabungkan kemampuan pemahaman LLM dengan pengetahuan semantik yang diturunkan dari korpus.",
+      "methodology": "Penelitian menggunakan pendekatan eksperimental dengan merancang SemRank dalam dua tahap. Tahap pertama adalah konstruksi indeks semantik secara luring, yang mencakup pelatihan pengklasifikasi topik multi-label berbasis log-bilinear dengan encoder ilmiah SPECTER-v2, prediksi kandidat topik dari Microsoft Academic Graph, pemilihan topik oleh LLM, dan ekstraksi frasa kunci dari artikel. Tahap kedua adalah pencarian berbasis panduan LLM. Base retriever menghasilkan artikel awal, konsep yang sering muncul dikumpulkan sebagai kandidat kueri, lalu LLM memilih konsep inti. Konsep kueri dan konsep artikel dicocokkan menggunakan cosine similarity multi-vektor, kemudian skor semantik digabungkan dengan skor base retriever menggunakan normalisasi z-score. Evaluasi dilakukan pada CSFCube, DORISMAE, dan LitSearch menggunakan Recall@K, studi ablasi, perbandingan dengan metode pembanding, analisis efisiensi, pengujian pada berbagai retriever, serta kombinasi dengan LLM-based reranking.",
+      "gap": "Gap penelitian utama terletak pada ketidakmampuan dense retrieval konvensional dalam menangkap konsep ilmiah yang spesifik dan multi-granular, serta keterbatasan metode berbasis LLM yang kurang terikat pada pengetahuan korpus dan rentan terhadap halusinasi. SemRank masih memiliki keterbatasan karena evaluasinya terutama menggunakan dataset ilmu komputer dengan dokumen yang hanya terdiri atas judul dan abstrak. Sistem belum memodelkan relasi antarkonsep, masih bergantung pada desain prompt dan perilaku LLM, serta hanya berfokus pada pencarian artikel berbahasa Inggris berbasis teks. Keterbatasan lain adalah terbatasnya benchmark berkualitas tinggi untuk disiplin ilmu lain, sehingga generalisasi metode ke domain, bahasa, dan format dokumen yang berbeda belum sepenuhnya terbukti.",
+      "objective": "Tujuan penelitian ini adalah mengembangkan SemRank, yaitu kerangka kerja plug-and-play yang dapat meningkatkan pencarian dan pemeringkatan artikel ilmiah dengan memanfaatkan kemampuan pemahaman teks LLM serta indeks semantik berbasis konsep. Secara khusus, penelitian ini bertujuan menangkap kebutuhan informasi kueri secara eksplisit melalui konsep ilmiah multi-granular, mengurangi halusinasi LLM dengan menggunakan kandidat konsep yang berasal dari korpus, meningkatkan kinerja berbagai base retriever tanpa memerlukan data kueri berlabel tambahan, serta mempertahankan efisiensi komputasi selama proses pencarian.",
+      "futurework": "Penelitian lanjutan diarahkan pada beberapa hal. Pertama, SemRank perlu diuji pada artikel ilmiah lengkap yang memiliki struktur panjang, bukan hanya judul dan abstrak. Kedua, hubungan internal antarkonsep perlu dimodelkan agar sistem dapat memahami keterkaitan konsep, bukan hanya memperlakukannya sebagai himpunan. Ketiga, sensitivitas terhadap desain prompt dan perilaku model perlu dikurangi melalui pengembangan metode yang lebih robust dan dapat beradaptasi dengan domain berbeda. Penelitian mendatang juga perlu memperluas evaluasi ke disiplin selain ilmu komputer, bahasa selain Inggris, serta dokumen multimodal yang mencakup tabel dan gambar. Selain itu, pembangunan benchmark pencarian artikel ilmiah berkualitas tinggi untuk berbagai disiplin merupakan peluang penelitian penting."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "time_retrieval": 0.0,
+    "time_llm": 36.35,
+    "time_db": 0.0,
+    "node_parse_latency": 0.05,
+    "node_extract_latency": 36.35,
+    "token_in": 36038,
+    "token_out": 5679,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

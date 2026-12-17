@@ -1,0 +1,60 @@
+{
+  "edge_ref_id": "033__052",
+  "pair_doc": "033.pdf -> 052.pdf",
+  "source_doc": "033.pdf",
+  "target_doc": "052.pdf",
+  "source_doc_id": "033",
+  "target_doc_id": "052",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Large language models and retrieval-augmented generation systems support knowledge-intensive tasks, but practical, whereas Target discusses Open-domain NLP systems use dense retrieval to obtain relevant context or world. These statements do not establish a shared substantive background mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is retrieval design choices shape which textual units or cues are surfaced to a retrieval-augmented system. Source evidence describes The H framework processes retrieved text through a global dependency encoder, an; Target evidence describes The study evaluates passage-level retrieval while indexing corpora at passage, sentence, and. These claims support the same methodology pattern despite different settings and implementations, without treating the studies as identical."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Existing retrieval-enhancement methods mainly optimize generated outputs or select memories from ranked, whereas Target discusses Prior dense retrievers are trained on passage-level documents, while the study examines. These statements do not establish a shared substantive gap mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is improving retrieval-augmented generation by changing retrieval evidence organization. Source evidence describes The paper introduces cue memory and proposes the H framework to improve; Target evidence describes The paper studies how corpus-indexing granularity and prompt-unit granularity influence retrieval and. These claims support the same objective pattern despite different settings and implementations, without treating the studies as identical."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source provides no usable futurework claim, so bilateral support for this pillar cannot be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [
+        "The H framework processes retrieved text through a global dependency encoder, an overlapping-information filter, and a multilateral dynamic decoder. The encoder preserves contextual meaning while sorting information, the filter removes duplicate content, and dynamic truncation produces cue memories satisfying relevance and non-overlap conditions. Experiments use Elasticsearch for initial retrieval, beam width 40, DailyDialog, JRC-Acquis, private validation data, BLEU and Distinct metrics, and comparisons with TeleChat and XLM-R."
+      ],
+      "target_snippets": [
+        "The study evaluates passage-level retrieval while indexing corpora at passage, sentence, and proposition levels. For sentence and proposition indexing, passage scores use maximum query-to-unit similarity, followed by mapping retrieved units to source passages and returning top-k unique passages; Passage Recall@k measures answer-containing passages. Downstream QA uses T5-large Fusion-in-Decoder trained on NQ, while prompt-based evaluation caps retrieved tokens at 100 or 500 and uses LLaMA-2-7B with four-shot demonstrations."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "The paper introduces cue memory and proposes the H framework to improve retrieval-enhanced generation through dynamic, non-overlapping memory feedback. Cue memory captures information relevant to the input, including direct and indirect semantic relevance, while excluding redundant or overlapping content. The framework aims to feed novel, valuable memories into an expanding memory pool and continuously enhance its quality through feedback."
+      ],
+      "target_snippets": [
+        "The paper studies how corpus-indexing granularity and prompt-unit granularity influence retrieval and downstream QA performance. It introduces propositions as atomic, concise, self-contained retrieval units and compares proposition-, sentence-, and passage-level retrieval across five open-domain QA datasets, targeting improved retrieval quality and question-related information density under fixed computation budgets."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

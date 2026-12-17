@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "042__046",
+  "pair_doc": "042.pdf -> 046.pdf",
+  "source_doc": "042.pdf",
+  "target_doc": "046.pdf",
+  "source_doc_id": "042",
+  "target_doc_id": "046",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source addresses irrelevant results and difficult exploration in rapidly growing NLP literature, especially for users unfamiliar with fields and concepts. Target addresses specialized scientific intent that general-purpose retrieval and holistic dense representations may miss. Both motivate concept-sensitive scientific literature search, while Source targets exploratory NLP navigation and Target ranking across scientific queries."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source constructs a hierarchical Fields-of-Study knowledge graph from scientific papers and integrates it with semantic retrieval and grounded conversational responses. Target constructs a corpus semantic index of topics and key phrases, then uses an LLM to select query concepts for reranking. Both ground search in structured corpus concepts, while their graph and ranking pipelines differ."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source reports incomplete or biased field coverage and warns that its grounded LLM can still make mistakes. Target reports that holistic dense encodings miss fine-grained concepts and ungrounded zero-shot LLMs may hallucinate domain terminology. Both identify incomplete scientific concept representation and LLM reliability as retrieval boundaries, while their grounding stages differ."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source supports exploration of unfamiliar NLP literature through a Fields-of-Study knowledge graph, semantic search, and publication-grounded question answering. Target improves scientific paper retrieval through LLM-selected concepts from a corpus semantic index. Both make scientific search explicitly concept-aware and corpus-grounded, while Source emphasizes exploration and Target ranking refinement."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Both supplied futurework pillars are empty, so no evidence-grounded bilateral follow-up direction can be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "However, scholarly literature searches are often exploratory, whereby users are not yet familiar with a particular field or concept and are interested in learning more about it ."
+      ],
+      "target_snippets": [
+        "Scientific paper retrieval is a crucial task to facilitate literature discovery and accelerate scientific progress . Unlike generalpurpose information retrieval, scientific paper retrieval is more challenging because queries often involve theme-specific intent and specialized terminology."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "NLP-KG links Fields of Study, publications, authors, and venues through a semantic knowledge graph, while integrating a large language model into retrieval."
+      ],
+      "target_snippets": [
+        "To capture the core research concepts at various granularities for scientific papers, we propose to build a semantic index of the corpus that contains general research topics and specific key phrases."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "However, although we aim to minimize model hallucinations by grounding the model responses in knowledge retrieved from scientific publications, the integrated LLM can nevertheless make mistakes."
+      ],
+      "target_snippets": [
+        "Therefore, when used in a zero-shot manner, LLMs cannot identify domain-specific terminology and may generate hallucinated content."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "In this paper, we present a system to support the exploration of NLP research literature from unfamiliar fields using a knowledge graph (KG) and state-of-the-art retrieval approaches."
+      ],
+      "target_snippets": [
+        "To overcome these limitations, we propose to utilize LLMs’ text understanding ability in the scientific retrieval task with the help of a scientific concept-based semantic index."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

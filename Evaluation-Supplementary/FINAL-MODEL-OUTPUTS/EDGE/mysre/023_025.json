@@ -1,0 +1,128 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "023_025",
+  "edge_ref_id": "023__025",
+  "pair_doc": "023.pdf -> 025.pdf",
+  "source_doc": "023.pdf",
+  "target_doc": "025.pdf",
+  "resolved_source_doc_id": "023",
+  "resolved_target_doc_id": "025",
+  "source_node_id": "#14:2766867",
+  "target_node_id": "#14:2766872",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 25.9043,
+  "latency_unit": "seconds",
+  "token_in": 3448,
+  "token_out": 1117,
+  "edge_token_in": 3448,
+  "edge_token_out": 1117,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Automation can sustain greenhouse production while reducing scarce-resource use. Source frames irrigation as balancing crop productivity with freshwater conservation; Target frames autonomous control as maintaining production while improving resource efficiency. Boundary: Source centers freshwater and root-zone irrigation, whereas Target spans labor, water, energy, climate, and farm-scale monitoring.",
+      "relation_type": "convergent",
+      "confidence": 0.95,
+      "score": 0.64656353,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38953",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.95
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Sensor measurements feed computer-controlled actuators, enabling empirical evaluation of algorithmic greenhouse control. Source compares three irrigation controllers using soil-moisture sensors, ESP32 modules, and Raspberry Pi; Target compares AI teams using sensors, LetsGrow.com, process computer, and commercial actuators. Boundary: Source varies drip-line controllers for jalapeño, whereas Target varies remote climate-irrigation strategies across cucumber compartments.",
+      "relation_type": "comparison",
+      "confidence": 0.96,
+      "score": 0.62454605,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36931",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.96
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Practical greenhouse autonomy lacks extended, realistic experimental validation against meaningful operating conditions. Source identifies scarce closed-loop irrigation studies under realistic conditions or complete crop cycles; Target identifies missing full-season integrated management benchmarks against commercial growers. Boundary: Source concerns irrigation and low-cost deployment, whereas Target concerns integrated climate, irrigation, and crop management at commercial yield levels.",
+      "relation_type": "convergent",
+      "confidence": 0.98,
+      "score": 0.7560308,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30786",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.98
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Benchmarking automated greenhouse strategies reveals whether resource-efficient control preserves production outcomes. Source evaluates soil-moisture regulation and water minimization against on–off and time-based controllers; Target benchmarks AI teams through net profit, resource use, climate, crop strategy, yield, and profitability. Boundary: Source measures jalapeño irrigation and plant health, whereas Target measures integrated cucumber production and commercial performance.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.6111414399999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38949",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader variation must test and strengthen algorithm generalization before autonomous greenhouse control scales. Source plans cross-site and cross-crop assessment of learned policies and state representations; Target calls for robust, scalable, generalizable algorithms trained on broad datasets. Boundary: Source extends one irrigation policy across environments and crops, whereas Target also requires crop registration, disease monitoring, labor robotics, and infrastructure.",
+      "relation_type": "convergent",
+      "confidence": 0.93,
+      "score": 0.6424559400000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10271",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.93
+    }
+  }
+}

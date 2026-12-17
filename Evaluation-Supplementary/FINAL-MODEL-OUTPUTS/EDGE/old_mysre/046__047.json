@@ -1,0 +1,50 @@
+{
+  "run_id": "103e0e7a357c",
+  "system": "old_mysre",
+  "source_doc": "046.pdf",
+  "target_doc": "047.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.75,
+  "edge_token_in": 10133,
+  "edge_token_out": 2667,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama berangkat dari kebutuhan untuk membuat akses terhadap literatur ilmiah lebih akurat dengan mengikat kemampuan LLM pada pengetahuan korpus, karena LLM dapat menghasilkan informasi atau klaim yang tidak didukung sumber.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama mengatasi keterbatasan LLM yang tidak cukup terikat pada sumber ilmiah dan rentan berhalusinasi: artikel pertama memperbaiki grounding melalui konsep korpus dan pemeringkatan semantik, sedangkan artikel kedua melalui retrieval multi-strategi, umpan balik iteratif, dan verifikasi sitasi.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' bertujuan meningkatkan relevansi pemeringkatan artikel melalui konsep ilmiah yang spesifik, sedangkan 'Synthesizing scientific literature with retrieval-augmented language models' menggunakan retrieval dan reranking untuk menghasilkan sintesis literatur yang komprehensif serta bersitasi; keduanya memiliki tujuan komplementer dalam meningkatkan ketepatan pemanfaatan literatur ilmiah.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "22624c0d8302",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "038.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.4059,
+  "edge_token_in": 8762,
+  "edge_token_out": 3303,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both works concern machine-learning methods for scientific information processing and retrieval-related tasks, but they address different problems: citation-intent classification from graph structure versus zero-shot dense document retrieval.",
+    "confidence": 0.93
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source motivates citation-intent analysis and the target motivates zero-shot retrieval. Their shared concerns about limited text, labels, and scalability are broad machine-learning motivations rather than a specific convergent or comparative relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source uses multi-hop knowledge-graph link prediction with citation-degree features, whereas the target uses language-model generation, unsupervised contrastive document encoding, and MIPS. Both use learned representations, but there is no substantive methodological alignment or explicit comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies dependence on full text and the target identifies dependence on relevance labels and limitations in multilingual transfer. These are distinct resource and supervision gaps; their general concern with unavailable information is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims at text-free citation-intent classification through graph link prediction, while the target aims at fully zero-shot dense retrieval through hypothetical documents and document embeddings. Both seek alternatives under missing conventional supervision or content, but they do not converge on the same objective or compare against each other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source proposes larger graph experiments, multi-label intent prediction, graph-NLP combinations, and temporal analysis. The target proposes ambiguity and diversity modeling, multi-hop or conversational retrieval, and stronger language understanding. The isolated overlap around multi-hop or NLP is too general and does not establish a pillar-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

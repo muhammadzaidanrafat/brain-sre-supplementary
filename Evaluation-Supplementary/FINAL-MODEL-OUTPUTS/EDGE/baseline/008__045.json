@@ -1,0 +1,114 @@
+{
+  "run_id": "bdf17dbb76dd",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 31.0306,
+  "edge_token_in": 8588,
+  "edge_token_out": 3687,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both documents concern computational learning technologies and methods, but they address different application domains: elementary programming education versus scientific document processing.",
+    "confidence": 0.91
+  },
+  "evaluations": {
+    "background": {
+      "source": "\"This study addresses the rapid growth of information technology employment in Indonesia and the limited interest in programming among children.\"",
+      "target": "\"The article situates scientific document processing (SDP) within the growing need to help researchers find, read, synthesize, and summarize an expanding scientific literature.\"",
+      "reasoning": "The source concerns children's programming education and workforce-related interest, whereas the target concerns processing and understanding scientific literature. They do not establish a shared background problem beyond a broad connection to information technology and learning.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "\"The researchers used a development-and-experiment design.\"",
+      "target": "\"As a literature survey, the article organizes prior work around three challenge areas: discourse structure, citation networks, and multimodal data.\"",
+      "reasoning": "The source develops and experimentally tests an elementary programming module; the target surveys neural approaches to scientific document processing. These are distinct methods and are not presented as a methodological comparison or mutually supporting approaches.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "\"The study identifies a practical and instructional gap in Indonesian elementary education\"",
+      "target": "\"The survey identifies a central mismatch between conventional neural processing and scientific publications.\"",
+      "reasoning": "Both texts identify unmet needs, but the source gap is access to beginner-friendly programming instruction in Indonesian elementary schools, while the target gap is the inability of neural systems to handle long, structured, linked, and multimodal scientific documents. The gaps are substantively unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "\"The research aimed to develop an interactive e-learning learning facility for introducing programming to elementary pupils.\"",
+      "target": "\"The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.\"",
+      "reasoning": "The objectives target different users, tasks, and outcomes: programming instruction for elementary pupils versus synthesis of neural methods for scholarly document processing. The shared use of learning technology is too generic to establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "\"Further refinement and testing would therefore be needed before routine classroom adoption.\"",
+      "target": "\"future progress should incorporate advances in neural learning to achieve meaningful improvements in scientific document processing and to exploit the field's structural and multimodal characteristics.\"",
+      "reasoning": "Both recommend further improvement, but the source calls for refinement and testing of a children's programming module, while the target calls for neural advances in scientific document processing. The overlap is only a broad and self-hedged call for future development, not a substantive research connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

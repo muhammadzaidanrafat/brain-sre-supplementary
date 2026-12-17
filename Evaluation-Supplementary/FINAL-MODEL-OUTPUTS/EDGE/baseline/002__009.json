@@ -1,0 +1,114 @@
+{
+  "run_id": "04a4ffeea263",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "002.pdf",
+  "target_doc": "009.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.7283,
+  "edge_token_in": 8390,
+  "edge_token_out": 5136,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies examine technology-mediated education and the effects of online learning environments on student learning, although they differ in subject matter, student population, platform, and institutional setting.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study focuses on fiscal and monetary policy, a topic students found difficult, and considers Google Meet as a platform capable of supporting direct teacher–student interaction.",
+      "target": "Students in the Computer Systems program reportedly found kinematics, particularly parabolic motion, difficult and showed weak problem-solving skills.",
+      "reasoning": "Both backgrounds identify difficulty with course content and position an online platform as a response to instructional needs. The subject areas and educational settings differ, so the overlap is thematic rather than specific.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quasi-experimental study used a Nonequivalent Control Group Design.",
+      "target": "the study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "reasoning": "Both studies use quasi-experimental approaches, but the source compares two platform-based groups while the target uses an intact class and primarily qualitative/descriptive analysis. The shared design label alone is a generic methodological bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source addresses inconsistent comparative evidence between WhatsApp Group and Google Meet and local constraints on video conferencing. The target addresses students' difficulty applying problem-solving steps and the need for accessible learning. These are different gaps without a sufficiently specific cross-document relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aimed to describe the effectiveness of WhatsApp Group learning, describe the effectiveness of Google Meet learning, and determine the difference between them",
+      "target": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom. It also aimed to test the effectiveness of Google Classroom in teaching parabolic-motion material.",
+      "reasoning": "Both objectives evaluate an online learning platform's effectiveness for student learning, and both connect the platform to an instructional improvement goal. The target is a single-platform developmental/evaluative study, whereas the source directly compares two platforms, so the convergence is broad but substantive.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

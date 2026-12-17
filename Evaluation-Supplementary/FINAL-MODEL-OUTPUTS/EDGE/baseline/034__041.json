@@ -1,0 +1,114 @@
+{
+  "run_id": "62ae05ab3022",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "034.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.9898,
+  "edge_token_in": 8228,
+  "edge_token_out": 4953,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study document-level NLP and model dependencies or structure spanning multiple textual units, although one targets relation extraction and the other coherence assessment.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "relations often depend on multiple sentences",
+      "target": "Text coherence concerns the relationships among sentences that make a text logically connected",
+      "reasoning": "Both backgrounds center on document-level phenomena that depend on relationships across sentences rather than isolated sentence processing. The shared issue is substantive cross-sentence structure, not merely the generic use of NLP.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "An entity-level relevance matrix is then processed with axial attention",
+      "target": "A two-layer GCN with XLNet document features then performs classification",
+      "reasoning": "Both methods introduce a neural structural aggregation component to capture dependencies in document representations, but they do so over different units and with different mechanisms: entity-pair relevance matrices with axial attention versus sentence/subgraph and document graphs with a GCN. This supports a methodological comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "overlooking global interdependencies among relation triples and long-distance, cross-sentence reasoning",
+      "target": "Existing neural coherence models primarily learn features inside one document and therefore ignore correlations among documents",
+      "reasoning": "Both papers identify a limitation in modeling isolated or insufficiently connected evidence and address broader dependencies: cross-sentence/entity-triple dependencies in the source and cross-document structural correlations in the target. The dependency scope differs, but the gap logic is convergent.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "focuses representation learning on relation-relevant evidence while modeling global interactions among entity pairs",
+      "target": "connecting documents that share sentence-graph substructures and using a GCN to learn from those connectivity relationships",
+      "reasoning": "Both objectives seek to improve document-level prediction by concentrating representation learning on structured relationships rather than treating all information independently. The source uses evidence and entity-pair interactions, while the target uses shared graph substructures across documents.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

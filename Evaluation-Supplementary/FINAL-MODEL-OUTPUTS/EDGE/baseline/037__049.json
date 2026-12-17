@@ -1,0 +1,114 @@
+{
+  "run_id": "cb5e67882712",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.5979,
+  "edge_token_in": 9140,
+  "edge_token_out": 3753,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern retrieval-augmented generation, but they address different layers: the source develops evaluation benchmark generation, whereas the target surveys agentic RAG architectures and research challenges.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation.",
+      "reasoning": "Both passages provide broad RAG context, but they do not establish a specific shared problem or substantive relationship beyond the generic fact that both concern RAG.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "DataMorgana uses a two-stage process.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems.",
+      "reasoning": "The source describes a configurable question-generation tool, while the target describes a survey taxonomy and architectural comparison. These are different methodological contributions, and their shared use of structured organization is too generic to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "reasoning": "Both identify limitations in existing RAG-related work, but the source focuses on controllable and diverse benchmark-question generation, whereas the target focuses on taxonomy, terminology, and adaptive agentic control. The overlap is only a broad problem-framing bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source aims to build and evaluate a benchmark-generation tool, while the target aims to organize and explain a research field. Their common RAG orientation does not create a substantive objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility.",
+      "target": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance.",
+      "reasoning": "The source identifies answer-level evaluation as a concrete next step beyond question-generation metrics, and the target independently identifies evaluation as an open challenge for RAG systems. The source provides a specific evaluation direction that converges with the target's broader future-evaluation priority.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    }
+  }
+}

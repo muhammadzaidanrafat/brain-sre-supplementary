@@ -1,0 +1,42 @@
+{
+  "run_id": "c3a458be2027",
+  "system": "baseline",
+  "doc_id": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking",
+      "keywords": [
+        "scientific paper retrieval",
+        "LLM-guided semantic-based ranking",
+        "semantic index",
+        "query understanding",
+        "concept-based ranking"
+      ]
+    },
+    "pillars": {
+      "background": "Scientific paper retrieval supports literature discovery but is harder than general-purpose retrieval because queries contain specialized terminology and theme-specific intent. Dense retrievers often miss fine-grained scientific concepts, while LLM-based query understanding may lack corpus grounding and produce unreliable or hallucinated content. SemRank addresses this tension by combining LLM text understanding with a corpus-based, multi-granular semantic index.",
+      "methodology": "SemRank first builds an offline semantic index for each paper. A multi-label topic classifier predicts candidate labels from the Microsoft Academic Graph topic space, after which an LLM selects appropriate topics and extracts key phrases. At retrieval time, a base retriever supplies candidate concepts from top-ranked papers; one LLM call selects query concepts, and cosine-based concept matching is combined with the normalized base score.",
+      "gap": "The paper identifies a gap in existing retrieval approaches: general-purpose dense representations encode documents holistically and do not explicitly expose the scientific concepts central to a query. Earlier LLM-based methods, including hypothetical-document generation or sentence selection, still depend on such representations, while zero-shot LLMs lack dynamic corpus knowledge and can hallucinate. Supervised query-passage annotation is also costly for fast-changing scientific domains.",
+      "objective": "The objective is to improve scientific paper retrieval without annotated query data by making a query's information need explicit at multiple conceptual granularities. SemRank is designed as a plug-and-play framework that augments existing dense or other base retrievers with corpus-grounded topic and key-phrase representations. The stated goal is more accurate ranking while retaining efficiency through a single retrieval-time LLM prompt and CPU-compatible matching.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 925,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.173,
+    "node_chunk_latency": 0.0126,
+    "node_extract_latency": 19.4629,
+    "ocr_latency": 0.0,
+    "total_latency": 19.6485,
+    "token_in": 31172,
+    "token_out": 6222,
+    "error": null
+  },
+  "error": null
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "08f0e4016dbc",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "029.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 17.8203,
+  "edge_token_in": 8813,
+  "edge_token_out": 3969,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address technology-enabled improvement in agriculture, but they focus on distinct subdomains: UAS image segmentation for weed management versus organizational adoption of blockchain in agricultural supply chains. The shared agricultural setting supports broad domain compatibility, not a substantive thematic connection.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture.",
+      "target": "Blockchain technology (BCT) is presented as a decentralised, distributed ledger that can improve coordination, collaboration, transparency, traceability, trust, and supply-chain efficiency in agriculture.",
+      "reasoning": "The excerpts share agriculture as a broad setting and describe technology as a means to improve agricultural practice. However, the source concerns crop and weed mapping for targeted treatment, whereas the target concerns blockchain-enabled coordination and supply-chain efficiency. This is only a generic agricultural-technology overlap, not a substantive convergent relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets.",
+      "target": "The study used a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector.",
+      "reasoning": "The methodologies are unrelated in design, data, and analytical purpose. The source benchmarks image-segmentation architectures on annotated UAS datasets, while the target surveys agricultural-sector personnel about blockchain-adoption constructs. A shared agricultural context does not provide methodological convergence or a meaningful comparison between the studies.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges.",
+      "target": "The article specifically identifies a lack of empirical examination of how insecurity affects individual behaviour toward blockchain adoption.",
+      "reasoning": "Both excerpts identify unresolved challenges in agricultural technology research, but the challenges belong to different problem spaces. The source addresses computational processing and labeled imagery for remote sensing; the target addresses an adoption-behaviour construct for blockchain. Their common status as research gaps is generic and does not establish convergent evidence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery.",
+      "target": "The study's main objective was to estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector.",
+      "reasoning": "Both objectives seek to apply a technology-focused model to an agricultural problem, but they address different units, outcomes, and technologies. The source optimizes image-based crop–weed separation, whereas the target models organizational and behavioural factors in blockchain implementation. The shared goal of improving agriculture through technology is too generic to support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

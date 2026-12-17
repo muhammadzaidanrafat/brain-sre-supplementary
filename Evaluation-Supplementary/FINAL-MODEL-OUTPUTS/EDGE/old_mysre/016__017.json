@@ -1,0 +1,48 @@
+{
+  "run_id": "9f182a766ca6",
+  "system": "old_mysre",
+  "source_doc": "016.pdf",
+  "target_doc": "017.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.84,
+  "edge_token_in": 9914,
+  "edge_token_out": 2214,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Evaluating the Use of Intelligent Irrigation Systems Based on the IoT in Grain Corn Irrigation' dan artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' sama-sama dilatarbelakangi kebutuhan mengurangi pemborosan air irigasi melalui pemanfaatan informasi kelembapan tanah dan teknologi pertanian cerdas.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Evaluating the Use of Intelligent Irrigation Systems Based on the IoT in Grain Corn Irrigation' dan artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' memiliki tujuan yang komplementer, yaitu meningkatkan efisiensi pengelolaan irigasi berbasis kondisi air tanah; artikel pertama mengatur waktu irigasi berdasarkan sensor kelembapan tanah, sedangkan artikel kedua memprediksi perubahan kelembapan tanah untuk mendukung perencanaan irigasi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

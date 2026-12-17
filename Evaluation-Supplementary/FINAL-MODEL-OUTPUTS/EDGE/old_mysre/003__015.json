@@ -1,0 +1,50 @@
+{
+  "run_id": "5b97cfba0877",
+  "system": "old_mysre",
+  "source_doc": "003.pdf",
+  "target_doc": "015.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.17,
+  "edge_token_in": 9254,
+  "edge_token_out": 2076,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Pengaruh Media Pembelajaran Visual dan Audiovisual serta Gaya Kognitif terhadap Hasil Belajar Siswa' dan artikel 'Pengaruh Penggunaan YouTube terhadap Motivasi Belajar dan Hasil Belajar Mahasiswa' sama-sama berangkat dari masalah pembelajaran konvensional yang masih mengandalkan buku, PowerPoint, dan ceramah, sehingga diperlukan media audiovisual atau video yang lebih menarik dan melibatkan peserta didik.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Pengaruh Media Pembelajaran Visual dan Audiovisual serta Gaya Kognitif terhadap Hasil Belajar Siswa' dan artikel 'Pengaruh Penggunaan YouTube terhadap Motivasi Belajar dan Hasil Belajar Mahasiswa' sama-sama mengatasi keterbatasan pemanfaatan media audiovisual dalam pembelajaran, khususnya kesenjangan antara ketersediaan teknologi atau potensi video pembelajaran dan penerapannya yang masih terbatas dalam proses belajar formal.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Pengaruh Media Pembelajaran Visual dan Audiovisual serta Gaya Kognitif terhadap Hasil Belajar Siswa' dan artikel 'Pengaruh Penggunaan YouTube terhadap Motivasi Belajar dan Hasil Belajar Mahasiswa' sama-sama bertujuan menguji pengaruh penggunaan media audiovisual terhadap hasil belajar, meskipun artikel pertama juga menganalisis interaksi dengan gaya kognitif, sedangkan artikel kedua menambahkan motivasi belajar sebagai variabel.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

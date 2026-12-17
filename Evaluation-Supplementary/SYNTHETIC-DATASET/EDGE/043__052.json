@@ -1,0 +1,52 @@
+{
+  "edge_ref_id": "043__052",
+  "pair_doc": "043.pdf -> 052.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "052.pdf",
+  "source_doc_id": "043",
+  "target_doc_id": "052",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "Both documents discuss dense retrieval, but Source centers absence of relevance supervision and transfer-data constraints, while Target centers retrieval-unit granularity and information density. Shared domain alone gives no substantive common research context."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses generation plus document-document embedding similarity for zero-shot retrieval; Target compares passage, sentence, and proposition indexing with aggregation and downstream QA evaluation. Methods share dense retrieval context but no specific transferable design or evaluation logic."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source identifies missing relevance supervision and test-corpus training access. Target identifies restricted granularity evidence, retriever coverage, and English-only scope. These are distinct deficiencies, not one limitation type supported by both documents."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source aims for fully zero-shot retrieval without relevance supervision and cross-task generalization. Target aims to measure and improve effects of indexing and prompt granularity under fixed budgets. Improved retrieval is broad overlap, not same explicit research objective."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source proposes extending HyDE to multi-hop, QA, and conversational search; Target proposes broader retriever coverage and languages beyond English. Both describe extensions, but directions address different unresolved issues and share no concrete follow-up mechanism."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

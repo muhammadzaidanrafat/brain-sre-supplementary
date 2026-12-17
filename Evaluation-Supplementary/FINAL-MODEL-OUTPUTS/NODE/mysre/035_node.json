@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2807814",
+  "doc_id": "035",
+  "file_name": "035.pdf",
+  "file_hash": "6968df564a5c3f431c8c7c2f48b165ccc60592897729343be972d4b55e1b1dd1",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497838678,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",
+      "keywords": [
+        "knowledge graph construction",
+        "large language models",
+        "open information extraction",
+        "schema canonicalization",
+        "schema retriever"
+      ]
+    },
+    "pillars": {
+      "background": "Knowledge graph construction from general text requires extraction of relational triplets while controlling ambiguity and redundancy. Large language models can perform open information extraction through zero- or few-shot prompting, but resulting open knowledge graphs may contain multiple semantically equivalent relations. Canonicalization is therefore required to standardize extracted triplets and make knowledge graphs useful for downstream applications, whether or not a predefined target schema exists.",
+      "methodology": "EDC decomposes knowledge graph construction into Open Information Extraction, Schema Definition, and Schema Canonicalization. Large language models first extract subject-relation-object triplets, then generate natural-language definitions for induced schema components. Sentence-transformer embeddings support either alignment with an existing target schema or self-canonicalization without one, while large language model verification limits unreasonable transformations. A trained Schema Retriever uses vector representations and cosine similarity to retrieve relevant schema components for refinement.",
+      "gap": "Existing large language model methods struggle to scale to general text because prompts must include knowledge graph schemas, which may be large and complex. Open information extraction also produces non-canonicalized relations, creating redundancy and ambiguity, while clustering-based canonicalization methods can over-generalize semantically diverse relations. Existing approaches may additionally assume a predefined schema, leaving unmet need for scalable construction that can align with an available schema or dynamically create one.",
+      "objective": "Given input text, EDC aims to extract relational triplets in canonical form so resulting knowledge graphs contain minimal ambiguity and redundancy. When a predefined target schema is available, generated triplets should conform to it; when no target schema exists, system should dynamically construct one and canonicalize triplets against it. Framework contributes structured use of large language models without requiring fine-tuning of base models.",
+      "futurework": "EDC scalability and versatility create opportunities to apply framework to automatic extraction of high-quality knowledge graphs from general text using large schemas such as Wikidata. Framework also supports extending those schemas with newly discovered relations, providing a path from target-schema alignment toward schema enrichment in broader knowledge graph construction applications."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "node_parse_latency": 23.47,
+    "time_retrieval": 27.32,
+    "time_llm": 15.45,
+    "time_db": 0.09,
+    "node_extract_latency": 42.77,
+    "total_latency": 69.32,
+    "latency_unit": "seconds",
+    "token_llm_in": 6037,
+    "token_llm_out": 588,
+    "token_embed_in": 386,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 386,
+    "token_in": 6423,
+    "token_out": 588,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

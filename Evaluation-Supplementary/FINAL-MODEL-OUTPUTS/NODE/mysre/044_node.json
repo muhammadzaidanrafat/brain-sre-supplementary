@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2867212",
+  "doc_id": "044",
+  "file_name": "044.pdf",
+  "file_hash": "a175c7e9eda4a80f7797c28897de5895ed7ae038a25d62bdd893734b53d186b8",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792499954778,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Retrieval-augmented generation in multilingual settings",
+      "keywords": [
+        "retrieval-augmented generation",
+        "multilingual RAG",
+        "open question answering",
+        "multilingual retrieval",
+        "multilingual evaluation"
+      ]
+    },
+    "pillars": {
+      "background": "Retrieval-augmented generation incorporates up-to-date or domain-specific knowledge into large language models and supports factual responses in knowledge-intensive tasks such as open-domain question answering and fact-checking. Existing RAG research primarily uses English queries and datastores, limiting access to local or culture-specific information available only in other languages. High-quality multilingual RAG therefore requires retrievers capable of cross-language document mapping, generators capable of fluent user-language responses, and evaluation methods suited to multilingual outputs.",
+      "methodology": "The study evaluates a zero-shot mRAG pipeline using MKQA, XOR-TyDi QA, and English TyDi QA data across diverse user languages. Wikipedia articles are divided into 100-word or 100-Unicode-character passages, after which 50 passages are retrieved and reranked to select five for generation. Evaluation uses lexical recall, character three-gram recall for transliteration variation, and correct language rate detected with fastText. Ablations examine system prompts, generator models, retrieval systems, and languages, supplemented by manual error analysis in French, Chinese, and Russian.",
+      "gap": "Although multilingual retrievers and generator large language models are individually available, the complete multilingual RAG pipeline had not previously been evaluated in the literature. Prior multilingual open question answering systems commonly used task-specific training, whereas the state and open problems of zero-shot mRAG assembled from off-the-shelf components remained insufficiently understood. Further limitations include evaluation restricted to open question answering and Wikipedia, omission of query reformulation and context postprocessing, and use of only one retriever and reranker model.",
+      "objective": "The study aims to build a publicly available multilingual RAG baseline and conduct an initial zero-shot investigation of open question answering with user queries and retrieval datastores in 13 languages. It examines whether RAG provides comparable performance improvements in English and non-English knowledge-intensive tasks, identifies components and adaptations required for effective mRAG, and analyzes limitations of existing components. The resulting pipeline is intended to provide an experimental foundation and strong baseline for future multilingual RAG research.",
+      "futurework": "Future research should strengthen multilingual large language models and decoding strategies, including mixed-language examples during instruction tuning, to reduce code-switching and improve consistent generation in user languages. Multilingual evaluation metrics should account for alternative transliterations, code-switching, and semantic similarity, potentially through LLM-based evaluation. Research should also extend retrieval beyond Wikipedia-based training and evaluate other tasks and domains. Query reformulation, irrelevant-passage filtering, context postprocessing, and broader comparisons of multilingual retrievers and rerankers should be incorporated in subsequent studies."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "node_parse_latency": 5.95,
+    "time_retrieval": 8.77,
+    "time_llm": 13.58,
+    "time_db": 0.72,
+    "node_extract_latency": 22.35,
+    "total_latency": 36.66,
+    "latency_unit": "seconds",
+    "token_llm_in": 6163,
+    "token_llm_out": 746,
+    "token_embed_in": 517,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 517,
+    "token_in": 6680,
+    "token_out": 746,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

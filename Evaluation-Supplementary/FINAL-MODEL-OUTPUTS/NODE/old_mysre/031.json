@@ -1,0 +1,33 @@
+{
+  "run_id": "d759ed958f56",
+  "system": "old_mysre",
+  "doc_id": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "ACTC: Active Threshold Calibration for Cold-Start Knowledge Graph Completion",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Knowledge graph completion bertujuan menambahkan tupel baru ke dalam knowledge graph berdasarkan skor plausibilitas yang dihasilkan model knowledge graph embedding. Sebagian besar pendekatan KGC hanya menghasilkan peringkat, bukan keputusan klasifikasi biner, sehingga diperlukan ambang untuk menentukan tupel yang diterima atau ditolak. Kalibrasi biasanya membutuhkan contoh positif dan negatif yang dianotasi manual, sedangkan knowledge graph awal umumnya hanya menyediakan contoh positif. Masalah ini semakin sulit karena jumlah relasi dapat mencapai puluhan hingga ribuan dan anotasi manual membutuhkan biaya besar. Penelitian sebelumnya cenderung menggunakan validation set berukuran besar, sehingga artikel ini memusatkan perhatian pada kalibrasi dengan anggaran anotasi terbatas dan kondisi cold-start.",
+      "methodology": "Penelitian menggunakan metode eksperimental dengan ACTC yang memiliki tiga tahap: pemilihan tupel untuk anotasi manual, pelabelan otomatis terhadap tupel tambahan, dan estimasi ambang keputusan per relasi. Sampel dipilih secara acak atau menggunakan strategi berbasis kepadatan skor KGE. Logistic Regression atau Gaussian Process dilatih berdasarkan skor KGE dan label manual untuk memprediksi label tambahan apabila jumlah label suatu relasi belum mencapai nilai minimum n. Ambang dipilih dari skor dalam himpunan keputusan yang memaksimalkan akurasi lokal. Evaluasi dilakukan pada CoDEx-s dan CoDEx-m menggunakan ComplEx, ConvE, TransE, dan RESCAL, dengan perbandingan terhadap LocalOpt berbasis akurasi, LocalOpt berbasis F1, dan GlobalOpt. Eksperimen memakai anggaran anotasi 1 hingga 1000 sampel dan diulang 100 kali untuk setiap konfigurasi.",
+      "gap": "Gap penelitian utama adalah belum banyak dikaji kalibrasi ambang KGC dengan anggaran anotasi yang sangat terbatas, khususnya ketika tidak ada contoh beranotasi pada awal proses. Pendekatan terdahulu umumnya menggunakan validation set besar atau hanya memanfaatkan sampel berlabel, dan penelitian active learning sebelumnya berfokus pada pelatihan model atau metrik peringkat tanpa menyelesaikan kalibrasi. Keterbatasan artikel ini meliputi penggunaan label oracle sebagai pengganti anotasi manusia nyata, ketergantungan pada dataset benchmark CoDEx yang bias terhadap latar budaya Amerika Utara, serta evaluasi yang terlepas dari kompleksitas knowledge graph dunia nyata. Selain itu, prediksi ACTC belum dapat dijamin sempurna atau layak menjadi satu-satunya dasar pengambilan keputusan, terutama pada aplikasi kritis seperti layanan kesehatan.",
+      "objective": "Tujuan penelitian adalah mengatasi masalah kalibrasi ambang keputusan pada knowledge graph completion dalam kondisi cold-start, ketika belum tersedia contoh beranotasi dan hanya sedikit tupel yang dapat diberi label secara manual. Penelitian ini bertujuan mengembangkan ACTC untuk memperkirakan ambang per relasi secara efisien, memanfaatkan data tanpa label melalui pelabelan otomatis, mengevaluasi strategi pemilihan sampel untuk anotasi, serta mengukur kinerjanya pada berbagai anggaran anotasi, model KGE, dan dataset.",
+      "futurework": "Penelitian lanjutan perlu menguji ACTC dengan anotator manusia dalam skenario interaktif nyata, bukan hanya menggunakan label oracle. Studi berikutnya juga perlu mengevaluasi metode pada knowledge graph yang lebih beragam secara geografis dan budaya, serta pada lingkungan produksi yang melibatkan verifikasi data, banyak pemangku kepentingan, persyaratan pengguna, dan manajemen akses. Pengembangan lebih lanjut dapat membandingkan strategi pemilihan sampel dan pengklasifikasi lain, menguji ketahanan terhadap kesalahan anotasi, serta meningkatkan mekanisme estimasi ketidakpastian sebelum prediksi digunakan dalam aplikasi berisiko tinggi."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "time_retrieval": 0.0,
+    "time_llm": 33.87,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 33.87,
+    "token_in": 20639,
+    "token_out": 5307,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

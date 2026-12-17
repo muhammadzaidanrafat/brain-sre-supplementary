@@ -1,0 +1,114 @@
+{
+  "run_id": "926a77ef0e42",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "003.pdf",
+  "target_doc": "009.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 18.1774,
+  "edge_token_in": 8198,
+  "edge_token_out": 3753,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies concern educational interventions intended to improve student learning, although they address different subjects, media, and outcome measures.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the importance of selecting appropriate learning media and recognizing students' cognitive styles to improve educational outcomes.",
+      "target": "The introduction states that conventional face-to-face learning did not sufficiently engage students and that a learning medium was needed to support active knowledge construction without spatial or temporal limits.",
+      "reasoning": "Both backgrounds motivate the use of instructional media to address limitations in learning and improve student engagement or outcomes. The overlap is meaningful at the educational-media level, but it remains broad because the source focuses on visual/audiovisual media and cognitive styles in electronics, whereas the target focuses on Google Classroom and kinematics.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "The researchers employed a quasi-experimental design with a 2x2 factorial structure.",
+      "target": "The study used a quasi-experimental design with an intact class rather than randomly selected participants.",
+      "reasoning": "Both studies use quasi-experimental educational intervention designs, providing a direct methodological parallel. However, the source uses a randomized two-class 2x2 factorial design with two-way ANOVA, while the target uses an intact class and primarily qualitative and descriptive analysis, so the relation is methodological comparison rather than identical implementation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "The study responds to limited attention to cognitive style as an internal factor in improving instructional quality and to the underuse of varied learning media in electronics education.",
+      "target": "Before the intervention, students had substantial difficulty applying the steps of problem-solving to parabolic-motion tasks, and they reported little interest in material they considered difficult.",
+      "reasoning": "Both studies identify deficiencies in existing instruction, but the deficiencies are different: the source addresses insufficiently varied media and limited consideration of cognitive style, while the target addresses weak kinematics problem-solving and low interest. This is only a broad educational-problem overlap and does not establish a specific shared research gap.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to determine whether student cognitive learning outcomes differed according to the learning media used, whether outcomes differed according to cognitive style, and whether an interaction existed between learning media and cognitive style.",
+      "target": "The research aimed to develop Computer Systems students' problem-solving skills in kinematics, specifically parabolic motion, through an online virtual classroom using Google Classroom.",
+      "reasoning": "Both objectives evaluate or seek improvement through a learning medium, but they pursue different questions and outcomes. The source tests main and interaction effects of visual versus audiovisual media and cognitive style, whereas the target develops and evaluates problem-solving through Google Classroom. Their relationship is best characterized as a comparison of educational-media objectives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.92,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

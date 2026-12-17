@@ -1,0 +1,114 @@
+{
+  "run_id": "c539e792343f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "043.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.6701,
+  "edge_token_in": 8756,
+  "edge_token_out": 3144,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns UAV multisensor imagery for estimating corn leaf nitrogen content, whereas the target concerns zero-shot dense information retrieval using language models and document embeddings. They address different problems, data modalities, and application domains.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Accurate and dynamic estimation of crop leaf nitrogen is important for rational fertilizer management",
+      "target": "Zero-shot dense retrieval remains difficult when relevance labels are unavailable",
+      "reasoning": "The backgrounds state distinct domain-specific problems: agricultural nitrogen monitoring versus information retrieval without relevance labels. Any resemblance is only the generic fact that each addresses a difficult estimation or retrieval problem, which is not a substantive cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Synchronous UAV RGB and multispectral imagery was collected during V12, R1, and R3 stages.",
+      "target": "HyDE decomposes retrieval into generation and document-document similarity.",
+      "reasoning": "The source uses UAV RGB and multispectral imagery, vegetation segmentation, feature selection, and regression for crop nitrogen estimation. The target uses language-model generation, unsupervised contrastive encoding, and maximum inner-product search for retrieval. These are unrelated methodological mechanisms; the abstract notion of combining processing stages is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The unresolved issue was whether combining multispectral vegetation indices with RGB-derived vegetation coverage could improve corn nitrogen assessment and mitigate soil noise.",
+      "target": "Without relevance judgments or scores, learning these mappings is intractable, while supervised transfer from MS-MARCO is not universally realistic.",
+      "reasoning": "The identified gaps concern multisensor agricultural feature fusion and soil-background noise versus unsupervised retrieval representation learning and the lack of relevance supervision. They do not compare, complement, or support one another.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data",
+      "target": "This work aims to build an effective, fully zero-shot dense retrieval system requiring no relevance supervision",
+      "reasoning": "The objectives target different outputs and evaluation settings: corn leaf nitrogen estimation from UAV imagery versus dense retrieval without relevance labels. There is no shared objective beyond the generic goal of improving a system.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "may be useful for assessing other physical and chemical crop parameters in further applications.",
+      "target": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "reasoning": "The proposed extensions remain domain-specific: applying multisensor UAV indices to crop parameters versus extending a retrieval framework to multi-hop, question-answering, and conversational settings. They provide no concrete shared direction or dependency.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

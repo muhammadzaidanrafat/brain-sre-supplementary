@@ -1,0 +1,119 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "011_012",
+  "edge_ref_id": "011__012",
+  "pair_doc": "011.pdf -> 012.pdf",
+  "source_doc": "011.pdf",
+  "target_doc": "012.pdf",
+  "resolved_source_doc_id": "011",
+  "resolved_target_doc_id": "012",
+  "source_node_id": "#14:2709532",
+  "target_node_id": "#14:2709533",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 16.51017,
+  "latency_unit": "seconds",
+  "token_in": 3264,
+  "token_out": 1045,
+  "edge_token_in": 3264,
+  "edge_token_out": 1045,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Treatment groups, multiple-choice assessment, and inferential tests enable media-based outcome comparison. Source uses 72 Class XI students, cluster sampling, Flash or PowerPoint, and SPSS tests; Target uses 14 seventh-grade students, PowerPoint or Scratch, and normality plus independent-samples tests. Instruments, samples, platforms, and procedures differ.",
+      "relation_type": "comparison",
+      "confidence": 0.98,
+      "score": 0.66434908,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36892",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.98
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Missing local evaluations prevent context-specific evidence about paired instructional media. Source identifies no prior effectiveness study of Flash or PowerPoint in graphic design at SMK Negeri 1 Lumajang; Target identifies no prior Power Point and Scratch computer-instruction study in Pontianak. Institutions, platforms, and instructional contexts differ.",
+      "relation_type": "convergent",
+      "confidence": 0.98,
+      "score": 0.66009808,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30755",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.98
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Comparing outcomes after two media treatments identifies which instructional option better supports learning. Source evaluates Flash and PowerPoint effects on understanding and achievement; Target evaluates PowerPoint and Scratch effects and outcome differences. Applications, student grades, media pairs, and measured subject outcomes differ.",
+      "relation_type": "convergent",
+      "confidence": 0.98,
+      "score": 0.6362964,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38920",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.98
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Stronger follow-up evidence requires reducing study-design boundaries that constrain media-effect conclusions. Source proposes larger populations or samples for Flash–PowerPoint comparison; Target proposes broader, material-relevant assessment beyond ten multiple-choice items for PowerPoint–Scratch evaluation. Improvement mechanisms, platforms, and implementation settings differ.",
+      "relation_type": "comparison",
+      "confidence": 0.91,
+      "score": 0.57898688,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10262",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.91
+    }
+  }
+}

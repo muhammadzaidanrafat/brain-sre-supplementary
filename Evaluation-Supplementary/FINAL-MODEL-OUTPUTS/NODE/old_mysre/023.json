@@ -1,0 +1,33 @@
+{
+  "run_id": "33e8fb57cd56",
+  "system": "old_mysre",
+  "doc_id": "023.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Greenhouse Irrigation Control Based on Reinforcement Learning",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pertanian menghadapi peningkatan kebutuhan pangan dan kelangkaan sumber daya air. Rumah kaca dapat meningkatkan produktivitas dengan lingkungan yang lebih terkendali, tetapi irigasi merupakan salah satu proses yang paling banyak menggunakan air. Strategi berbasis waktu atau manual sering tidak mempertimbangkan kelembapan tanah, evapotranspirasi, perubahan lingkungan, dan tahapan pertumbuhan tanaman, sehingga dapat menyebabkan pemborosan air atau tekanan air. Pengendalian tertutup berbasis sensor memang lebih efisien, tetapi metode klasik seperti on–off, PID, dan MPC memerlukan penyetelan manual serta dapat kesulitan menghadapi sifat nonlinear, ketidakpastian, dan keterlambatan dalam interaksi tanah–tanaman–air. Reinforcement learning dipandang berpotensi mengatasi masalah tersebut karena mampu mempelajari kebijakan pengendalian melalui interaksi dengan lingkungan dan menyesuaikan tindakan terhadap kebutuhan tanaman yang berubah. Namun, penerapan RL untuk irigasi tertutup di rumah kaca, khususnya yang divalidasi secara eksperimental sepanjang siklus produksi dengan perangkat berbiaya rendah, masih terbatas.",
+      "methodology": "Penelitian menggunakan eksperimen rumah kaca selama 10 minggu, terdiri atas fase adaptasi 2 minggu dan fase evaluasi 8 minggu yang mencakup pertumbuhan vegetatif, pembungaan, dan perkembangan buah. Tanaman cabai jalapeño dibagi ke dalam tiga jalur irigasi tetes, masing-masing berisi 14 tanaman, untuk menguji pengendalian berbasis waktu, pengendalian on–off, dan pengendalian reinforcement learning. Sistem pemantauan menggunakan sembilan sensor kelembapan tanah ECH2O EC-5, sensor aliran, sensor suhu, kelembapan relatif, radiasi matahari, dan kecepatan angin. ESP32 digunakan untuk akuisisi data dan aktuasi, sedangkan Raspberry Pi 4 menjalankan algoritma dengan Python. Metode RL diformulasikan sebagai Markov decision process dengan keadaan berupa wilayah kelembapan tanah, tindakan berupa irigasi atau tidak irigasi, dan fungsi penghargaan Gaussian yang memaksimalkan kondisi di sekitar MAD. Algoritma A2C dengan eligibility traces memperbarui kebijakan dan estimasi nilai melalui temporal difference error. Kinerja dievaluasi menggunakan dinamika kelembapan tanah, RMSE terhadap MAD, frekuensi irigasi, konsumsi air kumulatif, serta indikator pertumbuhan tanaman.",
+      "gap": "Penelitian terdahulu tentang RL untuk irigasi masih banyak bersifat simulasi, menggunakan data lapangan terbatas, berfokus pada periode pengujian singkat, atau diterapkan pada sistem terbuka dan bukan rumah kaca. Validasi eksperimental sepanjang satu siklus produksi penuh masih jarang. Selain itu, penerapan RL dapat menghadapi kompleksitas komputasi pada perangkat berbiaya rendah dan sangat sensitif terhadap pemilihan parameter awal; parameter yang tidak sesuai dapat menurunkan kinerja. Penelitian ini juga masih memiliki keterbatasan ruang lingkup karena hanya menguji satu jenis tanaman, satu lingkungan rumah kaca, satu substrat, dan satu siklus produksi. Data sensor lapangan tidak tersedia untuk publik karena perjanjian privasi dengan mitra pertanian, sehingga reproduksibilitas eksternal terbatas. Validasi lintas lokasi, lintas tanaman, dan lintas kondisi produksi masih diperlukan.",
+      "objective": "Tujuan penelitian adalah mengevaluasi pengendalian irigasi berbasis reinforcement learning menggunakan algoritma advantage actor–critic pada rumah kaca, dengan sasaran mempertahankan kelembapan tanah di sekitar ambang maximum allowable depletion sambil meminimalkan penggunaan air. Kinerja metode tersebut dibandingkan dengan pengendalian on–off tertutup dan pengendalian berbasis waktu terbuka, terutama berdasarkan akurasi pengaturan kelembapan tanah, konsumsi air, kemampuan beradaptasi terhadap kondisi lingkungan dan pertumbuhan tanaman, serta dampaknya terhadap kesehatan dan produktivitas tanaman cabai jalapeño.",
+      "futurework": "Penelitian masa depan akan menguji transferabilitas kebijakan dan representasi keadaan yang telah dipelajari pada lokasi rumah kaca lain serta berbagai jenis tanaman hortikultura. Studi lanjutan juga perlu memperluas validasi pada kondisi lingkungan, jenis substrat, sistem produksi, dan siklus pertumbuhan yang berbeda untuk menilai kemampuan generalisasi, ketahanan, dan kelayakan operasional metode RL dalam skala yang lebih luas."
+    }
+  },
+  "metrics": {
+    "pages": 18,
+    "time_retrieval": 0.0,
+    "time_llm": 35.84,
+    "time_db": 0.0,
+    "node_parse_latency": 0.11,
+    "node_extract_latency": 35.84,
+    "token_in": 36506,
+    "token_out": 5736,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

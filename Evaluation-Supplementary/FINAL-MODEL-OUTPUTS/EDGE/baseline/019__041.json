@@ -1,0 +1,114 @@
+{
+  "run_id": "d2e1e56040c4",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "041.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 8.9006,
+  "edge_token_in": 8765,
+  "edge_token_out": 2301,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses county-level soybean yield prediction from remote-sensing imagery, whereas the target addresses document coherence assessment from sentence and document graphs. They operate on different problem domains, data modalities, prediction tasks, and evaluation objectives.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "No candidate evidence supports a substantive relation: the source concerns agricultural yield prediction and remote-sensing limitations, while the target concerns textual coherence and cross-document structure. Their shared high-level interest in prediction is only a generic bridge and does not establish convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "No candidate evidence supports a substantive methodological relation. The source uses histogram-based 3D CNN processing, metric learning, and multitask regression for remote-sensing data; the target uses sentence graphs, subgraphs, a corpus graph, and a GCN for text classification. The generic use of neural networks is insufficient.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "No candidate evidence supports a shared research gap or comparison. The source identifies limitations involving remote-sensing representation, geographic similarity assumptions, label imbalance, and scarce yield labels. The target identifies the neglect of cross-document structural correlations in coherence models. These limitations are domain-specific and non-overlapping.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "No candidate evidence supports a shared objective or meaningful comparison. The source aims to predict soybean yield before harvest using multispectral imagery and metric-enhanced multitask learning. The target aims to improve text coherence assessment by exploiting document structural similarity. The tasks, inputs, outputs, and stated performance goals differ.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

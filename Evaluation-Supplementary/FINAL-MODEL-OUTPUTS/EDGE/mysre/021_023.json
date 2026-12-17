@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "021_023",
+  "edge_ref_id": "021__023",
+  "pair_doc": "021.pdf -> 023.pdf",
+  "source_doc": "021.pdf",
+  "target_doc": "023.pdf",
+  "resolved_source_doc_id": "021",
+  "resolved_target_doc_id": "023",
+  "source_node_id": "#14:2766854",
+  "target_node_id": "#14:2766867",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.77422,
+  "latency_unit": "seconds",
+  "token_in": 2932,
+  "token_out": 740,
+  "edge_token_in": 2932,
+  "edge_token_out": 740,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Realistic-condition experiments expose whether agricultural learning systems work beyond restricted prior evidence. Source identifies missing evidence for field-captured images; Target identifies scarce experimental study of closed-loop irrigation under realistic greenhouse conditions and complete crop cycles. Boundary: Source concerns weed imagery, while Target concerns irrigation control.",
+      "relation_type": "comparison",
+      "confidence": 0.94,
+      "score": 0.5091686200000001,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30781",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.94
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader-condition testing assesses whether agricultural learning results extend beyond narrow evaluation settings. Source proposes artificial-image experiments under complex real-world conditions; Target proposes cross-site and cross-crop transferability study. Boundary: Source varies image data conditions for generative models, while Target varies greenhouse sites and horticultural crops for learned policies.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.5331570999999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10269",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "037_050",
+  "edge_ref_id": "037__050",
+  "pair_doc": "037.pdf -> 050.pdf",
+  "source_doc": "037.pdf",
+  "target_doc": "050.pdf",
+  "resolved_source_doc_id": "037",
+  "resolved_target_doc_id": "050",
+  "source_node_id": "#14:2807823",
+  "target_node_id": "#14:2861059",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 11.91598,
+  "latency_unit": "seconds",
+  "token_in": 3116,
+  "token_out": 803,
+  "edge_token_in": 3116,
+  "edge_token_out": 803,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Weak evidence motivates better RAG evaluation because current inputs or studies fail to represent needed variation. Source identifies synthetic questions misaligned with expected user traffic; Target identifies limited broad experimental evidence across techniques and tasks. Boundary differs: enterprise benchmark realism versus comparative evidence for RAG techniques.",
+      "relation_type": "comparison",
+      "confidence": 0.84,
+      "score": 0.6044499999999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38980",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.84
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Comparative measurement clarifies RAG component quality by testing alternatives against explicit success criteria. Source assesses benchmark-generation methods for question quality and diversity; Target assesses advanced configurations through Retrieval Precision, Answer Similarity, and retrieval effectiveness. Boundary differs: generated-question outcomes versus retrieval and answer outcomes.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.51516747,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38968",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader coverage can strengthen RAG evaluation by expanding tested material and capabilities. Source plans new benchmark types and long multi-topic document analysis; Target calls for larger datasets, question sets, and excluded retrieval approaches. Boundary differs: benchmark generation and topic coverage versus retrieval-method coverage and evidence generalizability.",
+      "relation_type": "convergent",
+      "confidence": 0.87,
+      "score": 0.5685146,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10278",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.87
+    }
+  }
+}

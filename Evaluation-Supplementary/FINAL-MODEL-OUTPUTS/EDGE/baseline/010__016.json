@@ -1,0 +1,114 @@
+{
+  "run_id": "31cdd735504f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "010.pdf",
+  "target_doc": "016.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.5264,
+  "edge_token_in": 8300,
+  "edge_token_out": 4260,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Discord-supported online learning and student learning outcomes and motivation in a Computer course, whereas the target studies IoT-based intelligent irrigation for grain maize, including crop yield and water efficiency. Their research domains, phenomena, and substantive objectives are unrelated.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The shift to online learning during the pandemic created challenges for lecturers, including limited familiarity with digital learning tools, reduced interaction when explaining course material, inefficient use of time, and student boredom. The study presents Discord as an alternative online-learning platform because it supports real-time text, voice, and video communication and provides features that can facilitate interaction and collaboration.",
+      "target": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran. Irrigation scheduling depends on crop, weather, and soil conditions, while smart irrigation uses real-time sensor data and IoT connectivity to automate decisions, reduce water consumption, and support productivity. Precision irrigation is presented as a means of applying the right practice, place, time, and quantity.",
+      "reasoning": "The source addresses online education, communication, and student engagement, while the target addresses agricultural water scarcity, irrigation scheduling, and crop production. There is no substantive shared background problem or domain mechanism.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a non-randomized pre-test–post-test control-group design. The study involved 40 students divided into an experimental group taught using Discord and a control group taught using WhatsApp. Data were collected through tests and questionnaires and analyzed with instrument testing, Kolmogorov–Smirnov normality testing, homogeneity testing, Wilcoxon testing, Mann–Whitney U testing, and Spearman correlation analysis using SPSS 23.0.",
+      "target": "The study was conducted in 2020 at the Karaj Seedling and Seed Breeding Research Institute in Iran, using grain maize cultivar KSC 715. Two 3000 m² plots compared intelligent and conventional drip irrigation. The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator. Irrigation was triggered by field-capacity drainage thresholds across growing-degree-day stages; controls followed plant appearance and a three-day cycle. Data were analyzed with SAS 9.1 and Student's t test.",
+      "reasoning": "Both studies use quantitative comparisons of an intervention and a control condition, but the interventions, units of analysis, measurements, settings, and substantive methods differ. This is only a generic methodological resemblance and does not establish a cross-document research edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    },
+    "objective": {
+      "source": "The study aims to explain the influence of the Discord application on students' learning outcomes and learning motivation in online learning for a Computer course. It also examines differences in learning outcomes between students taught through Discord and those taught through WhatsApp, including comparisons among students with high and low learning motivation and the relationship between motivation and learning outcomes.",
+      "target": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency. It sought to develop an effective maize irrigation strategy capable of maintaining or increasing yield while reducing irrigation and saving water, comparing field-capacity-based intelligent scheduling with conventional scheduling based on meteorological statistics and plant appearance.",
+      "reasoning": "Both objectives evaluate an intervention against an alternative and assess outcomes, but the source concerns an educational communication platform and student outcomes, while the target concerns irrigation management, maize yield, and water consumption. The shared intervention-evaluation structure is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

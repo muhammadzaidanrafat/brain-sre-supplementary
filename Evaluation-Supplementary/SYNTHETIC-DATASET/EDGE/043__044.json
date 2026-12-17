@@ -1,0 +1,81 @@
+{
+  "edge_ref_id": "043__044",
+  "pair_doc": "043.pdf -> 044.pdf",
+  "source_doc": "043.pdf",
+  "target_doc": "044.pdf",
+  "source_doc_id": "043",
+  "target_doc_id": "044",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames need for retrieval systems that operate without relevance supervision and generalize across tasks. Target frames multilingual access and an integrated pipeline spanning retrieval, generation, document understanding, and evaluation. Source prioritizes supervision-free deployment, while Target prioritizes language coverage and pipeline completeness."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source composes query-conditioned hypothetical-document generation, dense encoding, and similarity search without supervised task training. Target composes multilingual passage retrieval, reranking, and prompt-based generation in zero-shot QA. Both use modular retrieval-centered pipelines, but Source ranks corpus embeddings while Target adds reranking and multilingual prompt context."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies dependence on unavailable relevance supervision as blocking effective zero-shot dense retrieval. Target identifies missing evaluation of integrated zero-shot multilingual RAG and unclear component adaptations. Both expose unvalidated zero-shot retrieval pipelines, while Source centers supervision access and Target centers multilingual integration and adaptation."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source aims for effective zero-shot dense retrieval requiring no relevance supervision and generalizing across tasks. Target builds and assesses a zero-shot multilingual RAG baseline while testing cross-language gains and component needs. Both pursue usable retrieval-based systems beyond dedicated supervision, with Source optimizing retrieval and Target evaluating multilingual QA operation."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source recommends extending retrieval to multi-hop QA, conversational search, and more sophisticated settings. Target recommends broader multilingual domains, other tasks, query reformulation, and context postprocessing. Both seek expanded retrieval-pipeline capability beyond current evaluation, with Source emphasizing interaction and reasoning settings while Target emphasizes domain and processing coverage."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "The source therefore frames need for effective systems that operate without relevance supervision and generalize across tasks."
+      ],
+      "target_snippets": [
+        "Multilingual RAG matters for access by non-English speakers and for retrieval of local or culture-specific information available only in non-English.",
+        "A complete multilingual pipeline also requires multilingual retrieval, generation in user languages, document understanding, and evaluation, yet the integrated pipeline had not previously been evaluated."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "HyDE decomposes zero-shot dense retrieval into generation and document-document similarity.",
+        "An instruction-following language model receives each query and generates a hypothetical answer document, while an unsupervised contrastive encoder maps that document into a dense vector.",
+        "The system searches corpus document embeddings by inner product, using the encoder’s dense bottleneck to filter hallucinated details and ground retrieval in real documents."
+      ],
+      "target_snippets": [
+        "The study evaluates zero-shot multilingual RAG for open-domain question answering with user queries and datastores spanning 13 languages.",
+        "It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing transfer-learning practice commonly relies on richly supervised MS-MARCO, although such large collections cannot always be assumed and may restrict real-world use.",
+        "This leaves an unmet need for effective dense retrieval without relevance labels or test-corpus training access."
+      ],
+      "target_snippets": [
+        "Prior multilingual question-answering systems commonly train task-specific models, whereas the zero-shot composition of off-the-shelf components had not been evaluated as an integrated multilingual RAG pipeline.",
+        "This leaves open which components and adaptations support effective multilingual operation and which limitations require further research."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The paper aims to build effective fully zero-shot dense retrieval systems that require no relevance supervision, work out of the box, and generalize across tasks.",
+        "It proposes Hypothetical Document Embeddings, which delegates relevance-pattern generation to an instruction-following language model and document similarity encoding to an unsupervised contrastive encoder, then retrieves real corpus documents by vector similarity."
+      ],
+      "target_snippets": [
+        "The work builds a publicly available baseline multilingual RAG pipeline for zero-shot research and conducts an initial open-question-answering study with user queries and retrieval datastores in 13 languages.",
+        "It examines whether RAG yields comparable gains across English and non-English tasks, identifies components and adaptations needed for effective multilingual operation, and determines limitations of existing components for future research."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "It recommends extending HyDE to more sophisticated settings, specifically multi-hop retrieval or question answering and conversational search, while describing gradual deployment of supervised dense retrieval as search logs grow."
+      ],
+      "target_snippets": [
+        "Future evaluation should examine LLM-based metrics, while retrieval research should extend beyond Wikipedia toward multi-domain multilingual data.",
+        "Other tasks and domains, query reformulation, and context postprocessing should also be included in subsequent work."
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "doc_id": "044",
+  "source_file": "044.pdf",
+  "generated_at": "2026-10-18T20:54:35.371957+00:00",
+  "node": {
+    "title": "Retrieval-augmented generation in multilingual settings",
+    "abstract": "Retrieval-augmented generation (RAG) has recently emerged as a promising solution for incorporating up-to-date or domain-specific knowledge into large language models (LLMs) and improving LLM factuality, but is predominantly studied in English-only settings. In this work, we consider RAG in the multilingual setting (mRAG), i.e. with user queries and the datastore in 13 languages, and investigate which components and with which adjustments are needed to build a well-performing mRAG pipeline, that can be used as a strong baseline in future works. Our findings highlight that despite the availability of high-quality offthe-shelf multilingual retrievers and generators, task-specific prompt engineering is needed to enable generation in user languages. Moreover, current evaluation metrics need adjustments for multilingual setting, to account for variations in spelling named entities. The main limitations to be addressed in future works include frequent code-switching in non-Latin alphabet languages, occasional fluency errors, wrong reading of the provided documents, or irrelevant retrieval. We release the code for the resulting mRAG baseline pipeline at https //github.com/naver/bergen .",
+    "keywords": [
+      "retrieval-augmented generation",
+      "multilingual settings",
+      "mRAG",
+      "large language models",
+      "multilingual retrievers"
+    ],
+    "pillars": {
+      "background": "Retrieval-augmented generation addresses incorporation of up-to-date or domain-specific knowledge into large language models, but existing experiments focus on English as the language of user queries and knowledge datastores. Multilingual RAG matters for access by non-English speakers and for retrieval of local or culture-specific information available only in non-English. A complete multilingual pipeline also requires multilingual retrieval, generation in user languages, document understanding, and evaluation, yet the integrated pipeline had not previously been evaluated.",
+      "methodology": "The study evaluates zero-shot multilingual RAG for open-domain question answering with user queries and datastores spanning 13 languages. It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts. Evaluation uses lexical matching, character 3-gram recall for transliterated named entities, and correct-language rate detected with fasttext.",
+      "gap": "Multilingual RAG remains insufficiently studied even though individual multilingual retrievers and generator LLMs are developed. Prior multilingual question-answering systems commonly train task-specific models, whereas the zero-shot composition of off-the-shelf components had not been evaluated as an integrated multilingual RAG pipeline. This leaves open which components and adaptations support effective multilingual operation and which limitations require further research.",
+      "objective": "The work builds a publicly available baseline multilingual RAG pipeline for zero-shot research and conducts an initial open-question-answering study with user queries and retrieval datastores in 13 languages. It examines whether RAG yields comparable gains across English and non-English tasks, identifies components and adaptations needed for effective multilingual operation, and determines limitations of existing components for future research.",
+      "futurework": "The study identifies several follow-up directions for multilingual RAG. Stronger multilingual LLMs, mixed-language instruction-tuning examples, and decoding strategies could reduce code-switching and inconsistent user-language generation. Future evaluation should examine LLM-based metrics, while retrieval research should extend beyond Wikipedia toward multi-domain multilingual data. Other tasks and domains, query reformulation, and context postprocessing should also be included in subsequent work."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Unfortunately, all listed efforts are focusing on English as the data language in their experiments, i.e. the language of the user queries and of the knowledge datastore.",
+        "The generator should be able to generate fluently and correctly in the user language, but also to understand documents in various languages and to follow instructions specified in the prompt.",
+        "While recent advances in natural language processing and information retrieval made appropriate candidate components available, the entire multilingual RAG pipeline was not evaluated in the literature before."
+      ],
+      "methodology": [
+        "We select a subset of 2.7K samples, overlapping between MKQA and KILT NQ datasets 9 , thus recovering relevant documents information from KILT NQ.",
+        "For each question in the evaluation data, we retrieve 50 relevant passages and pass them to the reranker to select top-5 relevant ones which will be inserted in the LLM context during generation.",
+        "We first split ground-truth labels into tokens, extract all character 3-grams from each token and evaluate which percentage of such ngrams is present in the modelgenerated response, see Table 3 for illustration."
+      ],
+      "gap": [
+        "Despite mRAG being not well studied in the literature, some of the individual components of the RAG pipeline were rather well developed for multilingual settings, e.g. multilingual retrievers and generator LLMs; we discuss them in Section 3.",
+        "The key difference of our work is that we compose the mRAG system in a zero-shot manner , using off-the-shelf components without dedicated training.",
+        "It’s important to note that our goal is not to outperform the mentioned models such as CORA, but to evaluate the state of the described zero-shot mRAG setting, understand its open problems, and provide an experimental ground for future development of mRAG."
+      ],
+      "objective": [
+        "The main contribution of our work is (1) building a publicly available baseline mRAG pipeline, to foster research on multilingual RAG in a zeroshot setting, and (2) conducting an initial study of mRAG in open question answering with user queries and retrieval datastores in 13 languages."
+      ],
+      "futurework": [
+        "We believe that listed limitations could be addressed by including mixed-language examples in instruction tuning or by developing specific decoding strategies.",
+        "Multi-domain multilingual retrieval. Current multilingual retrievers and rerankers are predominantly trained on Wikipedia-based data which could limit their applicability to other domains.",
+        "Important next steps include considering other tasks and domains."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

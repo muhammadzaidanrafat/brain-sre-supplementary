@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "046__053",
+  "pair_doc": "046.pdf -> 053.pdf",
+  "source_doc": "046.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "046",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The Source shows that holistic dense representations miss fine-grained scientific concepts, while the Target shows that document-level metrics miss precise technical extraction at sub-document resolution. Both motivate finer-grained domain retrieval treatment, with the Source addressing representation and the Target addressing evaluation."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The Source operationalizes granularity through an offline index of topics and paper-specific key phrases used for concept-level ranking, while the Target operationalizes it through token-overlap sets for chunking and retrieval evaluation. Both replace holistic document treatment with sub-document units, but one ranks by semantic concepts and the other measures boundary alignment."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source identifies holistic retrieval representations and ungrounded query understanding as barriers to fine-grained scientific retrieval, while the Target identifies document-level metrics and chunk-boundary mismatch as barriers to precise technical retrieval. Both expose inadequate coarse-grained treatment, with representation grounding versus evaluation alignment as the boundary."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The Source seeks grounded query representation and concept-level matching to improve scientific retrievers, while the Target seeks token-level measurement, context-anchored QA generation, and domain-aware chunk optimization. Both optimize specialized retrieval through finer-grained structure, with ranking improvement versus deployment evaluation as their distinct scopes."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Both active futurework properties are empty, so neither document supplies pillar-specific evidence for a bilateral follow-up direction."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Dense retrievers encode holistic semantics and often fail to capture fine-grained concepts, while zero-shot LLMs may lack corpus knowledge and generate hallucinated domain terminology."
+      ],
+      "target_snippets": [
+        "Document-level metrics such as MRR@k and nDCG cannot adequately assess precise extraction of financial risk factors, biomedical entities, or attack patterns at sub-document resolution."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "SemRank builds an offline semantic index containing broad research topics and paper-specific key phrases."
+      ],
+      "target_snippets": [
+        "The study evaluates RAG chunking and retrieval at token level, treating relevant excerpt tokens as ground truth and retrieved-chunk tokens as system output."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing dense retrievers often encode documents and queries only at holistic semantic levels, limiting their ability to represent fine-grained scientific concepts."
+      ],
+      "target_snippets": [
+        "Existing RAG evaluation uses document-level retrieval metrics that fail to measure sub-document extraction precision in specialized technical texts."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The framework explicitly represents query information needs through core concepts, using corpus-derived candidate concepts to ground LLM selection and applying concept-level semantic matching to improve existing retrievers."
+      ],
+      "target_snippets": [
+        "It targets token-level performance measurement, reasoning-model-driven generation of context-anchored and multi-hop QA pairs, and domain-aware chunk optimization that balances information density, context preservation, and domain vocabulary characteristics."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

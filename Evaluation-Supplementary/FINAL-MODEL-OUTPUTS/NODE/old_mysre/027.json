@@ -1,0 +1,33 @@
+{
+  "run_id": "91b8b0790605",
+  "system": "old_mysre",
+  "doc_id": "027.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Traceability Platform Based on Green Blockchain: An Application Case Study in Dairy Supply Chain",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Rantai pasok susu merupakan sistem kompleks yang melibatkan peternak, pusat pengumpulan susu, perusahaan pengolahan, pengangkut, operator pemeraman, distributor, dan konsumen. Ketertelusuran diperlukan untuk menjamin keamanan dan mutu pangan, menelusuri asal bahan, mengelola penarikan produk, serta menetapkan tanggung jawab ketika terjadi masalah. Kemajuan IoT dan perangkat lunak mempermudah pengumpulan data, sementara Blockchain dapat menjaga keutuhan dan transparansi informasi. Namun, Blockchain konvensional berbasis Proof-of-Work memiliki konsumsi energi tinggi dan biaya yang berpotensi tidak sesuai bagi rantai produksi kecil. Pada rantai pasok Fontina PDO, sistem yang tersedia terutama hanya melacak produksi susu, sedangkan data tahap berikutnya masih dicatat secara manual. Oleh karena itu, diperlukan platform terintegrasi yang mampu mencakup seluruh tahapan dengan dampak lingkungan dan biaya yang lebih rendah.",
+      "methodology": "Penelitian menggunakan analisis kebutuhan melalui analisis dokumen, penelitian lapangan, wawancara semiterstruktur, dan focus group. Dokumen regulasi produksi Fontina PDO dianalisis untuk memetakan proses dan aturan produksi. Penelitian lapangan dilakukan di perusahaan pengolahan susu dan padang rumput pegunungan di Lembah Aosta. Wawancara dilakukan terhadap 30 operator untuk mengidentifikasi aktor dan informasi yang harus dilacak, sedangkan focus group digunakan untuk membahas fitur finansial dan keberlanjutan lingkungan. Platform kemudian dikembangkan sebagai aplikasi web menggunakan Django dan Python, MySQL pada Amazon Web Services, serta Algorand Blockchain. Data seluruh tahapan disimpan di basis data dan dikirim ke Blockchain setelah pengemasan selesai. Pengujian dan validasi dilakukan di perusahaan pengolahan susu di Lembah Aosta dengan dompet digital Algorand, transaksi berformat JSON, dan QR Code untuk akses konsumen.",
+      "gap": "Gap penelitian yang diidentifikasi adalah belum adanya platform ketertelusuran berbasis Blockchain yang secara bersamaan menawarkan konsumsi energi rendah, dampak lingkungan minimal, dan penghematan biaya untuk rantai pasok susu. Sistem sebelumnya banyak berupa kerangka konseptual, proof of concept, basis data terpusat, atau Blockchain dengan mekanisme konsensus tradisional. Dalam konteks Fontina PDO, sistem lama hanya mencakup tahap produksi susu dan masih menggunakan pencatatan manual pada tahap pengolahan dan pemeraman. Keterbatasan penelitian ini adalah sebagian operator belum berorientasi digital, sehingga penggunaan dompet digital untuk mengirim transaksi dapat menyulitkan. Selain itu, pengiriman data ke Blockchain dilakukan terutama setelah pengemasan, sehingga tidak semua transaksi setiap tahap dicatat sebagai transaksi Blockchain yang terpisah.",
+      "objective": "Tujuan penelitian adalah merancang, mengembangkan, dan mengimplementasikan platform ketertelusuran untuk seluruh rantai pasok keju Fontina PDO dengan memanfaatkan Green Blockchain. Secara khusus, penelitian ini bertujuan mendigitalkan informasi dari tahap produksi susu hingga penjualan, menjamin imutabilitas dan ketersediaan data secara waktu nyata, meningkatkan transparansi bagi operator dan konsumen, serta mencapai konsumsi energi, dampak lingkungan, dan biaya transaksi yang rendah. Algorand dipilih karena mekanisme Pure Proof-of-Stake-nya memerlukan daya komputasi minimal dan memiliki skalabilitas tinggi.",
+      "futurework": "Penelitian selanjutnya dapat mengembangkan platform menjadi aplikasi yang sepenuhnya terdesentralisasi atau DApp dan mengintegrasikannya dengan smart contract. Pengembangan tersebut dapat diarahkan untuk mengotomatisasi validasi dan pelaksanaan transaksi, menyederhanakan interaksi operator dengan Blockchain, serta memperluas penerapan arsitektur pada rantai pasok produk susu atau produk pangan lain yang memiliki tahapan produksi serupa."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "time_retrieval": 0.0,
+    "time_llm": 13.3,
+    "time_db": 0.0,
+    "node_parse_latency": 0.04,
+    "node_extract_latency": 13.3,
+    "token_in": 32642,
+    "token_out": 5838,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

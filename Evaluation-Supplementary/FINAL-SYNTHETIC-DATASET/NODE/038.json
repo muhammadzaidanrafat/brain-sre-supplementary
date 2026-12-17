@@ -1,0 +1,63 @@
+{
+  "doc_id": "038",
+  "source_file": "038.pdf",
+  "generated_at": "2026-10-18T20:54:10.169643+00:00",
+  "node": {
+    "title": "Graph-Based Structure Aware Citation Intent Classification",
+    "abstract": "Citations are scientists tools for grounding their innovations and findings in the existing collective knowledge. However, not all citations are semantically identical. Scientists use citations at different parts of their work to convey precise information. Hence, to understand scientific documents best, it is crucial for machines to recognize the intent behind each citation. Current state-of-the-art methods rely on contextual sentences surrounding each citation to classify the intent. In the absence of the actual content, these approaches become unusable. In this work, we propose a text-free citation intent classification method. The proposed method uses a knowledge graph built on top of the SciCite dataset to extract citation information for publications and learn to predict citation intent. We study this problem in both transductive and inductive settings. Our experimental results show that we can achieve a comparable macro F1 score to word embedding contentbased methods by only relying on a knowledge graph. Specifically, we achieve macro F1 scores of 62.16 and 59.81 in the transductive and inductive settings, respectively, on the linklevel SciCite dataset.",
+    "keywords": [
+      "citation intent classification",
+      "knowledge graph",
+      "SciCite",
+      "Semantic Scholar corpus",
+      "link prediction"
+    ],
+    "pillars": {
+      "background": "Scientific publications use citations for distinct purposes, including providing background information and indicating methodology use, while citation-intent analysis supports research-domain evolution, scientific-impact analysis, document summarization, and related-work retrieval. Existing text-dependent methods require document parsing and citation-context identification, making them vulnerable to pipeline error propagation and unusable when full text is unavailable in proper format.",
+      "methodology": "The study constructs a multi-relational knowledge graph by extending SciCite with multi-hop citation neighborhoods from the Semantic Scholar corpus, then formulates citation-intent classification as link prediction. Traditional KGE models, hybrid KGE–MLP models, and a graph-based multi-hop reasoning approach are evaluated in transductive and inductive settings, with relation likelihoods or class logits used for intent prediction.",
+      "gap": "The SciCite dataset focuses on individual citation links and omits broader relational connections and features, while sentence-classification methods depend on contextual text. This leaves citation-intent prediction constrained when contextual information or properly formatted full text is unavailable, motivating a graph formulation that captures multi-hop relational structure.",
+      "objective": "This work aims to develop a citation-intent classification method that relies purely on structural information. It extends SciCite with Semantic Scholar citation neighborhoods, gathers weakly labeled citation-intent data, constructs a large-scale knowledge graph, and establishes benchmarks for transductive and inductive link-prediction settings.",
+      "futurework": "The study recommends expanding the knowledge graph with scholarly information such as venues, institutions, and fields of study, and further investigating temporal signals. Because link-level classification ignores contextual information, it also proposes fusing graph-based and NLP-based methods to improve on current state-of-the-art performance."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Citations are the primary way of identifying past contributions and connecting progress in new publications to existing literature.",
+        "However, most of these methods rely heavily on textual information.",
+        "As a result, they require a complex multi-stage pipeline of parsing documents, identifying citation contexts, and predicting citation intent (Lo et al. 2020)."
+      ],
+      "methodology": [
+        "This work introduces a pure graph-based approach to classifying citation intent.",
+        "To this end, we extend the existing SciCite dataset with multi-hop neighborhoods extracted from the Semantic Scholar corpus.",
+        "Given this newly built knowledge graph (KG), we cast the intent classification problem into the common link prediction problem on KGs."
+      ],
+      "gap": [
+        "The SciCite dataset focuses on individual citation links and ignores the significance of broader relational connections and features.",
+        "SciCite dataset is tailored for sentence classification methods.",
+        "Due to the removal of the contextual information, some of the training links appear exactly the same in the test set."
+      ],
+      "objective": [
+        "Our contributions can be described as follows:",
+        "1. Extending the SciCite dataset using the Semantic Scholar corpus to generate a large-scale citation graph.",
+        "3. Introducing a novel graph-based approach to citation intent classification."
+      ],
+      "futurework": [
+        "For future works, one straightforward idea is to extend the knowledge graph with more scholarly information, such as venues, institutions, and fields of study.",
+        "Another direction is further investigation into the temporal signals.",
+        "Finally, since the link-level intent classification has its natural limitations due to ignoring the contextual information for each citation, a fusion between graph-based and NLP-based methods could prove superior to the current state-of-the-art model, i.e., SciBERT."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.835,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.8,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

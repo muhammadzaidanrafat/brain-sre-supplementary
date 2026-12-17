@@ -1,0 +1,78 @@
+{
+  "edge_ref_id": "044__050",
+  "pair_doc": "044.pdf -> 050.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "050.pdf",
+  "source_doc_id": "044",
+  "target_doc_id": "050",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The Source identifies the lack of end-to-end evaluation for multilingual RAG components, while the Target identifies the lack of broad experimental comparison across advanced RAG techniques. Both motivate systematic empirical evaluation to determine effective RAG configurations, but the Source varies language and datastore conditions whereas the Target compares retrieval techniques across tasks."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The Source evaluates retrieval and generation across multilingual corpora by retrieving 50 passages, reranking five, and measuring answer and language outcomes; the Target evaluates multiple chunking and retrieval configurations over repeated runs using retrieval precision and answer similarity. Both use controlled pipeline comparisons, but differ in language focus, corpus construction, repetition strategy, and metrics."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source highlights that an integrated zero-shot multilingual RAG pipeline had not been evaluated and asks which components enable multilingual operation, while the Target highlights the missing comprehensive comparison of advanced RAG techniques and unsettled evaluation choices. Both expose an empirical comparison gap in RAG, bounded by multilingual integration versus technique and metric coverage."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The Source conducts a public multilingual RAG baseline study to measure gains and identify effective adaptations, while the Target evaluates combinations of advanced RAG techniques through retrieval precision and answer similarity. Both aim to establish comparative evidence about effective RAG configurations, with multilingual component behavior versus retrieval-configuration performance as the boundary."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "The Source extends multilingual RAG through new domains, tasks, evaluation metrics, query reformulation, and context postprocessing, while the Target expands datasets, question sets, evaluation frameworks, and emerging retrieval techniques. Both call for broader data and stronger RAG evaluation, but the Source prioritizes multilingual generalization and the Target prioritizes comparative technique coverage."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "A complete multilingual pipeline also requires multilingual retrieval, generation in user languages, document understanding, and evaluation, yet the integrated pipeline had not previously been evaluated."
+      ],
+      "target_snippets": [
+        "Existing literature mainly presents systematic reviews and direct comparisons between successive state-of-the-art models, leaving broad experimental comparison of advanced RAG techniques needed for understanding their relative strengths and weaknesses across tasks."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts.",
+        "Evaluation uses lexical matching, character 3-gram recall for transliterated named entities, and correct-language rate detected with fasttext."
+      ],
+      "target_snippets": [
+        "It constructs vector databases with TokenTextSplitter and SentenceWindowNodeParser configurations, evaluates 107 human-reviewed GPT-4-generated question-answer pairs, conducts 10 runs per RAG technique, and measures Retrieval Precision and Answer Similarity through Tonic Validate."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Prior multilingual question-answering systems commonly train task-specific models, whereas the zero-shot composition of off-the-shelf components had not been evaluated as an integrated multilingual RAG pipeline.",
+        "This leaves open which components and adaptations support effective multilingual operation and which limitations require further research."
+      ],
+      "target_snippets": [
+        "RAG literature primarily consists of systematic reviews and direct comparisons between successive state-of-the-art models, while comprehensive experimental comparison across a broad spectrum of advanced RAG techniques remains missing.",
+        "The study also identifies unresolved evaluation limitations: differing chunking requirements hinder definitive comparison, chosen metrics lack consensus, and evaluated technique selection is not exhaustive."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The work builds a publicly available baseline multilingual RAG pipeline for zero-shot research and conducts an initial open-question-answering study with user queries and retrieval datastores in 13 languages.",
+        "It examines whether RAG yields comparable gains across English and non-English tasks, identifies components and adaptations needed for effective multilingual operation, and determines limitations of existing components for future research."
+      ],
+      "target_snippets": [
+        "This study seeks to bridge the limited experimental-comparison evidence by extensively evaluating multiple RAG techniques and combinations.",
+        "It assesses their efficacy through Retrieval Precision and Answer Similarity, thereby examining retrieval effectiveness and generated-answer alignment across advanced retrieval configurations."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "Future evaluation should examine LLM-based metrics, while retrieval research should extend beyond Wikipedia toward multi-domain multilingual data.",
+        "Other tasks and domains, query reformulation, and context postprocessing should also be included in subsequent work."
+      ],
+      "target_snippets": [
+        "Future research should expand datasets and question sets, strengthen the evaluation framework for RAG systems, and examine excluded and emerging techniques such as Step back prompting, Auto-merging retrieval, and Hybrid search."
+      ]
+    }
+  }
+}

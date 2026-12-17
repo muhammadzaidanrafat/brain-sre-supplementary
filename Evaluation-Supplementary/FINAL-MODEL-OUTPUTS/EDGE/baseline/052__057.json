@@ -1,0 +1,114 @@
+{
+  "run_id": "8a5e8328b97f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "052.pdf",
+  "target_doc": "057.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 30.7037,
+  "edge_token_in": 8540,
+  "edge_token_out": 3528,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The papers share a broad artificial-intelligence context, but the source studies retrieval granularity for open-domain question answering while the target studies enterprise AI adoption across EU countries; there is no direct topical or research-question alignment.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Dense retrieval is widely used to obtain relevant context or world knowledge for open-domain NLP tasks",
+      "target": "Artificial intelligence adoption is transforming industries by improving efficiency, innovation, decision-making, and productivity",
+      "reasoning": "Both mention broad AI-related applications, but they address different settings and problems: retrieval context for open-domain NLP versus organizational adoption of AI in EU enterprises. The overlap is only a generic AI bridge and does not establish support or a substantive comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets",
+      "target": "Principal component analysis was combined with K-means clustering",
+      "reasoning": "The studies use different methodological objects and purposes. Evaluating dense retrievers for QA cannot support or meaningfully compare with PCA and K-means analysis of EU enterprise data; the commonality is merely that both are quantitative empirical methods.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "the unresolved question of which corpus segmentation best supports retrieval and downstream open-domain QA",
+      "target": "This article addresses these limitations through a quantitative, enterprise-level, multi-country analysis using updated Eurostat data for 2021–2024",
+      "reasoning": "The identified gaps concern unrelated research deficiencies: retrieval-unit selection and QA generalization versus measurement of EU AI adoption and country-level differences. Neither gap addresses or resolves the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget",
+      "target": "The study aims to comprehensively analyze enterprise AI adoption in EU countries from 2021 to 2024",
+      "reasoning": "The objectives differ in both subject and outcome. The source seeks an inference-time retrieval strategy for language-model QA, whereas the target seeks descriptive, clustering, barrier, and policy insights about enterprise adoption in the EU.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

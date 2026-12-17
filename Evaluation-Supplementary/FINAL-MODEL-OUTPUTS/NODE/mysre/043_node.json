@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2830339",
+  "doc_id": "043",
+  "file_name": "043.pdf",
+  "file_hash": "dc0ae3c5584ed146beee122e6a9ad9c48547dde048d53e9be8435d8f1d354531",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792498572978,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+      "keywords": [
+        "dense retrieval",
+        "zero-shot retrieval",
+        "Hypothetical Document Embeddings",
+        "instruction-following language models",
+        "unsupervised contrastive learning"
+      ]
+    },
+    "pillars": {
+      "background": "Dense retrieval uses semantic embedding similarities and has succeeded in web search, question answering, and fact verification. However, fully zero-shot dense retrieval remains difficult because large judged datasets such as MS-MARCO cannot always be assumed and may restrict commercial use. Instruction-following language models provide strong zero-shot generation capabilities, while contrastively pretrained text encoders represent document similarity, creating complementary foundations for retrieval without relevance supervision.",
+      "methodology": "HyDE decomposes retrieval into generation and document-similarity search. InstructGPT generates hypothetical documents from dataset-specific instructions, and Contriever or multilingual mContriever encodes sampled documents into an averaged query vector. Inner-product search retrieves nearest real corpus documents, while encoder's dense bottleneck filters ungrounded details. Experiments use TREC DL19/20, six low-resource BEIR datasets, and Swahili, Korean, Japanese, and Bengali Mr.Tydi datasets, with retrieval conducted through Pyserini.",
+      "gap": "Existing zero-shot dense retrieval commonly adopts transfer learning, training retrievers on richly supervised collections such as MS-MARCO before evaluation on new tasks. Such large judged collections are rarely available, and standard query-document embedding learning becomes intractable without relevance judgments because both encoders must map inputs into shared space where inner product captures relevance. Generative retrieval alternatives likewise require special training over relevance data and may need novel search indices.",
+      "objective": "Study aims to build effective, fully zero-shot dense retrieval systems requiring no relevance supervision, operating out of box, and generalizing across tasks. Proposed Hypothetical Document Embeddings approach delegates relevance-pattern generation to instruction-following language model and document-document similarity estimation to unsupervised contrastive encoder. This factorization removes explicit query-document relevance-score modeling and enables retrieval through standard corpus embeddings without training or fine-tuning HyDE components.",
+      "futurework": "HyDE leaves ambiguous queries and generation diversity for future study because its expectation estimate assumes unimodal query-vector distribution. Authors also call for further investigation into whether numerical relevance is merely statistical artifact of language understanding and whether weak retrievers may suffice as NLU and NLG models improve. Proposed paradigm should be generalized to more sophisticated settings, including multi-hop retrieval, multi-hop question answering, and conversational search."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "node_parse_latency": 9.16,
+    "time_retrieval": 22.47,
+    "time_llm": 16.25,
+    "time_db": 0.62,
+    "node_extract_latency": 38.72,
+    "total_latency": 52.83,
+    "latency_unit": "seconds",
+    "token_llm_in": 6196,
+    "token_llm_out": 678,
+    "token_embed_in": 444,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 444,
+    "token_in": 6640,
+    "token_out": 678,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

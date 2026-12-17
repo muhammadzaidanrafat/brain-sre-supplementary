@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2766854",
+  "doc_id": "021",
+  "file_name": "021.pdf",
+  "file_hash": "c05609e6fbecafb4ba21c4f1bde33728aa22657cd2738855e1727f0517bc4db3",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496588062,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Combining generative adversarial networks and agricultural transfer learning for weeds",
+      "keywords": [
+        "weeds identification",
+        "Generative Adversarial Networks",
+        "agricultural transfer learning",
+        "Deep Convolutional GAN",
+        "data augmentation"
+      ]
+    },
+    "pillars": {
+      "background": "Weeds and insects account for about 40% of global yield losses, while European Union policy encourages reduced use of plant protection products because of concerns about human health and the environment. Automatic weed control can support selective herbicide application, but deep neural networks require large image collections covering variable field conditions. Precision-agriculture datasets are typically small, and collecting accurately labelled images is time-consuming and dependent on domain experts.",
+      "methodology": "For tomato and black nightshade classification, the study evaluated a two-stage methodology combining agricultural transfer learning with class-specific DCGAN-generated images. Neural networks were pre-trained using ImageNet and an agricultural dataset, then fine-tuned with problem-specific data augmented by synthetic images. Each GAN and transfer-learning configuration was evaluated five times under different random seeds, while stratified partitions allocated 65% of samples to training, 15% to validation, and 20% to testing.",
+      "gap": "Existing agricultural studies had applied GANs and transfer learning to plant image generation, leaf counting, disease classification, and seedling classification. However, further experimental evidence remained necessary for images captured under real-world field conditions. Because GAN research was still relatively new, more exhaustive empirical comparisons of architectures and configurations on similar benchmarks were also needed; DCGAN training additionally required more than 20 hours and dataset-specific fine-tuning to achieve low FID values.",
+      "objective": "Within weed identification using real-environment images with complex backgrounds, the study aimed to determine whether combining GAN-based augmentation with agricultural transfer learning could outperform more traditional techniques. Its contributions comprised a two-stage identification methodology, implementation and analysis of DCGAN architectural configurations, comparison of Random, ImageNet, and Agricultural dataset transfer-learning approaches, and comparison of traditional data augmentation against GAN-based augmentation for tomato and black nightshade classification.",
+      "futurework": "Future research should improve generative models by examining new GAN-based architectures and promising DCGAN practices such as noisy labels. Further experiments should use datasets such as DeepWeeds to generate artificial images under complex real-world conditions, investigate additional hyperparameters, and evaluate smaller 2 × 2 kernels for reproducing fine leaf structures. Research should also study pre-trained agricultural networks as feature extractors rather than relying solely on weight initialisation."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "node_parse_latency": 11.35,
+    "time_retrieval": 31.25,
+    "time_llm": 20.99,
+    "time_db": 0.2,
+    "node_extract_latency": 52.24,
+    "total_latency": 67.86,
+    "latency_unit": "seconds",
+    "token_llm_in": 6373,
+    "token_llm_out": 656,
+    "token_embed_in": 442,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 442,
+    "token_in": 6815,
+    "token_out": 656,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

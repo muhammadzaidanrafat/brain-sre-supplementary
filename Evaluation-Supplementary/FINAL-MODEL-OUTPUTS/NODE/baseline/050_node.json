@@ -1,0 +1,43 @@
+{
+  "run_id": "2144f703d321",
+  "system": "baseline",
+  "doc_id": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "ARAGOG: Advanced RAG Output Grading",
+      "keywords": [
+        "Retrieval-Augmented Generation",
+        "Large Language Models",
+        "Hypothetical Document Embedding",
+        "retrieval precision",
+        "answer similarity",
+        "RAG techniques"
+      ]
+    },
+    "pillars": {
+      "background": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "methodology": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "gap": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "objective": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "futurework": "The authors invite further investigation through the publicly accessible ARAGOG resources and encourage the community to extend this exploratory evaluation. They specifically note that broader datasets and question sets could improve generalizability, while future work should address model-selection constraints and the difficulty of comparing methods that require different chunking strategies. The paper also indicates that additional enhancements could enable Document Summary Index to surpass Classic VDB."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "chunks": 26,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 18,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.063,
+    "node_chunk_latency": 0.0062,
+    "node_extract_latency": 38.2668,
+    "ocr_latency": 0.0,
+    "total_latency": 38.336,
+    "token_in": 26279,
+    "token_out": 5838,
+    "error": null
+  },
+  "error": null
+}

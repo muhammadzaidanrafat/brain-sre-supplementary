@@ -1,0 +1,114 @@
+{
+  "run_id": "de84d4fe48a1",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 22.1521,
+  "edge_token_in": 8621,
+  "edge_token_out": 2763,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns deep-learning segmentation of weeds and crops in UAS imagery for precision agriculture, whereas the target concerns datasets and annotations for scientific-article document layout analysis. Their application domains, objects, and research problems do not materially overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The backgrounds address different objects and application settings: agricultural vegetation mapping from UAS imagery versus layout analysis of scientific articles. Any shared emphasis on data or processing challenges is generic and does not establish a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source benchmarks crop–weed semantic-segmentation architectures with transfer learning and image metrics, while the target surveys document-layout datasets, annotation procedures, formats, collection scales, and representative methods. The methodological resemblance is limited to broad dataset/model evaluation and is not a domain-relevant convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source gap concerns crop–weed separation, high-resolution UAS-image processing, and limited labeled remote-sensing data. The target gap concerns large, diverse, high-quality annotations for scientific-document layouts and robustness to uncommon document structures. These are distinct unresolved problems; the shared issue of annotation/data limitations is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to compare deep-learning models for extracting weeds from UAS imagery to support localized herbicide treatment. The target aims to inventory and assess datasets and annotation procedures for scientific-article layout analysis. The objectives have no substantive overlap beyond the generic use of datasets and algorithms.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source proposes multispectral imagery to improve crop–weed segmentation, whereas the target proposes better annotation, greater document variability, realistic document generation, and handling difficult layout regions. These future-work directions are domain-specific and do not support convergence or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

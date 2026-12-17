@@ -1,0 +1,50 @@
+{
+  "run_id": "d14b6ae8439d",
+  "system": "old_mysre",
+  "source_doc": "039.pdf",
+  "target_doc": "046.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.99,
+  "edge_token_in": 10028,
+  "edge_token_out": 2544,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama berangkat dari keterbatasan pendekatan temu kembali konvensional dalam memahami maksud kueri ilmiah dan kecocokan semantik yang spesifik pada artikel penelitian.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'LitSearch: A Retrieval Benchmark for Scientific Literature Search' bertujuan mengevaluasi kemampuan sistem dalam menemukan literatur ilmiah melalui kueri realistis, sedangkan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' bertujuan meningkatkan pemeringkatan artikel ilmiah; keduanya memiliki tujuan komplementer untuk meningkatkan kualitas pencarian literatur berbasis pemahaman semantik.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sejalan dengan arah lanjutan yang diidentifikasi oleh 'LitSearch: A Retrieval Benchmark for Scientific Literature Search', khususnya pengembangan metode retrieval dan reranking yang lebih canggih untuk mengatasi keterbatasan BM25 serta dense retrieval dalam pencarian literatur ilmiah.",
+      "gate": [
+        "follows_future_work"
+      ],
+      "failed_at": null
+    }
+  }
+}

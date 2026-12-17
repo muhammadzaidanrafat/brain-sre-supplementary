@@ -1,0 +1,33 @@
+{
+  "run_id": "b459303e2d91",
+  "system": "old_mysre",
+  "doc_id": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Literatur NLP berkembang sangat cepat dan tersebar pada semakin banyak jurnal serta konferensi. Mesin pencari akademik umum memang mencakup banyak disiplin, tetapi kurang berfokus pada NLP sehingga dapat menghasilkan banyak artikel yang tidak relevan. Selain itu, pencarian literatur ilmiah sering bersifat eksploratif: pengguna belum mengetahui bidang atau konsep secara mendalam dan ingin mempelajarinya. Sistem yang ada umumnya dioptimalkan untuk pencarian terarah berbasis kata kunci atau eksplorasi berbasis sitasi, sehingga kurang mendukung pemahaman hierarki bidang, hubungan antarkonsep, dan pembelajaran terhadap topik yang belum dikenal.",
+      "methodology": "Penelitian menggunakan pendekatan rekayasa sistem dan evaluasi empiris. Knowledge graph dibangun dari data ACL Anthology dan arXiv cs.CL melalui ekstraksi entitas dan relasi menggunakan PL-Marker yang dilatih pada SciERC, pemilihan model dasar melalui perbandingan BERT, SciBERT, SPECTER2, dan SciNCL, deduplikasi berbasis aturan, serta validasi manual oleh pakar domain. Klasifikasi FoS dilakukan dengan model klasifikasi untuk 82 FoS tingkat tinggi dan aturan berbasis kecocokan istilah untuk FoS lainnya. Klasifikasi artikel survei dilakukan sebagai klasifikasi biner menggunakan dataset 787 survei dan 11.805 nonsurvei, dengan perbandingan empat model. Pencarian semantik menggabungkan BM25 dan embedding SPECTER2 menggunakan Reciprocal Rank Fusion, kemudian melakukan reranking dengan S2Ranker. Pencarian konversasional menerapkan Retrieval-Augmented Generation dengan GPT-4, sedangkan Ask This Paper menggunakan teks lengkap artikel untuk menghasilkan jawaban bersitasi. Sistem diimplementasikan dengan Next.js, Python, Neo4j, dan Weaviate. Evaluasi mencakup studi pengguna, precision, recall, F1, MAPE, serta metrik RAGAS untuk faithfulness dan answer relevance.",
+      "gap": "Keterbatasan utama adalah hierarki Fields of Study dipengaruhi oleh pilihan dan penilaian pribadi pakar domain, sehingga berpotensi mengandung bias dan perbedaan pendapat. Hierarki tersebut mungkin belum mencakup seluruh FoS yang relevan. Cakupan basis data juga terbatas pada publikasi ACL Anthology dan arXiv kategori cs.CL, sehingga artikel dari konferensi atau venue NLP lain dapat tidak terwakili. Selain itu, meskipun jawaban LLM didasarkan pada publikasi yang diambil melalui RAG, model tetap dapat melakukan kesalahan atau menghasilkan halusinasi. Dataset klasifikasi survei juga dibangun dari proses anotasi dan sumber tertentu, sedangkan penetapan sebagian FoS masih menggunakan aturan berbasis kemunculan istilah pada judul yang dapat membatasi ketepatan klasifikasi.",
+      "objective": "Tujuan penelitian adalah mengembangkan sistem NLP-KG untuk mendukung eksplorasi literatur penelitian NLP, khususnya bagi pengguna yang belum familiar dengan bidang atau konsep tertentu. Sistem ini bertujuan menyediakan navigasi melalui hierarki Fields of Study, pencarian semantik dan konversasional, penyaringan artikel survei, serta jawaban berbasis teks ilmiah untuk membantu pengguna memahami konsep, menemukan publikasi relevan, dan mengeksplorasi hubungan antarbidang.",
+      "futurework": "Artikel tidak merumuskan bagian future work secara eksplisit. Berdasarkan keterbatasan yang dibahas, penelitian lanjutan dapat memperluas cakupan sumber publikasi di luar ACL Anthology dan arXiv cs.CL, misalnya konferensi AAAI, NeurIPS, ICLR, dan ICML. Pengembangan berikutnya juga dapat mengurangi ketergantungan pada keputusan pakar melalui validasi multi-pakar atau mekanisme pembaruan hierarki yang lebih partisipatif, memperluas cakupan Fields of Study, serta meningkatkan keandalan fitur berbasis LLM melalui evaluasi yang lebih luas, pengendalian halusinasi, dan verifikasi sumber yang lebih kuat."
+    }
+  },
+  "metrics": {
+    "pages": 9,
+    "time_retrieval": 0.0,
+    "time_llm": 36.56,
+    "time_db": 0.0,
+    "node_parse_latency": 0.03,
+    "node_extract_latency": 36.56,
+    "token_in": 23876,
+    "token_out": 5625,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

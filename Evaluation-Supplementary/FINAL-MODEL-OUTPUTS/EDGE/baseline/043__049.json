@@ -1,0 +1,114 @@
+{
+  "run_id": "202587821c79",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "043.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.683,
+  "edge_token_in": 9143,
+  "edge_token_out": 4044,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address retrieval systems built around language-model generation and external-document retrieval, although the source focuses on zero-shot dense retrieval and the target surveys agentic RAG architectures.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source frames the challenge as zero-shot dense retrieval without relevance labels, while the target frames the challenge as adapting static LLMs and overcoming limitations of traditional RAG. These are related retrieval settings but do not present the same background problem or a substantive direct contrast.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source describes a concrete HyDE pipeline using hypothetical-document generation and unsupervised document-document similarity. The target describes a survey taxonomy and architectural comparison of Agentic RAG systems. They differ in contribution type and method, with no explicit methodological convergence or direct comparison stated by the narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source identifies the difficulty of learning relevance mappings without labels and multilingual encoder limitations; the target identifies fragmentation, lack of unified taxonomy, and insufficient adaptive control in RAG. The gaps are distinct and are not explicitly connected.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The source aims to construct a fully zero-shot dense retrieval system, whereas the target aims to organize and survey Agentic RAG architectures, trade-offs, applications, and open challenges. The objectives do not substantively converge within the provided narratives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "They also encourage extending HyDE to more sophisticated settings, including multi-hop retrieval or question answering and conversational search.",
+      "target": "Its future direction is to guide the development of more reliable, scalable, and adaptable Agentic RAG systems.",
+      "reasoning": "Both future-work narratives point toward extending retrieval-augmented systems beyond a simple single-step setting: the source names multi-hop retrieval, question answering, and conversational search, while the target emphasizes adaptable Agentic RAG systems. The overlap is meaningful but broad, so this is a convergent edge with hedged future-oriented claims.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.79,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    }
+  }
+}

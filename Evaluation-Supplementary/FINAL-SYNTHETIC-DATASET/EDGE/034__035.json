@@ -1,0 +1,60 @@
+{
+  "edge_ref_id": "034__035",
+  "pair_doc": "034.pdf -> 035.pdf",
+  "source_doc": "034.pdf",
+  "target_doc": "035.pdf",
+  "source_doc_id": "034",
+  "target_doc_id": "035",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "The Source background account states: Document-level relation extraction addresses relations inferred across multiple sentences, where documents contain many entities, repeated mentions, and long-distance dependencies. The Target account states: Knowledge graph construction has progressed from pipelines for entity discovery, entity typing, and relation classification toward end-to-end and prompted large-language-model approaches. These claims do not establish a shared substantive background mechanism; topical or domain proximity alone is insufficient."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is extracting structured relations or knowledge from document text. Source's account focuses on EAAGRE combines an encoder module, axial attention module, and classification module.; Target's account focuses on EDC decomposes knowledge-graph construction into open information extraction, schema definition, and. The connection is limited to this methodology mechanism because their specific settings, objects, or outcomes differ."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "The Source gap account states: Previous evidence-enhanced document-level relation extraction models introduce additional neural networks for evidence prediction, causing memory consumption, especially when documents contain many entities and The Target account states: Prior large-language-model methods require the knowledge-graph schema in their prompts, making larger and more complex schemas difficult to scale because they can exceed context-window limits. These claims do not establish a shared substantive gap mechanism; topical or domain proximity alone is insufficient."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is turning textual evidence into structured relational knowledge. Source's account focuses on This work proposes Evidence and Axial Attention Guided Relation Extraction, or EAAGRE, for jointly using; Target's account focuses on The study aims to construct knowledge graphs from input text by extracting relational triplets in. The connection is limited to this objective mechanism because their specific settings, objects, or outcomes differ."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "The Source futurework account states: EAAGRE is presented for document-level relation extraction and evidence prediction on DocRED, with experiments evaluating memory efficiency, axial attention, relation extraction, and evidence prediction. The Target account states: Future development should add entity de-duplication, such as coreference resolution, to reduce redundancy in constructed knowledge graphs. These claims do not establish a shared substantive futurework mechanism; topical or domain proximity alone is insufficient."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [
+        "EAAGRE combines an encoder module, axial attention module, and classification module."
+      ],
+      "target_snippets": [
+        "EDC decomposes knowledge-graph construction into open information extraction, schema definition, and post-hoc canonicalization."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "This work proposes Evidence and Axial Attention Guided Relation Extraction, or EAAGRE, for jointly using evidence information and global relation-triple interaction in document-level relation extraction."
+      ],
+      "target_snippets": [
+        "The study aims to construct knowledge graphs from input text by extracting relational triplets in canonical form, thereby minimizing ambiguity and redundancy."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

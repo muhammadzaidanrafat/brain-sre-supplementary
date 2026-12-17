@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "009_015",
+  "edge_ref_id": "009__015",
+  "pair_doc": "009.pdf -> 015.pdf",
+  "source_doc": "009.pdf",
+  "target_doc": "015.pdf",
+  "resolved_source_doc_id": "009",
+  "resolved_target_doc_id": "015",
+  "source_node_id": "#14:2709525",
+  "target_node_id": "#14:2752515",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 11.1169,
+  "latency_unit": "seconds",
+  "token_in": 2950,
+  "token_out": 669,
+  "edge_token_in": 2950,
+  "edge_token_out": 669,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Instructional technology effects are assessed through student groups, questionnaires, and performance evidence. Source uses one intact treated group with parabolic-motion work; Target compares Youtube and non-Youtube classes using questionnaires, tests, and statistics. Boundary differs in group design, platform, course, instruments, and analysis.",
+      "relation_type": "comparison",
+      "confidence": 0.96,
+      "score": 0.5974094999999999,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36925",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.96
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Conventional course delivery leaves unmet learning needs when suitable digital support is absent from instruction. Source identifies need to modify face-to-face teaching for structured problem solving; Target identifies Youtube's missing integration into Database Design instruction. Boundary differs between parabolic-motion problem solving and SQL learning motivation and outcomes.",
+      "relation_type": "comparison",
+      "confidence": 0.9,
+      "score": 0.52649748,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:30768",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.9
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

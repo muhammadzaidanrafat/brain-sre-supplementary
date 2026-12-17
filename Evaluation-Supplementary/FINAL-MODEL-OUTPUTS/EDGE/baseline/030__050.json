@@ -1,0 +1,114 @@
+{
+  "run_id": "1c61f9aae43a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "030.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.5719,
+  "edge_token_in": 8651,
+  "edge_token_out": 4605,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns blockchain-enabled organic and fair-trade food traceability, certification, and agri-food supply chains, whereas the target concerns retrieval-augmented generation, language models, and evaluation of information-retrieval techniques. They do not share a substantive research domain or problem.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Organic food traceability is important because consumers depend on certification and origin information, while the supply chain faces labeling problems, certification fraud, limited transparency, and interoperability difficulties. European organic production emphasizes a no-chemical approach, whereas fair-trade certification concerns working conditions, pricing, and payment. Blockchain is presented as potentially improving transparency, control, information access, and whole-chain traceability.",
+      "target": "Retrieval-Augmented Generation (RAG) integrates external knowledge into Large Language Model outputs to improve contextual relevance and informativeness. The paper surveys and experimentally examines advanced retrieval techniques, including sentence-window retrieval, document summary indexing, Hypothetical Document Embedding (HyDE), multi-query retrieval, Maximal Marginal Relevance, and reranking. It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "The source addresses food traceability and blockchain in organic and fair-trade supply chains, while the target addresses RAG systems and retrieval evaluation. There is no substantive overlap; generic references to information access or transparency do not establish a research connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study used a multiple-case study design to examine four real-world blockchain projects in the European organic food supply chain. Evidence came from interviews, public project documentation, desk research, and case documents. One semistructured interview was conducted per case with business or information-technology participants. The analysis used data triangulation, pattern matching, explanation building, literature-based logic models, and Atlas.ti.",
+      "target": "The study used 423 AI- and LLM-focused arXiv papers, selecting 13 technical papers for question generation and retaining the full collection to introduce retrieval noise. It created vector databases with 512-token classic chunks, three-sentence windows, or 3,072-token summary chunks. A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The source uses qualitative multiple-case research on blockchain projects in food supply chains, whereas the target uses controlled retrieval experiments over AI and LLM papers. Their research designs, data, and evaluation procedures are unrelated.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Earlier blockchain research in food traceability largely proposed technical supply-chain models or remained at pilot and proof-of-concept stages, with limited evidence of successful business implementation. The literature also offered little detail on technical deployment, while organic traceability faced unresolved problems involving certification fraud, transparency, missing origin-data requirements, confidentiality, and interoperability. The study addresses this empirical and sector-specific gap.",
+      "target": "The authors identify a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques. Existing literature was described as concentrating primarily on systematic reviews and comparisons of successive state-of-the-art models, leaving the relative strengths, weaknesses, and combinations of retrieval methods insufficiently examined. The study addresses this gap by comparing techniques and combinations under a common evaluation framework.",
+      "reasoning": "Both pillars describe literature gaps, but the gaps concern different subjects, technologies, and empirical settings. A shared gap-oriented structure is not sufficient for a substantive comparison or convergence relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aims to evaluate whether blockchain can improve organic or fair-trade food traceability from farm to fork under European regulations. Specifically, it analyzes four blockchain projects to clarify the challenges in organic supply chains, the drivers for adoption, and the difficulties encountered in current implementations. It also examines how chain discovery and data capture should align with the organic value chain.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity, while providing practical insight into their efficacy and applicability. It specifically compares sentence-window retrieval, document summary indexing, HyDE, multi-query, MMR, Cohere reranking, and LLM reranking against a Naive RAG baseline, using retrieval precision as the primary evaluation focus and answer similarity as a complementary measure.",
+      "reasoning": "The source evaluates blockchain for regulated organic and fair-trade food traceability, while the target evaluates retrieval techniques for RAG performance. The objectives have no shared object, outcome, or application domain.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article notes that evidence remains limited because few organic blockchain projects seek to minimize pesticide inputs and commercial-project information is scarce. It also reports a prior recommendation for future research to examine use cases centered on food integrity and inclusive development. These limitations indicate the need for broader empirical investigation beyond the small-scale implementations examined in the four cases.",
+      "target": "The authors invite further investigation through the publicly accessible ARAGOG resources and encourage the community to extend this exploratory evaluation. They specifically note that broader datasets and question sets could improve generalizability, while future work should address model-selection constraints and the difficulty of comparing methods that require different chunking strategies. The paper also indicates that additional enhancements could enable Document Summary Index to surpass Classic VDB.",
+      "reasoning": "The source calls for broader empirical work on organic blockchain traceability and food integrity, whereas the target calls for expanded datasets and methodological comparisons in RAG evaluation. These future-work directions are unrelated despite both requesting further research.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

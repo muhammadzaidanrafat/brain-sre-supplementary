@@ -1,0 +1,114 @@
+{
+  "run_id": "70364d93746a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "049.pdf",
+  "target_doc": "051.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.9813,
+  "edge_token_in": 9032,
+  "edge_token_out": 4299,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both are surveys within AI and document/information processing, but they address different primary objects: autonomous retrieval-augmented generation versus scientific-article layout datasets and annotations.",
+    "confidence": 0.9
+  },
+  "evaluations": {
+    "background": {
+      "source": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses.",
+      "target": "Document layout analysis of scientific articles is a longstanding area within Document Image Analysis and Recognition, covering detection and classification of regions such as text, figures, and tables.",
+      "reasoning": "The source concerns limitations of LLM/RAG response generation, while the target concerns visual and structural analysis of article regions. They share only a broad information-processing context and do not present a substantive convergent background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This paper presents an analytical survey of Agentic RAG systems.",
+      "target": "The survey reviews datasets proposed over approximately 30 years for layout analysis of scientific articles and compares their data, annotations, and complexity.",
+      "reasoning": "Both documents use survey and comparison methods, but this is a generic methodological resemblance. The source classifies Agentic RAG architectures and workflows, whereas the target inventories datasets, annotations, and document-layout methods; neither methodology directly supports or compares with the other.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "target": "Despite progress, the survey identifies unresolved problems in obtaining large, high-quality, and diverse annotated collections.",
+      "reasoning": "The source gap is fragmentation and missing adaptive control in Agentic RAG, while the target gap is dataset scale, annotation quality, diversity, and realism. Reliability and scale are only generic concerns and do not establish a shared research problem.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "target": "This survey aims to guide research on document layout analysis of scientific articles by inventorying available datasets and examining their strengths, limitations, annotations, and complexity.",
+      "reasoning": "The objectives target different research artifacts and systems. Organizing Agentic RAG architectures is not a substantive counterpart to inventorying and evaluating scientific-article layout datasets, so there is no convergent or comparative relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance.",
+      "target": "The paper discusses open problems and challenges for strengthening datasets that support layout analysis of scientific articles.",
+      "reasoning": "Both identify future research challenges, but the specific priorities differ: autonomous-agent evaluation, coordination, memory, efficiency, and governance versus annotation, variability, realistic document generation, and difficult layout regions. The shared challenge framing is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

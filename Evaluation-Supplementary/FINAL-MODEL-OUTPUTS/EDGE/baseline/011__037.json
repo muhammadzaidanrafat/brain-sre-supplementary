@@ -1,0 +1,114 @@
+{
+  "run_id": "ab1fb989e1c9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "011.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 24.4831,
+  "edge_token_in": 8669,
+  "edge_token_out": 3807,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns classroom instruction and learning outcomes for graphic design students using Flash and PowerPoint, whereas the target concerns synthetic question generation and benchmark evaluation for enterprise RAG systems. Their research domains, objects of study, and practical problems do not meaningfully overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "reasoning": "Both backgrounds motivate technology-supported evaluation or use, but this is only a broad research-technology similarity. The instructional-media context and enterprise RAG benchmark context have no substantive shared background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The study employed an experimental, quasi-experimental post-test-only control-group design.",
+      "target": "DataMorgana uses a two-stage process.",
+      "reasoning": "The source uses a classroom quasi-experiment with post-test statistical analysis, while the target describes a configurable document-and-category sampling pipeline for prompting an LLM. Both are structured evaluations or processes, but the methodological similarity is too generic and does not establish a meaningful cross-document relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "target": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types.",
+      "reasoning": "Each document identifies limitations in prior work, but the source's gap is institution- and subject-specific instructional-media evidence, whereas the target's gap concerns controllability, realism, and diversity in synthetic RAG questions. The shared gap rhetoric is generic and the problems are unrelated.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "reasoning": "Both studies evaluate or compare technology-based approaches, but their objectives concern different objects, users, outcomes, and domains. This is a generic bridge rather than a substantive comparison or convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors recommend that future studies improve data accuracy and quality by collecting data from a larger population and/or sample.",
+      "target": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations.",
+      "reasoning": "Both passages state future research directions, but increasing the sample for classroom evidence and evaluating generated answers in RAG benchmarks address unrelated limitations. The shared future-work framing is generic and does not support an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

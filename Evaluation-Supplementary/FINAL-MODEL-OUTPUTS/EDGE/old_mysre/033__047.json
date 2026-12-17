@@ -1,0 +1,48 @@
+{
+  "run_id": "bfdab6e28681",
+  "system": "old_mysre",
+  "source_doc": "033.pdf",
+  "target_doc": "047.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.13,
+  "edge_token_in": 10562,
+  "edge_token_out": 1941,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama dilatarbelakangi keterbatasan pengetahuan parametrik LLM, risiko halusinasi, serta kebutuhan mengakses pengetahuan eksternal melalui RAG untuk menghasilkan keluaran yang lebih andal.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama bertujuan meningkatkan kualitas keluaran RAG melalui pengambilan informasi yang lebih relevan dan mekanisme umpan balik, sehingga mengurangi informasi dangkal, redundansi, serta klaim atau keluaran yang tidak didukung.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

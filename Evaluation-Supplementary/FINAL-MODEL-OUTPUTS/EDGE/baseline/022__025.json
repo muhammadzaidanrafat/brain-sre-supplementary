@@ -1,0 +1,114 @@
+{
+  "run_id": "fa2d1d2c3b9a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "022.pdf",
+  "target_doc": "025.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 28.4058,
+  "edge_token_in": 8669,
+  "edge_token_out": 3921,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers apply artificial intelligence or machine learning to agricultural crop production and resource-efficiency problems, although one focuses on UAS image segmentation and the other on autonomous greenhouse control.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "while broad herbicide application can cause environmental pollution and yield reduction",
+      "target": "while seeking higher resource efficiency and net profit",
+      "reasoning": "Both backgrounds frame agricultural production as requiring more sustainable and efficient resource management: the source emphasizes avoiding herbicide-related environmental harm and the target emphasizes resource efficiency in greenhouse production. The shared sustainability concern is a substantive convergence despite different production settings.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.86,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "",
+      "target": "",
+      "reasoning": "The methodologies address different tasks and experimental setups. The source benchmarks image-segmentation architectures on annotated UAS datasets, whereas the target runs a remote greenhouse-control challenge using sensors, actuators, process computers, and AI control strategies. Their shared use of AI and agricultural data is too general to establish a pillar-level methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "limited labeled remote-sensing data",
+      "target": "The scarcity of training data with wide variation for this application was an additional practical constraint.",
+      "reasoning": "Both papers identify insufficient training data as a practical limitation for applying AI in agriculture. The source specifies limited labeled remote-sensing data, while the target identifies scarce training data with broad variation for greenhouse control. This is a convergent methodological/data gap, though the application domains differ.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "",
+      "target": "",
+      "reasoning": "The objectives are not sufficiently aligned. The source compares segmentation models for extracting weeds from UAS imagery, while the target benchmarks AI strategies for remote greenhouse climate, irrigation, and crop management. Both concern agricultural AI, but that shared framing is generic rather than an objective-level relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "The proposed future directions are distinct: the source proposes multispectral imagery to improve crop–weed segmentation, while the target proposes improving, scaling, and robustifying AI-controlled greenhouse production. There is no direct convergence or comparison between these forward-looking programs.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": "61d76813ed4b",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "031.pdf",
+  "target_doc": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.774,
+  "edge_token_in": 8729,
+  "edge_token_out": 3012,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses per-relation threshold calibration for cold-start knowledge graph completion, while the target addresses synthetic question generation for enterprise RAG evaluation. Although both concern evaluation under limited or missing data, they do not share a substantive technical problem, method, or application domain.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "target": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "reasoning": "The source concerns scoring and thresholding predicted knowledge-graph triples; the target concerns constructing question-answer benchmarks for retrieval-augmented generation. The shared evaluation context is generic and does not establish a substantive connection.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Thresholds are chosen from decision-set scores to maximize local accuracy.",
+      "target": "In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination.",
+      "reasoning": "The source estimates classification thresholds from KGE scores, whereas the target samples documents and categories to prompt question generation. These are different technical procedures with no shared mechanism or direct support.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "target": "The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "reasoning": "The identified gaps concern different unmet needs: calibration of knowledge-graph predictions with scarce labels versus controllable and diverse synthetic questions for RAG benchmarks. Neither gap substantively motivates or addresses the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "It proposes Active Threshold Calibration (ACTC) to estimate effective per-relation thresholds by combining selectively annotated tuples with automatically labeled unlabeled data",
+      "target": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "reasoning": "ACTC's objective is per-relation decision-threshold estimation in KGC, while DataMorgana's objective is synthetic benchmark generation for RAG. They do not converge on a common objective, nor does one compare against or evaluate the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors caution against treating predictions as sole bases for decisions, especially in life-critical applications.",
+      "target": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers",
+      "reasoning": "The source's cautions concern deployment bias, verification, and decision safety; the target's future work concerns evaluating generated answers. These are unrelated limitations and do not form a substantive future-work connection.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "034_051",
+  "edge_ref_id": "034__051",
+  "pair_doc": "034.pdf -> 051.pdf",
+  "source_doc": "034.pdf",
+  "target_doc": "051.pdf",
+  "resolved_source_doc_id": "034",
+  "resolved_target_doc_id": "051",
+  "source_node_id": "#14:2805763",
+  "target_node_id": "#14:2854922",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 8.08316,
+  "latency_unit": "seconds",
+  "token_in": 2701,
+  "token_out": 428,
+  "edge_token_in": 2701,
+  "edge_token_out": 428,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader dataset coverage tests whether document methods extend beyond narrow data conditions. Source proposes transferring learned evidence knowledge from DocRED to other relation-extraction datasets; Target proposes generative approaches supporting broader document distributions. Boundary differs: Source transfers model knowledge across relation-extraction datasets, while Target expands scientific-article layout datasets through collection and annotation.",
+      "relation_type": "comparison",
+      "confidence": 0.82,
+      "score": 0.55378127,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-uncertain"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10277",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.82
+    }
+  }
+}

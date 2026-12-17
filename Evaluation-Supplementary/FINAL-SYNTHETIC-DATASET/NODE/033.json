@@ -1,0 +1,54 @@
+{
+  "doc_id": "033",
+  "source_file": "033.pdf",
+  "generated_at": "2026-10-18T20:54:06.294350+00:00",
+  "node": {
+    "title": "Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation",
+    "abstract": "Communicated by D. Liu How to find high-quality knowledge related to the input is crucial for retrieval-enhanced generation of RAG. The most relevant knowledge matched directly from the vector library is often the shallow knowledge that the Keywords RAG model has already mastered. This paper introduces the concept of cue memory to help the model pay more Cue memory attention to the underlying knowledge that matches the input. And through rigorous theoretical derivation, it is LLM proved that cue memory is conducive to improving the answer accuracy of the model. At the same time, this H framework paper proposes a new retrieval-enhanced generation framework-H framework. This framework incorporates the concept of cue memory, uses a global dependency encoder to obtain relevant contextual knowledge and feeds it into the information filter. The filter only retains the underlying knowledge that has not yet been learned to obtain cue memory. The cue memory is then output as a high-quality memory through a sequential decoder. Finally, an infinite memory pool is built, and all enhanced memories will be fed back to the pool. The quality of the memory pool continues to improve with continuous feedback. This paper has achieved good results on the public dialogue dataset DailyDialog, the translation dataset JRC-Acquis and private data. In particular, in the dialogue task, our H model achieved the best B-1/2 result, and the large model with cue memory also achieved SOTA results in the noise test. The relevant project code of this paper is publicly at",
+    "keywords": [
+      "RAG",
+      "Cue memory",
+      "LLM",
+      "H framework"
+    ],
+    "pillars": {
+      "background": "Large language models and retrieval-augmented generation systems support knowledge-intensive tasks, but practical deployment remains constrained by limited knowledge, hallucination, inaccessible information, fixed memory pools, and redundant low-level retrieved content. These conditions can reduce retrieval efficiency and impair reasoning about general summary knowledge, motivating memory enhancement beyond direct retrieval.",
+      "methodology": "The H framework processes retrieved text through a global dependency encoder, an overlapping-information filter, and a multilateral dynamic decoder. The encoder preserves contextual meaning while sorting information, the filter removes duplicate content, and dynamic truncation produces cue memories satisfying relevance and non-overlap conditions. Experiments use Elasticsearch for initial retrieval, beam width 40, DailyDialog, JRC-Acquis, private validation data, BLEU and Distinct metrics, and comparisons with TeleChat and XLM-R.",
+      "gap": "Existing retrieval-enhancement methods mainly optimize generated outputs or select memories from ranked lists without sufficiently improving the memory pool itself. Web-search expansion can add redundant or irrelevant information, feedback selection can be computationally expensive, and fixed ranking cutoffs produce static candidate sizes that may overlook high-quality memories. Prior sorting algorithms therefore do not fully process retrieved results while selecting multiple high-quality memories for feedback.",
+      "objective": "The paper introduces cue memory and proposes the H framework to improve retrieval-enhanced generation through dynamic, non-overlapping memory feedback. Cue memory captures information relevant to the input, including direct and indirect semantic relevance, while excluding redundant or overlapping content. The framework aims to feed novel, valuable memories into an expanding memory pool and continuously enhance its quality through feedback.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "With the rapid development of large language models (LLMs), such as GPT, Gemini, and LLaMA [1–3], these models have demonstrated remarkable performance across a variety of tasks, including summarization, language modeling, and machine translation.",
+        "Nevertheless, RAG faces several limitations due to the constraints of its fixed memory pool . Additionally, it suffers from a fixed ranking\n\ncutoff when using probabilistic ranking methods [11–15]."
+      ],
+      "methodology": [
+        "After processing by the global encoder 𝐸 , the new text 𝑇 contains sorted information while retaining contextual meaning to satisfy\n\nCondition II. The overlapping information filter is then used to eliminate duplicate information, resulting in cue memories that satisfy both Condition I and Condition II.",
+        "In this paper, the Elasticsearch search engine [ 60 ] is used for initial retrieval. For both tasks, the initial memory 𝑀 is generated with a beam width of 40."
+      ],
+      "gap": [
+        "While current approaches primarily focus on optimizing output by further processing it, most methods stop short of enhancing the memory pool itself after refining the output content.",
+        "The limitation of the above sorting algorithms is that they only aim to obtain better memories without further processing the results."
+      ],
+      "objective": [
+        "(1) Cue Memory Concept: Cue memory is defined by two criteria: relevance to the input (including both direct and indirect semantic relevance) and the absence of redundant or overlapping information.",
+        "Finally, the cue memories are output through dynamic truncation by the multilateral dynamic decoder and fed back to the memory pool to continuously enhance the quality of the memory pool 𝑀 ."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.91,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.8,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.7
+    },
+    "needs_evolution": false
+  }
+}

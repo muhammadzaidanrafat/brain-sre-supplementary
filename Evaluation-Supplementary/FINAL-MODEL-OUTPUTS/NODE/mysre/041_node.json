@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2867217",
+  "doc_id": "041",
+  "file_name": "041.pdf",
+  "file_hash": "80aa1ce4e2637321b29ed6f87eaadaa120a1ef479d16cfeed561e854a48b602f",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792500039851,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Modeling Structural Similarities between Documents for Coherence Assessment with Graph Convolutional Networks",
+      "keywords": [
+        "coherence modeling",
+        "structural similarities",
+        "graph convolutional networks",
+        "sentence graphs",
+        "automated essay scoring"
+      ]
+    },
+    "pillars": {
+      "background": "Coherence concerns relationships that make sentences logically connected rather than a random collection, making it an important aspect of text quality. Coherence modeling supports downstream tasks including summarization, dialogue generation, machine translation, and document-level text generation. Earlier approaches used linguistic features, entity transitions, and entity graphs, while recent neural models derive document representations from word embeddings or pretrained language models to improve performance over statistical methods.",
+      "methodology": "Each document is represented as a directed sentence graph in which sentences are semantically connected when nouns exhibit strong semantic relations. Different subgraph patterns are mined from these document graphs, then a heterogeneous training-corpus graph connects documents through shared subgraphs. A graph convolutional network models resulting connectivity relationships. Evaluation covers discourse coherence and automated essay scoring, with comparisons against existing coherence models, an XLNet+DNN baseline, and an automated essay scoring model.",
+      "gap": "Existing coherence methods focus solely on coherence patterns within individual documents and omit underlying correlations between documents. Current sentence-graph construction also treats sentences as semantically related when they share similar nouns, although coherence may arise through discourse or rhetorical relations. In addition, implementation uses only a plain graph convolutional network, leaving potentially stronger aggregation functions and attention mechanisms unexplored.",
+      "objective": "Study investigates effectiveness of structural similarity information between documents for coherence modeling. It targets inter-document relationships by connecting structurally similar documents according to shared subgraphs and modeling their connectivity with a graph convolutional network. Proposed approach aims to capture structural correlations omitted by single-document coherence models and assess its utility across discourse coherence assessment and automated essay scoring.",
+      "futurework": "Future research should incorporate discourse relations into sentence-graph construction because coherence can arise from rhetorical relations as well as descriptions of similar entities. Further work should also examine more powerful graph neural networks in place of the plain graph convolutional network, particularly architectures using advanced aggregation functions or attention mechanisms, to determine their benefits for modeling structural similarities between documents."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "node_parse_latency": 9.47,
+    "time_retrieval": 38.65,
+    "time_llm": 10.91,
+    "time_db": 1.19,
+    "node_extract_latency": 49.56,
+    "total_latency": 65.24,
+    "latency_unit": "seconds",
+    "token_llm_in": 4752,
+    "token_llm_out": 644,
+    "token_embed_in": 371,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 371,
+    "token_in": 5123,
+    "token_out": 644,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

@@ -1,0 +1,63 @@
+{
+  "edge_ref_id": "037__053",
+  "pair_doc": "037.pdf -> 053.pdf",
+  "source_doc": "037.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "037",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source frames RAG evaluation around domain content and diverse user needs, with benchmarks tailored to target usage. Target frames domain-specific RAG evaluation around precise sub-document extraction that generic document metrics miss. Shared need is evaluation aligned with deployment requirements; Source emphasizes user-question realism, while Target emphasizes technical extraction granularity."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source uses configurable LLM benchmark generation and diversity comparison; Target uses token-overlap metrics for chunking and retrieval. No shared substantive research design or transferable evaluation procedure is stated."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Both identify weaknesses in RAG evaluation, but Source specifies unrealistic or insufficiently diverse generated questions, while Target specifies sub-document precision, chunk boundaries, and information-density tradeoffs. Shared evaluation context alone does not establish same gap type."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source presents configurable synthetic benchmark generation and evaluates question quality and diversity across datasets. Target combines synthetic QA generation with multigranular metrics to optimize domain-specific RAG, including context-anchored and multi-hop questions. Both pursue synthetic QA-based RAG evaluation, but Source centers benchmark diversity while Target couples QA synthesis to token-level chunk optimization."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Target futurework property is empty, so bilateral follow-up direction cannot be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "RAG systems for specialized and enterprise environments require evaluation against both domain content and diverse user needs.",
+        "This creates need for benchmarks tailored to target environments and expected usage."
+      ],
+      "target_snippets": [
+        "RAG architectures support knowledge-intensive tasks across finance, healthcare, and cybersecurity, yet domain-specific evaluation remains poorly aligned with real-world requirements.",
+        "Document-level metrics such as MRR@k and nDCG cannot adequately assess precise extraction of financial risk factors, biomedical entities, or attack patterns at sub-document resolution."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "The work presents DataMorgana as a synthetic benchmark generation tool with lightweight, flexible customization, proposes multiquestion categorizations for highly diverse benchmark generation, and conducts extensive experiments on public and proprietary datasets to compare question quality and lexical, syntactic, and semantic diversity with existing methods."
+      ],
+      "target_snippets": [
+        "The paper introduces a framework combining synthetic data generation with multigranular evaluation metrics to optimize domain-specific RAG deployments.",
+        "It targets token-level performance measurement, reasoning-model-driven generation of context-anchored and multi-hop QA pairs, and domain-aware chunk optimization that balances information density, context preservation, and domain vocabulary characteristics."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

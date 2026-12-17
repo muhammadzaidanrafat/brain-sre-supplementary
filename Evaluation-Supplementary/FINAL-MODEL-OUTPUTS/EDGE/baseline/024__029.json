@@ -1,0 +1,114 @@
+{
+  "run_id": "3c5968a2e285",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "024.pdf",
+  "target_doc": "029.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 16.5524,
+  "edge_token_in": 8204,
+  "edge_token_out": 2925,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address technology-enabled improvement in the agricultural sector, although the source focuses on greenhouse temperature forecasting and the target focuses on blockchain adoption in agricultural supply chains.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "sustainable and smart agriculture",
+      "target": "agriculture",
+      "reasoning": "The documents share only a broad agricultural and technology-oriented context. This is a generic domain bridge, not a substantive overlap between greenhouse microclimate management and blockchain adoption.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "supervised learning, particularly linear regression and support-vector methods",
+      "target": "a quantitative online survey of 385 employees and managers from firms operating in the Australian agricultural sector",
+      "reasoning": "The source uses environmental measurements and predictive regression experiments, whereas the target uses a cross-sectional survey and adoption constructs. The methods do not converge or provide a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "many approaches focused on monitoring rather than forecasting",
+      "target": "few studies had examined its influencing factors, and research in the Australian context was described as scarce",
+      "reasoning": "Both papers identify limitations in prior research, but the source concerns greenhouse forecasting and the target concerns blockchain-adoption determinants and the Australian context. The shared claim that prior work is limited is generic and does not establish a substantive gap relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "develop a precise model for forecasting internal greenhouse temperature from weather data collected in a controlled agricultural environment",
+      "target": "estimate an optimal model identifying the key factors that influence blockchain implementation in Australia's agricultural sector",
+      "reasoning": "Both objectives seek an agriculture-related model, but they address different objects: environmental temperature prediction versus organizational technology adoption. The overlap is too generic to support convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

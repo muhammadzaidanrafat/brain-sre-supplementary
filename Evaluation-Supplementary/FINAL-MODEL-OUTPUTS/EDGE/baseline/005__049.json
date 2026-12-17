@@ -1,0 +1,114 @@
+{
+  "run_id": "ed2d57d7b5e7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "005.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.4889,
+  "edge_token_in": 8867,
+  "edge_token_out": 4848,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The source is an empirical study of case-based instruction and creative thinking in secondary-school networking education, whereas the target is a survey of Agentic RAG architectures. The target mentions educational applications, but education is not its central subject, so the topical overlap is limited and insufficient for a confident compatibility judgment.",
+    "confidence": 0.94
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article addresses the need to develop 21st-century competencies, particularly creative thinking, in response to rapid technological and workplace changes. It focuses on Informatics education and Internet-network material at SMAK Untung Suropati Krian, where conventional, teacher-centred instruction had left students passive, bored, insufficiently creative, and weak in understanding the subject matter. Case Based Learning and Cisco Packet Tracer are presented as active, practical alternatives.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses. Retrieval-Augmented Generation (RAG) addresses this problem by retrieving external information at inference time and combining it with generation. Traditional RAG, however, remains constrained by static, linear workflows that limit contextual integration, multi-step reasoning, iterative refinement, and timely handling of complex, real-world queries.",
+      "reasoning": "The source concerns student learning and pedagogy, while the target concerns limitations and evolution of retrieval-augmented language-model systems. Although both mention technology and limitations of conventional approaches, they do not address the same problem or provide mutually relevant background.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a nonequivalent pretest–posttest control-group design. Sixty-four Grade XI students were divided into an experimental group using Case Based Learning with Cisco Packet Tracer and a control group using conventional instruction and discussion, with 32 students in each group. Both groups completed the same pretest and posttest. Data were examined through normality, homogeneity, and independent-samples t tests using SPSS.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems. It traces the evolution from naïve, advanced, modular, and graph-based RAG to agentic systems; develops a taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation; and compares architectural trade-offs. It also examines applications in healthcare, finance, education, and enterprise document processing, while reviewing agentic patterns and workflow structures.",
+      "reasoning": "The source uses a quasi-experimental educational design with statistical testing, whereas the target uses analytical survey, taxonomy, and architecture-comparison methods. The methods are distinct and do not form a meaningful methodological comparison because they investigate different objects and questions.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The introduction notes that relatively few studies have examined differences in factual and metacognitive knowledge outcomes between Case Based Learning and other instructional methods. Within the reported setting, students' creative thinking in Internet-network lessons also required development because conventional teaching encouraged passivity and limited independent problem solving. This study therefore addresses a local instructional and research gap.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations. The introduction states that no unified taxonomy organizes these systems along principled design dimensions. Traditional RAG also lacks the adaptive control needed to decide when to retrieve, reformulate queries, validate evidence, and determine when sufficient information has been collected. These shortcomings hinder reliable multi-step reasoning, coordination, scalability, and contextual response refinement.",
+      "reasoning": "Both pillars identify deficiencies in prior approaches, but the source gap is a local pedagogical and student-outcome gap while the target gap is a field-wide architectural and terminology gap in Agentic RAG. The shared notion of addressing a research gap is generic and does not establish substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The stated objective was to determine whether Case Based Learning using Cisco Packet Tracer influences the creative-thinking ability of Grade XI students at SMAK Untung Suropati Krian. The study specifically compared post-intervention performance between students receiving the case-based treatment and those receiving conventional instruction, using a creative-thinking test and an independent-samples t test.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation. It seeks to explain the evolution of RAG paradigms, organize Agentic RAG architectures through a principled taxonomy, compare design trade-offs, examine practical applications, and distill lessons for system designers and practitioners. It additionally aims to identify open challenges that can guide future research and system development.",
+      "reasoning": "The source tests an instructional intervention on secondary students' creative thinking, while the target organizes and analyzes a technical AI research field. Their objectives have no substantive shared outcome, intervention, or comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "031_032",
+  "edge_ref_id": "031__032",
+  "pair_doc": "031.pdf -> 032.pdf",
+  "source_doc": "031.pdf",
+  "target_doc": "032.pdf",
+  "resolved_source_doc_id": "031",
+  "resolved_target_doc_id": "032",
+  "source_node_id": "#14:2799619",
+  "target_node_id": "#14:2799623",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 19.00949,
+  "latency_unit": "seconds",
+  "token_in": 2913,
+  "token_out": 609,
+  "edge_token_in": 2913,
+  "edge_token_out": 609,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Reliable graph content depends on deciding whether triples merit inclusion or correction. Source says ranking outputs cannot directly select triples for graph population; Target says violations and erroneous assertions harm credibility and usability. Boundary differs: Source concerns completion-score classification, while Target concerns existing-content inconsistency.",
+      "relation_type": "comparison",
+      "confidence": 0.82,
+      "score": 0.56262827,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38963",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.82
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Knowledge-graph quality remains unresolved when existing techniques cannot cover practical decision requirements. Source identifies cold-start per-relation calibration blocked by limited annotation and many relation types; Target identifies correction methods failing beyond integration constraints across diverse inconsistencies. Boundary differs: Source lacks calibrated thresholds, while Target lacks broad correction coverage.",
+      "relation_type": "comparison",
+      "confidence": 0.86,
+      "score": 0.51078796,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32774",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.86
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

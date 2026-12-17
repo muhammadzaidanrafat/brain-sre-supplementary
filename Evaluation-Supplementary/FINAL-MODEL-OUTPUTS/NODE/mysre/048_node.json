@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2873348",
+  "doc_id": "048",
+  "file_name": "048.pdf",
+  "file_hash": "0bd4b3f797266301f79cec2459bc710fdbf1e7e633fd062dd88c81e8542f62d2",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792500141863,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Zero-shot Topical Text Classification with LLMs - an Experimental Study",
+      "keywords": [
+        "Topical Text Classification",
+        "zero-shot classification",
+        "Language Models",
+        "TTC 23",
+        "task-specific fine-tuning"
+      ]
+    },
+    "pillars": {
+      "background": "Topical Text Classification associates text with one or more topics from a predefined set, but categories often change across downstream tasks. This variation makes existing labeled datasets difficult to reuse, while manual label collection remains costly, complicated, and time-consuming. Given practical applications in customer care, healthcare, and legal domains, recent advances in language models create a timely need to understand zero-shot TTC performance when no labeled data exist for target categories.",
+      "methodology": "The study benchmarks multiple language models on TTC 23, a heterogeneous collection of 23 datasets spanning varied domains, styles, and complexity levels. It compares off-the-shelf zero-shot approaches and TTC-specialized models trained on dataset subsets and evaluated on held-out datasets. Fine-tuning uses Low Rank Adapters for relevant models, three training epochs, and development-set early stopping; evaluation reports macro-averaged F1 for multi-class datasets, macro-average AUC-ROC for multi-label datasets, and averages across three seeds.",
+      "gap": "Existing zero-shot TTC benchmarking covered only limited datasets and model families, while several unresolved evaluation constraints remain. Decoder-only models such as GPT-4 and ChatGPT were excluded because undisclosed training data complicate contamination assessment, paid inference is costly, and evolving services impede reproducibility. The study also does not test document-level inputs, few-shot prompt engineering, alternative generative multi-label procedures, or subtler effects of training data on model performance.",
+      "objective": "The study aims to provide a comprehensive comparison of zero-shot TTC performance across numerous language models and 23 datasets representing news, legal contracts, chats, and other settings. It introduces TTC 23 as a heterogeneous benchmark, evaluates prediction performance and runtime across model sizes and approaches, and investigates whether task-specific fine-tuning on existing TTC datasets can improve generalization to held-out TTC tasks whose category names were unseen during training.",
+      "futurework": "Because zero-shot performance remains insufficient for typical practical use, target-task labeled data may still be required for further model fine-tuning. The authors propose using a strong zero-shot TTC model as a starting point for domain adaptation on target datasets and explicitly plan to explore self-training and active learning. Further work may also examine improved prompt engineering, few-shot prompts, alternative multi-label generation methods, and document-level inputs."
+    }
+  },
+  "metrics": {
+    "pages": 30,
+    "node_parse_latency": 13.62,
+    "time_retrieval": 84.49,
+    "time_llm": 13.45,
+    "time_db": 0.24,
+    "node_extract_latency": 97.94,
+    "total_latency": 121.4,
+    "latency_unit": "seconds",
+    "token_llm_in": 6410,
+    "token_llm_out": 773,
+    "token_embed_in": 445,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 445,
+    "token_in": 6855,
+    "token_out": 773,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

@@ -1,0 +1,57 @@
+{
+  "doc_id": "042",
+  "source_file": "042.pdf",
+  "generated_at": "2026-10-18T20:54:28.246941+00:00",
+  "node": {
+    "title": "NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing",
+    "abstract": "Scientific literature searches are often ex ploratory, whereby users are not yet familiar with a particular field or concept but are in terested in learning more about it . However, existing systems for scientific literature search are typically tailored to",
+    "keywords": [
+      "exploratory search",
+      "scientific literature",
+      "natural language processing",
+      "knowledge graph",
+      "semantic search"
+    ],
+    "pillars": {
+      "background": "Natural language processing literature has grown rapidly across topics, applications, journals, and conferences, making broad systems such as Google Scholar and Semantic Scholar prone to retrieving many irrelevant papers. Because exploratory users may lack familiarity with fields or concepts, keyword-based and citation-based systems limit effective learning and navigation. NLP-KG addresses this need as a dedicated supplementary tool for exploratory search of NLP research literature.",
+      "methodology": "NLP-KG links Fields of Study, publications, authors, and venues through a semantic knowledge graph, while integrating a large language model into retrieval. Researchers construct its hierarchical acyclic FoS graph through taxonomy expansion, automated extraction from 116,053 ACL Anthology and arXiv cs.CL documents, SciBERT-based PL-Marker extraction, frequency thresholds, and expert validation. Publication assignment uses a two-step classification approach, and conversational responses use retrieved publications within a RAG pipeline.",
+      "gap": "The FoS hierarchy depends on domain experts’ personal choices, which may bias its structure and leave some Fields of Study uncovered; expert opinions can also differ. System coverage is further limited to ACL Anthology and arXiv cs.CL papers, excluding NLP research presented at venues such as AAAI, NeurIPS, ICLR, or ICML. Integrated LLM features may also make mistakes despite grounding and therefore require user checking.",
+      "objective": "NLP-KG aims to support exploration of NLP research literature from unfamiliar fields through a knowledge graph and state-of-the-art retrieval approaches. Its contribution combines hierarchical FoS visualization, semantic search, conversational question answering grounded in academic publications, paper-specific question answering from full texts, and filters for FoS, venues, dates, citation counts, and survey papers.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "The body of natural language processing (NLP) literature has experienced remarkable growth in recent years, with articles on various topics and applications being published in an increasing number of journals and conferences .",
+        "However, scholarly literature searches are often exploratory, whereby users are not yet familiar with a particular field or concept and are interested in learning more about it ."
+      ],
+      "methodology": [
+        "For entity and relation extraction, we finetune Packed Levitated Marker (PL-Marker) models on a slightly adapted SciERC dataset .",
+        "After removing duplicates, the corpus includes a total of 116,053 documents.",
+        "To evaluate the conversational search feature, we use the RAGAS framework ( Es et al. , 2024 ), focusing on the Faithfulness and the Answer Relevance of generated responses."
+      ],
+      "gap": [
+        "The construction of the FoS hierarchy graph depends on the personal choices of the domain experts, which may bias the final result.",
+        "We have limited the database of our system to papers published in the ACL Anthology and the arXiv cs.CL category.",
+        "However, although we aim to minimize model hallucinations by grounding the model responses in knowledge retrieved from scientific publications, the integrated LLM can nevertheless make mistakes."
+      ],
+      "objective": [
+        "In this paper, we present a system to support the exploration of NLP research literature from unfamiliar fields using a knowledge graph (KG) and state-of-the-art retrieval approaches.",
+        "Our system is not intended to replace commonly used search engines but to serve as a supplementary tool for dedicated exploratory search of NLP research literature."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.8,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.1
+    },
+    "needs_evolution": false
+  }
+}

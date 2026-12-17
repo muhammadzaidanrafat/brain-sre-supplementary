@@ -1,0 +1,33 @@
+{
+  "run_id": "1d5da3682208",
+  "system": "old_mysre",
+  "doc_id": "017.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Short term soil moisture forecasts for potato crop farming: a machine learning approach",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pengelolaan air merupakan tantangan penting dalam pertanian cerdas karena irigasi memengaruhi hasil dan kualitas tanaman, sementara metode irigasi konvensional boros air, mahal, dan membutuhkan banyak waktu. Pada budidaya kentang, stres air dapat menyebabkan penurunan hasil yang besar. Informasi tentang kondisi kelembapan tanah dan prediksi perubahannya diperlukan agar petani dapat merencanakan irigasi secara lebih efisien. Model agronomi konvensional dapat membantu, tetapi bersifat parametrik, memerlukan kalibrasi, dan berpotensi memasukkan penyederhanaan biologis atau bias. Sensor murah dan pembelajaran mesin dipandang sebagai alternatif berbasis data yang mampu menangkap hubungan nonlinier serta memanfaatkan pengamatan dari berbagai kedalaman tanah. Sebelum penelitian ini, metodologi berbasis sensor terhubung dan pembelajaran mesin untuk prediksi mingguan SWP pada kentang belum banyak dikembangkan.",
+      "methodology": "Penelitian menggunakan pendekatan pembelajaran terawasi untuk regresi multikeluaran. Data sensor dikumpulkan dari lahan kentang di Prancis utara selama tahun 2016, 2018, dan 2019, mencakup tensiometer pada kedalaman 20, 30, dan 40 cm, suhu, curah hujan, irigasi, umur tanaman, dan indikator kekeringan. Data cuaca tiga hari sebelumnya serta prakiraan tujuh hari ke depan membentuk 45 fitur, yang kemudian dinormalisasi. Model yang dibandingkan adalah jaringan saraf feed-forward, Random Forest, dan Support Vector Regression. Seleksi fitur dilakukan menggunakan Filter Method dan Recursive Feature Elimination dengan estimator LASSO, SVR linear, atau Random Forest. Validasi menggunakan skema leave-two-out cross-validation pada 10 deret waktu tanaman, dengan dua tanaman sebagai data uji dan delapan lainnya sebagai data pelatihan. Evaluasi menggunakan MAE, RMSE, dan R².",
+      "gap": "Penelitian dibatasi pada satu jenis tanah, yaitu sandy clay loam, serta lahan yang berdekatan di Prancis utara dengan iklim laut, sehingga kemampuan generalisasinya ke tanah, wilayah, dan iklim lain belum terbukti. Data relatif terbatas, hanya mencakup sekitar 750 titik pengukuran dari 10 deret waktu tanaman. Sensor berbiaya rendah dapat mengalami ketidakakuratan, terutama pada kondisi tanah sangat jenuh atau sangat kering, dan sebagian data harus dihapus karena kalibrasi, masalah teknis, atau perpindahan sensor. Penelitian juga mengasumsikan prakiraan cuaca benar dan membatasi prediksi hingga tujuh hari karena keterbatasan keandalan model cuaca. Kinerja prediksi menurun setelah sekitar empat hari dan ketidakpastian meningkat pada hari ketujuh. Selain itu, penggunaan pengukuran pada titik tertentu belum sepenuhnya merepresentasikan dinamika air di antara permukaan tanah dan sensor.",
+      "objective": "Tujuan penelitian adalah mengembangkan dan mengevaluasi metodologi pembelajaran mesin untuk memprediksi potensi air tanah pada tanaman kentang hingga tujuh hari ke depan dan pada tiga kedalaman tanah, yaitu 20, 30, dan 40 cm. Penelitian juga bertujuan menguji penggunaan sensor berbiaya rendah, membandingkan Neural Network, Random Forest, dan Support Vector Regression, serta menerapkan seleksi fitur untuk membangun model yang lebih ringan, relevan, dan tahan terhadap fitur yang tidak penting.",
+      "futurework": "Penelitian lanjutan secara implisit diarahkan pada pengujian dan pengembangan model dalam kondisi produksi yang lebih beragam, termasuk berbagai jenis tanah, wilayah geografis, kondisi iklim, dan lahan komersial yang lebih luas. Pengembangan lebih lanjut juga perlu meningkatkan keandalan sensor murah, menangani ketidakpastian serta kesalahan prakiraan cuaca, dan menguji model pada horizon prediksi yang lebih panjang atau pada kampanye tanaman yang benar-benar baru. Model yang telah diseleksi fiturnya dapat dikembangkan menjadi alat pendukung keputusan irigasi operasional."
+    }
+  },
+  "metrics": {
+    "pages": 41,
+    "time_retrieval": 0.0,
+    "time_llm": 14.06,
+    "time_db": 0.0,
+    "node_parse_latency": 0.05,
+    "node_extract_latency": 14.06,
+    "token_in": 39953,
+    "token_out": 5613,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

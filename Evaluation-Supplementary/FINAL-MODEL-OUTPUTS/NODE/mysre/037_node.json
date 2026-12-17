@@ -1,0 +1,62 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2807823",
+  "doc_id": "037",
+  "file_name": "037.pdf",
+  "file_hash": "29343c1a0b55b3cd3f43831c8aba0832c7ca927b66d32dc3e3416c0decbaa50b",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792497921499,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings",
+      "keywords": [
+        "Retrieval-Augmented Generation (RAG)",
+        "DataMorgana",
+        "synthetic Q&A benchmarks",
+        "question diversity",
+        "enterprise settings"
+      ]
+    },
+    "pillars": {
+      "background": "RAG applications in specialized enterprise domains require evaluation against target corpora and diverse user needs before adoption. When query logs are unavailable, practitioners commonly use an LLM to generate Q&A pairs from randomly selected corpus documents. Such questions may differ from expected traffic by using excessive technical terminology or failing to represent question types posed by real users, creating demand for realistic, diverse, and configurable synthetic benchmarks.",
+      "methodology": "DataMorgana operates through configuration and generation stages for training and testing question-answering systems, primarily RAG systems. During configuration, an administrator defines categorizations composed of mutually exclusive question categories and specifies expected traffic through free-text natural-language descriptions. During generation, DataMorgana uses this configuration with an LLM to produce the desired benchmark. Quantitative and qualitative experiments compare generated-question quality and lexical, syntactic, and semantic diversity across public and proprietary datasets.",
+      "gap": "Synthetic Q&A generation without adequate control often produces monotonous, biased questions that do not reflect diverse real-world traffic. Existing approaches may leave question-type selection to an LLM or restrict control to predefined taxonomies, broad question types, personas, or evolution rules. Moreover, diversity remains more challenging than individual-question fidelity because generated benchmarks must cover many questions that humans could ask, motivating finer-grained control over question categories and their distributions.",
+      "objective": "DataMorgana targets generation of synthetic Q&A benchmarks tailored to expected traffic of enterprise RAG applications. Its contribution combines lightweight, flexible configuration accessible to non-AI domain specialists with multiquestion categorizations that can produce many question-type combinations. The study also assesses DataMorgana against existing benchmark-generation methods using public and real-world proprietary datasets, focusing on whether it produces high-quality questions with greater lexical, syntactic, and semantic diversity.",
+      "futurework": "Current analysis focuses on question generation and excludes generated answers because answer evaluation requires a different set of metrics, baselines, and ablations. Planned work will add capabilities for generating other benchmark types, including conversations. Diversity analysis will also be extended for long, multi-topic documents to verify that generated questions cover all topics contained in each document."
+    }
+  },
+  "metrics": {
+    "pages": 16,
+    "node_parse_latency": 2.54,
+    "time_retrieval": 33.0,
+    "time_llm": 17.26,
+    "time_db": 0.25,
+    "node_extract_latency": 50.26,
+    "total_latency": 56.97,
+    "latency_unit": "seconds",
+    "token_llm_in": 4678,
+    "token_llm_out": 662,
+    "token_embed_in": 416,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 416,
+    "token_in": 5094,
+    "token_out": 662,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_NO_EDGES",
+  "edges_generated": true
+}

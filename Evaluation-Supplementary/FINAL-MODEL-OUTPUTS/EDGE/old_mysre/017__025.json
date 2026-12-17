@@ -1,0 +1,48 @@
+{
+  "run_id": "f1056de718b7",
+  "system": "old_mysre",
+  "source_doc": "017.pdf",
+  "target_doc": "025.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 6.9,
+  "edge_token_in": 10253,
+  "edge_token_out": 2343,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' dan 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' berangkat dari masalah spesifik pengelolaan air yang tidak efisien serta kebutuhan menggantikan keputusan irigasi konvensional atau berbasis pengalaman dengan keputusan berbasis sensor dan kecerdasan buatan.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Short term soil moisture forecasts for potato crop farming: a machine learning approach' dan 'Remote Control of Greenhouse Vegetable Production with Artificial Intelligence—Greenhouse Climate, Irrigation, and Crop Production' sama-sama bertujuan meningkatkan efisiensi penggunaan air melalui pendekatan berbasis AI atau machine learning; artikel pertama memprediksi potensi air tanah sebagai dasar penjadwalan irigasi, sedangkan artikel kedua mengendalikan irigasi rumah kaca secara jarak jauh dan otonom.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

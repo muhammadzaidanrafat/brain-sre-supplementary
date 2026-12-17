@@ -1,0 +1,114 @@
+{
+  "run_id": "58800bdd1937",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "037.pdf",
+  "target_doc": "050.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.7604,
+  "edge_token_in": 8762,
+  "edge_token_out": 5151,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers concern Retrieval-Augmented Generation evaluation, but the source focuses on generating synthetic evaluation questions while the target evaluates retrieval techniques and generated answers.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs.",
+      "target": "It evaluates their effects on retrieval precision and answer similarity in RAG systems.",
+      "reasoning": "The papers share the broad setting of RAG evaluation, but these excerpts provide only a generic domain bridge: the source concerns benchmark-question realism and diversity, whereas the target concerns retrieval and answer-quality effects.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination.",
+      "target": "A human-reviewed set of 107 GPT-4-generated question-answer pairs supported evaluation across 10 runs per technique using Retrieval Precision and Answer Similarity.",
+      "reasoning": "The source describes controlled generation of evaluation questions, while the target uses generated question-answer pairs as an evaluation set for repeated RAG-technique experiments. This is a concrete complementary relationship, although support is primarily one-way from benchmark construction to the target's evaluation setup.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity",
+      "target": "a lack of comprehensive experimental comparisons across a broad spectrum of advanced RAG techniques",
+      "reasoning": "Both papers identify limitations in RAG evaluation-related work, but the unmet needs differ: the source targets question-benchmark quality and controllability, while the target targets comparative coverage of retrieval techniques. The shared notion of an evaluation gap is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation.",
+      "target": "The study aims to assess how advanced RAG techniques affect retrieval precision and answer similarity",
+      "reasoning": "Synthetic Q&A benchmark generation in the source can serve the target's objective of evaluating RAG techniques, but the objectives are not mutually convergent: the source builds the evaluation resource and the target measures retrieval and answer outcomes.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": true,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework",
+      "target": "broader datasets and question sets could improve generalizability",
+      "reasoning": "The future-work directions concern different extensions. The source calls for answer analysis and new metrics or ablations, whereas the target calls for broader data and question coverage plus methodological comparability. Their common interest in extending evaluation is too general to establish a pillar-level edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

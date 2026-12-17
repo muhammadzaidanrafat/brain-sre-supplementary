@@ -1,0 +1,42 @@
+{
+  "run_id": "0e24af44aba5",
+  "system": "baseline",
+  "doc_id": "047.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Synthesizing scientific literature with retrieval-augmented language models",
+      "keywords": [
+        "scientific literature synthesis",
+        "retrieval-augmented language models",
+        "OpenScholar",
+        "ScholarQABench",
+        "citation accuracy"
+      ]
+    },
+    "pillars": {
+      "background": "Scientific literature is growing rapidly, making it increasingly difficult for researchers to remain informed and to synthesize evidence for new directions, methodological refinement and evidence-based decisions. Large language models can assist but are constrained by hallucinations, outdated pre-training data, limited attribution and weak coverage. Retrieval-augmented approaches mitigate some problems, yet existing systems often depend on black-box APIs, general-purpose models and narrow evaluations.",
+      "methodology": "OpenScholar combines the OpenScholar DataStore, adaptive retrieval modules, trained retrievers and rerankers, and self-feedback-guided generation. The datastore contains 45 million open-access papers and 236 million passage embeddings. The system generates citation-backed responses and iteratively refines them. The authors evaluated trained and proprietary models on ScholarQABench, using automatic measures and expert assessments of coverage, coherence, writing quality, factual correctness, usefulness and citation accuracy.",
+      "gap": "Existing literature-synthesis systems generally lack open, domain-specific retrieval stores and often rely on proprietary APIs or general-purpose language models. Evaluation has typically focused on narrow disciplines, single-paper studies or simplified multiple-choice tasks. Consequently, the field lacks a reproducible, multidisciplinary benchmark for long-form synthesis grounded in current literature, together with rigorous assessment of citation validity, factuality, coverage and organization.",
+      "objective": "The study introduces OpenScholar, a fully open retrieval-augmented language model designed for scientific research tasks, and ScholarQABench, a multidisciplinary benchmark for open-ended literature synthesis. It aims to improve factuality, coverage and citation accuracy through domain-specialized retrieval, reranking and iterative self-feedback, while enabling training without proprietary language models. The work also evaluates performance against open, proprietary and expert-written baselines.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 20,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 1497,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.2253,
+    "node_chunk_latency": 0.0204,
+    "node_extract_latency": 13.6226,
+    "ocr_latency": 0.0,
+    "total_latency": 13.8682,
+    "token_in": 30278,
+    "token_out": 5685,
+    "error": null
+  },
+  "error": null
+}

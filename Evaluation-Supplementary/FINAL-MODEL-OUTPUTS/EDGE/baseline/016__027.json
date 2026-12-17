@@ -1,0 +1,114 @@
+{
+  "run_id": "7201726d34ff",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "016.pdf",
+  "target_doc": "027.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 36.8984,
+  "edge_token_in": 8594,
+  "edge_token_out": 5805,
+  "error": null,
+  "domain_compatibility": {
+    "status": "uncertain",
+    "reason": "The papers share broad themes of IoT-enabled sustainability and resource efficiency, but they address different application domains and research problems: grain-maize irrigation versus dairy supply-chain traceability using green blockchain.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "Fresh-water scarcity and climate change increase pressure on agricultural water management, particularly in semi-arid regions such as Iran.",
+      "target": "The dairy supply chain is complex, involving farmers, dairies, transporters, seasoning operators, distributors, and consortium bodies.",
+      "reasoning": "The backgrounds concern different sectors and needs: agricultural water management versus dairy-chain traceability and food safety. Shared high-level sustainability or digital-technology framing is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The intelligent system combined AM2305 temperature/moisture sensing, WaterMark200-S soil-moisture sensing, flow meters, and an operator.",
+      "target": "The researchers performed a requirements analysis using document analysis, field research, interviews, and a focus group.",
+      "reasoning": "The source reports a controlled irrigation field experiment based on environmental sensors and irrigation thresholds, whereas the target reports qualitative requirements elicitation for a traceability platform. Both involve technology and field data, but that overlap is generic and does not establish a substantive methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "further research was needed across different crops and regions",
+      "target": "a specific unmet need for a blockchain traceability platform that combines lower environmental impact and lower transaction costs with comprehensive, immutable, real-time coverage of the Fontina PDO supply chain.",
+      "reasoning": "The source gap concerns validating smart irrigation across crops and regions and its effects on maize yield and water efficiency. The target gap concerns the environmental, cost, and coverage limitations of dairy traceability platforms. These are distinct gaps; general improvement and sustainability language is not sufficient.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate smart irrigation management in grain maize and assess its effects on crop yield at different ripening periods and on irrigation-water consumption efficiency.",
+      "target": "The objective is to design, develop, and implement a Green Blockchain traceability platform for the Fontina PDO cheese supply chain.",
+      "reasoning": "The objectives target different outputs and systems: evaluating maize irrigation and water efficiency versus implementing a dairy traceability platform. Their shared use of technology for sustainability is a generic bridge, not a convergent or comparative objective.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

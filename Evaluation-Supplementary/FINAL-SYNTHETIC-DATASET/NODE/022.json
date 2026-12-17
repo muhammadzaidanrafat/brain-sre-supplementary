@@ -1,0 +1,59 @@
+{
+  "doc_id": "022",
+  "source_file": "022.pdf",
+  "generated_at": "2026-10-18T20:54:16.383537+00:00",
+  "node": {
+    "title": "Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery",
+    "abstract": "Weeds are among the significant factors that could harm crop yield by invading crops and smother pastures, and significantly decrease the quality of the harvested crops. Herbicides are widely used in agriculture to control weeds however, excessive use of herbicides in agriculture can lead to environmental pollution as well as yield reduction. Accurate mapping of crops/weeds is essential to determine weeds location and locally treat those areas. Increasing demand for flexible, accurate and lower cost precision agriculture technology has resulted in advancements in UAS-based remote sensing data collection and methods. Deep learning methods have been successfully employed for UAS data processing and mapping tasks in different domains. This research investigate, compares and evaluates the performance of deep learning methods for crop/weed discrimination on two open-source and benchmark datasets captured by different UASs (field robot and UAV) and labeled by experts. We specifically investigate the following architectures 1) U-Net Model 2) SegNet 3) FCN (FCN32s, FCN-16s, FCN-8s) 4) DepLabV3. The deep learning models were fine-tuned to classify the UAS datasets into three classes (background, crops, and weeds). The classification accuracy achieved by U-Net is 77.9 higher than 62.6 of SegNet, 68.4 of FCN-32s, 77.2 of FCN-16s, and slightly lower than 81.1 of FCN-8s, and 84.3 of DepLab v3. Experimental results showed that the ResNet-18 based segmentation model such as DepLab v3 could precisely extract weeds compared to other classifiers.",
+    "keywords": [
+      "remote sensing",
+      "image segmentation",
+      "precision agriculture",
+      "automation",
+      "high resolution"
+    ],
+    "pillars": {
+      "background": "Global food-production pressure increases need for sustainable crop management. Weeds compete with crops for nutrients, water, sunlight, and carbon dioxide, reducing farm productivity and harvested-crop quality. Whole-field herbicide application treats weed-free areas, creating environmental-pollution and yield-reduction concerns. UAS platforms provide low-cost, high-resolution imagery for crop and weed monitoring, but efficient processing of high-resolution imagery remains challenging.",
+      "methodology": "Study fine-tuned and compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ for crop–weed discrimination. Models classified CWFID and sugarcane orthomosaic UAS datasets into background, crops, and weeds. Fine-tuning addressed small dataset sizes; performance comparison evaluated segmentation across datasets.",
+      "gap": "UAS precision-agriculture applications still face inefficient processing of high-resolution imagery. Vegetation-index methods struggle with overlapping plants, and limited labelled remote-sensing images constrain model development. Study addresses need to compare deep-learning strategies using small optical training data and two open-source benchmark UAS datasets.",
+      "objective": "Research aims to employ and compare state-of-the-art U-Net, SegNet, FCN, and DeepLabV3+ models, based on transfer learning, for crop–weed separation using small optical training data and data augmentation. Evaluation uses two open-source benchmark UAS datasets to identify promising strategies for remote-sensing data analytics.",
+      "futurework": "Pretrained models produced promising results with small sample data, but further training and testing with more samples is needed. Additional evaluation of machine-learning models for crop and weed detection is warranted. Future research will incorporate crop-geometry constraints to improve classification accuracy."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Weeds are any undesirable plants that grow amongst agricultural crops or available surface interfering with crop growth and human activities . They compete with crops for valuable nutrients, water, sunlight, and carbon dioxide profoundly affecting farm productivity by invading crops and smother pastures and leading to significantly decrease in the quality of harvested crops (Milberg and Hallgren, 2004).",
+        "Recently, unmanned aerial systems (UASs) have become effective platforms for crop and weeds monitoring due to their abilities to hover close to crops and weeds to acquire high-resolution imagery at a low cost.",
+        "Despite the increased use of UASs in precision agriculture applications, efficiently processing of the highresolution imagery data remains a challenge."
+      ],
+      "methodology": [
+        "The U-Net model, which was initially proposed to segment medical images, was ﬁ ne-tuned to classify the CWFID and sugarcane orthomosiac UAS datasets into three classes (background, crops, and weeds) and compared its performance with SegNet, FCN-32s, FCN-16s, FCN-8s and DeepLabv3+ deep learning models to discriminate crop from weed.",
+        "The ﬁ ne-tuning approach allowed us to overcome the problem of small dataset sizes."
+      ],
+      "gap": [
+        "Despite the increased use of UASs in precision agriculture applications, efficiently processing of the highresolution imagery data remains a challenge.",
+        "The main challenge of this method is dealing with overlapping plants to separate weeds and crops."
+      ],
+      "objective": [
+        "This research aims to employ and compare the performance of state-of-the-art deep learning models such as U-Net Model, SegNet, FCN and DepLabV3+ based on transfer learning for crop and weed separation using a small optical training data and data augmentation methods.",
+        "In addition, to make the different approaches comparable, which is a major issue in the field of RS data analytics and to identify promising strategies, two different open-source benchmark UAS datasets were used for this research."
+      ],
+      "futurework": [
+        "Even though we achieved promising results on ﬁ ne-tuning these pre-trained models using small sample data, they should be trained and tested using more sample data to evaluate their performance further.",
+        "In future research, we will incorporate crop geometry constraints to the model to improve classi ﬁ cation accuracy."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.895,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.4
+    },
+    "needs_evolution": false
+  }
+}

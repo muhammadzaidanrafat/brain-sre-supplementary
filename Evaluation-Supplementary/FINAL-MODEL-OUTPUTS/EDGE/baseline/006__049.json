@@ -1,0 +1,114 @@
+{
+  "run_id": "12d0d57eb855",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "006.pdf",
+  "target_doc": "049.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 19.1711,
+  "edge_token_in": 8915,
+  "edge_token_out": 6567,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address technology-enabled educational contexts: the source studies gamified e-learning for student learning interest, while the target surveys an AI retrieval architecture that includes educational applications. Their technical subjects differ substantially, so the compatibility is broad rather than direct.",
+    "confidence": 0.84
+  },
+  "evaluations": {
+    "background": {
+      "source": "This study is situated in the context of higher education's need for learning processes and media that respond to the technological and competency demands of the Industrial Revolution 4.0.",
+      "target": "Large Language Models (LLMs) rely on static pre-training data and therefore may produce outdated, hallucinated, or insufficiently adaptive responses.",
+      "reasoning": "Both backgrounds concern technology-mediated learning or information use, but the source focuses on gamification in higher education and the target focuses on limitations of LLM and RAG systems. The overlap is broad and does not establish a substantive pillar-level relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The research used a descriptive qualitative design involving 102 students from the Department of Informatics and Computer Engineering at Universitas Negeri Makassar: 85 PTIK students and 17 Tekom students.",
+      "target": "This paper presents an analytical survey of Agentic RAG systems.",
+      "reasoning": "The studies can be meaningfully compared at the methodological level: the source reports an empirical descriptive qualitative questionnaire study with student respondents, whereas the target is an analytical survey of system architectures and literature. The shared survey orientation is supported by materially different designs, not merely by a generic research label.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Although the article reports positive effects of gamification-based e-learning on students' learning interest, it identifies a limitation in the limited number of respondents from the Department of Informatics and Computer Engineering.",
+      "target": "Existing Agentic RAG work is fragmented across diverse architectures, inconsistent terminology, and application-specific implementations.",
+      "reasoning": "Both pillars identify limitations in the breadth or organization of evidence, but the source's gap is restricted respondent coverage while the target's gaps concern fragmented architectures, terminology, and adaptive RAG control. The shared presence of a research limitation is only a generic bridge and does not support a direct relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.88,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The study aimed to obtain information about the use of Quizizz in the learning process and to examine its influence on students' learning interest.",
+      "target": "The survey aims to structure the emerging Agentic RAG field and clarify how autonomous agents transform retrieval-augmented generation.",
+      "reasoning": "The source examines Quizizz and student learning interest, whereas the target organizes and explains Agentic RAG architectures. Both seek to understand a technology's role or use, but this is a generic objective pattern without a shared object, outcome, or research question.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The article indicates that continued assistance and guidance in using gamification for education should be provided in the future.",
+      "target": "The paper identifies open research challenges involving evaluation, agent coordination, memory management, efficiency, and governance.",
+      "reasoning": "Both future-work pillars call for continued development or support around educational or intelligent technologies, but the source proposes assistance for gamification adoption and the target proposes technical research on Agentic RAG. Their priorities are not substantively aligned beyond a generic technology-improvement theme.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

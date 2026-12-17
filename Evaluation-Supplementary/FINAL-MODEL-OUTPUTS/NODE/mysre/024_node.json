@@ -1,0 +1,60 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2766871",
+  "doc_id": "024",
+  "file_name": "024.pdf",
+  "file_hash": "7b690a40ead6bd12a42e00f1a86c59dfc839799f761527a591183d26889760f7",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496960566,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions",
+      "keywords": [
+        "smart agriculture",
+        "data science",
+        "supervised learning"
+      ]
+    },
+    "pillars": {
+      "background": "Greenhouse microclimate control is crucial because extreme temperatures can alter crop morphology and physiological processes, causing leaf burn, poor fruit quality, excess transpiration, shortened crop life, and pathogen development. Although greenhouse sensors permit rapid and accurate environmental measurements, many temperature-modeling techniques monitor variables without forecasting them. Consequently, control systems often rely on corrective rather than preventive mitigation, limiting their capacity to maintain optimal conditions throughout different crop stages.",
+      "methodology": "Weather data from a greenhouse in South Mezquitera, Juchipila, Zacatecas, Mexico, were divided by season and modeled through multiple linear regression using OLS, Partial Least Squares regression, polynomial-kernel SVR, and RBF-kernel SVR. Five predictors were used: external temperature, external humidity, internal humidity, internal dew point, and solar radiation. Models used 80% training and 20% testing data, 10-fold cross-validation, and evaluation through R², RMSE, MAE, and MAPE.",
+      "gap": "Existing greenhouse temperature predictors face limitations when processing dynamic, nonlinear, and massive temporal data, while many available techniques provide variable monitoring rather than forecasts. Forecasting all observations together also makes complete temperature trends and correlations with other variables difficult to capture because each season has a distinct trend and sample distribution. These limitations restrict preventive automatic control and require season-specific predictive models capable of supporting timely greenhouse climate adjustments.",
+      "objective": "Within a controlled greenhouse environment, this study aims to develop a supervised learning model that identifies weather-data trends and accurately predicts internal temperature using linear regression and Support Vector Regression techniques. The intended model must support rapid, precise actuator decisions for maintaining optimal crop microclimate conditions with minimum possible energy consumption, thereby helping mitigate crop disease, poor fruit quality, and other damage associated with unattended microclimate changes.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 23,
+    "node_parse_latency": 24.16,
+    "time_retrieval": 117.94,
+    "time_llm": 12.8,
+    "time_db": 0.25,
+    "node_extract_latency": 130.74,
+    "total_latency": 158.85,
+    "latency_unit": "seconds",
+    "token_llm_in": 6462,
+    "token_llm_out": 543,
+    "token_embed_in": 356,
+    "token_embed_out": 0,
+    "embedding_dimensions": 6144,
+    "node_embedding_token": 356,
+    "token_in": 6818,
+    "token_out": 543,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

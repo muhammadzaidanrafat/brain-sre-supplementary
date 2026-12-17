@@ -1,0 +1,33 @@
+{
+  "run_id": "954c0470211c",
+  "system": "old_mysre",
+  "doc_id": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Correcting inconsistencies in knowledge graphs with correlated knowledge",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Knowledge graph banyak digunakan untuk representasi semantik, penjawab pertanyaan, temu kembali informasi, dan pengambilan keputusan, tetapi kualitasnya sering menurun karena dibangun dari beragam sumber terstruktur, semi-terstruktur, dan tidak terstruktur. Kesalahan dapat muncul pada tahap sumber data, ekstraksi, integrasi, dan penggabungan pengetahuan. Inkonsistensi berupa pelanggaran kendala atau assertion yang keliru mengurangi kredibilitas dan kegunaan KG. Metode terdahulu lebih banyak berfokus pada deteksi, penghapusan triple, atau koreksi jenis kesalahan tertentu. Pendekatan tersebut belum menyediakan metode umum untuk memperbaiki inkonsistensi entitas, relasi, dan tipe secara terpadu serta belum sepenuhnya menangkap konteks semantik triple.",
+      "methodology": "Penelitian menggunakan kerangka tiga tahap: candidate generation, link prediction, dan constraint validation. Candidate generation memilih kandidat entitas atau tipe melalui semantic subnet dan distribusi statistik entitas-relasi, sedangkan kandidat relasi dipilih berdasarkan relevansi jalur menggunakan mutual information dan kemiripan vektor. RDF2Vec digunakan untuk memperoleh embedding entitas dan relasi. Pada tahap link prediction, peneliti membangun subgraf kandidat, mengekstraksi node feature serta path feature, lalu melatih classifier Random Forest dengan sampel positif dan negatif. Pada tahap constraint validation, kandidat diperiksa berdasarkan distribusi cardinality dan range relasi. Evaluasi dilakukan pada FB15k serta tiga dataset sintetis, FB15k-EI, FB15k-RI, dan FB15k-TI, menggunakan metrik recall kandidat, MRR, Hits@1, Hits@5, Entity Correction Precision, Relation Correction Precision, dan Type Correction Precision.",
+      "gap": "Keterbatasan penelitian terletak pada ruang lingkup kerangka yang terutama menangani assertion A-box dan belum dapat mengoreksi kesalahan pada T-box atau aksioma ontologi. Objek literal juga tidak dicakup. Evaluasi terutama menggunakan dataset sintetis yang dibangun dari FB15k, sehingga validasi pada KG dunia nyata dengan pola kesalahan yang lebih beragam masih diperlukan. Biaya komputasi dan skalabilitas metode belum dianalisis secara mendalam. Selain itu, keberhasilan koreksi bergantung pada ketersediaan kandidat berkorelasi, kualitas informasi tipe, serta ketepatan kendala statistik yang ditambang dari KG.",
+      "objective": "Tujuan penelitian adalah mengembangkan kerangka umum untuk mendeteksi dan memperbaiki triple yang inkonsisten dalam knowledge graph. Kerangka tersebut ditujukan untuk menangani tiga kategori inkonsistensi secara simultan, yaitu inkonsistensi terkait entitas, relasi, dan tipe, dengan cara menghasilkan kandidat pengganti yang relevan, memperkirakan kemungkinan kebenaran kandidat melalui link prediction, serta memvalidasinya berdasarkan kendala cardinality dan range.",
+      "futurework": "Penelitian lanjutan diarahkan untuk mengevaluasi dan menganalisis biaya komputasi metode yang diusulkan. Penulis juga berencana mengembangkan kerangka yang dapat memperbaiki kesalahan pada T-box atau aksioma skema, bukan hanya assertion A-box. Selain itu, penelitian mendatang akan memperluas koreksi terhadap objek literal, karena penelitian ini hanya menangani objek yang berbentuk entitas."
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "time_retrieval": 0.0,
+    "time_llm": 39.54,
+    "time_db": 0.0,
+    "node_parse_latency": 0.06,
+    "node_extract_latency": 39.54,
+    "token_in": 42926,
+    "token_out": 5127,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

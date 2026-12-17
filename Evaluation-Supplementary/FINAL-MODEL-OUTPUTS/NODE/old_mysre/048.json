@@ -1,0 +1,33 @@
+{
+  "run_id": "5240fad4cdb5",
+  "system": "old_mysre",
+  "doc_id": "048.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Zero-shot Topical Text Classification with LLMs - an Experimental Study",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Kemajuan Transformer dan large language models telah meningkatkan kinerja berbagai tugas NLP, termasuk klasifikasi teks dan klasifikasi zero-shot. Namun, topical text classification menghadapi tantangan khusus karena daftar kategori biasanya berubah dari satu aplikasi ke aplikasi lain, sehingga dataset berlabel yang sudah ada tidak dapat langsung digunakan. Pengumpulan label baru untuk setiap domain mahal, kompleks, dan memakan waktu. Meskipun berbagai pendekatan seperti NLI, question answering, dan instruction tuning telah digunakan untuk klasifikasi zero-shot, belum tersedia evaluasi komprehensif yang mencakup banyak dataset TTC, domain, gaya teks, serta ukuran model. Kondisi tersebut mendorong penulis untuk mengembangkan benchmark TTC23 dan menguji apakah model yang dikhususkan untuk TTC dapat meningkatkan generalisasi zero-shot.",
+      "methodology": "Peneliti mengumpulkan 23 dataset publik dari Hugging Face, Kaggle, dan penelitian terkait, lalu menyatukannya ke dalam benchmark TTC23. Dataset mencakup 18 tugas multi-class dan 5 tugas multi-label dari berbagai domain. Data dibersihkan, kategori yang tidak jelas atau terlalu teknis ditulis ulang, dan dataset tanpa pembagian train-dev-test diberi pembagian baru. Model yang dievaluasi meliputi S-BERT, RoBERTa-Large-QA, RoBERTa-Large-NLI, DeBERTa-Large-NLI, serta Flan-T5-Large, XL, dan XXL. Model NLI memformulasikan klasifikasi sebagai pasangan teks-hipotesis, model QA sebagai pertanyaan ya/tidak, dan model instruction-tuned sebagai tugas generasi label. Fine-tuning dilakukan dengan skema leave-one-fold-out pada subset dataset TTC23, menggunakan pembagian in-domain dan out-of-domain. Evaluasi menggunakan macro-F1 untuk multi-class dan macro-AUC-ROC untuk multi-label, dengan hasil dirata-ratakan dari tiga seed. Peneliti juga mengukur throughput pada GPU A100 serta menganalisis hubungan antara kemiripan kategori pelatihan dan kinerja.",
+      "gap": "Penelitian ini tidak mengevaluasi model decoder-only seperti GPT-4 dan ChatGPT karena masalah keterbukaan data pelatihan, biaya, reproduktibilitas, dan perubahan layanan. Kinerja Flan-based models mungkin masih dapat ditingkatkan melalui rekayasa prompt yang lebih baik. Pendekatan klasifikasi multi-label dengan model generatif masih bersifat sederhana karena hanya menguji kategori secara biner. Penelitian juga tidak melakukan fine-tuning pada model berbasis QA, tidak menguji input tingkat dokumen, dan hanya berfokus pada kalimat, paragraf, atau bagian teks pendek. Selain itu, terdapat banyak pilihan metodologis—seperti template, dataset, hiperparameter, dan metrik runtime—yang mungkin memengaruhi hasil. Walaupun fine-tuning meningkatkan kinerja, skor zero-shot yang diperoleh masih belum selalu memadai untuk penerapan praktis, sehingga pengumpulan data berlabel dan adaptasi lebih lanjut kemungkinan tetap diperlukan.",
+      "objective": "Penelitian ini bertujuan untuk mengukur dan membandingkan kinerja berbagai language model dalam topical text classification secara zero-shot pada benchmark yang luas dan beragam. Penelitian juga bertujuan memperkenalkan TTC23 sebagai benchmark baru, mengevaluasi pengaruh ukuran serta jenis model terhadap akurasi dan waktu inferensi, serta menguji apakah fine-tuning pada dataset TTC yang tersedia dapat menghasilkan model yang lebih baik untuk tugas TTC baru dengan kategori yang belum pernah dilihat selama pelatihan.",
+      "futurework": "Penulis menyatakan bahwa model zero-shot yang kuat dapat menjadi titik awal untuk adaptasi domain pada dataset target, misalnya melalui self-training atau active learning. Penelitian lanjutan dapat mengeksplorasi metode adaptasi tersebut, prompt engineering yang lebih baik termasuk few-shot prompting, pendekatan khusus untuk klasifikasi multi-label generatif, serta fine-tuning model berbasis QA. Studi mendatang juga dapat mengevaluasi model decoder-only seperti GPT-4 atau ChatGPT, memperluas pengujian ke input tingkat dokumen, dan menganalisis secara lebih mendalam pengaruh data pelatihan terhadap kinerja."
+    }
+  },
+  "metrics": {
+    "pages": 30,
+    "time_retrieval": 0.0,
+    "time_llm": 12.11,
+    "time_db": 0.0,
+    "node_parse_latency": 0.06,
+    "node_extract_latency": 12.11,
+    "token_in": 32606,
+    "token_out": 5241,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

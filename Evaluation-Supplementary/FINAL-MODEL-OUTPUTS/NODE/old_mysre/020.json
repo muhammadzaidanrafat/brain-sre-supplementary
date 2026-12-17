@@ -1,0 +1,33 @@
+{
+  "run_id": "b77323773d73",
+  "system": "old_mysre",
+  "doc_id": "020.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Estimating Leaf Nitrogen Content in Corn Based on Information Fusion of Multiple-Sensor Imagery from UAV",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Nitrogen merupakan unsur hara penting yang memengaruhi pertumbuhan, hasil, dan kualitas jagung. Kandungan nitrogen daun merupakan indikator penting status nutrisi tanaman, tetapi pengukurannya secara konvensional memerlukan pengambilan sampel dan analisis laboratorium yang memakan waktu, tenaga, serta bersifat destruktif. Penginderaan jauh dapat menyediakan pengukuran yang cepat dan nondestruktif. UAV memiliki keunggulan berupa fleksibilitas, efisiensi, biaya relatif rendah, dan resolusi spasial tinggi untuk pemantauan pada skala lahan. Namun, citra UAV juga lebih sensitif terhadap tanah, bayangan, kepadatan tanaman, dan struktur kanopi. Penelitian terdahulu umumnya menggunakan citra dari satu sensor, padahal citra RGB memiliki keunggulan resolusi spasial dan citra multispektral memiliki keunggulan resolusi spektral. Oleh karena itu, diperlukan pendekatan fusi informasi yang memanfaatkan keunggulan komplementer kedua sensor. CASI dipilih karena memasukkan fraksi tutupan vegetasi ke dalam VI untuk mengurangi pengaruh variasi kerapatan vegetasi dan latar belakang tanah.",
+      "methodology": "Penelitian menggunakan eksperimen lapangan pada 48 petak jagung dengan variasi kultivar dan tingkat nitrogen di Beijing, Tiongkok, pada tahun 2017. Citra RGB dan multispektral dikumpulkan secara simultan menggunakan UAV pada tahap pertumbuhan V12, R1, dan R3, dengan ketinggian penerbangan 60 meter. LNC aktual diukur melalui pengambilan sampel tiga tanaman dari setiap petak, pengeringan daun, dan analisis kimia menggunakan metode Kjeldahl. Citra RGB diubah ke ruang HSV dan disegmentasi untuk menghitung fraksi tutupan vegetasi, sedangkan citra multispektral diproses dengan random forest untuk memisahkan vegetasi dan tanah. Empat belas VI dihitung dari kanal hijau, merah, red-edge, dan inframerah dekat. VI kemudian dikombinasikan dengan FVcover menggunakan rumus CASI = VI/(1 + FVcover). Random frog algorithm digunakan untuk memilih lima fitur terbaik, kemudian partial least squares regression digunakan untuk membangun model estimasi LNC. Evaluasi dilakukan menggunakan R2, RMSE, dan NRMSE pada kondisi dengan dan tanpa penghilangan latar belakang tanah.",
+      "gap": "Penelitian sebelumnya lebih sering menghitung indeks vegetasi dari citra UAV satu sensor dan belum banyak memanfaatkan fusi informasi citra multisensor secara langsung. Selain itu, CASI sebelumnya terutama diuji menggunakan spektrum kanopi dan foto RGB berbasis darat, bukan citra multisensor UAV untuk jagung. Keterbatasan penelitian ini meliputi penggunaan data dari satu tahun dan satu wilayah, sehingga validitas lintas waktu dan lokasi belum teruji. Penghilangan tanah dan bayangan juga belum sempurna karena dipengaruhi sudut pengambilan citra, sudut datang radiasi matahari, serta keberadaan piksel campuran pada citra multispektral. Akurasi terbaik yang dicapai, yaitu R2 sebesar 0,59, menunjukkan bahwa metode ini menjanjikan tetapi masih memiliki ruang untuk peningkatan.",
+      "objective": "Penelitian ini bertujuan untuk: (1) mengevaluasi potensi CASI dalam mengestimasi kandungan nitrogen daun jagung menggunakan data berbasis UAV; (2) membandingkan kemampuan VI dan CASI dalam mengurangi pengaruh latar belakang tanah; serta (3) mengembangkan konsep dan metode pemantauan status nitrogen tanaman melalui fusi informasi dari citra RGB dan multispektral UAV. Secara khusus, penelitian juga bertujuan menguji apakah kombinasi informasi tutupan vegetasi dari citra RGB dan informasi spektral dari citra multispektral dapat meningkatkan akurasi estimasi LNC.",
+      "futurework": "Penelitian lanjutan perlu melakukan validasi model menggunakan data dari lebih banyak tahun, lokasi, kondisi lingkungan, kultivar, dan tahap pertumbuhan agar kemampuan generalisasi metode dapat diketahui. Pengembangan berikutnya juga dapat memperbaiki penghilangan tanah dan bayangan, mengingat pengaruh sudut pengambilan gambar serta sudut radiasi matahari menyebabkan sebagian latar belakang belum sepenuhnya terhapus. CASI dan fusi citra multisensor juga berpotensi diuji untuk pemantauan parameter biokimia atau fisiologis tanaman lain, serta untuk pengembangan sistem pemantauan nitrogen yang lebih operasional pada skala lahan."
+    }
+  },
+  "metrics": {
+    "pages": 17,
+    "time_retrieval": 0.0,
+    "time_llm": 11.75,
+    "time_db": 0.0,
+    "node_parse_latency": 0.11,
+    "node_extract_latency": 11.75,
+    "token_in": 40760,
+    "token_out": 5475,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

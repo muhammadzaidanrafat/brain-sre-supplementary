@@ -1,0 +1,92 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "009_011",
+  "edge_ref_id": "009__011",
+  "pair_doc": "009.pdf -> 011.pdf",
+  "source_doc": "009.pdf",
+  "target_doc": "011.pdf",
+  "resolved_source_doc_id": "009",
+  "resolved_target_doc_id": "011",
+  "source_node_id": "#14:2709525",
+  "target_node_id": "#14:2709532",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 10.28867,
+  "latency_unit": "seconds",
+  "token_in": 2796,
+  "token_out": 553,
+  "edge_token_in": 2796,
+  "edge_token_out": 553,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Quasi-experimental evaluation links instructional treatment to student outcomes without individual random assignment. Source treats one intact study group without random subject selection; Target uses post-test-only control groups selected through cluster random sampling. Boundary differs in procedure and instrument: single intact Google Classroom group versus two classes receiving Macromedia Flash or Microsoft PowerPoint.",
+      "relation_type": "comparison",
+      "confidence": 0.95,
+      "score": 0.60775232,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36887",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.95
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

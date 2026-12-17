@@ -1,0 +1,43 @@
+{
+  "run_id": "9f0d66ec589f",
+  "system": "baseline",
+  "doc_id": "042.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing",
+      "keywords": [
+        "natural language processing",
+        "scientific literature search",
+        "knowledge graph",
+        "semantic search",
+        "conversational search",
+        "retrieval-augmented generation"
+      ]
+    },
+    "pillars": {
+      "background": "Scientific literature search is often exploratory: users may be unfamiliar with a field or concept while seeking understanding. Existing systems are commonly optimized for targeted, keyword-based lookup and citation exploration, which can produce many irrelevant results and offer limited support for learning relationships among NLP fields. NLP-KG addresses this need by focusing on exploratory search of natural language processing literature.",
+      "methodology": "The system constructs a Natural Language Processing Knowledge Graph linking Fields of Study, publications, authors, and venues through semantic relations. It combines semi-automated hierarchy construction, SciBERT-based PL-Marker extraction, expert validation, and rule-based classification with Semantic Scholar metadata. Retrieval merges BM25 and SPECTER2 representations using Reciprocal Rank Fusion, then reranks results. Conversational search and paper-specific questions use LLM-based retrieval-augmented generation grounded in full texts.",
+      "gap": "Prior literature-search platforms cover broad scholarly domains or provide limited NLP-specific visualization and tagging, while common search tools emphasize lookup rather than exploration. The authors identify a need for an integrated system that helps unfamiliar users understand hierarchical relations, discover survey papers, search semantically, and ask grounded questions about concepts and individual publications. NLP-KG is presented as a supplementary tool rather than a replacement for established engines.",
+      "objective": "The paper aims to support exploration of NLP research literature, especially for users entering unfamiliar fields. NLP-KG provides a Fields of Study hierarchy graph, semantic search, survey-paper filtering, conversational search with cited answers, and an Ask This Paper feature using publication full texts. Together, these functions are intended to help users investigate field relationships, understand unfamiliar concepts, and find relevant research literature.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 9,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 1203,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1359,
+    "node_chunk_latency": 0.0095,
+    "node_extract_latency": 16.488,
+    "ocr_latency": 0.0,
+    "total_latency": 16.6334,
+    "token_in": 28811,
+    "token_out": 4647,
+    "error": null
+  },
+  "error": null
+}

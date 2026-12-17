@@ -1,0 +1,43 @@
+{
+  "run_id": "535fe1a359f9",
+  "system": "baseline",
+  "doc_id": "037.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings",
+      "keywords": [
+        "DataMorgana",
+        "synthetic Q&A benchmarks",
+        "RAG evaluation",
+        "question generation",
+        "enterprise settings",
+        "question diversity"
+      ]
+    },
+    "pillars": {
+      "background": "Enterprise RAG systems require evaluation benchmarks that reflect both corpus content and diverse user needs. When query logs are unavailable, LLM-generated question–answer pairs are commonly produced from sampled documents, but such questions may be unrealistic, overly technical, insufficiently diverse, or unlike real traffic. The paper therefore addresses synthetic benchmark generation for specialized and general-knowledge RAG applications, including governmental systems.",
+      "methodology": "DataMorgana uses a two-stage process. In configuration, an administrator defines mutually exclusive question categories within one or more categorizations, using JSON or a visual interface, and may assign category probabilities. In generation, the system samples a corpus document and one category from each categorization, then prompts an LLM to generate a question satisfying the selected combination. This lightweight design avoids costly preprocessing and multiple post-processing invocations.",
+      "gap": "Existing approaches often follow a generate-then-filter paradigm or provide only limited control over question types. Uncontrolled generation can be monotonous and biased, while methods that increase lexical variety may still produce verbose, technically dense, or semantically narrow questions. The paper identifies a need for benchmarks that combine realistic user-oriented questions, fine-grained administrative control, and broad lexical, syntactic, and semantic diversity without sacrificing question quality.",
+      "objective": "The study presents DataMorgana, a tool for generating synthetic Q&A benchmarks tailored to enterprise RAG evaluation. Its objectives are to enable lightweight, flexible customization through natural-language category descriptions and to generate highly diverse questions through combinable categorizations. The authors evaluate the approach against Vanilla, Know Your RAG, and DeepEval on public and proprietary corpora, assessing question quality and lexical, syntactic, and semantic diversity.",
+      "futurework": "The authors explicitly leave analysis of generated answers for future work because it requires different metrics, baselines, and ablations. The paper focuses on question generation and evaluates question quality and diversity, while answer-generation behavior is not analyzed. Future research should therefore extend the evaluation beyond generated questions to the corresponding answers, using an appropriate experimental framework rather than assuming that question-generation metrics fully characterize RAG benchmark utility."
+    }
+  },
+  "metrics": {
+    "pages": 16,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 174,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.077,
+    "node_chunk_latency": 0.0077,
+    "node_extract_latency": 20.0159,
+    "ocr_latency": 0.0,
+    "total_latency": 20.1006,
+    "token_in": 29837,
+    "token_out": 8610,
+    "error": null
+  },
+  "error": null
+}

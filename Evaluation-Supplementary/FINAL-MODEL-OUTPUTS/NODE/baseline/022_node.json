@@ -1,0 +1,42 @@
+{
+  "run_id": "3e74fdbda9e7",
+  "system": "baseline",
+  "doc_id": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery",
+      "keywords": [
+        "remote sensing",
+        "image segmentation",
+        "precision agriculture",
+        "automation",
+        "high resolution"
+      ]
+    },
+    "pillars": {
+      "background": "Weed invasion reduces crop yield and harvest quality, while broad herbicide application can cause environmental pollution and yield reduction. The study frames precise weed mapping as necessary for locally targeted treatment and sustainable agriculture. It presents UAS remote sensing as a relatively low-cost, flexible source of high-resolution imagery, while noting that processing such imagery efficiently remains a challenge for precision-agriculture applications.",
+      "methodology": "Researchers compared U-Net, SegNet, FCN-32s, FCN-16s, FCN-8s, and DeepLabV3+ using the CWFID and Sugar Cane Orthomosaic benchmark datasets. Models were fine-tuned with transfer learning for three classes—background, crops, and weeds—using stochastic gradient descent, data augmentation, median-frequency balancing, and ten-fold cross-validation. Performance was assessed with confusion matrices, overall accuracy, class accuracy, and the kappa coefficient.",
+      "gap": "Existing vegetation indices, handcrafted texture methods, conventional machine learning, and deep models do not fully resolve crop–weed separation when plants overlap or exhibit similar spectral responses. The article identifies efficient processing of high-resolution UAS imagery and limited labeled remote-sensing data as practical challenges. It therefore addresses the need for comparable evaluation of segmentation architectures on independent benchmark datasets.",
+      "objective": "The study aims to employ and compare state-of-the-art deep learning models for crop and weed separation from UAS imagery. Specifically, it evaluates U-Net, SegNet, fully convolutional networks, and DeepLabV3+ after transfer-learning adaptation to two benchmark datasets captured by different UAS platforms and annotated by experts. The intended application is accurate weed extraction to support precision agriculture and localized herbicide treatment.",
+      "futurework": "The article identifies multispectral imagery as a possible direction for improving segmentation because crops and weeds have similar spectral responses in optical imagery. This proposed direction follows the observed errors, including substantial weed-to-crop confusion with U-Net, and could be evaluated across the CWFID and sugarcane datasets. No other future-work program is specified in the supplied text."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "chunks": 24,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 473,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.1829,
+    "node_chunk_latency": 0.0064,
+    "node_extract_latency": 26.9474,
+    "ocr_latency": 0.0,
+    "total_latency": 27.1367,
+    "token_in": 29801,
+    "token_out": 9369,
+    "error": null
+  },
+  "error": null
+}

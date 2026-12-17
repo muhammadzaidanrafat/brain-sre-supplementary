@@ -1,0 +1,48 @@
+{
+  "run_id": "58f7ec8c70a4",
+  "system": "old_mysre",
+  "source_doc": "044.pdf",
+  "target_doc": "047.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 7.81,
+  "edge_token_in": 10418,
+  "edge_token_out": 2250,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel \"Retrieval-augmented generation in multilingual settings\" dan \"Synthesizing scientific literature with retrieval-augmented language models\" sama-sama berangkat dari keterbatasan pengetahuan internal LLM, seperti informasi yang usang, halusinasi, dan jawaban yang tidak didukung sumber, sehingga memerlukan retrieval terhadap pengetahuan eksternal.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel \"Retrieval-augmented generation in multilingual settings\" dan \"Synthesizing scientific literature with retrieval-augmented language models\" sama-sama bertujuan membangun serta mengevaluasi pipeline RAG yang lebih faktual dan dapat digunakan sebagai dasar penelitian lanjutan; artikel pertama berfokus pada QA multibahasa zero-shot, sedangkan artikel kedua pada sintesis literatur ilmiah berbasis sitasi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

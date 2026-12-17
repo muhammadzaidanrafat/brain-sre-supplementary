@@ -1,0 +1,114 @@
+{
+  "run_id": "e72ae14c4e9f",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "025.pdf",
+  "target_doc": "026.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 39.749,
+  "edge_token_in": 8492,
+  "edge_token_out": 5208,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers address technology-enabled improvement of agricultural and food systems, but they operate in different parts of that system: autonomous greenhouse production versus agricultural supply-chain traceability.",
+    "confidence": 0.96
+  },
+  "evaluations": {
+    "background": {
+      "source": "rising demand for healthy fresh food, scarcity of water and fossil energy, and limited availability of skilled crop managers",
+      "target": "Globalized food supply chains face contamination, recalls, inadequate process visibility, and inefficient conventional end-to-end traceability.",
+      "reasoning": "The papers share a broad agricultural and food-system context, but the motivating problems are different: greenhouse production resources and labor versus food-supply-chain safety and visibility. The overlap is a generic domain bridge rather than a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Teams remotely submitted climate and irrigation setpoints through a digital interface to a process computer controlling heating, ventilation, screens, lighting, fogging, CO2, and fertigation.",
+      "target": "The proposed framework uses Ethereum as a decentralized base layer, with smart contracts monitoring communications and transactions among supply-chain participants.",
+      "reasoning": "Both implement computational systems to coordinate agricultural operations and evaluate system behavior, allowing a meaningful methodological contrast between AI-based greenhouse control and blockchain-based supply-chain coordination. They do not use the same technical approach or control the same processes, so the relation is comparison rather than convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.84,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "machine learning had not yet been used to control climate and irrigation and make crop-management decisions autonomously over a longer period with yields comparable to commercial practice",
+      "target": "Existing conventional processes do not provide efficient end-to-end traceability",
+      "reasoning": "Each paper identifies a deficiency in an agricultural system, but the deficiencies concern unrelated layers and capabilities: autonomous production control versus traceability. Treating the shared presence of a research gap as a relation would be a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.91,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "advance fresh-food production using fewer resources",
+      "target": "enable real-time supply-chain monitoring through blockchain and thereby increase transparency in the food-supply industry",
+      "reasoning": "Both pursue technology-enabled improvement of the agricultural or food domain, but the source optimizes greenhouse production and resource use while the target improves supply-chain monitoring and transparency. The common goal is too broad to establish convergence; it supports only a generic comparison of application areas.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

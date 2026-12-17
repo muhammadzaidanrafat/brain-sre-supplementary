@@ -1,0 +1,33 @@
+{
+  "run_id": "c11c88c9dd85",
+  "system": "old_mysre",
+  "doc_id": "034.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Evidence and Axial Attention Guided Document-level Relation Extraction",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penelitian ini dilatarbelakangi oleh meningkatnya kebutuhan ekstraksi relasi pada tingkat dokumen, karena banyak relasi semantik tidak dapat ditentukan dari satu kalimat saja. Dokumen biasanya memuat banyak entitas dan berbagai mention yang tersebar di sejumlah kalimat, sehingga relasi antarpasangan entitas dapat memerlukan penalaran lintas kalimat. Meskipun demikian, sebagian besar metode DocRE memproses seluruh dokumen, termasuk kalimat yang tidak relevan dan berpotensi menambah noise. Studi pada DocRED menunjukkan bahwa lebih dari 95% instans dapat diselesaikan dengan tidak lebih dari tiga kalimat bukti. Di sisi lain, metode terdahulu sering memodelkan pasangan entitas secara independen dan mengabaikan interdependensi global antarelasi, padahal satu relasi dapat membantu menyimpulkan relasi lain. Pendekatan evidence retrieval sebelumnya juga cenderung menambahkan jaringan atau pengklasifikasi khusus yang meningkatkan kebutuhan memori dan komputasi.",
+      "methodology": "Penelitian menggunakan pendekatan eksperimental berbasis pembelajaran mendalam pada dataset DocRED. EAAGRE dibangun di atas ATLOP dengan encoder bahasa pra-latih BERTbase dan RoBERTalarge. Entity mention ditandai menggunakan token khusus, kemudian direpresentasikan melalui embedding token dan pooling LogSumExp untuk memperoleh embedding entitas. Perhatian token dari lapisan Transformer terakhir digunakan untuk menghitung distribusi pentingnya token dan skor pentingnya setiap kalimat berdasarkan penjumlahan k bobot perhatian token tertinggi. Distribusi tersebut dilatih agar mendekati label kalimat bukti dari anotator manusia menggunakan KL divergence loss. Selanjutnya, relevansi antarentitas digunakan untuk membangun matriks relasi tingkat entitas, lalu axial self-attention diterapkan sepanjang sumbu tinggi dan lebar matriks untuk menangkap interaksi global. Representasi hasilnya dipadukan dengan embedding entitas dan diproses menggunakan pengklasifikasi bilinear. Fungsi objektif menggabungkan balanced softmax loss untuk ekstraksi relasi dan loss prediksi bukti dengan bobot lambda. Evaluasi menggunakan metrik F1, Ign F1, dan Evi F1, disertai perbandingan baseline, studi ablasi, analisis efisiensi memori, pengelompokan berdasarkan jumlah entitas, serta studi kasus.",
+      "gap": "Gap penelitian yang diatasi adalah keterbatasan metode DocRE sebelumnya dalam memilih kalimat bukti secara efisien dan dalam menangkap interdependensi global antarpasangan entitas. Pemrosesan seluruh dokumen dapat memasukkan informasi yang tidak relevan, sedangkan jaringan prediksi bukti tambahan membutuhkan memori dan komputasi besar. Metode yang hanya menggunakan informasi lokal atau token-level juga kurang mampu menangani relasi lintas kalimat, dependensi jarak jauh, dan relasi yang memerlukan penalaran multi-langkah. Selain itu, penelitian ini masih dievaluasi terutama pada satu benchmark, yaitu DocRED, sehingga generalisasi ke dataset dan domain lain belum dibuktikan secara empiris; hal tersebut menjadi ruang pengembangan lanjutan.",
+      "objective": "Tujuan penelitian adalah mengembangkan metode DocRE yang mampu mengekstraksi relasi antarpasangan entitas secara lebih akurat dengan memanfaatkan kalimat bukti dan interdependensi global antartiga serangkai relasi. Secara khusus, penelitian ini bertujuan membimbing perhatian model agar berfokus pada kalimat bukti tanpa menambahkan jaringan prediksi eksternal, menerapkan axial attention untuk menangkap hubungan global pada matriks relasi tingkat entitas, meningkatkan kinerja ekstraksi relasi serta prediksi bukti, dan mengurangi konsumsi memori dibandingkan pendekatan sebelumnya.",
+      "futurework": "Penulis menyatakan bahwa penelitian selanjutnya akan mentransfer pengetahuan bukti yang diperoleh melalui pelatihan EAAGRE pada DocRED ke dataset DocRE lainnya dan menerapkan metode tersebut pada dataset-dataset tersebut. Arahan ini dapat memperluas generalisasi metode di luar DocRED serta menguji ketahanannya pada domain, struktur dokumen, dan distribusi relasi yang berbeda."
+    }
+  },
+  "metrics": {
+    "pages": 11,
+    "time_retrieval": 0.0,
+    "time_llm": 30.61,
+    "time_db": 0.0,
+    "node_parse_latency": 0.09,
+    "node_extract_latency": 30.61,
+    "token_in": 80078,
+    "token_out": 11284,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

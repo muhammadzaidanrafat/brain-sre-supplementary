@@ -1,0 +1,60 @@
+{
+  "edge_ref_id": "037__044",
+  "pair_doc": "037.pdf -> 044.pdf",
+  "source_doc": "037.pdf",
+  "target_doc": "044.pdf",
+  "source_doc_id": "037",
+  "target_doc_id": "044",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is retrieval-augmented generation needs evaluation and evidence across varied language settings. Source evidence describes RAG systems for specialized and enterprise environments require evaluation against both domain; Target evidence describes Retrieval-augmented generation addresses incorporation of up-to-date or domain-specific knowledge into large language. These claims support the same background pattern despite different settings and implementations, without treating the studies as identical."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is building or evaluating retrieval-augmented generation systems with explicit task-level assessment. Source evidence describes DataMorgana generates synthetic benchmarks through configuration and generation stages.; Target evidence describes The study evaluates zero-shot multilingual RAG for open-domain question answering with user. These claims support the same methodology pattern despite different settings and implementations, without treating the studies as identical."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Existing question-generation practice often samples corpus documents and relies on LLMs to, whereas Target discusses Multilingual RAG remains insufficiently studied even though individual multilingual retrievers and generator. These statements do not establish a shared substantive gap mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "Source discusses The work presents DataMorgana as a synthetic benchmark generation tool with lightweight,, whereas Target discusses The work builds a publicly available baseline multilingual RAG pipeline for zero-shot. These statements do not establish a shared substantive objective mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Future work will extend DataMorgana toward additional benchmark types, including conversations, and, whereas Target discusses The study identifies several follow-up directions for multilingual RAG.. These statements do not establish a shared substantive futurework mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "RAG systems for specialized and enterprise environments require evaluation against both domain content and diverse user needs. Without query logs, practitioners commonly generate question–answer pairs from randomly selected corpus documents, but such questions may be unrealistic, overly technical, or insufficiently diverse relative to real-user traffic. This creates need for benchmarks tailored to target environments and expected usage."
+      ],
+      "target_snippets": [
+        "Retrieval-augmented generation addresses incorporation of up-to-date or domain-specific knowledge into large language models, but existing experiments focus on English as the language of user queries and knowledge datastores. Multilingual RAG matters for access by non-English speakers and for retrieval of local or culture-specific information available only in non-English. A complete multilingual pipeline also requires multilingual retrieval, generation in user languages, document understanding, and evaluation, yet the integrated pipeline had not previously been evaluated."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "DataMorgana generates synthetic benchmarks through configuration and generation stages. Administrators define mutually exclusive question categories within one or more categorizations, then an LLM uses this configuration to produce the desired benchmark. Study evaluates DataMorgana through qualitative and quantitative experiments on domain-specific and general-knowledge public datasets, plus two private governmental RAG datasets, comparing lexical, syntactic, and semantic diversity and quality against existing tools."
+      ],
+      "target_snippets": [
+        "The study evaluates zero-shot multilingual RAG for open-domain question answering with user queries and datastores spanning 13 languages. It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts. Evaluation uses lexical matching, character 3-gram recall for transliterated named entities, and correct-language rate detected with fasttext."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

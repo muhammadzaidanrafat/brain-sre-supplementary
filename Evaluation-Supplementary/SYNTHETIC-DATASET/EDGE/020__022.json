@@ -1,0 +1,68 @@
+{
+  "edge_ref_id": "020__022",
+  "pair_doc": "020.pdf -> 022.pdf",
+  "source_doc": "020.pdf",
+  "target_doc": "022.pdf",
+  "source_doc_id": "020",
+  "target_doc_id": "022",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source uses high-resolution UAV sensing to replace slow destructive crop-nitrogen measurement while managing soil-background interference. Target uses low-cost high-resolution UAS imagery for crop and weed monitoring while noting processing difficulty. Both motivate field-scale crop assessment from aerial imagery, while Source estimates nitrogen and Target discriminates vegetation classes."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source segments vegetation and soil in synchronized RGB and multispectral UAV imagery before modeling nitrogen from coverage-adjusted spectral features. Target fine-tunes convolutional segmentation networks on UAS orthomosaics to classify background, crops, and weeds. Both extract vegetation from aerial pixels, while Source uses multisensor indices and PLS and Target compares deep segmentation architectures."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source identifies underuse of synchronized multisensor fusion and limited study of CASI for corn nitrogen. Target identifies inefficient high-resolution processing, overlapping-plant separation, and limited labelled imagery. Both concern UAS analysis, but the unresolved mechanisms are different rather than one shared deficiency."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source evaluates multisensor UAV imagery and coverage-adjusted spectral indices for accurate corn nitrogen monitoring. Target evaluates transfer-learned segmentation models for separating crops and weeds in UAS imagery. Both seek actionable crop-state extraction from aerial optical data, while the measured property, output representation, and model family differ."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source recommends validation across more years and different areas because its models cover only three stages in one year. Target recommends training and testing with more samples before further performance assessment. Both require broader empirical coverage to establish generalization, while Source varies seasons and geography and Target expands image samples and geometry constraints."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "The spatial resolution of UAV images can reach centimeter or even millimeter scales, which has unparalleled advantages on the field scale for diagnosing crop nitrogen nutrition in family farms."
+      ],
+      "target_snippets": [
+        "Recently, unmanned aerial systems (UASs) have become effective platforms for crop and weeds monitoring due to their abilities to hover close to crops and weeds to acquire high-resolution imagery at a low cost."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "In this study, the colors (red, green, blue) of digital RGB images from the UAV were converted into hue, saturation, and value by HSV, and then threshold segmentation was used to differentiate between vegetation and soil in the images."
+      ],
+      "target_snippets": [
+        "The U-Net model, which was initially proposed to segment medical images, was ﬁ ne-tuned to classify the CWFID and sugarcane orthomosiac UAS datasets into three classes (background, crops, and weeds) and compared its performance with SegNet, FCN-32s, FCN-16s, FCN-8s and DeepLabv3+ deep learning models to discriminate crop from weed."
+      ]
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "The objectives of this study were: (i) to evaluate the potential performance of CASI for LNC estimates using UAV-based data; (ii) to compare the ability of the selected existing VI and the corresponding CASI to reduce the influence of soil noise; (iii) to provide a new concept and method reference using UAV multi-sensor images to monitor nitrogen status in crops."
+      ],
+      "target_snippets": [
+        "This research aims to employ and compare the performance of state-of-the-art deep learning models such as U-Net Model, SegNet, FCN and DepLabV3+ based on transfer learning for crop and weed separation using a small optical training data and data augmentation methods."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "Thus, further validation will be needed using data from many years or different areas in the future."
+      ],
+      "target_snippets": [
+        "Even though we achieved promising results on ﬁ ne-tuning these pre-trained models using small sample data, they should be trained and tested using more sample data to evaluate their performance further."
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "edge_ref_id": "051__053",
+  "pair_doc": "051.pdf -> 053.pdf",
+  "source_doc": "051.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "051",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The Source frames annotated scientific-document datasets as necessary for developing and evaluating layout systems, while the Target frames domain-aligned, sub-document evaluation as necessary for technical RAG. Both require evaluation resources matched to specialized evidence units, with page-layout annotations versus retrieved-token relevance defining the boundary."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "The Source organizes and compares scientific-document datasets by annotation procedure and coverage, while the Target computes token-set overlap metrics for chunking and retrieval. A shared concern with evaluation does not make a survey taxonomy and a quantitative retrieval metric one methodological procedure."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source identifies scarce, costly, unreliable, or insufficiently heterogeneous annotations and synthetic documents that diverge from reality, while the Target identifies sparse long-tail QA coverage and evaluation that misses sub-document precision. Both expose inadequate specialized evaluation coverage, with layout realism versus retrieval granularity as the boundary."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The Source compares dataset-construction approaches so researchers can select suitable scientific-layout evaluation data, while the Target combines synthetic data generation and multigranular metrics to optimize domain-specific RAG evaluation. Both improve specialized system assessment through data and evaluation design, but survey guidance versus an operational optimization framework separates their outputs."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "The Target futurework property is empty, so it cannot bilaterally support the Source's proposed work on data-utilization techniques, cross-field methods, or mixed generated and real collections."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Document Layout Analysis and Recognition requires annotated datasets to develop and evaluate intelligent systems, and scientific articles form a major benchmark source because many document types are unavailable or lack structured information.",
+        "Existing collections range from scanned, manually annotated pages to large digital-born datasets with automatic labels, shaping progress in supervised layout analysis while exposing constraints on robustness, generalization, heterogeneity, and annotation scale."
+      ],
+      "target_snippets": [
+        "RAG architectures support knowledge-intensive tasks across finance, healthcare, and cybersecurity, yet domain-specific evaluation remains poorly aligned with real-world requirements.",
+        "Document-level metrics such as MRR@k and nDCG cannot adequately assess precise extraction of financial risk factors, biomedical entities, or attack patterns at sub-document resolution."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [
+        "Scientific-document layout analysis remains constrained by limited document availability, absent structured information, expensive manual annotation, and automatic labels that may lack reliability or heterogeneity.",
+        "Synthetic generation offers scalable annotated data, but generated documents can diverge from real documents and remain restricted to patterns observed during training, so existing collection and annotation limitations remain unresolved."
+      ],
+      "target_snippets": [
+        "Existing RAG evaluation uses document-level retrieval metrics that fail to measure sub-document extraction precision in specialized technical texts.",
+        "Current approaches also leave semantic chunk-boundary mismatch, precision–information-density tradeoffs, and long-tail domain-specific QA coverage unresolved."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "This survey analyzes and compares widely used datasets for layout analysis of scientific publications, develops a taxonomy of manual, automatic, and generative annotation procedures, and summarizes dataset characteristics, complexity, tools, and tested methods.",
+        "It aims to help scholars select suitable data for experiments while clarifying benefits and drawbacks of dataset-construction approaches."
+      ],
+      "target_snippets": [
+        "The paper introduces a framework combining synthetic data generation with multigranular evaluation metrics to optimize domain-specific RAG deployments.",
+        "It targets token-level performance measurement, reasoning-model-driven generation of context-anchored and multi-hop QA pairs, and domain-aware chunk optimization that balances information density, context preservation, and domain vocabulary characteristics."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

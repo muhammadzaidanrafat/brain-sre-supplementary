@@ -1,0 +1,33 @@
+{
+  "run_id": "64e8cf917cff",
+  "system": "old_mysre",
+  "doc_id": "018.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "PDD-Net: Plant Disease Diagnoses Using Multilevel and Multiscale Convolutional Neural Network Features",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Penyakit tanaman dapat menurunkan pertumbuhan dan hasil panen sehingga menimbulkan kerugian ekonomi serta mengganggu rantai pasok pangan. Identifikasi penyakit secara manual melalui inspeksi visual atau kunjungan ahli membutuhkan biaya dan waktu besar, serta kurang efektif di daerah terpencil. Meskipun sistem berbasis visi komputer dan CNN telah banyak dikembangkan, masih terdapat masalah dalam mengenali penyakit pada tahap awal, menangani variasi kelas penyakit, mendeteksi lesi dengan skala berbeda, mengatasi keterbatasan dan ketidakseimbangan data, serta mengurangi kompleksitas komputasi. Model CNN umum juga cenderung mengabaikan fitur multilevel dan multiscale. Kondisi tersebut menjadi dasar pengembangan PDD-Net sebagai sistem diagnosis penyakit tanaman yang lebih akurat, efisien, dan robust.",
+      "methodology": "Penelitian menggunakan pendekatan pembelajaran mendalam berbasis CNN dengan arsitektur baseline VGG-16 yang dikembangkan menjadi PDD-Net. Citra dipraproses dengan mengubah ukuran menjadi 224 × 224 piksel dan melakukan normalisasi piksel. Augmentasi data dilakukan melalui rotasi, flipping, dan injeksi noise. Transfer learning diterapkan menggunakan model pralatih dari ImageNet. Arsitektur PDD-Net mencakup dense connection block untuk ekstraksi fitur multilevel, pyramid pooling block atau spatial pyramid pooling untuk ekstraksi fitur multiscale, aktivasi Flatten-T Swish, dan Global Average Pooling. Focal loss digunakan untuk mengurangi dampak ketidakseimbangan kelas. Model diuji pada dataset PlantVillage dan cassava leaf disease dengan pembagian data latih-uji 80:20 serta validasi silang lima lipatan. Pelatihan menggunakan optimizer SGD, batch size 32, learning rate 0,001, momentum 0,9, dan weight decay 0,0005. Evaluasi dilakukan menggunakan precision, recall, F1-score, dan accuracy, lalu dibandingkan dengan beberapa model CNN pembanding.",
+      "gap": "Gap penelitian yang diidentifikasi mencakup keterbatasan sistem diagnosis penyakit tanaman dalam mendeteksi infeksi pada tahap awal, menangani variasi antarkelas penyakit, mengenali lesi dengan skala berbeda, mengatasi ketidakseimbangan kelas, serta bekerja dengan jumlah data pelatihan yang terbatas. Model terdahulu juga memiliki kompleksitas dan jumlah parameter yang tinggi, sering bergantung pada lapisan fully connected, serta belum sepenuhnya menggabungkan fitur multilevel dan multiscale. Beberapa penelitian sebelumnya hanya berfokus pada tanaman atau kelas penyakit tertentu, sehingga kemampuan generalisasinya terhadap tanaman lain belum memadai. Studi ini masih dievaluasi pada dua dataset benchmark dan belum secara langsung menguji kinerja pada kondisi lapangan yang lebih kompleks, sehingga aspek generalisasi praktis tetap menjadi ruang pengembangan.",
+      "objective": "Penelitian ini bertujuan mengembangkan dan mengevaluasi PDD-Net, yaitu kerangka CNN untuk diagnosis penyakit tanaman yang mampu menangani diagnosis penyakit pada tahap awal, variasi antarkelas penyakit, ketidakseimbangan data, keterbatasan sampel, serta kompleksitas model. Secara khusus, penelitian bertujuan meningkatkan akurasi klasifikasi dengan menggabungkan fitur multilevel dan multiscale, menggunakan aktivasi FTS, focal loss, GAP, augmentasi data, dan transfer learning, serta membandingkan kinerja model dengan DenseNet-201, DenseNet-121, ResNet-50, dan VGG-16.",
+      "futurework": "Penulis mengusulkan dua arah penelitian lanjutan. Pertama, teknik boosting dapat diterapkan untuk meningkatkan kinerja prediksi model. Kedua, PDD-Net dapat diadaptasi untuk melakukan prediksi dan ekstraksi fitur, kemudian fitur tersebut digabungkan dengan metode machine learning untuk diuji pada permasalahan di bidang biologi dan kedokteran. Pengembangan lanjutan juga dapat memperluas pengujian pada tanaman, kondisi lapangan, dan dataset yang lebih beragam agar generalisasi model semakin kuat."
+    }
+  },
+  "metrics": {
+    "pages": 19,
+    "time_retrieval": 0.0,
+    "time_llm": 25.31,
+    "time_db": 0.0,
+    "node_parse_latency": 0.09,
+    "node_extract_latency": 25.31,
+    "token_in": 40076,
+    "token_out": 4770,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

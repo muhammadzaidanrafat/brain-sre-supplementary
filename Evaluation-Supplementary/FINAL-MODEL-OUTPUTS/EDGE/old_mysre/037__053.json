@@ -1,0 +1,48 @@
+{
+  "run_id": "dbc057960465",
+  "system": "old_mysre",
+  "source_doc": "037.pdf",
+  "target_doc": "053.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.59,
+  "edge_token_in": 9653,
+  "edge_token_out": 1653,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama dilatarbelakangi keterbatasan dataset atau benchmark QA sintetis untuk mengevaluasi RAG pada domain khusus, terutama dalam merepresentasikan kebutuhan informasi yang beragam dan spesifik.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models' sama-sama bertujuan meningkatkan evaluasi RAG melalui pembangkitan pasangan tanya-jawab sintetis; artikel pertama menekankan keberagaman dan kendali konfigurasi benchmark, sedangkan artikel kedua menekankan ketepatan domain, cakupan konsep long-tail, serta evaluasi tingkat token.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

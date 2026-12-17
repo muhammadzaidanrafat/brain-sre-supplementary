@@ -1,0 +1,79 @@
+{
+  "edge_ref_id": "049__050",
+  "pair_doc": "049.pdf -> 050.pdf",
+  "source_doc": "049.pdf",
+  "target_doc": "050.pdf",
+  "source_doc_id": "049",
+  "target_doc_id": "050",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "The Source motivates Agentic RAG as a response to stale, hallucinated, and inflexible retrieval-augmented generation, while the Target motivates RAG evaluation around dynamic external information and uncertain technique performance. Both address improving externally grounded generation, with autonomous orchestration versus comparative configuration evidence defining the scope boundary."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "The Source classifies Agentic RAG architectures and compares framework trade-offs through an analytical survey, while the Target experimentally compares chunking and retrieval configurations over repeated question-answer runs. Both apply structured comparative evaluation to RAG designs, but literature synthesis versus controlled empirical measurement distinguishes their procedures."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "The Source identifies fragmented Agentic RAG architectures, inconsistent terminology, and the absence of a unifying comparative taxonomy, while the Target identifies missing broad experimental comparisons and unsettled evaluation choices for advanced RAG techniques. Both expose inadequate comparative organization of a rapidly developing RAG field, bounded by conceptual taxonomy versus empirical benchmarking."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The Source surveys Agentic RAG, introduces design dimensions, and compares framework trade-offs, while the Target evaluates multiple advanced RAG techniques through retrieval precision and answer similarity. Both aim to provide comparative evidence for selecting and designing RAG systems, with architecture-level synthesis versus experimental configuration assessment as the boundary."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "The Source directs future Agentic RAG research toward evaluation, efficiency, governance, benchmarks, and open challenges, while the Target calls for larger evaluation sets, stronger frameworks, and examination of emerging retrieval techniques. Both extend RAG evaluation and research coverage, with agentic-system coordination versus retrieval-technique experimentation as their distinct scopes."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Large Language Models support human-like text generation and natural language understanding, yet static pre-training data produces outdated responses, hallucinated content, and poor adaptation to evolving information.",
+        "Retrieval-Augmented Generation improves grounding and timeliness through external knowledge, but traditional pipelines remain static and linear, limiting multi-step reasoning, contextual integration, and iterative refinement."
+      ],
+      "target_snippets": [
+        "Large Language Models support applications including text generation and question answering, but integrating dynamic external information remains challenging.",
+        "Retrieval-Augmented Generation addresses this problem by incorporating external knowledge into generation, supporting more contextually relevant responses."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "It traces RAG evolution from naïve, modular, and graph-based paradigms toward agentic systems, then classifies architectures through agent cardinality, control structure, autonomy, and knowledge representation.",
+        "Comparative analysis evaluates design trade-offs across frameworks, while application review covers healthcare, finance, education, and enterprise document processing; practical lessons and implementation considerations are also synthesized."
+      ],
+      "target_snippets": [
+        "It constructs vector databases with TokenTextSplitter and SentenceWindowNodeParser configurations, evaluates 107 human-reviewed GPT-4-generated question-answer pairs, conducts 10 runs per RAG technique, and measures Retrieval Precision and Answer Similarity through Tonic Validate."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "The Agentic RAG field remains fragmented despite rapidly growing interest, with diverse architectures, inconsistent terminology, and limited comparative understanding.",
+        "Existing studies concentrate on individual frameworks or application-specific implementations, while no unified taxonomy organizes systems according to principled design dimensions."
+      ],
+      "target_snippets": [
+        "RAG literature primarily consists of systematic reviews and direct comparisons between successive state-of-the-art models, while comprehensive experimental comparison across a broad spectrum of advanced RAG techniques remains missing.",
+        "The study also identifies unresolved evaluation limitations: differing chunking requirements hinder definitive comparison, chosen metrics lack consensus, and evaluated technique selection is not exhaustive."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "It reviews the evolution of RAG paradigms, introduces a principled taxonomy based on agent cardinality, control structure, autonomy, and knowledge representation, compares design trade-offs across frameworks, examines applications, and distills practical lessons for system designers and practitioners."
+      ],
+      "target_snippets": [
+        "This study seeks to bridge the limited experimental-comparison evidence by extensively evaluating multiple RAG techniques and combinations.",
+        "It assesses their efficacy through Retrieval Precision and Answer Similarity, thereby examining retrieval effectiveness and generated-answer alignment across advanced retrieval configurations."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "The survey identifies open research challenges involving evaluation, coordination, memory management, efficiency, and governance, and outlines directions for future Agentic RAG research.",
+        "Its forward-looking structure also includes benchmarks and datasets, open research issues, future challenges, and concluding future directions for Agentic RAG systems."
+      ],
+      "target_snippets": [
+        "Future research should expand datasets and question sets, strengthen the evaluation framework for RAG systems, and examine excluded and emerging techniques such as Step back prompting, Auto-merging retrieval, and Hybrid search."
+      ]
+    }
+  }
+}

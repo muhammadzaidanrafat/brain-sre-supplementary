@@ -1,0 +1,114 @@
+{
+  "run_id": "4cff42cf309e",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "001.pdf",
+  "target_doc": "011.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 42.1758,
+  "edge_token_in": 8744,
+  "edge_token_out": 5571,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies evaluate technology-mediated instructional interventions in formal education using empirical comparisons of student-related outcomes. They differ in subject matter, educational level, intervention type, and outcome measure, but remain substantively comparable within educational technology and instructional effectiveness research.",
+    "confidence": 0.95
+  },
+  "evaluations": {
+    "background": {
+      "source": "The article examines visual programming education, a compulsory first-year course for educational technology students, which is perceived as difficult because learners have diverse backgrounds and limited programming experience.",
+      "target": "Digital technology is presented as increasingly important in learning, particularly graphic design, which depends on visual materials.",
+      "reasoning": "Both backgrounds concern technology-supported learning with visually oriented subject matter, but the shared educational-technology framing is too generic. The source focuses on difficulty in visual programming and gamified flipped learning, whereas the target focuses on graphic-design media and the Flash–PowerPoint distinction.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative quasi-experimental study compared two groups of 2022 educational technology students taking visual programming.",
+      "target": "The study employed an experimental, quasi-experimental post-test-only control-group design.",
+      "reasoning": "The studies use closely comparable empirical designs: quasi-experimental group comparisons with an experimental and a control condition. Their samples, interventions, instruments, and outcomes differ, so this is methodological comparability rather than substantive convergence of findings.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "gap": {
+      "source": "Prior research had frequently examined gamification in online or out-of-class activities, while experimental evidence for gamified activities inside higher-education flipped classrooms was described as limited.",
+      "target": "The study identifies a specific local research gap: no prior research had evaluated the effectiveness of Flash- or PowerPoint-based instructional media for graphic design at SMKN 1 Lumajang.",
+      "reasoning": "Both papers motivate the study by identifying insufficient prior evidence for a particular technology-supported instructional context. However, the source gap concerns gamification within higher-education flipped classrooms, while the target gap concerns Flash or PowerPoint for graphic design at one vocational school; the common gap structure is generic and does not establish a substantive pillar relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The objective was to explain whether self-regulated learning differed between students experiencing a flipped classroom with traditional gamification and students experiencing a flipped classroom without gamification.",
+      "target": "The research aimed to evaluate and compare Macromedia Flash and Microsoft PowerPoint as learning media for graphic design among XI Multimedia students at SMK Negeri 1 Lumajang.",
+      "reasoning": "Both objectives explicitly compare two instructional conditions or media to evaluate educational effects. The compared interventions and outcomes are different—traditional gamification versus no gamification and self-regulated learning versus Flash versus PowerPoint and achievement—but the direct comparative-evaluation structure provides a meaningful relation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 1,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "Future implementation should therefore consider increasing challenge opportunities and examining how product-deadline arrangements affect self-regulated learning in traditionally gamified flipped classrooms.",
+      "target": "The authors recommend that future studies improve data accuracy and quality by collecting data from a larger population and/or sample.",
+      "reasoning": "Both future-work sections propose further research, but their recommendations address unrelated issues: intervention design and deadline effects in the source versus sample size and data quality in the target. The shared forward-looking form is only a generic bridge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": true,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

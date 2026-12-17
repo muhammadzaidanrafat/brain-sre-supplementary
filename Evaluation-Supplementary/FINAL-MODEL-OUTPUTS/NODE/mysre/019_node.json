@@ -1,0 +1,61 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "node_id": "#14:2760717",
+  "doc_id": "019",
+  "file_name": "019.pdf",
+  "file_hash": "2bae913dfa4631d7dc03881b7e38b400b928bb344dd00e4d4cabbe124657a03f",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "provenance": {
+    "source": "arcadedb_literature_telemetry",
+    "model_llm": "gpt-5.6-sol",
+    "recorded_at": 1792496557723,
+    "complete": true
+  },
+  "data": {
+    "metadata": {
+      "title": "D Convolutional Neural Network with Dimension Reduction and Metric Learning for Crop Yield Prediction Based on Remote Sensing Data",
+      "keywords": [
+        "crop yield prediction",
+        "metric learning",
+        "feature constraint",
+        "multitask learning"
+      ]
+    },
+    "pillars": {
+      "background": "Crop yield prediction supports crop selection, government resource allocation, aid planning, and import and export decisions. Remote sensing data offer broad spatial and temporal availability, low cost, and timely observation of changing weather, environmental conditions, land temperature, and crop growth. However, remote sensing cannot capture every factor affecting yield, while traditional statistical approaches depend heavily on labor and provide poor timeliness, creating demand for powerful deep-learning methods.",
+      "methodology": "County-level soybean yield prediction in the United States used multitemporal, multichannel remote sensing images as input. Each multispectral image was mapped to a histogram matrix representation, and representations from consecutive time steps were stacked into a 3D histogram for a 3D convolutional neural network. Dimension reduction standardized image dimensions, while multitask learning jointly optimized regression loss and triplet loss through stochastic gradient descent to learn discriminative deep features and predict crop yield.",
+      "gap": "Remote-sensing crop yield prediction faces inconsistent image dimensions, complex long-term crop growth dynamics, and scarce labeled yield data, particularly outside the United States and in developing regions. Previous dimensionality-reduction methods often avoided direct use of full spatiotemporal data, while ordinary regression loss penalized county-level errors equally without making learned features sufficiently discriminative. Existing geospatial proximity assumptions also failed to ensure that regions with similar yields occupied nearby positions in feature space.",
+      "objective": "Using multispectral image sequences collected before harvest, the study aims to learn a mapping between remote sensing images and average crop yield for a region of interest. It proposes a 3D convolutional neural network that extracts temporal crop information, maps differently sized inputs into fixed-dimensional representations, and applies a triplet constraint so regions with similar yields learn similar features. Multitask learning combines regression prediction with deep feature embedding to improve crop yield prediction.",
+      "futurework": "Because validation covered soybean yields in major producing states of the United States, direct application to other crops and regions may be limited by differing crop and regional characteristics. Future work should modify the model according to target crop types and regional conditions to obtain better yield estimates. It should also use more information from remote sensing images and identify a better-performing network to further improve crop prediction accuracy."
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "node_parse_latency": 8.0,
+    "time_retrieval": 22.12,
+    "time_llm": 19.08,
+    "time_db": 0.44,
+    "node_extract_latency": 41.2,
+    "total_latency": 55.35,
+    "latency_unit": "seconds",
+    "token_llm_in": 5764,
+    "token_llm_out": 662,
+    "token_embed_in": 431,
+    "token_embed_out": 0,
+    "embedding_dimensions": 7680,
+    "node_embedding_token": 431,
+    "token_in": 6195,
+    "token_out": 662,
+    "telemetry_error": null,
+    "status": "success"
+  },
+  "edge_generation_status": "COMPLETED_WITH_EDGES",
+  "edges_generated": true
+}

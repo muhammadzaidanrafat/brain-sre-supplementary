@@ -1,0 +1,33 @@
+{
+  "run_id": "618e1d3b897a",
+  "system": "old_mysre",
+  "doc_id": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Scientific document processing: challenges for modern learning methods",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pertumbuhan publikasi ilmiah yang sangat cepat membuat peneliti kesulitan menemukan, membaca, mengikuti perkembangan, dan mensintesis penelitian yang relevan. Otomatisasi melalui pemrosesan dokumen ilmiah diperlukan untuk mendukung pencarian, penyaringan, rekomendasi, peringkasan, pelacakan sitasi, serta ekstraksi elemen seperti tabel, figur, dan persamaan. Namun, model neural yang berhasil pada dokumen Web belum memadai untuk publikasi ilmiah karena dokumen tersebut panjang, terstruktur secara hierarkis, saling terhubung melalui sitasi, dan bersifat multimodal.",
+      "methodology": "Metodologi penelitian berupa tinjauan literatur atau survei konseptual. Penulis mengorganisasi literatur berdasarkan tiga tantangan utama SDP: struktur wacana, jaringan sitasi, dan multimodalitas. Mereka mengklasifikasikan pekerjaan terdahulu berdasarkan tugas, jenis arsitektur neural, strategi pemodelan, karakteristik node dan edge, ketersediaan kode, serta pemanfaatan struktur dokumen. Metode yang ditinjau mencakup RNN, CNN, GNN, model bahasa pralatih, hierarchical attention networks, pendekatan end-to-end, divide-and-conquer, dan multitask learning.",
+      "gap": "Kesenjangan utama terletak pada ketidakmampuan atau keterbatasan model neural standar dalam memproses dokumen ilmiah yang panjang dan memiliki struktur hierarkis. Model sekuensial sering mengabaikan struktur wacana, sedangkan pemrosesan end-to-end membutuhkan memori dan komputasi besar. Pemodelan jaringan sitasi juga belum sepenuhnya memanfaatkan informasi venue, tahun publikasi, isi lengkap dokumen, fungsi sitasi, arah hubungan, dan konteks sitasi. Selain itu, metode neural masih lemah dalam menangani modalitas nonteks seperti tabel, figur, diagram, persamaan, data, dan kode. Struktur lokal dokumen serta hubungan lintas dokumen juga relatif kurang dieksplorasi. Keterbatasan lain adalah potensi subjektivitas kalimat sitasi dan belum tersedianya sumber daya berskala besar yang memadai untuk seluruh tugas SDP.",
+      "objective": "Tujuan artikel adalah meninjau tantangan yang ditimbulkan oleh pemrosesan dokumen ilmiah terhadap metode pembelajaran neural modern, mensintesis teknik yang digunakan untuk mengatasi tantangan tersebut, serta membandingkan perangkat, dataset, dan sumber daya yang dikembangkan oleh komunitas SDP. Artikel juga bertujuan merumuskan visi dan arah penelitian masa depan bagi penerapan pemrosesan bahasa alami neural pada dokumen ilmiah.",
+      "futurework": "Penelitian lanjutan perlu mengembangkan metode yang mampu menangani dokumen ilmiah panjang secara efisien, memodelkan struktur wacana lokal dan global, serta menggabungkan informasi dari banyak dokumen yang saling terkait. Arah lain meliputi representasi jaringan sitasi yang lebih kaya dengan memanfaatkan venue, tahun, isi dokumen, fungsi sitasi, arah sitasi, konteks, dan polaritas; pengembangan model multimodal yang mengintegrasikan teks, tabel, figur, persamaan, data, dan kode; serta penyediaan dataset dan perangkat berskala besar untuk penerapan pembelajaran mendalam. Artikel juga mendorong pemanfaatan kemajuan neural NLP untuk membangun sistem SDP yang lebih kontekstual, universal, dan bermanfaat bagi penelitian akademik."
+    }
+  },
+  "metrics": {
+    "pages": 27,
+    "time_retrieval": 0.0,
+    "time_llm": 37.99,
+    "time_db": 0.0,
+    "node_parse_latency": 0.1,
+    "node_extract_latency": 37.99,
+    "token_in": 37913,
+    "token_out": 5469,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

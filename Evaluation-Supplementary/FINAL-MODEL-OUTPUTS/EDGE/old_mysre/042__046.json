@@ -1,0 +1,50 @@
+{
+  "run_id": "7875ed410a79",
+  "system": "old_mysre",
+  "source_doc": "042.pdf",
+  "target_doc": "046.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.83,
+  "edge_token_in": 10082,
+  "edge_token_out": 2169,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama berangkat dari keterbatasan pencarian literatur ilmiah konvensional dalam memahami makna, konsep ilmiah, dan maksud kueri secara mendalam.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama mengatasi gap berupa ketidakmampuan pendekatan retrieval tradisional menangkap hubungan semantik dan kebutuhan informasi ilmiah yang spesifik; artikel pertama menggunakan knowledge graph serta fusi BM25-embedding, sedangkan artikel kedua menggunakan konsep multi-granular yang dipandu LLM.",
+      "gate": [
+        "addresses_same_gap"
+      ],
+      "failed_at": null
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'NLP-KG: A System for Exploratory Search of Scientific Literature in Natural Language Processing' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama bertujuan meningkatkan relevansi penemuan artikel melalui pencarian semantik, dengan memanfaatkan representasi atau konsep ilmiah untuk melampaui pencocokan kata kunci.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

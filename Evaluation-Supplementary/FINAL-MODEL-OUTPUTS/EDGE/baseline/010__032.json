@@ -1,0 +1,114 @@
+{
+  "run_id": "b1d5c6dcd4c7",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "010.pdf",
+  "target_doc": "032.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 25.2678,
+  "edge_token_in": 7865,
+  "edge_token_out": 3444,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source studies Discord-based online learning and student outcomes in a Computer course, whereas the target addresses correcting inconsistencies in knowledge graphs through candidate generation, link prediction, and constraint validation. They concern unrelated domains and research problems.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The shift to online learning during the pandemic created challenges for lecturers, including limited familiarity with digital learning tools, reduced interaction when explaining course material, inefficient use of time, and student boredom. The study presents Discord as an alternative online-learning platform because it supports real-time text, voice, and video communication and provides features that can facilitate interaction and collaboration.",
+      "target": "Knowledge graphs support semantic representation, search, question answering, information retrieval, recommender systems, and decision-making, but their quality is weakened by errors introduced during data extraction and fusion. The paper focuses on inconsistent assertions, including erroneous elements and constraint violations, because such inconsistencies reduce the credibility and usability of knowledge graphs in downstream applications.",
+      "reasoning": "The backgrounds address unrelated problems: online-learning challenges and Discord-based interaction versus knowledge-graph quality and inconsistency correction. There is no substantive shared research context.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The researchers used a quantitative quasi-experimental approach with a non-randomized pre-test–post-test control-group design. The study involved 40 students divided into an experimental group taught using Discord and a control group taught using WhatsApp. Data were collected through tests and questionnaires and analyzed with instrument testing, Kolmogorov–Smirnov normality testing, homogeneity testing, Wilcoxon testing, Mann–Whitney U testing, and Spearman correlation analysis using SPSS 23.0.",
+      "target": "The framework performs three stages: candidate generation, link prediction, and constraint validation. For entity-related and type-related inconsistencies, it extracts candidate entities or types from semantic subnetworks and relation-based type distributions; for relation-related errors, it ranks relations using mutual-information and vector-based relevance. It then combines semantic embeddings with observed local-context features for likelihood estimation and filters substitutions using cardinality and range constraints.",
+      "reasoning": "The source uses an educational quasi-experiment and statistical tests, while the target uses a knowledge-graph correction pipeline involving candidate generation, link prediction, embeddings, and constraints. The methods do not converge or provide a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    },
+    "objective": {
+      "source": "The study aims to explain the influence of the Discord application on students' learning outcomes and learning motivation in online learning for a Computer course. It also examines differences in learning outcomes between students taught through Discord and those taught through WhatsApp, including comparisons among students with high and low learning motivation and the relationship between motivation and learning outcomes.",
+      "target": "The study aims to detect and correct inconsistent knowledge-graph triples through a general substitution-based framework. It seeks to identify the inconsistent category, generate plausible replacement entities, relations, or types, assess candidate assertions with link prediction, and validate them against global graph constraints, ultimately returning a corrected triple or reporting failure when no likely correction can be identified.",
+      "reasoning": "The objectives concern different subjects, outcomes, and mechanisms: student learning and motivation in Discord-supported instruction versus automated correction of knowledge-graph triples. They do not establish convergence or a meaningful comparison.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

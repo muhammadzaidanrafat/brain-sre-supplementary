@@ -1,0 +1,114 @@
+{
+  "run_id": "4e41fd234726",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "052.pdf",
+  "target_doc": "053.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 29.0805,
+  "edge_token_in": 8762,
+  "edge_token_out": 3861,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both papers study retrieval-augmented knowledge access through choices about retrieval granularity, context selection, and downstream task performance, although the source focuses on open-domain proposition retrieval and the target on domain-specific RAG chunking and evaluation.",
+    "confidence": 0.97
+  },
+  "evaluations": {
+    "background": {
+      "source": "The paper argues that this often-overlooked retrieval-granularity choice significantly affects both retrieval and downstream performance.",
+      "target": "The paper identifies three constraints: chunk boundaries may misalign with semantic concepts, conventional document-level metrics overlook information-density and precision trade-offs, and domain-specific question-answering datasets insufficiently cover long-tail enterprise concepts.",
+      "reasoning": "Both backgrounds identify a substantive problem with coarse or poorly aligned retrieval units and connect granularity to retrieval quality and downstream performance. The target extends the concern to domain-specific RAG and token-level precision, while the source frames it around open-domain dense retrieval units.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "methodology": {
+      "source": "Four dense retrievers—SimCSE, Contriever, DPR, and GTR—are evaluated on five open-domain QA datasets using passage Recall@5/20 and downstream exact match, including FiD and LLaMA-2-7B under token limits.",
+      "target": "The evaluation procedure chunks source text, embeds questions, retrieves top-k passages by vector similarity, and computes these metrics, including theoretical best precision from overlapping chunks.",
+      "reasoning": "The methodologies are substantively comparable because both empirically evaluate dense/vector retrieval across alternative text granularities and measure retrieval quality under downstream-oriented constraints. They use different unit designs, datasets, models, and metrics, so the relationship is best characterized as a comparison rather than identical methodological convergence.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "comparison",
+      "has_edge": 0,
+      "confidence": 0.9,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "Passage retrieval can include distracting details, whereas sentence retrieval may remain complex, compounded, or non-self-contained because of unresolved references.",
+      "target": "Existing RAG evaluation commonly relies on document-level measures such as MRR@k and nDCG, which are inadequate for specialized tasks requiring extraction of precise financial, biomedical, or cyber-threat concepts.",
+      "reasoning": "Both gaps identify limitations caused by insufficiently precise retrieval or evaluation units: the source emphasizes distraction and loss of contextual completeness, while the target emphasizes document-level metrics and imprecise extraction for specialized concepts. These are convergent formulations of the need for more semantically aligned, fine-grained retrieval evaluation.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.93,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "objective": {
+      "source": "They seek an inference-time strategy that improves dense-retriever generalization without retraining the retrievers, and test whether proposition-level indexing supplies more precise, sufficiently contextual evidence for retrieval-augmented language models within a fixed computation budget.",
+      "target": "This work proposes combining synthetic data generation with multigranular evaluation metrics to optimize RAG systems for domain-specific deployment.",
+      "reasoning": "Both objectives seek to improve retrieval-augmented systems by selecting or evaluating more appropriate text granularity while preserving useful context and operating within practical constraints. The source uses proposition-level indexing without retraining, whereas the target combines chunk optimization with synthetic domain-specific QA and token-aware metrics, making the shared objective substantive but not identical.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "convergent",
+      "has_edge": 1,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": true,
+        "empty_pillar": false
+      },
+      "failed_at": null
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

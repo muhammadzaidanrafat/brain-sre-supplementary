@@ -1,0 +1,33 @@
+{
+  "run_id": "70bc979de955",
+  "system": "old_mysre",
+  "doc_id": "024.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Prediction of Internal Temperature in Greenhouses Using the Supervised Learning Techniques: Linear and Support Vector Regressions",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Pertanian menghadapi tuntutan peningkatan produksi yang berkelanjutan, efisiensi energi, dan pengurangan dampak lingkungan. Rumah kaca dapat menciptakan lingkungan terkendali bagi tanaman, tetapi kondisi internalnya bersifat dinamis, nonlinier, dan dipengaruhi oleh faktor eksternal seperti suhu, kelembapan, dan radiasi matahari. Sistem yang hanya memantau kondisi saat ini cenderung menghasilkan tindakan korektif, bukan preventif. Suhu ekstrem dapat mengganggu morfologi dan proses fisiologis tanaman, menurunkan kualitas buah, meningkatkan transpirasi, serta mendukung perkembangan penyakit. Karena itu, diperlukan model prediksi suhu yang akurat, cepat, dan memiliki kebutuhan komputasi lebih rendah dibandingkan model pembelajaran mendalam, agar dapat diintegrasikan ke dalam sistem kendali rumah kaca.",
+      "methodology": "Penelitian menggunakan pendekatan kuantitatif berbasis pembelajaran mesin dan metodologi Team Data Science Process (TDSP), yang meliputi pemahaman bisnis, akuisisi dan pemahaman data, pemodelan, serta penerapan. Data dikumpulkan dari sistem meteorologi Davis Vantage Pro 2 pada interval lima menit selama hampir satu tahun. Lima variabel independen—suhu eksternal, kelembapan eksternal, kelembapan internal, titik embun internal, dan radiasi matahari—digunakan untuk memprediksi suhu internal. Data dibagi berdasarkan musim, kemudian dipisahkan menjadi 80% data pelatihan dan 20% data pengujian. Model yang diuji adalah regresi linear berganda dengan OLS, PLS dengan tiga komponen yang ditentukan melalui metode elbow, SVR berkernel RBF, dan SVR berkernel polinomial. Optimasi Bayesian digunakan untuk memilih hiperparameter, sedangkan validasi silang K-Fold dengan 10 subset digunakan untuk mengevaluasi generalisasi model. Evaluasi kinerja dilakukan menggunakan R², RMSE, MAE, dan MAPE dengan ambang penerimaan ±2 °C.",
+      "gap": "Penelitian terdahulu umumnya berfokus pada pemantauan kondisi rumah kaca, bukan prediksi untuk tindakan preventif, dan sebagian menggunakan dataset yang singkat atau jumlah variabel yang terbatas. Studi ini masih memiliki ruang lingkup terbatas karena menggunakan data dari satu rumah kaca dan satu lokasi, dengan periode pengamatan sekitar satu tahun serta dua periode data yang hilang akibat pemeliharaan. Model hanya memanfaatkan lima variabel prediktor dan belum menguji penerapan kendali aktuator secara operasional. Selain itu, model regresi linear dan SVR masih mengalami kesulitan menghadapi lonjakan suhu tertentu, terutama pada musim dingin. Generalisasi hasil terhadap rumah kaca dengan struktur, sistem ventilasi, tanaman, dan kondisi iklim yang berbeda belum dibuktikan.",
+      "objective": "Tujuan penelitian adalah mengembangkan dan mengevaluasi model pembelajaran terawasi untuk memprediksi suhu internal rumah kaca secara akurat berdasarkan data meteorologis internal dan eksternal. Penelitian secara khusus membandingkan regresi linear berganda, regresi Partial Least Squares, SVR dengan kernel RBF, dan SVR dengan kernel polinomial pada empat musim, sehingga dapat ditentukan model yang paling sesuai untuk mendukung tindakan pengendalian mikroklimat secara preventif, menjaga kondisi optimal tanaman, dan mengurangi penggunaan energi.",
+      "futurework": "Artikel tidak menyajikan bagian khusus mengenai penelitian lanjutan, tetapi implikasi hasilnya menunjukkan beberapa arah pengembangan. Model SVR terbaik dapat diintegrasikan dan diuji secara langsung dalam sistem kendali rumah kaca untuk mengoperasikan ventilasi, pemanasan, pendinginan, dan aktuator lainnya secara real time. Penelitian berikutnya juga perlu memvalidasi model pada rumah kaca, lokasi geografis, jenis tanaman, dan kondisi iklim yang lebih beragam; menguji ketahanannya terhadap data yang hilang dan gangguan sensor; serta membandingkannya dengan metode pembelajaran mendalam atau model hibrida. Evaluasi konsumsi energi, manfaat ekonomi, dan dampak penerapan prediksi terhadap hasil panen juga perlu dilakukan."
+    }
+  },
+  "metrics": {
+    "pages": 23,
+    "time_retrieval": 0.0,
+    "time_llm": 34.59,
+    "time_db": 0.0,
+    "node_parse_latency": 0.1,
+    "node_extract_latency": 34.59,
+    "token_in": 41624,
+    "token_out": 5478,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

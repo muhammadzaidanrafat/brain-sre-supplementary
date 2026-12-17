@@ -1,0 +1,110 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "044_052",
+  "edge_ref_id": "044__052",
+  "pair_doc": "044.pdf -> 052.pdf",
+  "source_doc": "044.pdf",
+  "target_doc": "052.pdf",
+  "resolved_source_doc_id": "044",
+  "resolved_target_doc_id": "052",
+  "source_node_id": "#14:2867212",
+  "target_node_id": "#14:2854918",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 14.60452,
+  "latency_unit": "seconds",
+  "token_in": 3164,
+  "token_out": 858,
+  "edge_token_in": 3164,
+  "edge_token_out": 858,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Retrieval design shapes knowledge delivery to downstream question answering. Source says indexing granularity affects retrieval and question-answering performance; Target says multilingual RAG quality requires cross-language retrievers, fluent generators, and suitable evaluation. Source varies content unit in dense retrieval, while Target addresses language mapping and generation across multilingual settings.",
+      "relation_type": "comparison",
+      "confidence": 0.88,
+      "score": 0.5362407,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#27:38991",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.88
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Narrow evaluation blocks conclusions across broader retrieval systems and settings. Source leaves granularity effects unresolved beyond English Wikipedia and tested retriever families; Target limits evidence to Wikipedia, one task, and one retriever-reranker setup while omitting pipeline steps. Source gap centers granularity and language coverage, while Target gap centers complete multilingual pipeline coverage.",
+      "relation_type": "convergent",
+      "confidence": 0.96,
+      "score": 0.6138475,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#29:32811",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.96
+    },
+    "objective": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Broader retrieval evidence requires more retrievers and evaluation settings. Source proposes wider dense-retriever coverage and non-English granularity study; Target proposes retrieval beyond Wikipedia, more tasks and domains, added pipeline processing, and broader multilingual retriever-reranker comparisons. Source extends granularity experiments, while Target extends multilingual pipeline components and applications.",
+      "relation_type": "convergent",
+      "confidence": 0.94,
+      "score": 0.58703732,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#31:10287",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.94
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": "be722b0d1386",
+  "system": "baseline",
+  "doc_id": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "3D Convolutional Neural Network with Dimension Reduction and Metric Learning for Crop Yield Prediction Based on Remote Sensing Data",
+      "keywords": [
+        "crop yield prediction",
+        "metric learning",
+        "3D convolutional neural network",
+        "feature constraint",
+        "multitask learning"
+      ]
+    },
+    "pillars": {
+      "background": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "methodology": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "gap": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "objective": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 14,
+    "chunks": 25,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 796,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.0825,
+    "node_chunk_latency": 0.006,
+    "node_extract_latency": 22.6279,
+    "ocr_latency": 0.0,
+    "total_latency": 22.7165,
+    "token_in": 29867,
+    "token_out": 4797,
+    "error": null
+  },
+  "error": null
+}

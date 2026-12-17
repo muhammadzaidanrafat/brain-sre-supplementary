@@ -1,0 +1,114 @@
+{
+  "run_id": "8dfb80deed1a",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "008.pdf",
+  "target_doc": "055.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.807,
+  "edge_token_in": 8537,
+  "edge_token_out": 2535,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns an Indonesian elementary-school programming e-learning module, while the target concerns the causal effect of China's Belt and Road Initiative on regional total factor productivity. They address unrelated domains, populations, interventions, and outcomes, with no substantive cross-document linkage.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The source addresses programming education for Indonesian elementary pupils and barriers to early coding instruction.",
+      "target": "The target addresses economic openness, China's Belt and Road Initiative, and long-term productivity growth.",
+      "reasoning": "The backgrounds concern unrelated educational and macroeconomic contexts. There is no shared substantive problem, setting, or mechanism.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "The source develops and experimentally tests an Indonesian-language JavaScript e-learning module with elementary pupils using pre-tests, post-tests, interviews, and a t-test.",
+      "target": "The target uses city-level panel data, DEA–Malmquist TFP measurement, difference-in-differences, propensity score matching–DID, controls, and mechanism tests.",
+      "reasoning": "The methods are fundamentally different and are applied to unrelated research questions, units, interventions, and outcomes. Methodological similarity is limited to generic empirical evaluation and does not establish an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "The source identifies a lack of beginner-friendly, Indonesian-language, text-based programming instruction integrated with elementary mathematics and empirically tested.",
+      "target": "The target identifies limited regional and causal evidence on whether BRI-related openness improves Chinese productivity and through which channels.",
+      "reasoning": "The identified gaps are unrelated: one concerns elementary programming pedagogy and the other concerns regional economic productivity effects of the BRI. Neither addresses or supports the other.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The source aims to develop and test an interactive programming-learning facility for elementary pupils and assess programming knowledge and interest.",
+      "target": "The target aims to estimate the BRI's causal effect on TFP in China's key provinces and test mechanisms, heterogeneity, and development consequences.",
+      "reasoning": "The objectives involve unrelated interventions, populations, outcomes, and analytical purposes. There is no convergence or comparison that would justify an edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

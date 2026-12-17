@@ -1,0 +1,57 @@
+{
+  "doc_id": "017",
+  "source_file": "017.pdf",
+  "generated_at": "2026-10-18T20:53:19.631680+00:00",
+  "node": {
+    "title": "a Short term soil moisture forecasts for potato crop farming: machine learning approach",
+    "abstract": "Agricultural decision-making is crucial for future yields. In the context of smart farming, grower combine information from sensors located close to their crops with agronomic models to help them to better understand their crops. Irrigation management is therefore based on extrapolation of data and/or agronomic model responses. This problem can be seen as a learning task for which machine learning techniques have proven their relevance in many and diverse applications. In this paper we place ourselves in the con text of potato farming, a crop for which irrigation plays a crucial role. We model the problem of soil water potential prediction as a learning problem solved by supervised leaning algorithms. The problem appears to be diffi cult since there are several potential inputs, and several outputs to predict. Experiments are conducted on several scenarios with data acquired during 3 years. We demonstrate the possibility of applying feature selection method to automatically design models with features relevant to the problem at hand while having good performances. We have also demonstrated the relevance of the machine learning for this kind of problem, since the methods are able to correctly predict the next water potential values.",
+    "keywords": [
+      "smart irrigation",
+      "feature selection",
+      "machine learning"
+    ],
+    "pillars": {
+      "background": "Potato cultivation depends critically on irrigation because water stress, defined as a negative balance between water supply and plant transpiration, can cause yield collapse. The study addresses practical deployment constraints by considering low-cost tensiometers and sensor sets, whose lower cost may broaden farmer access while supporting measurements across soil layers. This setting also reflects need for data covering varied soils, crops, and climatic conditions for production use.",
+      "methodology": "The study constructs supervised learning models for soil water potential using sensor-derived inputs from tensiometers at three depths, rain gauges, and temperature sensors. Historical potato-growing campaigns are separated into learning and validation databases without splitting campaigns, and prediction error is measured on test campaigns. Neural Network, Random Forest, and Support Vector Regression algorithms are compared, with filter and recursive feature-selection procedures used to identify relevant inputs and support lighter, more robust models.",
+      "gap": "Existing potato-cultivation research documents machine-learning applications for leaf water potential, root development, tuber growth, and evapotranspiration, but does not provide, according to the source, a connected sensor-powered machine-learning methodology for weekly soil water potential prediction. Prior sensor studies commonly examine one depth, while small experimental plots limit direct transfer to commercial fields across differing climatic, geographical, and soil contexts.",
+      "objective": "The study aims to forecast soil water potential trends in potato farmland for up to one week at three depths using learning processes fed by remote sensors. It further aims to use feature-selection methods to automatically design models with relevant features and compare models with and without feature selection across Neural Network, Random Forest, and Support Vector Regression algorithms under different climatic conditions.",
+      "futurework": ""
+    },
+    "evidence_snippets": {
+      "background": [
+        "In this paper, we are interested in potato cultivation, for which irrigation plays a crucial role to avoid water stress (negative balance of water supply compared to plant transpiration). This can lead to a collapse of yields .",
+        "Using affordable tensiometers is a good compromise between the accuracy of the measurements and the feasibility of being used by a large number of farmers.",
+        "Moreover, it becomes possible in the long term to generate a database that is certainly inaccurate, but which can cover different types of soil, crops, climatic conditions, etc, which is crucial for a production start-up."
+      ],
+      "methodology": [
+        "Historical campaigns are divided into 2 databases (learning and validation) without introducing knowledge of one into the other.",
+        "Models are generated using supervised learning algorithms.",
+        "Moreover, like we compare different learning algorithms, in our case NN, RF and SVR which have proven their relevance for solving similar problems (see section 1)."
+      ],
+      "gap": [
+        "The issue of evapotranspiration prediction is well documented, however concerning the SWP, to our knowledge, a methodology for weekly prediction of this indicator using a connected sensor-powered ML approach has not been proposed.",
+        "In most studies involving sensors inserted in the ground, only one depth is considered.",
+        "In most cases, the proposed resolution methods are developed with small experimental plots, and because of this, they are given for a particular climatic, geographical and soil type context."
+      ],
+      "objective": [
+        "The novelty of this work is to propose a methodology to forecast SWP trends at several depths up to week (which is a important metric for crop management and decision-making,), thanks to a learning process in a potato growing context fed by remote sensors.",
+        "We model the soil water potential prediction problem as a learning problem solved by supervised learning approach and low-cost sensors for data collection.",
+        "We use feature selection methods, in order to automatically design model with the most relevant features."
+      ],
+      "futurework": []
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.865,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 0.9,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.8,
+      "metadata_schema_quality": 0.4
+    },
+    "needs_evolution": false
+  }
+}

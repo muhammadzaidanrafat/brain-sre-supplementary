@@ -1,0 +1,56 @@
+{
+  "edge_ref_id": "035__042",
+  "pair_doc": "035.pdf -> 042.pdf",
+  "source_doc": "035.pdf",
+  "target_doc": "042.pdf",
+  "source_doc_id": "035",
+  "target_doc_id": "042",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Knowledge graph construction has progressed from pipelines for entity discovery, entity typing,, whereas Target discusses Natural language processing literature has grown rapidly across topics, applications, journals, and. These statements do not establish a shared substantive background mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "Source discusses EDC decomposes knowledge-graph construction into open information extraction, schema definition, and post-hoc, whereas Target discusses NLP-KG links Fields of Study, publications, authors, and venues through a semantic. These statements do not establish a shared substantive methodology mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "Source discusses Prior large-language-model methods require the knowledge-graph schema in their prompts, making larger, whereas Target discusses The FoS hierarchy depends on domain experts’ personal choices, which may bias. These statements do not establish a shared substantive gap mechanism; connecting them would rely on broad field or terminology overlap rather than bilateral evidence."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "The shared mechanism is using knowledge graphs to support exploratory retrieval or search over research literature. Source evidence describes The study aims to construct knowledge graphs from input text by extracting; Target evidence describes NLP-KG aims to support exploration of NLP research literature from unfamiliar fields. These claims support the same objective pattern despite different settings and implementations, without treating the studies as identical."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Target provides no usable futurework claim, so bilateral support for this pillar cannot be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "gap": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "objective": {
+      "source_snippets": [
+        "The study aims to construct knowledge graphs from input text by extracting relational triplets in canonical form, thereby minimizing ambiguity and redundancy. EDC is designed to support both settings with a predefined target schema and settings without one, where it dynamically creates a schema and canonicalizes triplets against it."
+      ],
+      "target_snippets": [
+        "NLP-KG aims to support exploration of NLP research literature from unfamiliar fields through a knowledge graph and state-of-the-art retrieval approaches. Its contribution combines hierarchical FoS visualization, semantic search, conversational question answering grounded in academic publications, paper-specific question answering from full texts, and filters for FoS, venues, dates, citation counts, and survey papers."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

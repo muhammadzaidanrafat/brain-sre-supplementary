@@ -1,0 +1,114 @@
+{
+  "run_id": "41b7d32064c5",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "019.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 11.26,
+  "edge_token_in": 8183,
+  "edge_token_out": 3375,
+  "error": null,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Both studies address agricultural prediction or decision support using machine learning, although they concern different variables, crops, sensing modalities, and operational goals.",
+    "confidence": 0.98
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study concerns smart irrigation for potato farming",
+      "target": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management.",
+      "reasoning": "The documents share a broad agricultural and predictive-decision context, but one addresses potato irrigation and soil-water stress while the other addresses county-level soybean yield and food-security applications. This is only a generic topical bridge, not a substantive convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.96,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "Neural Networks, Random Forest, and Support Vector Regression are evaluated",
+      "target": "A five-layer 3D CNN and two fully connected layers learn spatiotemporal features.",
+      "reasoning": "Both use machine-learning models for agricultural forecasting, but the source uses low-cost soil and weather sensors for SWP and the target uses multitemporal MODIS imagery, 3D CNNs, metric learning, and multitask optimization for yield. The shared use of machine learning is generic and does not establish a meaningful methodological relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.95,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing studies often observe one soil depth and rely on small experimental plots tied to particular climates, geographical areas, and soil types",
+      "target": "limited labeled yield data remains a persistent challenge for deep models.",
+      "reasoning": "The identified gaps are different: the source focuses on sensor depth, experimental scale, and transferability across soil and climate settings, whereas the target focuses on representation design, geographic-yield assumptions, label imbalance, and scarce labels. They do not converge on the same limitation or directly compare alternatives.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.94,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths",
+      "target": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images.",
+      "reasoning": "Both objectives are agricultural prediction tasks using machine learning, but they predict different outcomes for different crops and at different scales using different inputs. The overlap is a generic bridge rather than a substantive shared objective or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.97,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

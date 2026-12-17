@@ -1,0 +1,81 @@
+{
+  "edge_ref_id": "023__025",
+  "pair_doc": "023.pdf -> 025.pdf",
+  "source_doc": "023.pdf",
+  "target_doc": "025.pdf",
+  "source_doc_id": "023",
+  "target_doc_id": "025",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source identifies water waste and unstable soil moisture under conventional greenhouse irrigation, motivating adaptive control for water efficiency. Target identifies resource scarcity and monitoring demands in larger greenhouses, motivating automated resource-efficient management. Source focuses irrigation and crop-state variation; Target broadens scope to integrated greenhouse production and labor constraints."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source tests algorithmic irrigation control through sensor measurement and computer-actuated valves, comparing adaptive, closed-loop, and time-based policies. Target uses sensors, remote AI-selected setpoints, and computer-operated actuators across replicated greenhouse compartments with grower reference. Source isolates irrigation algorithms in one crop; Target evaluates distributed AI control across climate and irrigation in multiple compartments."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies scarce realistic, full-cycle experimental validation and deployment barriers for reinforcement-learning irrigation. Target identifies missing autonomous, longer-period integrated climate-and-irrigation control with commercially comparable yields. Both expose insufficient real-greenhouse validation of AI control; Source emphasizes irrigation and low-cost hardware, while Target emphasizes integrated crop management and commercial performance."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source seeks experimental evaluation of reinforcement-learning irrigation for maintaining soil moisture while reducing water use against conventional controllers. Target seeks benchmarking AI greenhouse strategies for fewer resources, yield, and net profit during cucumber production. Both assess AI control against resource and production outcomes; Source centers soil moisture and irrigation, while Target evaluates integrated climate, crop, yield, and financial performance."
+    },
+    "futurework": {
+      "has_edge": 1,
+      "reasoning": "Source proposes testing whether irrigation policy structure and state representations transfer across greenhouse sites and crops. Target calls for robustness, scalability, and algorithm generalization through broad training data. Both extend validation beyond current operating conditions to test AI generalization; Source specifies cross-site and cross-crop transfer, while Target frames broader robustness and scale."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Conventional time-based or manual irrigation can waste water and produce suboptimal soil-moisture conditions, while fixed thresholds may ignore changing crop growth stages.",
+        "These conditions create need for adaptive control that preserves crop health while improving water-use efficiency."
+      ],
+      "target_snippets": [
+        "High-tech greenhouses can improve production per area and water-use efficiency through controlled climate and irrigation, but larger farms make detailed monitoring more demanding.",
+        "These conditions create an urgent need for resource-efficient, increasingly automated crop management."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The study evaluated three irrigation algorithms in an experimental greenhouse cultivating jalapeño green pepper: time-based control, on–off closed-loop control, and reinforcement learning-based control.",
+        "Nine ECH2O EC-5 sensors measured volumetric soil-water content, while ESP32 systems handled sensing and valve actuation; a Raspberry Pi 4 executed algorithms using Python 3.12."
+      ],
+      "target_snippets": [
+        "The 2018 autonomous-greenhouse challenge combined commercial greenhouse equipment, standard sensors, a process computer, and state-of-the-art AI algorithms across six identical cucumber-growing compartments.",
+        "Five international teams remotely selected climate and irrigation setpoints, including heating, ventilation, lighting, CO2, humidity, and irrigation timing, through a digital interface; the process computer operated actuators, while Dutch growers controlled a sixth compartment as reference."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing studies mainly address climate control, crop management, or decision optimization in simulated and digital-twin environments, while few investigate closed-loop irrigation experimentally under realistic greenhouse conditions or across a complete crop growth cycle.",
+        "Prior experimental work remains scarce, includes short evaluation periods, or reports computational complexity that limits deployment on low-cost hardware."
+      ],
+      "target_snippets": [
+        "Prior machine-learning studies had applied diverse algorithms to selected greenhouse-control tasks, but the source states that machine learning had not yet controlled climate and irrigation while making crop-management decisions autonomously over a longer greenhouse-growing period with yield levels comparable to commercial practice.",
+        "This unresolved limitation motivated benchmarking integrated AI control during cucumber production."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The study investigates an advantage actor–critic reinforcement learning approach for automated greenhouse irrigation.",
+        "It evaluates whether the controller can maintain soil moisture near the maximum allowable depletion threshold while minimizing water use, then compares performance against an on–off closed-loop controller and a time-based open-loop controller."
+      ],
+      "target_snippets": [
+        "The 2018 international autonomous-greenhouse challenge sought to combine horticultural expertise with AI for fresh-food production using fewer resources and to benchmark state-of-the-art AI algorithms for cucumber production.",
+        "The paper specifically describes team results for net profit and resource use, analyzes differences in climate and crop-growing strategies, and identifies lessons for optimizing crop yields and net profit."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [
+        "Future research will examine cross-site and cross-crop transferability of the proposed irrigation method.",
+        "The planned assessment will test whether learned policy structure and state representations generalize effectively across other greenhouse environments and diverse horticultural crops, extending validation beyond the reported jalapeño production setting."
+      ],
+      "target_snippets": [
+        "The study identifies robustness, scalability, and algorithm generalization as essential development targets, requiring large and complete training datasets with broad variation."
+      ]
+    }
+  }
+}

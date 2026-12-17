@@ -1,0 +1,76 @@
+{
+  "edge_ref_id": "033__044",
+  "pair_doc": "033.pdf -> 044.pdf",
+  "source_doc": "033.pdf",
+  "target_doc": "044.pdf",
+  "source_doc_id": "033",
+  "target_doc_id": "044",
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Source highlights RAG system deployment limits from knowledge, memory, and retrieval inefficiencies, motivating memory enhancement; Target highlights similar RAG limitations, focusing on language/data coverage and pipeline completeness. Both root in RAG for LLMs facing practical barriers needing better retrieval/memory, but Source emphasizes memory pool/redundancy while Target emphasizes multilingual/data coverage."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Source uses multi-stage RAG pipeline with retrieval, global encoding, filtering, and dynamic decoding for memory selection; Target uses retrieval, reranking, and passage insertion into LLM prompts for multilingual QA. Both employ multi-stage RAG pipelines with retrieval, filtering, and LLM input, but Source focuses on memory/cue filtering, Target on multilingual retrieval/reranking."
+    },
+    "gap": {
+      "has_edge": 1,
+      "reasoning": "Source identifies gap in RAG methods not improving memory pool, only output; Target identifies gap in insufficiently studied multilingual RAG pipelines and unclear component adaptations. Both highlight incomplete RAG solutions and open research needs, but Source focuses on memory pool, Target on multilingual integration."
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Source aims to improve RAG by enhancing memory pool with dynamic, relevant feedback; Target aims to build and evaluate a multilingual RAG pipeline and identify needed adaptations. Both seek to advance RAG effectiveness and understanding, but Source focuses on memory, Target on multilingual pipeline."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "Source has no futurework content; Target lists future directions. No bilateral support possible."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [
+        "Large language models and retrieval-augmented generation systems support knowledge-intensive tasks, but practical deployment remains constrained by limited knowledge, hallucination, inaccessible information, fixed memory pools, and redundant low-level retrieved content.",
+        "These conditions can reduce retrieval efficiency and impair reasoning about general summary knowledge, motivating memory enhancement beyond direct retrieval."
+      ],
+      "target_snippets": [
+        "Retrieval-augmented generation addresses incorporation of up-to-date or domain-specific knowledge into large language models, but existing experiments focus on English as the language of user queries and knowledge datastores.",
+        "A complete multilingual pipeline also requires multilingual retrieval, generation in user languages, document understanding, and evaluation, yet the integrated pipeline had not previously been evaluated."
+      ]
+    },
+    "methodology": {
+      "source_snippets": [
+        "The H framework processes retrieved text through a global dependency encoder, an overlapping-information filter, and a multilateral dynamic decoder.",
+        "The encoder preserves contextual meaning while sorting information, the filter removes duplicate content, and dynamic truncation produces cue memories satisfying relevance and non-overlap conditions."
+      ],
+      "target_snippets": [
+        "It uses MKQA and XOR-TyDi QA, selects multilingual-language subsets, retrieves 50 passages from English, user-language, concatenated, or multilingual Wikipedia collections, reranks them to five passages, and inserts those passages into LLM prompts.",
+        "Evaluation uses lexical matching, character 3-gram recall for transliterated named entities, and correct-language rate detected with fasttext."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "Existing retrieval-enhancement methods mainly optimize generated outputs or select memories from ranked lists without sufficiently improving the memory pool itself.",
+        "Prior sorting algorithms therefore do not fully process retrieved results while selecting multiple high-quality memories for feedback."
+      ],
+      "target_snippets": [
+        "Multilingual RAG remains insufficiently studied even though individual multilingual retrievers and generator LLMs are developed.",
+        "This leaves open which components and adaptations support effective multilingual operation and which limitations require further research."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "The paper introduces cue memory and proposes the H framework to improve retrieval-enhanced generation through dynamic, non-overlapping memory feedback.",
+        "The framework aims to feed novel, valuable memories into an expanding memory pool and continuously enhance its quality through feedback."
+      ],
+      "target_snippets": [
+        "The work builds a publicly available baseline multilingual RAG pipeline for zero-shot research and conducts an initial open-question-answering study with user queries and retrieval datastores in 13 languages.",
+        "It examines whether RAG yields comparable gains across English and non-English tasks, identifies components and adaptations needed for effective multilingual operation, and determines limitations of existing components for future research."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

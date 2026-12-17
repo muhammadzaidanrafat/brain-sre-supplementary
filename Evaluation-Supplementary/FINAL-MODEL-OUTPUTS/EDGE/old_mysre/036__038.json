@@ -1,0 +1,48 @@
+{
+  "run_id": "ac581671bab0",
+  "system": "old_mysre",
+  "source_doc": "036.pdf",
+  "target_doc": "038.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.43,
+  "edge_token_in": 10271,
+  "edge_token_out": 1800,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis' dan 'Graph-Based Structure Aware Citation Intent Classification' sama-sama berangkat dari kebutuhan untuk memahami fungsi atau maksud semantik di balik hubungan sitasi, bukan hanya memperlakukan sitasi sebagai tautan struktural tanpa makna.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Extracting the evolutionary backbone of scientific domains: The semantic main path network analysis approach based on citation context analysis' dan 'Graph-Based Structure Aware Citation Intent Classification' memiliki tujuan yang komplementer, yaitu mengidentifikasi fungsi sitasi seperti latar belakang, metode, hasil, ekstensi, atau kemiripan agar hubungan antarartikel dapat dianalisis secara lebih bermakna; artikel pertama menggunakannya untuk membangun jalur utama semantik, sedangkan artikel kedua menggunakannya untuk klasifikasi tautan dalam knowledge graph.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

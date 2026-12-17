@@ -1,0 +1,69 @@
+{
+  "edge_ref_id": "052__053",
+  "pair_doc": "052.pdf -> 053.pdf",
+  "source_doc": "052.pdf",
+  "target_doc": "053.pdf",
+  "source_doc_id": "052",
+  "target_doc_id": "053",
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "Source discusses background in the context of its stated research problem, while Target addresses a different claim or objective. The supplied excerpts do not establish a shared mechanism or a directly comparable research pattern."
+    },
+    "methodology": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "Both evaluate how retrieval granularity and chunk representation affect evidence retrieval. Source compares passage, sentence, and proposition units; Target measures token-level overlap between relevant evidence and retrieved chunks, so the evaluation units and metrics differ."
+    },
+    "gap": {
+      "has_edge": 1,
+      "relation_type": "convergent",
+      "reasoning": "Both identify limits in evaluating or retrieving evidence below the document level. Source questions passage-only indexing and studies finer units; Target notes that document-level metrics miss sub-document precision, while their proposed remedies differ."
+    },
+    "objective": {
+      "has_edge": 1,
+      "relation_type": "comparison",
+      "reasoning": "Both seek to improve fine-grained retrieval of relevant evidence. Source evaluates indexing granularity and downstream QA; Target introduces multigranular metrics for domain-specific RAG, so the shared criterion is retrieval quality at smaller evidence units."
+    },
+    "futurework": {
+      "has_edge": 0,
+      "relation_type": "none",
+      "reasoning": "The supplied futurework content is empty or unusable on at least one side, so no bilateral relation can be established."
+    }
+  },
+  "supporting_evidence": {
+    "background": {
+      "source_snippets": [],
+      "target_snippets": []
+    },
+    "methodology": {
+      "source_snippets": [
+        "The study evaluates passage-level retrieval while indexing corpora at passage, sentence, and proposition levels."
+      ],
+      "target_snippets": [
+        "The study evaluates RAG chunking and retrieval at token level, treating relevant excerpt tokens as ground truth and retrieved-chunk tokens as system output."
+      ]
+    },
+    "gap": {
+      "source_snippets": [
+        "The paper also identifies unresolved scope limitations: experiments focus on Wikipedia, evaluate six mostly bi- or dual-encoder retrievers, and use English Wikipedia only, leaving broader retriever and multilingual evidence unexamined."
+      ],
+      "target_snippets": [
+        "Current approaches also leave semantic chunk-boundary mismatch, precision–information-density tradeoffs, and long-tail domain-specific QA coverage unresolved."
+      ]
+    },
+    "objective": {
+      "source_snippets": [
+        "It introduces propositions as atomic, concise, self-contained retrieval units and compares proposition-, sentence-, and passage-level retrieval across five open-domain QA datasets, targeting improved retrieval quality and question-related information density under fixed computation budgets."
+      ],
+      "target_snippets": [
+        "It targets token-level performance measurement, reasoning-model-driven generation of context-anchored and multi-hop QA pairs, and domain-aware chunk optimization that balances information density, context preservation, and domain vocabulary characteristics."
+      ]
+    },
+    "futurework": {
+      "source_snippets": [],
+      "target_snippets": []
+    }
+  }
+}

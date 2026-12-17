@@ -1,0 +1,41 @@
+{
+  "run_id": "dffec996c943",
+  "system": "baseline",
+  "doc_id": "033.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Cue RAG: Dynamic multi-output cue memory under H framework for retrieval-augmented generation",
+      "keywords": [
+        "RAG",
+        "Cue memory",
+        "LLM",
+        "H framework"
+      ]
+    },
+    "pillars": {
+      "background": "Large language models face constrained knowledge, hallucination, and inaccessible information. Retrieval-augmented generation addresses these issues by incorporating external, non-parametric knowledge, but conventional systems often rely on fixed memory pools and ranking cutoffs. These limitations can produce repetitive, redundant, or low-level information and may restrict the model's ability to retrieve implicit knowledge and generate accurate responses.",
+      "methodology": "The H framework combines a global dependency encoder, an overlapping information filter, dynamic truncation, and a sequential dependency decoder. Candidate documents are first filtered to remove redundant or high-confidence information, then contextually reranked. Dynamic truncation determines the cutoff according to current training performance, while multiple ranked outputs are generated as cue memories and fed back into the memory pool.",
+      "gap": "Existing retrieval-enhancement methods primarily improve outputs without sufficiently improving the memory pool itself. Web-based expansion may introduce irrelevant or redundant information, whereas memory selectors are computationally expensive and generally return only the best output. Fixed ranking cutoffs also ignore dynamic training effects, potentially retaining noise or overlooking valuable memories that could enrich retrieval.",
+      "objective": "The study aims to introduce cue memory and develop the H framework for dynamic multi-output feedback in retrieval-augmented generation. Cue memory must be relevant to the input, including indirectly relevant information, while avoiding overlap and providing information gain. The framework is designed to improve memory-pool quality, retrieval accuracy, computational efficiency, and generated content through iterative feedback.",
+      "futurework": ""
+    }
+  },
+  "metrics": {
+    "pages": 10,
+    "chunks": 23,
+    "chunk_chars": 30000,
+    "chunk_truncated_chars": 828,
+    "ocr_pages": 0,
+    "node_parse_latency": 0.4124,
+    "node_chunk_latency": 0.0089,
+    "node_extract_latency": 17.4073,
+    "ocr_latency": 0.0,
+    "total_latency": 17.8287,
+    "token_in": 32285,
+    "token_out": 2592,
+    "error": null
+  },
+  "error": null
+}

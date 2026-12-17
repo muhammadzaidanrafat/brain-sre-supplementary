@@ -1,0 +1,114 @@
+{
+  "run_id": "c4ed1614f977",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "019.pdf",
+  "target_doc": "060.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 27.3321,
+  "edge_token_in": 8558,
+  "edge_token_out": 4296,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns crop-yield prediction from remote-sensing data using 3D CNNs and metric learning, while the target concerns motivational factors in sustainable entrepreneurship among Pakistani university graduates. They address different domains, populations, problems, and methods without a substantive cross-document relationship.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Crop yield prediction supports crop selection, government resource allocation, aid planning, import decisions, and food-security management. Remote sensing offers broad, timely, and accessible observations of environmental and crop-growth changes, whereas traditional statistical estimation is labor-intensive and slow. Nevertheless, remote sensing cannot observe every yield determinant, and deep-learning systems face variable image dimensions, complex temporal dynamics, and scarce labeled yield data.",
+      "target": "The study examines sustainable entrepreneurial engagement among university graduates in Hyderabad, Pakistan, within a developing-country context. Sustainable entrepreneurship is presented as the discovery and use of economic opportunities to advance prosperity, social cohesion, and environmental protection, integrating people, profit, and planet. Prior literature identifies entrepreneurial intention, academic entrepreneurship, and sustainable entrepreneurship as interconnected dimensions shaped by personal, social, educational, and contextual influences.",
+      "reasoning": "Both backgrounds discuss broad societal or economic relevance, but the source addresses agricultural forecasting and remote sensing, whereas the target addresses sustainable entrepreneurship and graduate engagement. The overlap is only generic and does not establish substantive convergence or a meaningful comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "The method processes multitemporal, nine-channel MODIS imagery with cropland masking. At each time step, pixel values in every spectral band are discretized into 32-bin histograms, concatenated into fixed-size matrices, and stacked into a 3D histogram. A five-layer 3D CNN and two fully connected layers learn spatiotemporal features. Triplet loss constrains similar-yield regions to be closer in embedding space, while mean-squared-error regression and triplet objectives are jointly optimized.",
+      "target": "The research used a multi-method design combining theoretical investigation with qualitative, semi-structured interviews. Twenty graduates aged 22–30 from four Hyderabad universities, who had begun entrepreneurial careers within three to five years, participated. Respondents were recruited through snowball sampling, and interviews were conducted online via Skype, Zoom, or WhatsApp. Transcripts underwent thematic analysis involving coding, categorization, and theme generation.",
+      "reasoning": "The source uses remote-sensing data, 3D convolution, metric learning, and regression; the target uses interviews, snowball sampling, and thematic analysis. The methods are unrelated and do not form a meaningful methodological comparison in the context of this edge.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "Existing approaches do not fully exploit dimension reduction together with spatiotemporal information, and some methods separate spectral-band relationships through independently constructed histograms. The authors also identify an unreasonable assumption in prior representation learning: geographic proximity need not imply yield similarity. In addition, uneven label distributions can bias predictions toward the mean, while limited labeled yield data remains a persistent challenge for deep models.",
+      "target": "The article addresses limited understanding of why university graduates in developing countries choose sustainable entrepreneurship as a career, particularly in Pakistan. It notes that academic entrepreneurship is better established in developed countries than developing ones and that entrepreneurial motivations vary across living contexts, experiences, learning, and geography. The study therefore focuses on graduates' motivating factors in Hyderabad, where employment opportunities are marginal.",
+      "reasoning": "Both pillars identify gaps in prior research, but they concern entirely different research objects: machine-learning representations and crop-yield labels versus entrepreneurial motivation and developing-country graduate engagement. This is a generic structural similarity, not a substantive relationship.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "This study aims to predict county-level soybean yield before harvest from sequences of multispectral remote-sensing images. It proposes a dimension-reduction representation, a 3D convolutional neural network for temporal and spatial feature extraction, metric learning based on yield similarity, and multitask learning that combines regression with deep feature embedding. The stated goal is to improve prediction accuracy and obtain more discriminative features.",
+      "target": "The objective was to identify the motivational drive behind graduates' engagement in sustainable entrepreneurship and to answer why they start businesses after completing their degrees. More specifically, the study sought to determine how family, society, academic experiences, entrepreneurship education, incubation, unemployment, career considerations, financial aspirations, and self-drive influence this choice, generating guidance for developing and sustaining sustainable entrepreneurship in developing and underdeveloped regions.",
+      "reasoning": "The objectives target different outcomes, populations, and explanatory mechanisms. Improving soybean-yield prediction with a neural model does not converge with explaining graduates' sustainable-entrepreneurship motivations.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 1.0,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

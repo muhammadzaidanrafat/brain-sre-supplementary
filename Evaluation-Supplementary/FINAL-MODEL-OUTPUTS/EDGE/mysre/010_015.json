@@ -1,0 +1,101 @@
+{
+  "export_run_id": "mysre-export-20261020-195857",
+  "scope": {
+    "user_id": "46ddb348-563c-4a24-8b09-d0d397fb8a4b",
+    "project_id": "bae7fd2e-fe90-472a-b2e6-d67dd0b49a6a"
+  },
+  "pair_id": "010_015",
+  "edge_ref_id": "010__015",
+  "pair_doc": "010.pdf -> 015.pdf",
+  "source_doc": "010.pdf",
+  "target_doc": "015.pdf",
+  "resolved_source_doc_id": "010",
+  "resolved_target_doc_id": "015",
+  "source_node_id": "#14:2709531",
+  "target_node_id": "#14:2752515",
+  "variant": "mysre",
+  "system": "mysre",
+  "status": "success",
+  "artifact_status": "success",
+  "graph_persist_status": "success",
+  "model_llm": "claude-opus-5",
+  "edge_generate_latency": 12.97328,
+  "latency_unit": "seconds",
+  "token_in": 2956,
+  "token_out": 728,
+  "edge_token_in": 2956,
+  "edge_token_out": 728,
+  "attempted": true,
+  "attempt_count": 1,
+  "domain_compatibility": {
+    "status": "compatible",
+    "reason": "Persisted relationship metadata from ArcadeDB",
+    "confidence": null
+  },
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "methodology": {
+      "has_edge": 1,
+      "reasoning": "Both evaluate platform effects by combining experimental comparison, questionnaire and test measures, and inferential statistics. Source uses quasi-experiment with 40 participants and nonparametric tests; Target uses control and experimental classes totaling 60 students, t-test, and regression. Procedures, samples, platforms, and statistical instruments differ.",
+      "relation_type": "comparison",
+      "confidence": 0.97,
+      "score": 0.64189947,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#28:36920",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "comparison",
+      "attempt_confidence": 0.97
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Both test how use of a digital learning platform shapes motivation and learning outcomes. Source examines Discord's influence on both outcomes; Target describes motivation during Youtube use and tests Youtube's effect on learning outcomes. Applications differ by Discord versus Youtube and online Computer learning versus Database Design.",
+      "relation_type": "convergent",
+      "confidence": 0.98,
+      "score": 0.64463735,
+      "gate": [
+        "vector",
+        "llm-reasoning",
+        "evidence",
+        "domain-compatible"
+      ],
+      "failed_at": null,
+      "edge_rel_id": "#30:38933",
+      "attempt_outcome_has_edge": true,
+      "attempt_relation_type": "convergent",
+      "attempt_confidence": 0.98
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "relation_type": "none",
+      "confidence": null,
+      "score": null,
+      "gate": [],
+      "failed_at": "not_observed"
+    }
+  }
+}

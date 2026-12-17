@@ -1,0 +1,48 @@
+{
+  "run_id": "6516aec2693a",
+  "system": "old_mysre",
+  "source_doc": "037.pdf",
+  "target_doc": "047.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 14.87,
+  "edge_token_in": 10001,
+  "edge_token_out": 2253,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama berangkat dari keterbatasan benchmark evaluasi RAG yang belum cukup realistis dan representatif untuk menilai kinerja sistem pada kebutuhan pengguna atau tugas ilmiah yang kompleks.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Generating Q&A Benchmarks for RAG Evaluation in Enterprise Settings' dan 'Synthesizing scientific literature with retrieval-augmented language models' sama-sama bertujuan menyediakan benchmark yang lebih realistis dan komprehensif untuk mengevaluasi sistem berbasis retrieval-augmented generation, meskipun artikel pertama berfokus pada keberagaman pertanyaan sintetis dan artikel kedua pada sintesis literatur ilmiah bersitasi.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

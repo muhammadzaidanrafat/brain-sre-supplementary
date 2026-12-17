@@ -1,0 +1,61 @@
+{
+  "doc_id": "058",
+  "source_file": "058.pdf",
+  "generated_at": "2026-10-18T20:55:07.869155+00:00",
+  "node": {
+    "title": "Financial Technology, Artificial Intelligence and Machine Learning: Is the Digital Economy the New Economy",
+    "abstract": "This paper asks whether the digital economy is becoming the new economy: not because traditional economic functions disappear, but because they are increasingly reorganised through digital infrastructure, digital finance and algorithmic capability. We introduce an open-data Digital Architecture framework and build a fully reproducible panel of 38 OECD economies for 2010 to 2024 from World Bank sources. The framework constructs transparent composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and a clean new economy. Using two-way fixed-effects panels, we provide a descriptive answer: in OECD economies, the digital economy coincides with the new economy mainly through digital infrastructure. First, digital infrastructure is the load-bearing pillar of the digital economys association with the new economy: it accounts for about 24 per cent of within-country variation in new-economy outcomes, although its coefficient is imprecise under country-clustered errors. Second, the Digital Architecture Index is useful as a benchmarking construct, but it does not improve the within-country fit because the digital pillars are collinear and infrastructure carries most of the signal. Third, the evidence does not support a robust three-way configuration effect among digital infrastructure, FinTech and AI/ML capability the association is sensitive to error structure, dynamics, outcome definition and true survey-year estimation. A future dated placebo loads for the infrastructure block as well, so even the descriptive associations cannot be cleanly separated from slow-moving common trends. The paper therefore contributes a reusable open-data measurement framework and a clear empirical benchmark in OECD economies, the digital economy aligns with the new economy primarily through digital infrastructure, the pillar that carries the strongest within-country association with productivity and entrepreneurship. The AI/ML capability proxy is externally validated against Eurostat enterprise-AI adoption data, with a cross-country correlation of 0.80.",
+    "keywords": [
+      "digital economy",
+      "FinTech",
+      "artificial intelligence",
+      "machine learning",
+      "composite indicators"
+    ],
+    "pillars": {
+      "background": "Across production, finance, and decision-making, traditional economic functions are increasingly reorganised through digital infrastructure, FinTech, and AI/ML capability rather than confined to a technology sector. Existing literatures usually treat these pillars separately, while open, reproducible cross-country measurement placing all three in one framework remains rare. This creates a measurement need concerning which digital layer carries the association with new-economy outcomes.",
+      "methodology": "The study constructs a fully reproducible panel of 38 OECD economies covering 2010 to 2024 from public World Bank data. It builds standardised composite indices for digital infrastructure, FinTech, AI/ML capability, the traditional economy, and the clean New Economy Index, then estimates descriptive two-way fixed-effects panels. The clean outcome requires GDP per person employed and new business density, yielding 446 country-years, while principal-component indices confirm main patterns.",
+      "gap": "Cross-country research commonly examines digital-economy, digital-finance, and AI-related indicators separately, but rarely places all three pillars within one fully open, reproducible framework and identifies which pillar carries the empirical signal. Measurement is also limited by the AI/ML proxy measuring capability rather than enterprise adoption and by interpolated FinTech observations, which require explicit validation and true-survey-year checks.",
+      "objective": "The paper aims to develop an Open-Data Digital Financial Intelligence framework that measures how far the digital economy coincides with the productive core of the broader economy and identifies which digital pillar carries that association. It compares digital blocks with the traditional block, decomposes their explanatory content, and evaluates whether the three digital layers jointly associate with new-economy outcomes.",
+      "futurework": "The study identifies better identification as necessary because the joint configuration is not robust across clustered errors, dynamic specifications, broader outcomes, true survey years, and future-dated placebos. It recommends bias-corrected dynamic estimation and wild cluster bootstrap inference, while future analyses should address common trends and the limitations created by FinTech interpolation and end-of-panel extrapolation."
+    },
+    "evidence_snippets": {
+      "background": [
+        "The digital economy is no longer only a sectoral category. It increasingly describes the architecture through which traditional production, finance and decision-making are reorganised.",
+        "What remains rare is a treatment that places all three pillars in one frame on fully open, reproducible data and asks which pillar carries the signal."
+      ],
+      "methodology": [
+        "We build a panel of 38 OECD economies for 2010 to 2024 from World Bank sources.",
+        "We winsorise each indicator at the 1st and 99th percentiles, convert each component to a z-score, average the available z-scores within a block, and standardise the block index.",
+        "The clean New Economy Index requires both of its components (GDP per person employed and new business density) to be present, so that the outcome is defined consistently across country-years."
+      ],
+      "gap": [
+        "What remains rare is a treatment that places all three pillars in one frame on fully open, reproducible data and asks which pillar carries the signal.",
+        "We are explicit that this is a capability proxy, not an adoption measure, and we validate it directly against real enterprise-AI adoption in Section 8.2 , where it correlates 0.80 with the Eurostat survey.",
+        "Most of the annual within-country variation that the fixed-effects estimator uses is therefore constructed rather than observed, which understates standard errors."
+      ],
+      "objective": [
+        "We address that gap with the Open-Data Digital Financial Intelligence framework, a reusable measurement architecture built from public data.",
+        "We then describe two things: first, how the explanatory content of the digital blocks compares with that of the traditional block, and how the layers decompose, and second, whether new-economy outcomes are associated with the joint configuration of the three digital layers."
+      ],
+      "futurework": [
+        "so we do not treat its negative sign as decisive; we report it for completeness and would prefer a bias-corrected dynamic estimator in future work.",
+        "Second, inference rests on few clusters; a wild cluster bootstrap is advisable in future work.",
+        "Stating this plainly is part of the contribution: it marks exactly where better identification is needed."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.95,
+    "dimensions": {
+      "source_grounding": 1.0,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.9,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.7
+    },
+    "needs_evolution": false
+  }
+}

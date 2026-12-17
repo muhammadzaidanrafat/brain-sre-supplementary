@@ -1,0 +1,59 @@
+{
+  "doc_id": "048",
+  "source_file": "048.pdf",
+  "generated_at": "2026-10-18T20:54:40.107018+00:00",
+  "node": {
+    "title": "Zero-shot Topical Text Classification with LLMs - an Experimental Study",
+    "abstract": "Topical Text Classification (TTC) is an ancient, yet timely research area in natural language processing, with many practical applications. The recent dramatic advancements in large LMs raise the question of how well these models can perform in this task in a zero-shot scenario . Here, we share a first comprehensive study, comparing the zero-shot performance of a variety of LMs over TTC , a large benchmark collection of 23 publicly available TTC datasets, covering a wide range of domains and styles. In addition, we leverage this new TTC benchmark to create LMs that are specialized in TTC, by fine-tuning these LMs over a subset of the datasets and evaluating their performance over the remaining, held-out datasets. We show that the TTC-specialized LMs obtain the top performance on our benchmark, by a significant margin. Our code and model are made available for the community. We hope that the results presented in this work will serve as a useful guide for practitioners interested in topical text classification.",
+    "keywords": [
+      "Topical Text Classification",
+      "zero-shot classification",
+      "large language models",
+      "TTC 23",
+      "fine-tuning"
+    ],
+    "pillars": {
+      "background": "Transformer-based Language Models have improved text classification, yet zero-shot Topical Text Classification remains practically important because target categories change across downstream tasks and labeled-data collection is costly, complicated, and time consuming. The study therefore addresses TTC across practical domains including customer-care, healthcare, legal applications, news, legal contracts, and chats, using a broad collection of task settings.",
+      "methodology": "The study evaluates zero-shot performance across TTC 23, a heterogeneous benchmark of 23 datasets spanning varied domains, styles, and complexity levels. It compares multiple language models using macro-averaged F1 for multi-class datasets and macro-average AUC-ROC for multi-label datasets, averaging results across three seeds. It also fine-tunes selected models on TTC datasets, using LoRA for the XXL model, three epochs, and development-set early stopping, then evaluates held-out datasets.",
+      "gap": "Earlier zero-shot TTC studies focused mainly on smaller encoder-only models, while the performance of newer large language models across a diverse TTC benchmark remained insufficiently understood. Existing models also had not been systematically specialized through TTC-focused training for transfer to new tasks with unseen category names, leaving comparative performance, runtime, and task-specific adaptation unresolved.",
+      "objective": "The paper introduces TTC 23 as a heterogeneous benchmark, compares zero-shot performance of language models at different sizes while considering prediction performance and runtime, and tests whether fine-tuning on existing TTC labeled datasets improves zero-shot performance on held-out TTC tasks whose categories were not seen during training.",
+      "futurework": "The study states that zero-shot results are typically still unsatisfactory in practice and anticipates collecting labeled data for each target task to further fine-tune models. It plans to explore domain adaptation from a strong zero-shot TTC model through self-training or active learning, while identifying better prompt engineering, multi-label approaches, document-level inputs, and broader experimental choices as possible extensions."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Manual collection of labeled data is known to be notoriously costly, complicated, and time consuming, representing a major blocker in the adoption of text classification solutions in practice.",
+        "In contrast, in TTC the list of categories is likely to change from one downstream task to another, hence relying on previously labeled datasets is not straightforward."
+      ],
+      "methodology": [
+        "Specifically, we consider 23 datasets, across a variety of domains, styles and complexity levels, including news, legal contracts, chats and more.",
+        "For multi-class datasets, we take the highest scoring predicted category per example, and report macro-averaged f1 over all categories.",
+        "For multi-label datasets, to avoid sensitivity to any decision threshold, we report macro-average AUC-ROC over all categories. We report the average of 3 seeds.",
+        "We fine-tune the model for 3 epochs and use the dev set for early stopping."
+      ],
+      "gap": [
+        "Our results indicate that large LMs indeed exhibit a significant improvement over the smaller encoder-only models that were the main focus on previous studies on zero-shot TTC (e.g., ( Yin et al. , 2019 ; Schopf et al. , 2023 )).",
+        "Moreover, while previous work used LMs for zero-shot TTC without specific tuning for this task, here, we suggest that specializing LMs in the TTC task can provide significant performance gains."
+      ],
+      "objective": [
+        "To summarize, the main contribution of this paper is three-fold: (1) We introduce TTC , a heterogeneous collection of 23 TTC datasets, that we propose as a new benchmark for this task; (2) we share the results of a comprehensive comparative study of the zero-shot performance of various LMs at different sizes over TTC , addressing both prediction performance and run-time considerations; and finally, (3) we show that TTC can be leveraged to create models with significantly enhanced zero-shot performance in new TTC tasks."
+      ],
+      "futurework": [
+        "That said, a strong zero-shot TTC model can serve as an excellent starting point to perform domain adaptation on a target dataset, e.g., by means of self-training ( Gera et al. , 2022 ) or active learning ( Ein-Dor et al. , 2020 ; Shnarch et al. , 2022 ), as we plan to explore in future work.",
+        "Nonetheless, these results are typically still not satisfactory in practice, and we expect that a traditional process of collecting labeled data for the target task under consideration to further fine-tune the model would be required."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.85,
+    "dimensions": {
+      "source_grounding": 0.8,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 1.0,
+      "cross_pillar_consistency": 0.9,
+      "writing_quality": 0.6,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}

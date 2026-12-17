@@ -1,0 +1,114 @@
+{
+  "run_id": "d072b3402266",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "017.pdf",
+  "target_doc": "046.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 13.7263,
+  "edge_token_in": 8093,
+  "edge_token_out": 2967,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source addresses short-term soil-water-potential forecasting for potato irrigation, while the target addresses semantic ranking for scientific-paper retrieval. Their application domains, research problems, and evidence are distinct; shared use of machine learning is only a generic methodological overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "Smart irrigation for potato farming and short-term forecasting of soil water potential to manage hydric stress and water use.",
+      "target": "Scientific paper retrieval involving specialized terminology, theme-specific intent, and corpus-grounded semantic understanding.",
+      "reasoning": "The backgrounds concern unrelated problem domains. The shared concern with improving decisions using computational methods is generic and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "The study uses low-cost soil and weather sensors, historical agricultural observations, and evaluates Neural Networks, Random Forest, and Support Vector Regression with feature selection.",
+      "target": "SemRank builds a multi-label semantic index, uses an LLM for topic and key-phrase selection, and combines cosine-based concept matching with a normalized base retrieval score.",
+      "reasoning": "Both methodologies use machine-learning components and feature or concept selection, but they operate on different data, tasks, representations, and evaluation pipelines. This is only a generic bridge, not a meaningful methodological convergence or comparison.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.98,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "The source reports that weekly SWP prediction using connected sensors and machine learning had not been proposed and notes limits from single-depth studies and site-specific conditions.",
+      "target": "The target identifies shortcomings of holistic dense representations, hallucination-prone or corpus-ungrounded LLM approaches, and costly supervised query-passage annotation.",
+      "reasoning": "Both narratives describe limitations in prior work, but the gaps are specific to agricultural forecasting versus scientific-information retrieval and do not address a shared unresolved problem. The structural similarity of identifying limitations is generic.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The work aims to forecast potato-crop SWP trends for up to one week at three soil depths using remote, low-cost sensors and supervised machine learning.",
+      "target": "The objective is to improve scientific paper retrieval without annotated query data by making information needs explicit through corpus-grounded topic and key-phrase representations.",
+      "reasoning": "The objectives pursue different outputs and application goals. Although both seek improvement without relying on expensive resources and use machine learning, that overlap is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

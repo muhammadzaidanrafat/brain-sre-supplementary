@@ -1,0 +1,114 @@
+{
+  "run_id": "d6e7f39e7ad9",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "015.pdf",
+  "target_doc": "031.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 15.1479,
+  "edge_token_in": 8468,
+  "edge_token_out": 3675,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source concerns YouTube-based instruction, student motivation, and learning outcomes in a Database Design course, whereas the target concerns threshold calibration for cold-start knowledge graph completion. They address different research domains, problems, populations, and technical objects, with no substantive cross-document connection.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The study addresses the use of information and communication technology in higher education, focusing on YouTube as a learning resource for Database Design.",
+      "target": "Knowledge graph completion (KGC) adds new (entity, relation, entity) triples to a graph by assigning plausibility scores.",
+      "reasoning": "The source is about an educational video platform and student learning; the target is about computational knowledge graph completion. The shared presence of information technology is only a generic bridge and does not establish a substantive relation.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "methodology": {
+      "source": "This quantitative experimental study involved 60 fourth-semester Accounting Computerization students at Politeknik Negeri Madiun: 30 in a control class and 30 in an experimental class.",
+      "target": "ACTC has three parts: selection of samples for manual annotation, automatic labeling of additional samples, and estimation of per-relation thresholds from all labels.",
+      "reasoning": "Both narratives describe empirical procedures involving groups or samples, but the source tests an instructional intervention with students while the target calibrates machine-learning thresholds using graph tuples and labels. This is only a generic methodological resemblance.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "gap": {
+      "source": "The study therefore responds to a local instructional gap: conventional teaching relied mainly on lectures, reference books, and PowerPoint, while the potential relationship among YouTube use, learning motivation, and learning outcomes had not yet been examined systematically in this course.",
+      "target": "The paper identifies this cold-start, budget-constrained calibration problem and presents active sample selection and low-cost use of unlabeled tuples as previously unexplored solutions for KGC.",
+      "reasoning": "Each paper identifies an unresolved problem, but the source gap is an instructional and learning-outcome gap, whereas the target gap is a knowledge-graph calibration and annotation-budget problem. The common pattern of identifying a research gap is generic and insufficient for an edge.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "objective": {
+      "source": "The research aimed to describe the learning motivation of students using YouTube as a utilization-based learning resource, determine whether YouTube use affected their learning outcomes, and determine whether motivation among students using YouTube significantly influenced those outcomes.",
+      "target": "The paper investigates cold-start calibration of knowledge-graph scoring models when no annotated calibration examples initially exist and only a limited number of tuples can be labeled.",
+      "reasoning": "The source objective evaluates YouTube's effects on student motivation and achievement; the target objective develops and evaluates a calibration method for knowledge-graph scoring models. Their aims are unrelated beyond the generic fact that both evaluate a proposed intervention or method.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "",
+      "target": "",
+      "reasoning": "no candidate evidence",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.0,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": false,
+        "relation_type_valid": false,
+        "empty_pillar": true
+      },
+      "failed_at": "empty_pillar"
+    }
+  }
+}

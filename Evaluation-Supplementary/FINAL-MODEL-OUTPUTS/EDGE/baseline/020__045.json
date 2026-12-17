@@ -1,0 +1,114 @@
+{
+  "run_id": "bdf87289320c",
+  "system": "baseline",
+  "status": "success",
+  "source_doc": "020.pdf",
+  "target_doc": "045.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 9.9193,
+  "edge_token_in": 8627,
+  "edge_token_out": 3114,
+  "error": null,
+  "domain_compatibility": {
+    "status": "incompatible",
+    "reason": "The source is an agricultural remote-sensing study estimating corn leaf nitrogen from UAV RGB and multispectral imagery, whereas the target is a survey of neural methods for scientific document processing. Their application domains, research problems, and methods do not materially overlap.",
+    "confidence": 0.99
+  },
+  "evaluations": {
+    "background": {
+      "source": "The source concerns UAV-based monitoring of corn leaf nitrogen and the use of complementary RGB and multispectral imagery to reduce soil-background effects.",
+      "target": "The target concerns scientific document processing for scholarly search, summarization, recommendation, extraction, and classification, including text, citations, and multimodal scientific content.",
+      "reasoning": "The only apparent commonality is the broad presence of multimodal data, which is a generic bridge rather than a substantive shared research context.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "methodology": {
+      "source": "The source uses UAV RGB and multispectral imagery, HSV segmentation, random forest classification, the random frog algorithm, and partial least squares regression for corn LNC estimation.",
+      "target": "The target reviews recurrent, convolutional, graph, and pretrained language models for discourse structure, citation networks, and multimodal scientific data.",
+      "reasoning": "The methods address different data types and tasks. A broad reference to multimodal processing does not establish methodological convergence between UAV image analysis and scientific document processing.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "gap": {
+      "source": "The source identifies limited study of adapting a coverage adjusted spectral index to corn using UAV-derived multisensor data and the need to reduce soil noise.",
+      "target": "The target identifies a mismatch between conventional neural processing and long, structured, citation-linked, multimodal scientific publications.",
+      "reasoning": "The unresolved problems are domain-specific and concern different limitations: agricultural sensor fusion and soil noise versus neural processing of scientific documents. There is no substantive shared gap.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": false,
+        "target_quote_valid": false,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "evidence"
+    },
+    "objective": {
+      "source": "The study aimed to evaluate CASI for estimating corn LNC from UAV data, compare selected existing vegetation indices with their corresponding CASIs for reducing soil-noise effects, and provide a conceptual and methodological reference for multisensor UAV monitoring of crop nitrogen.",
+      "target": "The article aims to synthesize how modern neural network learning methods can address the distinctive challenges of scientific document processing.",
+      "reasoning": "The objectives target different outputs, data, and research communities. The source's methodological reference is specifically for crop nitrogen monitoring, not scientific document processing.",
+      "is_generic_bridge": false,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    },
+    "futurework": {
+      "source": "The authors state that CASIs based on synchronously acquired multispectral and RGB imagery have potential for UAV crop-nitrogen monitoring and may be useful for assessing other physical and chemical crop parameters in further applications.",
+      "target": "The authors conclude by discussing upcoming trends and recommending future directions for neural natural language processing in SDP.",
+      "reasoning": "Both pillars mention future applications in broad terms, but the proposed directions are unrelated and the shared future-oriented wording is not substantive evidence of convergence.",
+      "is_generic_bridge": true,
+      "is_one_sided_support": false,
+      "is_self_hedged": false,
+      "relation_type": "none",
+      "has_edge": 0,
+      "confidence": 0.99,
+      "gate": {
+        "source_quote_valid": true,
+        "target_quote_valid": true,
+        "reasoning_valid": true,
+        "relation_type_valid": false,
+        "empty_pillar": false
+      },
+      "failed_at": "relation_type"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "3e41619cf36e",
+  "system": "old_mysre",
+  "doc_id": "022.pdf",
+  "model_llm": "gpt-5.6-sol",
+  "status": "success",
+  "data": {
+    "metadata": {
+      "title": "Deep Convolutional Neural Networks for Weeds and Crops Discrimination From UAS Imagery",
+      "keywords": []
+    },
+    "pillars": {
+      "background": "Gulma merupakan salah satu faktor penting yang menurunkan hasil dan kualitas panen karena bersaing dengan tanaman untuk memperoleh nutrisi, air, cahaya, dan karbon dioksida. Pengendalian gulma secara konvensional menggunakan herbisida di seluruh lahan dapat menyebabkan pemborosan bahan kimia, pencemaran lingkungan, dan bahkan penurunan hasil. Pertanian presisi membutuhkan pemetaan gulma yang akurat agar pengendalian dapat dilakukan secara lokal. UAS menyediakan citra beresolusi tinggi dengan biaya relatif rendah, fleksibilitas waktu kunjungan ulang, dan kemampuan memantau lahan secara dekat. Akan tetapi, pemrosesan citra beresolusi tinggi dan pemisahan gulma dari tanaman masih menjadi tantangan, terutama ketika keduanya memiliki respons spektral yang serupa. Deep learning dipandang berpotensi mengatasi keterbatasan fitur buatan tangan dan meningkatkan segmentasi citra pertanian.",
+      "methodology": "Penelitian menggunakan dua dataset UAS terbuka dan beranotasi ahli: CWFID dari lahan wortel organik di Jerman Utara dan Sugar Cane Orthomosaic Dataset dari perkebunan tebu di Brasil Utara. Model SegNet, FCN-32s, FCN-16s, FCN-8s, U-Net, dan DeepLabV3+ dilatih melalui transfer learning dan fine-tuning. Implementasi dilakukan di Matlab menggunakan stochastic gradient descent dengan minibatch 2, laju pembelajaran 0,001, dan maksimum 10 epoch. Dataset tebu dipotong menjadi citra atau patch untuk pelatihan dan pengujian. Peneliti menggunakan validasi silang 10-fold, median frequency balancing untuk mengatasi ketidakseimbangan kelas, serta augmentasi berupa cropping, rotasi, refleksi, dan translasi. Kinerja dievaluasi menggunakan confusion matrix, akurasi keseluruhan, akurasi per kelas, dan koefisien kappa.",
+      "gap": "Penelitian menghadapi keterbatasan jumlah citra berlabel sehingga perlu mengandalkan transfer learning dan augmentasi data. Kemiripan respons spektral antara tanaman dan gulma menyebabkan kesalahan klasifikasi, terutama pada citra optik; pada hasil U-Net, sebagian gulma bahkan salah diklasifikasikan sebagai tanaman. Perbedaan kualitas dan resolusi antar-dataset juga memengaruhi kinerja, dengan hasil pada CWFID secara umum lebih baik daripada dataset tebu. Selain itu, kinerja model belum diuji secara memadai pada jumlah data yang lebih besar, lahan berskala luas, serta variasi resolusi spasial dan spektral. SegNet menunjukkan kinerja paling rendah, sedangkan model FCN mengalami kehilangan informasi akibat proses downsampling yang berlebihan.",
+      "objective": "Tujuan penelitian adalah menerapkan, membandingkan, dan mengevaluasi kinerja model deep learning berbasis CNN untuk membedakan dan melakukan segmentasi tanaman budidaya serta gulma dari citra UAS. Secara khusus, penelitian ini mengevaluasi SegNet, FCN-32s, FCN-16s, FCN-8s, U-Net, dan DeepLabV3+ pada dua dataset benchmark terbuka, dengan klasifikasi ke dalam tiga kelas yaitu latar belakang atau tanah, tanaman, dan gulma.",
+      "futurework": "Penelitian lanjutan perlu menggunakan jumlah sampel dan citra berlabel yang lebih besar untuk menguji kemampuan generalisasi model. Studi berikutnya juga disarankan mengevaluasi pengaruh resolusi spasial dan spektral citra terhadap pelatihan serta deteksi gulma, menggunakan citra multispektral untuk membantu memisahkan tanaman dan gulma, serta mengintegrasikan batasan atau karakteristik geometri tanaman ke dalam model. Pengujian pada lahan yang lebih luas dan kondisi lapangan yang lebih beragam juga diperlukan sebelum penerapan operasional."
+    }
+  },
+  "metrics": {
+    "pages": 12,
+    "time_retrieval": 0.0,
+    "time_llm": 36.06,
+    "time_db": 0.0,
+    "node_parse_latency": 0.11,
+    "node_extract_latency": 36.06,
+    "token_in": 30653,
+    "token_out": 5460,
+    "node_embedding_token": 0,
+    "status": "success",
+    "error": null
+  }
+}

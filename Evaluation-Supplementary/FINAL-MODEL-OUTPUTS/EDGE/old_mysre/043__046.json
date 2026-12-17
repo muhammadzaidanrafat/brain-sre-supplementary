@@ -1,0 +1,48 @@
+{
+  "run_id": "37f6f41ac724",
+  "system": "old_mysre",
+  "source_doc": "043.pdf",
+  "target_doc": "046.pdf",
+  "status": "success",
+  "model_llm": "gpt-5.6-sol",
+  "edge_generate_latency": 5.61,
+  "edge_token_in": 9875,
+  "edge_token_out": 2112,
+  "error": null,
+  "evaluations": {
+    "background": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Precise Zero-Shot Dense Retrieval without Relevance Labels' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama berangkat dari keterbatasan dense retrieval dalam menangkap relevansi semantik secara presisi, lalu memanfaatkan kemampuan LLM untuk memperkaya pemahaman kueri tanpa sepenuhnya bergantung pada supervisi relevansi.",
+      "gate": [
+        "same_background"
+      ],
+      "failed_at": null
+    },
+    "methodology": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "gap": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    },
+    "objective": {
+      "has_edge": 1,
+      "reasoning": "Artikel 'Precise Zero-Shot Dense Retrieval without Relevance Labels' dan 'Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking' sama-sama bertujuan meningkatkan kualitas retrieval melalui pemahaman semantik berbasis LLM tanpa memerlukan tambahan data kueri berlabel relevansi; perbedaannya, artikel pertama menghasilkan dokumen hipotetis, sedangkan artikel kedua memilih konsep ilmiah dari korpus untuk memandu pemeringkatan.",
+      "gate": [
+        "shares_goal"
+      ],
+      "failed_at": null
+    },
+    "futurework": {
+      "has_edge": 0,
+      "reasoning": "",
+      "gate": [],
+      "failed_at": "semantic_relation"
+    }
+  }
+}

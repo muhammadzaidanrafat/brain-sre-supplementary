@@ -1,0 +1,62 @@
+{
+  "doc_id": "035",
+  "source_file": "035.pdf",
+  "generated_at": "2026-10-18T20:54:10.796476+00:00",
+  "node": {
+    "title": "Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction",
+    "abstract": "In this work, we are interested in automated methods for knowledge graph creation (KGC) from input text. Progress on large language models (LLMs) has prompted a series of recent works applying them to KGC, e.g., via zero/few-shot prompting. Despite successes on small domain-specific datasets, these models face difficulties scaling up to text common in many real-world applications. A principal issue is that, in prior methods, the KG schema has to be included in the LLM prompt to generate valid triplets larger and more complex schemas easily exceed the LLMs context window length. Furthermore, there are scenarios where a fixed pre-defined schema is not available and we would like the method to construct a high-quality KG with a succinct selfgenerated schema. To address these problems, we propose a three-phase framework named Extract-Define-Canonicalize (EDC) open information extraction followed by schema definition and post-hoc canonicalization. EDC is flexible in that it can be applied to settings where a pre-defined target schema is available and when it is not in the latter case, it constructs a schema automatically and applies selfcanonicalization. To further improve performance, we introduce a trained component that retrieves schema elements relevant to the input text this improves the LLMs extraction performance in a retrieval-augmented generationlike manner. We demonstrate on three KGC benchmarks that EDC is able to extract highquality triplets without any parameter tuning and with significantly larger schemas compared to prior works. Code for EDC is available at https //github.com/clear-nus/edc.",
+    "keywords": [
+      "Knowledge Graph Construction",
+      "open information extraction",
+      "canonicalization",
+      "schema definition",
+      "large language models"
+    ],
+    "pillars": {
+      "background": "Knowledge graph construction has progressed from pipelines for entity discovery, entity typing, and relation classification toward end-to-end and prompted large-language-model approaches. Yet prompted models struggle with general real-world text because valid triplet generation requires including the knowledge-graph schema in the prompt, while larger schemas can exceed the model context window. Open information extraction also produces semantically equivalent relations without canonical unification, creating redundancy and ambiguity that limit downstream usefulness.",
+      "methodology": "EDC decomposes knowledge-graph construction into open information extraction, schema definition, and post-hoc canonicalization. Large language models extract schema-independent relational triplets through few-shot prompting; subsequent phases define or use a target schema and canonicalize triplets. For large schemas, a fine-tuned E5-mistral-7b-instruct Schema Retriever projects text and schema components into a vector space and uses InfoNCE training to retrieve relevant relations.",
+      "gap": "Prior large-language-model methods require the knowledge-graph schema in their prompts, making larger and more complex schemas difficult to scale because they can exceed context-window limits. Existing canonicalization methods are also less general: target-schema settings use alignment, no-schema settings commonly use clustering, and clustering methods can over-generalize by grouping semantically dissimilar relations.",
+      "objective": "The study aims to construct knowledge graphs from input text by extracting relational triplets in canonical form, thereby minimizing ambiguity and redundancy. EDC is designed to support both settings with a predefined target schema and settings without one, where it dynamically creates a schema and canonicalizes triplets against it.",
+      "futurework": "Future development should add entity de-duplication, such as coreference resolution, to reduce redundancy in constructed knowledge graphs. The schema retriever should be trained on more diverse and higher-quality data, and smaller open-source models should be evaluated for tasks beyond open information extraction. Further work may replace costly large-language-model components with smaller fine-tuned models and apply EDC to embodied AI and robotics."
+    },
+    "evidence_snippets": {
+      "background": [
+        "Traditional methods typically addressed KGC using “pipelines”, comprising subtasks like entity discovery (Žukov-Gregoriˇc et al., 2018; Martins et al., 2019), entity typing (Choi et al., 2018; Onoe and Durrett, 2020), and relation classification (Zeng et al., 2014, 2015).",
+        "As previously mentioned, these models face difficulties scaling up to general text common in many real-world applications as the KG schema has to be included in the LLM prompt.",
+        "An extra canonicalization step is required to standardize the triplets to make\n\nthe KGs useful for downstream applications."
+      ],
+      "methodology": [
+        "At a high level, EDC decomposes KGC into three connected subtasks.",
+        "Through few-shot prompting, LLMs identify and extract relational triplets ([Subject, Relation, Object]) from input texts, independent of any specific schema.",
+        "We then finetune the embedding model to distinguish between the correct relation associated with a given text and other non-relevant relations using the InfoNCE loss."
+      ],
+      "gap": [
+        "As previously mentioned, these models face difficulties scaling up to general text common in many real-world applications as the KG schema has to be included in the LLM prompt.",
+        "However, the relational triplets extracted from OIE systems are not canonicalized; multiple semantically equivalent relations can coexist without being unified to a canonical form, causing redundancy and ambiguity in the induced open knowledge graph.",
+        "However, clustering-based methods are prone to over-generalization (Kamp et al., 2023; Putri et al., 2019), e.g., CESI may put “is brother of”, “is son of”, “is main villain of”, and “was professor of” into the same relation cluster."
+      ],
+      "objective": [
+        "Given input text, our goal is to extract relational triplets in a canonical form such that the resulting KGs will have minimal ambiguity and redundancy.",
+        "In the scenario where there is not one, the system should dynamically create one and canonicalize the triplets with respect to it."
+      ],
+      "futurework": [
+        "it is of great interest to incorporate an entity de-duplication mechanism in the future to reduce the redundancy in the constructed KGs, e.g., via coreference resolution ( Sukthanker et al. , 2020 ).",
+        "Specifically, the schema retriever may benefit from training on more diverse and higher-quality data.",
+        "We are looking to apply EDC towards embodied AI and robotics."
+      ]
+    }
+  },
+  "critic": {
+    "status": "ok",
+    "weighted_score": 0.84,
+    "dimensions": {
+      "source_grounding": 0.9,
+      "evidence_snippet_fidelity": 1.0,
+      "pillar_assignment": 0.6,
+      "cross_pillar_consistency": 0.8,
+      "writing_quality": 0.9,
+      "metadata_schema_quality": 0.2
+    },
+    "needs_evolution": false
+  }
+}
